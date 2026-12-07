@@ -20,6 +20,7 @@ Solo biblioteca estándar: sirve igual en Windows, Mac y Linux.
 """
 import argparse
 import json
+import re
 import os
 import shutil
 import sys
@@ -173,6 +174,33 @@ def borrar_seguro(ruta, es_carpeta=False):
         pass
 
 
+def con_tiempos(letra: str) -> bool:
+    filas = [l for l in letra.splitlines() if l.strip() and not l.lstrip().startswith("#")]
+    return bool(filas) and sum(1 for l in filas if re.match(r"^\s*\d+:\d{1,2}", l)) >= len(filas) * 0.6
+
+
+def letra_auto(c: Cliente, tid: str, cancion_local: str, plantilla: str, pegada: str) -> str:
+    """Pide al lanzador la letra con tiempos (whisper + IA). Si el alumno pegó la letra, solo le pone tiempos."""
+    c.progreso(tid, "letra", 3)
+    cuerpo = json.dumps({"cancion": cancion_local, "plantilla": plantilla, "letra": pegada}).encode()
+    with c._lan("POST", "/api/letra/auto", cuerpo, {"Content-Type": "application/json"}, timeout=30) as r:
+        j = json.loads(r.read())
+    if not j.get("id"):
+        raise RuntimeError(j.get("error") or "el estudio no pudo detectar la letra")
+    t0 = time.time()
+    while time.time() - t0 < 900:
+        time.sleep(2)
+        with c._lan("GET", f"/api/letra/{quote(j['id'])}", timeout=10) as r:
+            e = json.loads(r.read())
+        if e.get("fase") == "listo" and e.get("letra"):
+            log(f"trabajo {tid}: letra detectada sola ({e.get('versos')} frases, {e.get('modo')})")
+            return e["letra"]
+        if e.get("fase") == "error":
+            raise RuntimeError(e.get("error") or "no se pudo detectar la letra")
+        c.progreso(tid, "letra", min(9, 3 + int(e.get("pct") or 0) // 15))
+    raise RuntimeError("detectar la letra tardó demasiado")
+
+
 def pedir_cancion(c: Cliente, t: dict, tid: str, tmp: Path, plantilla: str):
     """Mímicas y karaoke: baja la canción, la pasa al lanzador y empieza el video. Devuelve (id, canción local)."""
     # 1) la canción del alumno
@@ -191,7 +219,10 @@ def pedir_cancion(c: Cliente, t: dict, tid: str, tmp: Path, plantilla: str):
     if not j.get("cancion"):
         raise RuntimeError(j.get("error") or "el estudio no aceptó la canción")
     cancion_local = t["_cancion_local"] = j["cancion"]
-    datos = {"plantilla": plantilla, "cancion": cancion_local, "letra": str(t.get("letra") or "")[:6000],
+    letra = str(t.get("letra") or "")[:6000]
+    if not con_tiempos(letra):   # sin tiempos (o vacía): el lanzador escucha la canción y los pone
+        letra = letra_auto(c, tid, cancion_local, plantilla, letra)
+    datos = {"plantilla": plantilla, "cancion": cancion_local, "letra": letra,
              "titulo": str(t.get("titulo") or "Mi canción")[:80], "descripcion": str(t.get("descripcion") or "")[:600],
              "estilo": t.get("estilo") if t.get("estilo") in ESTILOS else "foto",
              "motor": t.get("motor") if t.get("motor") in MOTORES else "klein"}

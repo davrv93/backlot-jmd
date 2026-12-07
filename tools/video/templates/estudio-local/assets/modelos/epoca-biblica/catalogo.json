@@ -1,0 +1,903 @@
+{
+ "version": 1,
+ "fecha": "2026-11-22",
+ "carpeta": "assets/modelos/epoca-biblica/",
+ "nota": "Todo CC0 o CC BY 4.0. Los CC BY exigen el crédito de LICENCIAS.md en la descripción o los créditos del video. Medidas en metros, base en y = 0. Ver backlot/local/escenas/fuentes/VESTUARIO_EPOCA_BIBLICA.md.",
+ "recursos": [
+  {
+   "archivo": "flora/olivo.glb",
+   "nombre": "Olivo viejo (Olea europaea)",
+   "uso": "Huertos, Getsemaní, Monte de los Olivos, aldeas",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "massive-graphisme (@greg-l)",
+   "titulo_original": "Old olive tree",
+   "fuente_url": "https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/6328df8a0f214143a880a72b86db2ab4.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "",
+   "miniatura": "miniaturas/flora__olivo.png",
+   "triangulos": 67438,
+   "bytes": 2385120,
+   "tam_m": [
+    5.257,
+    4.606,
+    5.65
+   ]
+  },
+  {
+   "archivo": "flora/palmera_datilera.glb",
+   "nombre": "Palmera datilera (Phoenix dactylifera)",
+   "uso": "Oasis, Jericó, valle del Jordán, Elim (Éx 15:27), Débora (Jue 4:5), Domingo de Ramos",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "evolveduk (@evolveduk)",
+   "titulo_original": "Date Palm",
+   "fuente_url": "https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/11acf710e6c149daa8d6fb8cdc5d087f.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "Tronco algo delgado; en planos cercanos conviene escalar 1,3-1,8 (palmeras adultas 10-20 m).",
+   "miniatura": "miniaturas/flora__palmera_datilera.png",
+   "triangulos": 9905,
+   "bytes": 1322016,
+   "tam_m": [
+    3.623,
+    5.769,
+    3.621
+   ]
+  },
+  {
+   "archivo": "flora/acacia.glb",
+   "nombre": "Acacia (shittim)",
+   "uso": "Sinaí, Arabá, Mar Muerto, desierto del Néguev; madera del arca y del tabernáculo (Éx 25:10)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "evolveduk (@evolveduk)",
+   "titulo_original": "Acacia tree",
+   "fuente_url": "https://sketchfab.com/3d-models/acacia-tree-bb14c2bb679b4d0bb1c578a27e2ddabf",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/bb14c2bb679b4d0bb1c578a27e2ddabf.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "",
+   "miniatura": "miniaturas/flora__acacia.png",
+   "triangulos": 9761,
+   "bytes": 1254468,
+   "tam_m": [
+    6.931,
+    4.732,
+    6.354
+   ]
+  },
+  {
+   "archivo": "flora/encina_terebinto.glb",
+   "nombre": "Encina o terebinto (allon / elah)",
+   "uso": "Encinas de Mamré (Gn 18:1), valle de Ela (1 S 17:2), Absalón (2 S 18:9), colinas de Judá y Galilea",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "evolveduk (@evolveduk)",
+   "titulo_original": "Oak tree",
+   "fuente_url": "https://sketchfab.com/3d-models/oak-tree-6468dd4d3eb240ef902b9057d9913606",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/6468dd4d3eb240ef902b9057d9913606.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "Modelo genérico de roble («Oak tree»); como terebinto, bajarle la saturación del follaje.",
+   "miniatura": "miniaturas/flora__encina_terebinto.png",
+   "triangulos": 14480,
+   "bytes": 1660996,
+   "tam_m": [
+    11.525,
+    8.342,
+    10.234
+   ]
+  },
+  {
+   "archivo": "flora/arbol_seco.glb",
+   "nombre": "Árbol seco",
+   "uso": "Desierto, sequía (1 R 17), higuera seca (Mc 11:20) a distancia",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "evolveduk (@evolveduk)",
+   "titulo_original": "Old tree",
+   "fuente_url": "https://sketchfab.com/3d-models/old-tree-3cb4d59eb4844dc4802480e9ee53785e",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/3cb4d59eb4844dc4802480e9ee53785e.glb)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "",
+   "miniatura": "miniaturas/flora__arbol_seco.png",
+   "triangulos": 6124,
+   "bytes": 650512,
+   "tam_m": [
+    2.571,
+    4.239,
+    2.355
+   ]
+  },
+  {
+   "archivo": "flora/cedro_libano.glb",
+   "nombre": "Cedro del Líbano (Cedrus libani)",
+   "uso": "Montes del Líbano: Salomón e Hiram (1 R 5:6), Sal 92:12. NO crece en Judea",
+   "epocas": [
+    "reino"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Valery.Li (@Valery.Li)",
+   "titulo_original": "Cedar Of Lebanon",
+   "fuente_url": "https://sketchfab.com/3d-models/cedar-of-lebanon-6bf28d5c230a4dbcbc350ab7e4964a89",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/6bf28d5c230a4dbcbc350ab7e4964a89.glb)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "Pesado (206 k triángulos, 9,1 MB): sólo para fondos o planos del Líbano.",
+   "miniatura": "miniaturas/flora__cedro_libano.png",
+   "triangulos": 206076,
+   "bytes": 9125716,
+   "tam_m": [
+    19.568,
+    15.415,
+    17.997
+   ]
+  },
+  {
+   "archivo": "flora/vid_joven.glb",
+   "nombre": "Vid joven (escaneo)",
+   "uso": "Viñas (Is 5, Mt 20, Jn 15) en primer plano",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Emm (@edemaistre)",
+   "titulo_original": "Day 219: Grapevine plant - 1scanaday",
+   "fuente_url": "https://sketchfab.com/3d-models/day-219-grapevine-plant-1scanaday-f59fa3cd369941af8bab9716aac768e2",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/f59fa3cd369941af8bab9716aac768e2.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificada al 25 %",
+   "notas": "Trae grava suelta al pie; en una viña antigua la cepa va baja, sobre el suelo o en un muro de piedra.",
+   "miniatura": "miniaturas/flora__vid_joven.png",
+   "triangulos": 30622,
+   "bytes": 749252,
+   "tam_m": [
+    0.733,
+    0.832,
+    0.556
+   ]
+  },
+  {
+   "archivo": "flora/rama_higuera.glb",
+   "nombre": "Higuera joven con brevas (escaneo)",
+   "uso": "Primer plano de hojas e higos (Gn 3:7, Mt 21:19, Jn 1:48)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "alban (@alban)",
+   "titulo_original": "Fig tree",
+   "fuente_url": "https://sketchfab.com/3d-models/fig-tree-858a939b35ca49db81e5fd824e245e25",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/858a939b35ca49db81e5fd824e245e25.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificada al 30 %; escalada ×2,14 (60 cm)",
+   "notas": "No es un árbol adulto: para la higuera grande, el olivo o el terebinto con hojas anchas.",
+   "miniatura": "miniaturas/flora__rama_higuera.png",
+   "triangulos": 16117,
+   "bytes": 420980,
+   "tam_m": [
+    0.539,
+    0.6,
+    0.539
+   ]
+  },
+  {
+   "archivo": "flora/matorral_seco.glb",
+   "nombre": "Matorral seco",
+   "uso": "Monte bajo del desierto de Judea, retama/espino a distancia",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "James Ray Cock, Jenelle van Heerden (Poly Haven)",
+   "titulo_original": "wild_rooibos_bush",
+   "fuente_url": "https://polyhaven.com/a/wild_rooibos_bush",
+   "descargado_de": "https://api.polyhaven.com/files/wild_rooibos_bush (glTF 1k)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "Especie sudafricana; sólo como masa de matorral genérico, nunca en primer plano rotulado.",
+   "miniatura": "miniaturas/flora__matorral_seco.png",
+   "triangulos": 27519,
+   "bytes": 1053720,
+   "tam_m": [
+    2.279,
+    0.541,
+    0.843
+   ]
+  },
+  {
+   "archivo": "rocas/rocas_caliza_monton.glb",
+   "nombre": "Montón de rocas calizas (escaneo)",
+   "uso": "Laderas de Judea, majanos, piedras para altar (Jos 4)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Graphic solutions (@hermes3)",
+   "titulo_original": "Rocks 3D scan",
+   "fuente_url": "https://sketchfab.com/3d-models/rocks-3d-scan-b9220720cec942fd870fd9c8af9c1494",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/b9220720cec942fd870fd9c8af9c1494.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificada al 8 %; escalada a 4 m de ancho",
+   "notas": "",
+   "miniatura": "miniaturas/rocas__rocas_caliza_monton.png",
+   "triangulos": 21765,
+   "bytes": 730544,
+   "tam_m": [
+    3.925,
+    1.062,
+    4
+   ]
+  },
+  {
+   "archivo": "rocas/roca_caliza_plana.glb",
+   "nombre": "Roca clara y plana",
+   "uso": "Piedra para sentarse, piedra de pozo (Gn 29:2), roca de Betel (Gn 28:11)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Jenelle van Heerden, Dario Barresi (Poly Haven)",
+   "titulo_original": "namaqualand_boulder_05",
+   "fuente_url": "https://polyhaven.com/a/namaqualand_boulder_05",
+   "descargado_de": "https://api.polyhaven.com/files/namaqualand_boulder_05 (glTF 1k)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificada al 15 %",
+   "notas": "Escaneo de granito de Namaqualand; el color pasa por caliza.",
+   "miniatura": "miniaturas/rocas__roca_caliza_plana.png",
+   "triangulos": 19746,
+   "bytes": 988900,
+   "tam_m": [
+    1.364,
+    0.538,
+    0.748
+   ]
+  },
+  {
+   "archivo": "rocas/roca_arenisca.glb",
+   "nombre": "Roca arenisca ocre",
+   "uso": "Edom, Arabá, Timna, Sinaí (rocas rojizas)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Jenelle van Heerden, Dario Barresi (Poly Haven)",
+   "titulo_original": "namaqualand_boulder_03",
+   "fuente_url": "https://polyhaven.com/a/namaqualand_boulder_03",
+   "descargado_de": "https://api.polyhaven.com/files/namaqualand_boulder_03 (glTF 1k)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificada al 20 %",
+   "notas": "",
+   "miniatura": "miniaturas/rocas__roca_arenisca.png",
+   "triangulos": 12965,
+   "bytes": 670212,
+   "tam_m": [
+    2.404,
+    1.473,
+    3.065
+   ]
+  },
+  {
+   "archivo": "rocas/piedras_suelo.glb",
+   "nombre": "Piedras sueltas en arena",
+   "uso": "Suelo de caminos, lecho seco (1 S 17:40, cinco piedras lisas)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Rob Tuytel, Rico Cilliers (Poly Haven)",
+   "titulo_original": "sand_rocks_small_01",
+   "fuente_url": "https://polyhaven.com/a/sand_rocks_small_01",
+   "descargado_de": "https://api.polyhaven.com/files/sand_rocks_small_01 (glTF 1k)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificada al 3 % (739 k → 22 k triángulos)",
+   "notas": "",
+   "miniatura": "miniaturas/rocas__piedras_suelo.png",
+   "triangulos": 22173,
+   "bytes": 931964,
+   "tam_m": [
+    4.625,
+    0.532,
+    3.883
+   ]
+  },
+  {
+   "archivo": "construcciones/casa_israelita_s1.glb",
+   "nombre": "Casa israelita del siglo I",
+   "uso": "Aldea de Nazaret, Cafarnaúm, Betania; techo plano con parapeto, escalera exterior, puertas adinteladas",
+   "epocas": [
+    "siglo_i",
+    "reino"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "jamethy (@jamethy)",
+   "titulo_original": "1st Century Israelite House",
+   "fuente_url": "https://sketchfab.com/3d-models/1st-century-israelite-house-72c347217c8a4f38872252dcab6d1784",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/72c347217c8a4f38872252dcab6d1784.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; escalada a 7 m de alto",
+   "notas": "Estilo más dibujado que el resto (colores lisos). Lleva un barril de madera junto a la escalera: ocultarlo o cambiarlo por una tinaja.",
+   "miniatura": "miniaturas/construcciones__casa_israelita_s1.png",
+   "triangulos": 9210,
+   "bytes": 605004,
+   "tam_m": [
+    13.112,
+    7.001,
+    14.397
+   ]
+  },
+  {
+   "archivo": "construcciones/tienda_base.glb",
+   "nombre": "Tienda de toldo largo (base para teñir)",
+   "uso": "Campamento de Abraham (Gn 18:1), tiendas de Cedar (Cnt 1:5)",
+   "epocas": [
+    "patriarcas"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "omarme37 (@omarme37)",
+   "titulo_original": "Tent Arab",
+   "fuente_url": "https://sketchfab.com/3d-models/tent-arab-f3bb254a2fbe449e9450fe999a538d0a",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/f3bb254a2fbe449e9450fe999a538d0a.glb)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; escalada ×1,2",
+   "notas": "Viene blanca y con cojines modernos: teñir la tela de pelo de cabra (#231e1b) con la textura arpillera_pelo_cabra y ocultar los cojines.",
+   "miniatura": "miniaturas/construcciones__tienda_base.png",
+   "triangulos": 68946,
+   "bytes": 889232,
+   "tam_m": [
+    8.922,
+    2.225,
+    5.31
+   ]
+  },
+  {
+   "archivo": "construcciones/hogar_piedras.glb",
+   "nombre": "Hogar de piedras",
+   "uso": "Fogata del campamento, pastores de noche (Lc 2:8), Jn 21:9",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Sebastian Platen (Poly Haven)",
+   "titulo_original": "stone_fire_pit",
+   "fuente_url": "https://polyhaven.com/a/stone_fire_pit",
+   "descargado_de": "https://api.polyhaven.com/files/stone_fire_pit (glTF 1k)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "",
+   "miniatura": "miniaturas/construcciones__hogar_piedras.png",
+   "triangulos": 3887,
+   "bytes": 574436,
+   "tam_m": [
+    1.448,
+    0.388,
+    1.433
+   ]
+  },
+  {
+   "archivo": "utensilios/vasijas_barro.glb",
+   "nombre": "Vasijas de barro (4 piezas)",
+   "uso": "Tinajas de almacenaje, jarras, Caná (Jn 2:6), viuda de Sarepta (1 R 17:12)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Kigha (@Kigha)",
+   "titulo_original": "Assorted Old Pots",
+   "fuente_url": "https://sketchfab.com/3d-models/assorted-old-pots-7795c6a5fa144bfcb1c33041c71eab00",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/7795c6a5fa144bfcb1c33041c71eab00.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; escalada ×0,01 (centímetros → metros)",
+   "notas": "",
+   "miniatura": "miniaturas/utensilios__vasijas_barro.png",
+   "triangulos": 7356,
+   "bytes": 576764,
+   "tam_m": [
+    1.845,
+    0.677,
+    1.147
+   ]
+  },
+  {
+   "archivo": "utensilios/cantaro.glb",
+   "nombre": "Cántaro (kad)",
+   "uso": "Rebeca (Gn 24:15), la samaritana (Jn 4:28)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Draft_Mach (@Draft_Mach)",
+   "titulo_original": "Terracotta Pot",
+   "fuente_url": "https://sketchfab.com/3d-models/terracotta-pot-3495b88f605a46c18d3edbfa802fe2a8",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/3495b88f605a46c18d3edbfa802fe2a8.glb)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; escalada a 45 cm",
+   "notas": "Brillo algo verdoso: bajar la rugosidad a mate y aclarar hacia #b9875c.",
+   "miniatura": "miniaturas/utensilios__cantaro.png",
+   "triangulos": 1118,
+   "bytes": 56784,
+   "tam_m": [
+    0.269,
+    0.45,
+    0.269
+   ]
+  },
+  {
+   "archivo": "utensilios/lampara_aceite_s1.glb",
+   "nombre": "Lámpara de aceite romana",
+   "uso": "Parábola de las diez vírgenes (Mt 25), Lc 15:8",
+   "epocas": [
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Opus Poly (@OpusPoly)",
+   "titulo_original": "Roman Oil Lamp",
+   "fuente_url": "https://sketchfab.com/3d-models/roman-oil-lamp-45636e55ecc842bd8b107ad7b284d428",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/45636e55ecc842bd8b107ad7b284d428.glb)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; escalada a 10 cm",
+   "notas": "Tipo romano de disco decorado; la lámpara judía «herodiana» era lisa, de pico en espátula.",
+   "miniatura": "miniaturas/utensilios__lampara_aceite_s1.png",
+   "triangulos": 10000,
+   "bytes": 259080,
+   "tam_m": [
+    0.1,
+    0.023,
+    0.074
+   ]
+  },
+  {
+   "archivo": "utensilios/cuenco_madera.glb",
+   "nombre": "Cuenco de madera",
+   "uso": "Comida, mesa, ofrenda",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Oliver Harries (Poly Haven)",
+   "titulo_original": "wooden_bowl_01",
+   "fuente_url": "https://polyhaven.com/a/wooden_bowl_01",
+   "descargado_de": "https://api.polyhaven.com/files/wooden_bowl_01 (glTF 1k)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificada al 30 %",
+   "notas": "",
+   "miniatura": "miniaturas/utensilios__cuenco_madera.png",
+   "triangulos": 4236,
+   "bytes": 140944,
+   "tam_m": [
+    0.313,
+    0.094,
+    0.309
+   ]
+  },
+  {
+   "archivo": "utensilios/lena.glb",
+   "nombre": "Leña (ramas secas)",
+   "uso": "Isaac y la leña (Gn 22:6), viuda de Sarepta (1 R 17:10)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Rico Cilliers (Poly Haven)",
+   "titulo_original": "dry_branches_medium_01",
+   "fuente_url": "https://polyhaven.com/a/dry_branches_medium_01",
+   "descargado_de": "https://api.polyhaven.com/files/dry_branches_medium_01 (glTF 1k)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "",
+   "miniatura": "miniaturas/utensilios__lena.png",
+   "triangulos": 16803,
+   "bytes": 514752,
+   "tam_m": [
+    1.059,
+    0.341,
+    1.299
+   ]
+  },
+  {
+   "archivo": "animales/camello.glb",
+   "nombre": "Camello dromedario",
+   "uso": "Caravanas (Gn 24, Gn 37:25), reina de Sabá (1 R 10:2), magos",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "omarme37 (@omarme37)",
+   "titulo_original": "camel",
+   "fuente_url": "https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/44ef2ea4b50a49e395e5e3ebbdc99f98.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros",
+   "notas": "Estático (sin esqueleto). Manta con borlas: plausible. En escenas de patriarcas, pocos camellos (ver la nota histórica).",
+   "miniatura": "miniaturas/animales__camello.png",
+   "triangulos": 23156,
+   "bytes": 634164,
+   "tam_m": [
+    2.856,
+    2.308,
+    0.866
+   ]
+  },
+  {
+   "archivo": "animales/asno.glb",
+   "nombre": "Asno",
+   "uso": "Balaam (Nm 22), Abigail (1 S 25:20), entrada a Jerusalén (Mt 21:7)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Talha Riaz (@triaz686)",
+   "titulo_original": "Donkey 3D",
+   "fuente_url": "https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/7730e7c08e7043b787647ba37519d9b9.glb)",
+   "modificaciones": "Texturas a WebP 512 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificado al 40 %; escalado a 1,45 m",
+   "notas": "Estático y negro liso: teñir el cuerpo de pardo grisáceo (#7d7468) con hocico y vientre claros (#d8d0c2).",
+   "miniatura": "miniaturas/animales__asno.png",
+   "triangulos": 18081,
+   "bytes": 309916,
+   "tam_m": [
+    1.943,
+    1.45,
+    0.539
+   ]
+  },
+  {
+   "archivo": "personajes/soldado_romano_tpose.glb",
+   "nombre": "Soldado romano (legionario, pose en T)",
+   "uso": "Pasión, centurión de Cafarnaúm (Mt 8:5), Hechos",
+   "epocas": [
+    "siglo_i"
+   ],
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "autor": "Andy Woodhead (@Andywoodhead)",
+   "titulo_original": "Roman Soldier - T pose - free download",
+   "fuente_url": "https://sketchfab.com/3d-models/roman-soldier-t-pose-free-download-61cd5cae148042c38048bff2bd206af3",
+   "descargado_de": "https://huggingface.co/datasets/allenai/objaverse (espejo de Sketchfab, archivo glbs/…/61cd5cae148042c38048bff2bd206af3.glb)",
+   "modificaciones": "Texturas a WebP 1024 px, KHR_mesh_quantization, base en y = 0 y centrado en x/z, metros; simplificado al 30 %; escalado a 1,85 m",
+   "notas": "Sin esqueleto (pose en T, piezas separadas: casco, coraza, túnica, escudo, espada). Equipo de legionario; en Judea servían sobre todo auxiliares con cota de malla y escudo oval.",
+   "miniatura": "miniaturas/personajes__soldado_romano_tpose.png",
+   "triangulos": 93564,
+   "bytes": 2927732,
+   "tam_m": [
+    1.916,
+    1.85,
+    0.892
+   ]
+  },
+  {
+   "archivo": "texturas/lana_tejida/",
+   "nombre": "lana tejida",
+   "uso": "Lana tejida a mano (túnicas y mantos de lana)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Lennart Demes (ambientCG)",
+   "titulo_original": "Carpet016",
+   "fuente_url": "https://ambientcg.com/view?id=Carpet016",
+   "descargado_de": "https://ambientcg.com/get?file=Carpet016_1K-JPG.zip",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px; detalle.jpg = luminancia normalizada a media 0,5 para teñir (albedo = tinte × 2 × detalle)",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__lana_tejida.png",
+   "bytes": 913818,
+   "archivos": [
+    "color.jpg",
+    "detalle.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/lino_rustico/",
+   "nombre": "lino rustico",
+   "uso": "Lino grueso sin blanquear (túnicas de trabajo)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Lennart Demes (ambientCG)",
+   "titulo_original": "Fabric045",
+   "fuente_url": "https://ambientcg.com/view?id=Fabric045",
+   "descargado_de": "https://ambientcg.com/get?file=Fabric045_1K-JPG.zip",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px; detalle.jpg = luminancia normalizada a media 0,5 para teñir (albedo = tinte × 2 × detalle)",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__lino_rustico.png",
+   "bytes": 1172989,
+   "archivos": [
+    "color.jpg",
+    "detalle.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/lino_fino/",
+   "nombre": "lino fino",
+   "uso": "Lino fino (sacerdotes, túnica interior, velos)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "colormass, Rico Cilliers (Poly Haven)",
+   "titulo_original": "rough_linen",
+   "fuente_url": "https://polyhaven.com/a/rough_linen",
+   "descargado_de": "https://api.polyhaven.com/files/rough_linen (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px; detalle.jpg = luminancia normalizada a media 0,5 para teñir (albedo = tinte × 2 × detalle)",
+   "notas": "El color.jpg original es azulado: usar detalle.jpg + tinte.",
+   "miniatura": "miniaturas/texturas__lino_fino.png",
+   "bytes": 1073184,
+   "archivos": [
+    "color.jpg",
+    "detalle.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/arpillera_pelo_cabra/",
+   "nombre": "arpillera pelo cabra",
+   "uso": "Tela gruesa de pelo de cabra (tiendas, saco, cilicio)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "colormass, Rico Cilliers (Poly Haven)",
+   "titulo_original": "hessian_380",
+   "fuente_url": "https://polyhaven.com/a/hessian_380",
+   "descargado_de": "https://api.polyhaven.com/files/hessian_380 (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px; detalle.jpg = luminancia normalizada a media 0,5 para teñir (albedo = tinte × 2 × detalle)",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__arpillera_pelo_cabra.png",
+   "bytes": 1191757,
+   "archivos": [
+    "color.jpg",
+    "detalle.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/cuero/",
+   "nombre": "cuero",
+   "uso": "Sandalias, cinturones, zurrón, odres",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Rob Tuytel (Poly Haven)",
+   "titulo_original": "brown_leather",
+   "fuente_url": "https://polyhaven.com/a/brown_leather",
+   "descargado_de": "https://api.polyhaven.com/files/brown_leather (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px; detalle.jpg = luminancia normalizada a media 0,5 para teñir (albedo = tinte × 2 × detalle)",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__cuero.png",
+   "bytes": 1233245,
+   "archivos": [
+    "color.jpg",
+    "detalle.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/revoque_barro/",
+   "nombre": "revoque barro",
+   "uso": "Revoque de barro de casas y techos",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Amal Kumar (Poly Haven)",
+   "titulo_original": "clay_plaster",
+   "fuente_url": "https://polyhaven.com/a/clay_plaster",
+   "descargado_de": "https://api.polyhaven.com/files/clay_plaster (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__revoque_barro.png",
+   "bytes": 274579,
+   "archivos": [
+    "color.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/adobe_ladrillo/",
+   "nombre": "adobe ladrillo",
+   "uso": "Muro de adobe (ladrillo crudo)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Amal Kumar (Poly Haven)",
+   "titulo_original": "clay_block_wall",
+   "fuente_url": "https://polyhaven.com/a/clay_block_wall",
+   "descargado_de": "https://api.polyhaven.com/files/clay_block_wall (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__adobe_ladrillo.png",
+   "bytes": 694787,
+   "archivos": [
+    "color.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/muro_piedra/",
+   "nombre": "muro piedra",
+   "uso": "Cimientos y muros de piedra de campo",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Dimitrios Savva (Poly Haven)",
+   "titulo_original": "rustic_stone_wall",
+   "fuente_url": "https://polyhaven.com/a/rustic_stone_wall",
+   "descargado_de": "https://api.polyhaven.com/files/rustic_stone_wall (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__muro_piedra.png",
+   "bytes": 768562,
+   "archivos": [
+    "color.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/caliza_roca/",
+   "nombre": "caliza roca",
+   "uso": "Roca caliza clara (Judea)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Dimitrios Savva, Rico Cilliers (Poly Haven)",
+   "titulo_original": "rock_boulder_dry",
+   "fuente_url": "https://polyhaven.com/a/rock_boulder_dry",
+   "descargado_de": "https://api.polyhaven.com/files/rock_boulder_dry (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__caliza_roca.png",
+   "bytes": 621835,
+   "archivos": [
+    "color.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/suelo_pedregoso/",
+   "nombre": "suelo pedregoso",
+   "uso": "Suelo seco con piedras (caminos, campos)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Rob Tuytel (Poly Haven)",
+   "titulo_original": "dry_ground_rocks",
+   "fuente_url": "https://polyhaven.com/a/dry_ground_rocks",
+   "descargado_de": "https://api.polyhaven.com/files/dry_ground_rocks (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__suelo_pedregoso.png",
+   "bytes": 1015937,
+   "archivos": [
+    "color.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  },
+  {
+   "archivo": "texturas/barro_agrietado/",
+   "nombre": "barro agrietado",
+   "uso": "Barro seco agrietado (sequía, desierto)",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "autor": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+   "titulo_original": "mud_cracked_dry_03",
+   "fuente_url": "https://polyhaven.com/a/mud_cracked_dry_03",
+   "descargado_de": "https://api.polyhaven.com/files/mud_cracked_dry_03 (1k JPG)",
+   "modificaciones": "color.jpg, normal.jpg (OpenGL), rugosidad.jpg a 1024 px",
+   "notas": "",
+   "miniatura": "miniaturas/texturas__barro_agrietado.png",
+   "bytes": 826809,
+   "archivos": [
+    "color.jpg",
+    "normal.jpg",
+    "rugosidad.jpg"
+   ]
+  }
+ ]
+}

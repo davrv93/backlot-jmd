@@ -1,0 +1,87 @@
+Avatares realistas de Backlot Local (persona y nino). Los usa assets/js/avatares-3d.js.
+Fuente: Microsoft Rocketbox Avatar Library, https://github.com/microsoft/Microsoft-Rocketbox
+Licencia: MIT, Copyright (c) 2020 Microsoft. El texto completo está en LICENSE-Microsoft-Rocketbox.md, en esta carpeta.
+
+Qué se cambió respecto del original: el FBX con formas de cara (Export/<nombre>_facial.fbx) se pasó a GLB con la malla
+indexada, 24 de sus formas (visemas y gestos) y sin las piezas sueltas de joyería (collares, aretes, anillos); las texturas
+TGA se pasaron a JPG/WebP más chicas (color de cabeza 2048 px, el resto 1024 px o 512 px); la rugosidad sale del mapa
+especular; los collares pintados y un gancho de pelo se borraron de la textura; las máscaras *_m.png son propias.
+
+archivo | fuente | autor | licencia
+mujer_formal/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_formal/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09 | Microsoft (Rocketbox) | MIT
+mujer_formal/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+mujer_formal/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+mujer_formal/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_formal/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09 | Microsoft (Rocketbox) | MIT
+mujer_formal/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+mujer_formal/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+mujer_formal/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Export/Female_Adult_09_facial.fbx | Microsoft (Rocketbox) | MIT
+mujer_formal/pelo.webp | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_09/Textures (*_opacity_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_casual/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_casual/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14 | Microsoft (Rocketbox) | MIT
+mujer_casual/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+mujer_casual/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+mujer_casual/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_casual/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14 | Microsoft (Rocketbox) | MIT
+mujer_casual/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+mujer_casual/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+mujer_casual/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Export/Female_Adult_14_facial.fbx | Microsoft (Rocketbox) | MIT
+mujer_casual/pelo.webp | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_14/Textures (*_opacity_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_mayor/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_mayor/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02 | Microsoft (Rocketbox) | MIT
+mujer_mayor/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+mujer_mayor/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+mujer_mayor/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+mujer_mayor/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02 | Microsoft (Rocketbox) | MIT
+mujer_mayor/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+mujer_mayor/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+mujer_mayor/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Export/Female_Adult_02_facial.fbx | Microsoft (Rocketbox) | MIT
+mujer_mayor/pelo.webp | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_02/Textures (*_opacity_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_formal/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_formal/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06 | Microsoft (Rocketbox) | MIT
+hombre_formal/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+hombre_formal/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+hombre_formal/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_formal/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06 | Microsoft (Rocketbox) | MIT
+hombre_formal/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+hombre_formal/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+hombre_formal/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_06/Export/Business_Male_06_facial.fbx | Microsoft (Rocketbox) | MIT
+hombre_casual/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_casual/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08 | Microsoft (Rocketbox) | MIT
+hombre_casual/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+hombre_casual/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+hombre_casual/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_casual/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08 | Microsoft (Rocketbox) | MIT
+hombre_casual/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+hombre_casual/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+hombre_casual/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Export/Male_Adult_08_facial.fbx | Microsoft (Rocketbox) | MIT
+hombre_casual/pelo.webp | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_08/Textures (*_opacity_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_mayor/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_mayor/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03 | Microsoft (Rocketbox) | MIT
+hombre_mayor/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+hombre_mayor/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+hombre_mayor/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+hombre_mayor/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03 | Microsoft (Rocketbox) | MIT
+hombre_mayor/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+hombre_mayor/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+hombre_mayor/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Export/Male_Adult_03_facial.fbx | Microsoft (Rocketbox) | MIT
+hombre_mayor/pelo.webp | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_03/Textures (*_opacity_color.tga) | Microsoft (Rocketbox) | MIT
+nina/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+nina/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01 | Microsoft (Rocketbox) | MIT
+nina/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+nina/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+nina/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+nina/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01 | Microsoft (Rocketbox) | MIT
+nina/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+nina/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+nina/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Female_Child_01/Export/Female_Child_01_facial.fbx | Microsoft (Rocketbox) | MIT
+nino/cabeza.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01/Textures (*_head_color.tga) | Microsoft (Rocketbox) | MIT
+nino/cabeza_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01 | Microsoft (Rocketbox) | MIT
+nino/cabeza_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01/Textures (*_head_normal.tga) | Microsoft (Rocketbox) | MIT
+nino/cabeza_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01/Textures (*_head_specular.tga) | Microsoft (Rocketbox) | MIT
+nino/cuerpo.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01/Textures (*_body_color.tga) | Microsoft (Rocketbox) | MIT
+nino/cuerpo_m.png | derivada de las texturas y la malla de https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01 | Microsoft (Rocketbox) | MIT
+nino/cuerpo_n.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01/Textures (*_body_normal.tga) | Microsoft (Rocketbox) | MIT
+nino/cuerpo_r.jpg | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01/Textures (*_body_specular.tga) | Microsoft (Rocketbox) | MIT
+nino/modelo.glb | https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Children/Male_Child_01/Export/Male_Child_01_facial.fbx | Microsoft (Rocketbox) | MIT

@@ -1,0 +1,168 @@
+name: tutorial-p5-gsap
+version: "1.0"
+description: >
+  Tutorial video drawn entirely with p5.js + GSAP on HyperFrames — no generated
+  video clips, no paid APIs. Title card, numbered steps with a p5 canvas that
+  illustrates each concept, lower-third captions, a step progress bar and an
+  outro, in the JMD Learning look (1920x1080 or 1080x1920). Every frame is a
+  pure function of time, so renders are local, repeatable and cheap.
+category: animation
+stability: beta
+
+default_checkpoint_policy: guided
+
+extensions:
+  custom_scripts: true
+  custom_playbooks: false
+  custom_skills: true
+  custom_tools: false
+
+required_skills:
+  - pipelines/tutorial-p5-gsap/executive-producer
+  - pipelines/tutorial-p5-gsap/idea-director
+  - pipelines/tutorial-p5-gsap/script-director
+  - pipelines/tutorial-p5-gsap/storyboard-director
+  - pipelines/tutorial-p5-gsap/sketch-director
+  - pipelines/tutorial-p5-gsap/p5-hyperframes
+  - pipelines/tutorial-p5-gsap/render-director
+  - pipelines/tutorial-p5-gsap/review-director
+  - meta/checkpoint-protocol
+  - meta/reviewer
+
+orchestration:
+  mode: executive-producer
+  skill: pipelines/tutorial-p5-gsap/executive-producer
+  budget_default_usd: 0.0
+  max_revisions_per_stage: 3
+  max_send_backs: 2
+  max_wall_time_minutes: 30
+
+stages:
+  # ── Brief ──────────────────────────────────────────────────────
+  - name: idea
+    skill: pipelines/tutorial-p5-gsap/idea-director
+    produces:
+      - brief
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - One topic, one audience, one promise the video keeps
+      - 3 to 6 steps, each a single idea that can be drawn
+      - Format (horizontal/vertical) and target duration decided
+      - "Any date or time mentioned respects the Sabbath rule (no Friday sunset to Saturday sunset, Lima time)"
+    success_criteria:
+      - Schema-valid brief with key_points = the steps
+      - brief.metadata.formato is horizontal or vertical
+      - human approved the brief
+
+  # ── Guion ──────────────────────────────────────────────────────
+  - name: script
+    skill: pipelines/tutorial-p5-gsap/script-director
+    required_artifacts_in:
+      - brief
+    produces:
+      - script
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Every on-screen line is short enough for its slot (title <= 26 chars, text <= 150, caption <= 90)
+      - Each step has 1-2 captions that add to the drawing instead of repeating it
+      - Section timings add up to the brief's target duration
+    success_criteria:
+      - Schema-valid script with one section per scene (portada, each step, cierre)
+
+  # ── Storyboard ─────────────────────────────────────────────────
+  - name: scene_plan
+    skill: pipelines/tutorial-p5-gsap/storyboard-director
+    required_artifacts_in:
+      - script
+    produces:
+      - scene_plan
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - Every scene names the p5 sketch that draws it and what moves in it
+      - Each drawing explains the concept (a metaphor that teaches), not decoration
+      - No two consecutive steps use the same visual idea
+    success_criteria:
+      - Schema-valid scene_plan whose scenes cover the full duration with no gaps
+
+  # ── Escenas p5 + GSAP ──────────────────────────────────────────
+  - name: assets
+    skill: pipelines/tutorial-p5-gsap/sketch-director
+    required_artifacts_in:
+      - scene_plan
+      - script
+    produces:
+      - asset_manifest
+    required_tools:
+      - p5_tutorial
+    optional_tools:
+      - hyperframes_compose
+    tools_available:
+      - p5_tutorial
+      - hyperframes_compose
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - tutorial.json matches the approved script and storyboard
+      - Every sketch is a pure function of t (no Math.random, millis, frameCount, own loops)
+      - p5_tutorial build succeeds with zero errors
+    success_criteria:
+      - Workspace built by p5_tutorial (index.html fresh against tutorial.json)
+      - asset_manifest lists index.html, tutorial.json and bocetos.js
+
+  # ── Render ─────────────────────────────────────────────────────
+  - name: compose
+    skill: pipelines/tutorial-p5-gsap/render-director
+    required_artifacts_in:
+      - asset_manifest
+    optional_artifacts_in:
+      - scene_plan
+    produces:
+      - render_report
+      - final_review
+    required_tools:
+      - p5_tutorial
+      - hyperframes_compose
+    optional_tools: []
+    tools_available:
+      - p5_tutorial
+      - hyperframes_compose
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - "p5_tutorial preflight passed (0 errors) before render — MANDATORY"
+      - Render went through hyperframes_compose render_existing (retried at most once)
+      - p5_tutorial verify passed - canvas draws and moves in every scene, seek order does not change frames
+    success_criteria:
+      - Schema-valid render_report with the MP4 path, resolution and duration
+      - renders/verificacion/<mp4-name>/verificacion.json with ok = true
+
+  # ── Revisión ───────────────────────────────────────────────────
+  - name: publish
+    skill: pipelines/tutorial-p5-gsap/review-director
+    required_artifacts_in:
+      - render_report
+      - final_review
+    produces:
+      - publish_log
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: true
+    review_focus:
+      - The user watched the MP4 and the verification frames
+      - Requested changes were routed back to the right stage
+    success_criteria:
+      - Schema-valid publish_log with the delivered file path

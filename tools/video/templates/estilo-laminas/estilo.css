@@ -1,0 +1,37 @@
+/* «Láminas»: la estética de las láminas de teoría (papel y tinta, títulos con serifa, notas de colores tipo Event
+   Storming, fichas, flechas que se dibujan solas y un punto que recorre el diagrama). Texto oscuro en las notas:
+   son papel pegado en la pared. */
+.estilo-laminas { --papel: #f4f1ea; --papel2: #eae5da; --tinta: #16181d; --gris: #4a4f5a; --acento: #9a4f08; --rojo: #b3261e;
+  --n-ev: #f5a04a; --n-cmd: #8dbbe8; --n-act: #f6dc6b; --n-pol: #c3a6e0; --n-sis: #f2c4d8; --n-info: #b9dfa3; --n-ficha: #fffcf4;
+  --sombra: 0 calc(var(--u) * .25) calc(var(--u) * .35) rgba(22, 24, 29, .10), 0 calc(var(--u) * 1.4) calc(var(--u) * 2.6) calc(var(--u) * -1.2) rgba(22, 24, 29, .38);
+  background: var(--papel); color: var(--tinta); }
+.estilo-laminas .b-fondo { background-color: var(--papel);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.estilo-laminas .b-capa { box-shadow: calc(var(--u) * -1.4) 0 calc(var(--u) * 3) rgba(22, 24, 29, .18); }
+.estilo-laminas .b-cuerpo { padding: calc(var(--u) * 9) calc(var(--u) * 7) calc(var(--u) * 7); gap: calc(var(--u) * 1.6); }
+.estilo-laminas.fmt-horizontal .b-cuerpo { padding: calc(var(--u) * 6) calc(var(--u) * 9); }
+.estilo-laminas .b-kicker { font: 700 calc(var(--u) * 2.3) / 1 "BL Mono", monospace; letter-spacing: .16em; text-transform: uppercase; color: var(--acento); }
+.estilo-laminas .b-titulo { font: 400 calc(var(--u) * 8) / 1.04 "BL Serif", Georgia, serif; letter-spacing: -.01em; max-width: 96%; text-wrap: balance; }
+.estilo-laminas .b-titulo .acento { font-style: italic; color: var(--acento); }
+.estilo-laminas .rol-apertura .b-cuerpo, .estilo-laminas .rol-cierre .b-cuerpo { justify-content: center; }
+
+.estilo-laminas .subraya { display: block; width: 62%; height: calc(var(--u) * 3); overflow: visible; }
+.estilo-laminas .figura { position: relative; flex: 1 1 auto; min-height: 0; margin-top: calc(var(--u) * 2); }
+.estilo-laminas .figura > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.estilo-laminas .trazo { fill: none; stroke: var(--tinta); stroke-width: calc(var(--u) * .32); stroke-linecap: round; stroke-linejoin: round; }
+.estilo-laminas .punto { fill: var(--acento); }
+.estilo-laminas .nt { position: absolute; color: var(--tinta); font: 650 calc(var(--u) * 4) / 1.18 "BL Inter", sans-serif; padding: .6em .75em .7em;
+  box-shadow: var(--sombra); border-radius: 2px; display: flex; flex-direction: column; gap: .35em; overflow-wrap: break-word; hyphens: manual; text-wrap: pretty; }
+.estilo-laminas .nt .k { font: 700 .58em/1.1 "BL Mono", monospace; letter-spacing: .09em; text-transform: uppercase; opacity: .78; }
+.estilo-laminas .nt.ev { background: var(--n-ev); } .estilo-laminas .nt.cmd { background: var(--n-cmd); } .estilo-laminas .nt.act { background: var(--n-act); }
+.estilo-laminas .nt.pol { background: var(--n-pol); } .estilo-laminas .nt.sis { background: var(--n-sis); } .estilo-laminas .nt.info { background: var(--n-info); }
+.estilo-laminas .nt.ficha { background: var(--n-ficha); border-top: .4em solid var(--acento); align-items: center; text-align: center; }
+.estilo-laminas .ficha .grande { font: 400 3.4em/.95 "BL Serif", Georgia, serif; color: var(--acento); }
+.estilo-laminas .sello { position: absolute; font: 700 calc(var(--u) * 3) / 1 "BL Mono", monospace; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--rojo); border: calc(var(--u) * .45) solid var(--rojo); padding: .45em .7em; border-radius: calc(var(--u) * .6); }
+.estilo-laminas .b-texto, .estilo-laminas .b-lista, .estilo-laminas .b-dialogo, .estilo-laminas .b-cifra, .estilo-laminas .b-cuenta, .estilo-laminas .b-contacto { display: none; }
+.estilo-laminas .nt img { width: 100%; height: auto; display: block; image-rendering: pixelated; }
+.estilo-laminas .b-logo { align-self: flex-start; background: #fff; padding: calc(var(--u) * 1.8); box-shadow: var(--sombra); transform: rotate(-1.5deg); }
+.estilo-laminas .b-logo img { max-height: calc(var(--u) * 14); width: auto; }
+.estilo-laminas .folio { position: absolute; left: calc(var(--u) * 7); bottom: calc(var(--u) * 3.6); font: 700 calc(var(--u) * 1.9) / 1 "BL Mono", monospace;
+  letter-spacing: .14em; color: var(--gris); }

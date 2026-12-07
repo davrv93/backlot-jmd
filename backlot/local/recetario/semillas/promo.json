@@ -1,0 +1,2497 @@
+{
+ "categoria": "promo",
+ "semillas": [
+  {
+   "id": "pan-integral-de-la-casa",
+   "idea": "pro-producto",
+   "titulo": "Pan integral de la casa",
+   "tema": "pan integral",
+   "descripcion": "Anuncio de una panadería de barrio que presenta su pan integral recién horneado",
+   "claves": "pan integral panadería pan de molde horneado anuncio publicidad bakery bread",
+   "paleta": "papel",
+   "musica": "alegre",
+   "gancho": "Pan integral recién horneado",
+   "beneficios": [
+    "Hecho con harina integral",
+    "Sin conservantes añadidos",
+    "Suave hasta el último pan"
+   ],
+   "cta": "Pásate por tu pan"
+  },
+  {
+   "id": "pollo-a-la-brasa-para-la-familia",
+   "idea": "pro-producto",
+   "titulo": "Pollo a la brasa para la familia",
+   "tema": "pollo a la brasa",
+   "descripcion": "Anuncio de una pollería que ofrece pollo a la brasa entero para compartir en casa",
+   "claves": "pollo a la brasa pollería brasa papas fritas cremas anuncio delivery chicken",
+   "paleta": "limon",
+   "musica": "alegre",
+   "gancho": "Pollo a la brasa para toda la familia",
+   "beneficios": [
+    "Marinado de la casa",
+    "Papas fritas crocantes",
+    "Cremas y ensalada incluidas"
+   ],
+   "cta": "Pide tu pollo ahora"
+  },
+  {
+   "id": "ceviche-fresco-para-llevar",
+   "idea": "pro-producto",
+   "titulo": "Ceviche fresco para llevar",
+   "tema": "ceviche para llevar",
+   "descripcion": "Anuncio de una cevichería que vende ceviche listo para llevar a casa u oficina",
+   "claves": "ceviche cevichería para llevar pescado limón marisco anuncio comida peruana",
+   "paleta": "mar",
+   "musica": "alegre",
+   "gancho": "Ceviche fresco, listo para llevar",
+   "beneficios": [
+    "Pescado del día",
+    "Limón exprimido al momento",
+    "Con camote y choclo"
+   ],
+   "cta": "Pídelo para llevar"
+  },
+  {
+   "id": "lista-de-utiles-completa-en-la-libreria",
+   "idea": "pro-producto",
+   "titulo": "Lista de útiles completa en la librería",
+   "tema": "útiles escolares",
+   "descripcion": "Anuncio de una librería que arma la lista de útiles escolares completa",
+   "claves": "útiles escolares librería lista de útiles campaña escolar cuadernos colegio",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "gancho": "Tu lista de útiles en un solo lugar",
+   "beneficios": [
+    "Todo lo que pide el colegio",
+    "Forramos tus cuadernos",
+    "Te lo separamos y recoges"
+   ],
+   "cta": "Trae tu lista"
+  },
+  {
+   "id": "botiquin-basico-para-el-hogar",
+   "idea": "pro-producto",
+   "titulo": "Botiquín básico para el hogar",
+   "tema": "botiquín del hogar",
+   "descripcion": "Anuncio de una botica que ayuda a armar el botiquín de primeros auxilios de casa",
+   "claves": "botiquín botica farmacia primeros auxilios hogar curitas gasas anuncio",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "Arma tu botiquín para la casa",
+   "beneficios": [
+    "Lo básico de primeros auxilios",
+    "Te orientamos en la botica",
+    "Revisamos vencimientos contigo"
+   ],
+   "cta": "Visita tu botica"
+  },
+  {
+   "id": "canasta-de-viveres-de-la-bodega",
+   "idea": "pro-producto",
+   "titulo": "Canasta de víveres de la bodega",
+   "tema": "canasta de víveres",
+   "descripcion": "Anuncio de una bodega que arma la canasta de víveres del mes y la lleva a casa",
+   "claves": "bodega víveres abarrotes canasta arroz azúcar aceite pedido delivery tienda",
+   "paleta": "limon",
+   "musica": "pop",
+   "gancho": "Tus víveres del mes en un solo pedido",
+   "beneficios": [
+    "Arroz, azúcar, aceite y más",
+    "Te lo llevamos a casa",
+    "Productos de primera"
+   ],
+   "cta": "Haz tu pedido"
+  },
+  {
+   "id": "polos-estampados-a-tu-gusto",
+   "idea": "pro-producto",
+   "titulo": "Polos estampados a tu gusto",
+   "tema": "polos estampados",
+   "descripcion": "Anuncio de una tienda de ropa que estampa polos con el diseño que elijas",
+   "claves": "polos estampados personalizados tienda de ropa camisetas diseño t-shirt",
+   "paleta": "neon",
+   "musica": "urbano",
+   "gancho": "Polos estampados a tu gusto",
+   "beneficios": [
+    "Algodón suave",
+    "Tu diseño o el nuestro",
+    "Tallas para toda la familia"
+   ],
+   "cta": "Elige tu diseño"
+  },
+  {
+   "id": "pintura-para-interiores-en-la-ferreteria",
+   "idea": "pro-producto",
+   "titulo": "Pintura para interiores en la ferretería",
+   "tema": "pintura para interiores",
+   "descripcion": "Anuncio de una ferretería que prepara pintura para interiores en el color que pidas",
+   "claves": "pintura látex ferretería pintar casa colores interiores paredes anuncio",
+   "paleta": "limon",
+   "musica": "pop",
+   "gancho": "Pinta tu casa con colores que duran",
+   "beneficios": [
+    "Cubre bien en dos manos",
+    "Lavable y sin olor fuerte",
+    "Te preparamos el color"
+   ],
+   "cta": "Ven a la ferretería"
+  },
+  {
+   "id": "tortas-personalizadas-para-tu-celebracion",
+   "idea": "pro-producto",
+   "titulo": "Tortas personalizadas para tu celebración",
+   "tema": "tortas personalizadas",
+   "descripcion": "Anuncio de una repostería que hace tortas con el diseño que el cliente quiera",
+   "claves": "tortas personalizadas repostería pastelería cumpleaños celebración pedido cake",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "gancho": "Tortas a tu gusto para celebrar",
+   "beneficios": [
+    "Diseño a tu medida",
+    "Bizcocho húmedo y esponjoso",
+    "Pedidos con anticipación"
+   ],
+   "cta": "Encarga tu torta"
+  },
+  {
+   "id": "jugos-naturales-de-la-jugueria",
+   "idea": "pro-producto",
+   "titulo": "Jugos naturales de la juguería",
+   "tema": "jugos naturales",
+   "descripcion": "Anuncio de una juguería que prepara jugos de fruta al momento",
+   "claves": "jugos naturales juguería fruta fresca surtido papaya fresa juice anuncio",
+   "paleta": "limon",
+   "musica": "alegre",
+   "gancho": "Jugos naturales hechos al momento",
+   "beneficios": [
+    "Fruta fresca del mercado",
+    "Sin azúcar si lo prefieres",
+    "Vaso grande y bien servido"
+   ],
+   "cta": "Pide tu jugo"
+  },
+  {
+   "id": "bateria-nueva-para-tu-auto",
+   "idea": "pro-producto",
+   "titulo": "Batería nueva para tu auto",
+   "tema": "batería para auto",
+   "descripcion": "Anuncio de un taller que vende e instala baterías para autos",
+   "claves": "batería auto carro taller mecánico instalación arranque anuncio car battery",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "gancho": "¿Tu auto no arranca? Cambia la batería",
+   "beneficios": [
+    "Revisión de carga sin costo",
+    "Instalación en el momento",
+    "Garantía por escrito"
+   ],
+   "cta": "Pasa por el taller"
+  },
+  {
+   "id": "kit-de-cuidado-para-tu-cabello",
+   "idea": "pro-producto",
+   "titulo": "Kit de cuidado para tu cabello",
+   "tema": "kit de cuidado capilar",
+   "descripcion": "Anuncio de una peluquería que vende un kit de cuidado del cabello para usar en casa",
+   "claves": "kit cabello champú acondicionador peluquería cuidado capilar hair anuncio",
+   "paleta": "dulce",
+   "musica": "pop",
+   "gancho": "Cuida tu cabello en casa",
+   "beneficios": [
+    "Champú y acondicionador",
+    "Asesoría según tu tipo de cabello",
+    "Fácil de usar en casa"
+   ],
+   "cta": "Pide tu kit"
+  },
+  {
+   "id": "miel-pura-de-abeja-de-la-sierra",
+   "idea": "pro-producto",
+   "titulo": "Miel pura de abeja de la sierra",
+   "tema": "miel de abeja",
+   "descripcion": "Anuncio de miel de abeja pura vendida directo por un apicultor de la sierra",
+   "claves": "miel de abeja pura apicultor natural sierra frasco honey anuncio",
+   "paleta": "oro",
+   "musica": "andino",
+   "gancho": "Miel pura de abeja de la sierra",
+   "beneficios": [
+    "Directo del apicultor",
+    "Envase de vidrio",
+    "Ideal para tus desayunos"
+   ],
+   "cta": "Lleva tu frasco"
+  },
+  {
+   "id": "cafe-peruano-recien-tostado",
+   "idea": "pro-producto",
+   "titulo": "Café peruano recién tostado",
+   "tema": "café recién tostado",
+   "descripcion": "Anuncio de una cafetería que vende café de altura tostado y molido al gusto",
+   "claves": "café peruano tostado molido altura cafetería granos coffee anuncio",
+   "paleta": "papel",
+   "musica": "calma",
+   "gancho": "Café peruano recién tostado",
+   "beneficios": [
+    "Granos de altura",
+    "Molido a tu gusto",
+    "Aroma que llena la casa"
+   ],
+   "cta": "Pide tu bolsa"
+  },
+  {
+   "id": "celulares-revisados-con-garantia",
+   "idea": "pro-producto",
+   "titulo": "Celulares revisados con garantía",
+   "tema": "celulares reacondicionados",
+   "descripcion": "Anuncio de una tienda de celulares que vende equipos revisados y con garantía",
+   "claves": "celulares reacondicionados revisados garantía tienda smartphone usados anuncio",
+   "paleta": "tecno",
+   "musica": "pop",
+   "gancho": "Celulares revisados y con garantía",
+   "beneficios": [
+    "Probados uno por uno",
+    "Garantía por escrito",
+    "Te pasamos tus contactos"
+   ],
+   "cta": "Visita la tienda"
+  },
+  {
+   "id": "chompas-tejidas-de-alpaca",
+   "idea": "pro-producto",
+   "titulo": "Chompas tejidas de alpaca",
+   "tema": "chompas de alpaca",
+   "descripcion": "Anuncio de chompas de alpaca tejidas a mano por artesanas",
+   "claves": "chompas alpaca tejidas a mano abrigo artesanía lana sweater anuncio",
+   "paleta": "papel",
+   "musica": "andino",
+   "gancho": "Chompas de alpaca tejidas a mano",
+   "beneficios": [
+    "Abrigan sin pesar",
+    "Tejidas por artesanas",
+    "Colores naturales"
+   ],
+   "cta": "Elige la tuya"
+  },
+  {
+   "id": "uniformes-escolares-a-medida",
+   "idea": "pro-producto",
+   "titulo": "Uniformes escolares a medida",
+   "tema": "uniformes escolares",
+   "descripcion": "Anuncio de una tienda de ropa que confecciona uniformes escolares a medida",
+   "claves": "uniformes escolares a medida confección colegio buzo tienda campaña escolar",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "gancho": "Uniformes escolares a medida",
+   "beneficios": [
+    "Telas resistentes",
+    "Tomamos medidas en tienda",
+    "Bordado con el escudo"
+   ],
+   "cta": "Separa tu uniforme"
+  },
+  {
+   "id": "docena-de-pan-con-yapa",
+   "idea": "pro-oferta",
+   "titulo": "Docena de pan con yapa",
+   "tema": "pan con yapa",
+   "descripcion": "Oferta de una panadería que da yapa en cada docena de pan",
+   "claves": "oferta pan yapa panadería docena promoción descuento pan francés",
+   "paleta": "papel",
+   "musica": "alegre",
+   "gancho": "Tu docena de pan con yapa",
+   "beneficios": [
+    "Pan caliente desde temprano",
+    "Yapa en cada docena",
+    "Francés, ciabatta o integral"
+   ],
+   "cta": "Aprovecha la yapa"
+  },
+  {
+   "id": "combo-familiar-de-polleria",
+   "idea": "pro-oferta",
+   "titulo": "Combo familiar de pollería",
+   "tema": "combo familiar de pollo",
+   "descripcion": "Oferta de un combo familiar de pollo a la brasa a precio especial",
+   "claves": "oferta combo familiar pollo a la brasa pollería promoción descuento",
+   "paleta": "limon",
+   "musica": "pop",
+   "gancho": "Combo familiar a precio especial",
+   "beneficios": [
+    "Pollo entero con papas",
+    "Ensalada de la casa",
+    "Jarra de chicha morada"
+   ],
+   "cta": "Pide tu combo"
+  },
+  {
+   "id": "liquidacion-de-herramientas",
+   "idea": "pro-oferta",
+   "titulo": "Liquidación de herramientas",
+   "tema": "herramientas en liquidación",
+   "descripcion": "Liquidación de herramientas en una ferretería de barrio",
+   "claves": "liquidación herramientas ferretería taladro llaves oferta remate descuento",
+   "paleta": "neon",
+   "musica": "pop",
+   "gancho": "Liquidación de herramientas",
+   "beneficios": [
+    "Taladros, llaves y más",
+    "Stock limitado",
+    "Garantía en todo"
+   ],
+   "cta": "Llévate la tuya"
+  },
+  {
+   "id": "ropa-de-temporada-en-oferta",
+   "idea": "pro-oferta",
+   "titulo": "Ropa de temporada en oferta",
+   "tema": "cambio de temporada",
+   "descripcion": "Oferta por cambio de temporada en una tienda de ropa",
+   "claves": "oferta ropa cambio de temporada rebaja casacas chompas tienda de ropa sale",
+   "paleta": "neon",
+   "musica": "urbano",
+   "gancho": "Cambio de temporada: ropa en oferta",
+   "beneficios": [
+    "Casacas y chompas rebajadas",
+    "Tallas para todos",
+    "Hasta agotar stock"
+   ],
+   "cta": "Ven a probarte"
+  },
+  {
+   "id": "cuidado-personal-a-buen-precio-en-la-botica",
+   "idea": "pro-oferta",
+   "titulo": "Cuidado personal a buen precio en la botica",
+   "tema": "cuidado personal",
+   "descripcion": "Oferta de productos de cuidado personal en una botica",
+   "claves": "oferta botica farmacia cuidado personal bloqueador cremas descuento",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "gancho": "Precios bajos en cuidado personal",
+   "beneficios": [
+    "Bloqueador, cremas y más",
+    "Pregunta por los combos",
+    "Atención amable y rápida"
+   ],
+   "cta": "Pasa por la botica"
+  },
+  {
+   "id": "abarrotes-en-oferta-en-tu-bodega",
+   "idea": "pro-oferta",
+   "titulo": "Abarrotes en oferta en tu bodega",
+   "tema": "abarrotes en oferta",
+   "descripcion": "Ofertas en abarrotes de la bodega del barrio con entrega a domicilio",
+   "claves": "oferta bodega abarrotes víveres descuento barrio tienda delivery",
+   "paleta": "limon",
+   "musica": "pop",
+   "gancho": "Abarrotes a buen precio en tu bodega",
+   "beneficios": [
+    "Precios de mercado",
+    "Te lo llevamos a casa",
+    "Paga con tarjeta o en efectivo"
+   ],
+   "cta": "Haz tu pedido"
+  },
+  {
+   "id": "corte-y-lavado-a-precio-especial",
+   "idea": "pro-oferta",
+   "titulo": "Corte y lavado a precio especial",
+   "tema": "corte y lavado",
+   "descripcion": "Oferta de corte de cabello con lavado en una peluquería",
+   "claves": "oferta peluquería corte de cabello lavado barbería descuento salón",
+   "paleta": "dulce",
+   "musica": "pop",
+   "gancho": "Corte más lavado a precio especial",
+   "beneficios": [
+    "Para damas y caballeros",
+    "Lavado con masaje",
+    "Sin cita previa"
+   ],
+   "cta": "Separa tu turno"
+  },
+  {
+   "id": "cambio-de-aceite-con-revision-gratis",
+   "idea": "pro-oferta",
+   "titulo": "Cambio de aceite con revisión gratis",
+   "tema": "cambio de aceite",
+   "descripcion": "Oferta de un taller mecánico: cambio de aceite con revisión de cortesía",
+   "claves": "oferta cambio de aceite taller mecánico revisión frenos filtro auto",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "gancho": "Cambio de aceite con revisión gratis",
+   "beneficios": [
+    "Revisamos frenos y luces",
+    "Filtro incluido",
+    "Listo mientras esperas"
+   ],
+   "cta": "Trae tu auto"
+  },
+  {
+   "id": "matricula-gratis-en-la-academia",
+   "idea": "pro-oferta",
+   "titulo": "Matrícula gratis en la academia",
+   "tema": "matrícula gratis",
+   "descripcion": "Oferta de matrícula gratis por tiempo limitado en una academia preuniversitaria",
+   "claves": "matrícula gratis academia preuniversitaria oferta ciclo repaso ingreso",
+   "paleta": "tecno",
+   "musica": "epico",
+   "gancho": "Matrícula gratis por tiempo limitado",
+   "beneficios": [
+    "Ciclo de repaso completo",
+    "Simulacros cada semana",
+    "Profes que explican bien"
+   ],
+   "cta": "Separa tu vacante"
+  },
+  {
+   "id": "combo-marino-a-precio-especial",
+   "idea": "pro-oferta",
+   "titulo": "Combo marino a precio especial",
+   "tema": "combo marino",
+   "descripcion": "Oferta de una cevichería: ceviche con chicharrón de pescado para dos",
+   "claves": "oferta combo marino cevichería ceviche chicharrón de pescado promoción",
+   "paleta": "mar",
+   "musica": "alegre",
+   "gancho": "Combo marino a precio especial",
+   "beneficios": [
+    "Ceviche y chicharrón de pescado",
+    "Leche de tigre de cortesía",
+    "Para compartir entre dos"
+   ],
+   "cta": "Pide tu combo marino"
+  },
+  {
+   "id": "utiles-escolares-en-oferta",
+   "idea": "pro-oferta",
+   "titulo": "Útiles escolares en oferta",
+   "tema": "útiles en oferta",
+   "descripcion": "Oferta de útiles escolares en una librería durante la campaña escolar",
+   "claves": "oferta útiles escolares librería cuadernos colores mochilas campaña escolar",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "gancho": "Útiles escolares a precio de campaña",
+   "beneficios": [
+    "Cuadernos, colores y mochilas",
+    "Precio por mayor desde tres",
+    "Forro gratis"
+   ],
+   "cta": "Trae tu lista"
+  },
+  {
+   "id": "zapatillas-en-liquidacion",
+   "idea": "pro-oferta",
+   "titulo": "Zapatillas en liquidación",
+   "tema": "zapatillas en liquidación",
+   "descripcion": "Liquidación de zapatillas en una zapatería con últimas tallas",
+   "claves": "liquidación zapatillas zapatería calzado oferta remate tallas sneakers",
+   "paleta": "neon",
+   "musica": "urbano",
+   "gancho": "Zapatillas en liquidación",
+   "beneficios": [
+    "Para correr y para pasear",
+    "Últimas tallas",
+    "Cambio si no te queda"
+   ],
+   "cta": "Encuentra tu talla"
+  },
+  {
+   "id": "ramos-de-flores-en-oferta",
+   "idea": "pro-oferta",
+   "titulo": "Ramos de flores en oferta",
+   "tema": "ramos en oferta",
+   "descripcion": "Oferta de ramos de flores en una florería con entrega a domicilio",
+   "claves": "oferta ramos flores florería rosas girasoles regalo delivery descuento",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "gancho": "Ramos en oferta para sorprender",
+   "beneficios": [
+    "Rosas, girasoles y más",
+    "Tarjeta de regalo incluida",
+    "Entrega a domicilio"
+   ],
+   "cta": "Pide tu ramo"
+  },
+  {
+   "id": "accesorios-para-celular-en-oferta",
+   "idea": "pro-oferta",
+   "titulo": "Accesorios para celular en oferta",
+   "tema": "accesorios para celular",
+   "descripcion": "Oferta de accesorios para celular en una tienda de tecnología",
+   "claves": "oferta accesorios celular cargador protector cable funda tienda descuento",
+   "paleta": "tecno",
+   "musica": "pop",
+   "gancho": "Accesorios para tu celular en oferta",
+   "beneficios": [
+    "Cargadores, protectores y cables",
+    "Colocamos tu protector gratis",
+    "Garantía en tienda"
+   ],
+   "cta": "Pasa por la tienda"
+  },
+  {
+   "id": "liquidacion-de-muebles-de-sala",
+   "idea": "pro-oferta",
+   "titulo": "Liquidación de muebles de sala",
+   "tema": "muebles de sala",
+   "descripcion": "Liquidación de muebles de sala en una mueblería con entrega a domicilio",
+   "claves": "liquidación muebles sala sofá mueblería oferta remate descuento hogar",
+   "paleta": "papel",
+   "musica": "pop",
+   "gancho": "Liquidación de muebles de sala",
+   "beneficios": [
+    "Sofás y mesas de centro",
+    "Entrega a domicilio",
+    "Piezas de exhibición"
+   ],
+   "cta": "Visita la exhibición"
+  },
+  {
+   "id": "helados-artesanales-en-oferta",
+   "idea": "pro-oferta",
+   "titulo": "Helados artesanales en oferta",
+   "tema": "helados artesanales",
+   "descripcion": "Oferta de helados artesanales con sabores de frutas peruanas",
+   "claves": "oferta helados artesanales heladería lúcuma maracuyá chirimoya verano",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "gancho": "Helados artesanales en oferta",
+   "beneficios": [
+    "Sabores de frutas peruanas",
+    "Lúcuma, maracuyá y chirimoya",
+    "Cono o vaso a elegir"
+   ],
+   "cta": "Ven por tu helado"
+  },
+  {
+   "id": "curso-de-reposteria-desde-cero",
+   "idea": "pro-curso",
+   "titulo": "Curso de repostería desde cero",
+   "tema": "repostería",
+   "descripcion": "Promoción de un curso práctico de repostería para empezar a vender postres",
+   "claves": "curso repostería pastelería tortas postres taller clases emprender",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "gancho": "Aprende repostería desde cero",
+   "beneficios": [
+    "Clases prácticas en cocina",
+    "Recetas pensadas para vender",
+    "Certificado al terminar"
+   ],
+   "cta": "Inscríbete"
+  },
+  {
+   "id": "curso-de-hojas-de-calculo-para-el-trabajo",
+   "idea": "pro-curso",
+   "titulo": "Curso de hojas de cálculo para el trabajo",
+   "tema": "hojas de cálculo",
+   "descripcion": "Promoción de un curso de hojas de cálculo con fórmulas, tablas y gráficos",
+   "claves": "curso hojas de cálculo fórmulas tablas gráficos oficina spreadsheet capacitación",
+   "paleta": "limon",
+   "musica": "epico",
+   "gancho": "Domina las hojas de cálculo",
+   "beneficios": [
+    "Fórmulas que usarás a diario",
+    "Tablas y gráficos claros",
+    "Ejercicios con casos reales"
+   ],
+   "cta": "Separa tu vacante"
+  },
+  {
+   "id": "taller-de-oratoria",
+   "idea": "pro-curso",
+   "titulo": "Taller de oratoria",
+   "tema": "oratoria",
+   "descripcion": "Promoción de un taller para hablar en público con seguridad",
+   "claves": "taller oratoria hablar en público presentaciones voz confianza curso",
+   "paleta": "teatro",
+   "musica": "epico",
+   "gancho": "Habla en público sin miedo",
+   "beneficios": [
+    "Ejercicios de voz y postura",
+    "Práctica frente al grupo",
+    "Grupos reducidos"
+   ],
+   "cta": "Inscríbete al taller"
+  },
+  {
+   "id": "curso-de-ingles-conversacional",
+   "idea": "pro-curso",
+   "titulo": "Curso de inglés conversacional",
+   "tema": "inglés conversacional",
+   "descripcion": "Promoción de un curso de inglés centrado en conversar desde la primera clase",
+   "claves": "curso inglés conversacional english idiomas hablar clases academia",
+   "paleta": "tecno",
+   "musica": "pop",
+   "gancho": "Habla inglés desde la primera clase",
+   "beneficios": [
+    "Conversación en cada sesión",
+    "Profesores con experiencia",
+    "Material incluido"
+   ],
+   "cta": "Reserva tu cupo"
+  },
+  {
+   "id": "curso-de-programacion-web-para-jovenes",
+   "idea": "pro-curso",
+   "titulo": "Curso de programación web para jóvenes",
+   "tema": "programación web",
+   "descripcion": "Promoción de un curso para que jóvenes programen su primera página web",
+   "claves": "curso programación web jóvenes código html páginas web coding clases",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "gancho": "Programa tu primera página web",
+   "beneficios": [
+    "Proyectos desde la primera clase",
+    "Clases en vivo",
+    "Acompañamiento personalizado"
+   ],
+   "cta": "Inscríbete ya"
+  },
+  {
+   "id": "curso-de-barberia",
+   "idea": "pro-curso",
+   "titulo": "Curso de barbería",
+   "tema": "barbería",
+   "descripcion": "Promoción de un curso de barbería con práctica en modelos reales",
+   "claves": "curso barbería barbero corte degradado perfilado taller emprender",
+   "paleta": "neon",
+   "musica": "urbano",
+   "gancho": "Aprende barbería y genera ingresos",
+   "beneficios": [
+    "Práctica con modelos reales",
+    "Kit de herramientas incluido",
+    "Corte, degradado y perfilado"
+   ],
+   "cta": "Separa tu cupo"
+  },
+  {
+   "id": "curso-de-costura-y-confeccion",
+   "idea": "pro-curso",
+   "titulo": "Curso de costura y confección",
+   "tema": "costura",
+   "descripcion": "Promoción de un curso para aprender a coser y confeccionar tu propia ropa",
+   "claves": "curso costura confección máquina de coser moldes patrones taller",
+   "paleta": "pastel",
+   "musica": "calma",
+   "gancho": "Aprende a coser tu propia ropa",
+   "beneficios": [
+    "Uso de máquina de coser",
+    "Moldes y patrones",
+    "Arreglos y confección"
+   ],
+   "cta": "Inscríbete"
+  },
+  {
+   "id": "ciclo-preuniversitario-de-la-academia",
+   "idea": "pro-curso",
+   "titulo": "Ciclo preuniversitario de la academia",
+   "tema": "ciclo preuniversitario",
+   "descripcion": "Promoción del ciclo preuniversitario de una academia para postular a la universidad",
+   "claves": "academia preuniversitaria ciclo ingreso universidad simulacros postulantes",
+   "paleta": "tecno",
+   "musica": "epico",
+   "gancho": "Prepárate para ingresar a la universidad",
+   "beneficios": [
+    "Simulacros cada semana",
+    "Tutoría personalizada",
+    "Material por cada curso"
+   ],
+   "cta": "Matricúlate"
+  },
+  {
+   "id": "curso-de-cocina-peruana",
+   "idea": "pro-curso",
+   "titulo": "Curso de cocina peruana",
+   "tema": "cocina peruana",
+   "descripcion": "Promoción de un curso práctico de cocina peruana con platos clásicos",
+   "claves": "curso cocina peruana ceviche lomo saltado ají de gallina gastronomía taller",
+   "paleta": "limon",
+   "musica": "alegre",
+   "gancho": "Cocina los clásicos peruanos",
+   "beneficios": [
+    "Ceviche, lomo y ají de gallina",
+    "Ingredientes incluidos",
+    "Cocinas lo que aprendes"
+   ],
+   "cta": "Inscríbete"
+  },
+  {
+   "id": "clases-de-guitarra",
+   "idea": "pro-curso",
+   "titulo": "Clases de guitarra",
+   "tema": "guitarra",
+   "descripcion": "Promoción de clases de guitarra con acordes y ritmos desde la primera sesión",
+   "claves": "clases guitarra acordes ritmos música instrumento curso guitar",
+   "paleta": "papel",
+   "musica": "andino",
+   "gancho": "Aprende a tocar guitarra",
+   "beneficios": [
+    "Acordes y ritmos básicos",
+    "Canciones desde la primera clase",
+    "Práctica guiada en casa"
+   ],
+   "cta": "Reserva tu clase"
+  },
+  {
+   "id": "curso-de-primeros-auxilios",
+   "idea": "pro-curso",
+   "titulo": "Curso de primeros auxilios",
+   "tema": "primeros auxilios",
+   "descripcion": "Promoción de un curso de primeros auxilios básicos con práctica guiada",
+   "claves": "curso primeros auxilios emergencias rcp botiquín capacitación salud",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "Aprende primeros auxilios",
+   "beneficios": [
+    "Instructores certificados",
+    "Práctica con maniquí",
+    "Qué hacer mientras llega ayuda"
+   ],
+   "cta": "Inscríbete"
+  },
+  {
+   "id": "curso-de-ventas-por-redes-sociales",
+   "idea": "pro-curso",
+   "titulo": "Curso de ventas por redes sociales",
+   "tema": "ventas por redes",
+   "descripcion": "Promoción de un curso para vender más usando redes sociales en tu negocio",
+   "claves": "curso marketing digital redes sociales ventas emprendedores negocio contenido",
+   "paleta": "neon",
+   "musica": "pop",
+   "gancho": "Vende más con tus redes sociales",
+   "beneficios": [
+    "Publicaciones que conectan",
+    "Fotos de producto con celular",
+    "Plan de contenidos"
+   ],
+   "cta": "Separa tu vacante"
+  },
+  {
+   "id": "curso-de-fotografia-con-celular",
+   "idea": "pro-curso",
+   "titulo": "Curso de fotografía con celular",
+   "tema": "fotografía con celular",
+   "descripcion": "Promoción de un curso para tomar mejores fotos con el celular",
+   "claves": "curso fotografía celular fotos luz encuadre edición emprendedores",
+   "paleta": "pastel",
+   "musica": "pop",
+   "gancho": "Fotos que lucen con tu celular",
+   "beneficios": [
+    "Luz, encuadre y edición",
+    "Práctica en exteriores",
+    "Ideal para tu negocio"
+   ],
+   "cta": "Inscríbete"
+  },
+  {
+   "id": "curso-de-electricidad-domiciliaria",
+   "idea": "pro-curso",
+   "titulo": "Curso de electricidad domiciliaria",
+   "tema": "electricidad domiciliaria",
+   "descripcion": "Promoción de un curso de instalaciones eléctricas seguras para el hogar",
+   "claves": "curso electricidad domiciliaria instalaciones eléctricas tableros técnico",
+   "paleta": "tecno",
+   "musica": "epico",
+   "gancho": "Instalaciones eléctricas seguras",
+   "beneficios": [
+    "Normas de seguridad",
+    "Práctica con tableros",
+    "Certificado al terminar"
+   ],
+   "cta": "Inscríbete"
+  },
+  {
+   "id": "curso-de-cuentas-claras-para-emprendedores",
+   "idea": "pro-curso",
+   "titulo": "Curso de cuentas claras para emprendedores",
+   "tema": "contabilidad para emprendedores",
+   "descripcion": "Promoción de un curso para ordenar ingresos, gastos y ganancias de un negocio",
+   "claves": "curso contabilidad emprendedores finanzas negocio ingresos gastos comprobantes",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "Ordena las cuentas de tu negocio",
+   "beneficios": [
+    "Ingresos, gastos y ganancias",
+    "Comprobantes sin enredos",
+    "Plantillas listas para usar"
+   ],
+   "cta": "Separa tu vacante"
+  },
+  {
+   "id": "pollada-solidaria-del-barrio",
+   "idea": "pro-evento",
+   "titulo": "Pollada solidaria del barrio",
+   "tema": "pollada solidaria",
+   "descripcion": "Invitación a una pollada solidaria para reunir fondos en el barrio",
+   "claves": "pollada solidaria pro fondos barrio evento invitación tarjeta comunidad",
+   "paleta": "limon",
+   "musica": "alegre",
+   "gancho": "Gran pollada solidaria del barrio",
+   "beneficios": [
+    "Pollo frito con papas",
+    "Música y buena compañía",
+    "Lo recaudado ayuda a un vecino"
+   ],
+   "cta": "Separa tu tarjeta"
+  },
+  {
+   "id": "feria-de-comida-peruana-en-el-parque",
+   "idea": "pro-evento",
+   "titulo": "Feria de comida peruana en el parque",
+   "tema": "feria gastronómica",
+   "descripcion": "Invitación a una feria gastronómica con platos de todas las regiones",
+   "claves": "feria gastronómica comida peruana parque evento platos regiones invitación",
+   "paleta": "limon",
+   "musica": "alegre",
+   "gancho": "Feria de comida peruana en el parque",
+   "beneficios": [
+    "Platos de todas las regiones",
+    "Juegos para los niños",
+    "Entrada libre"
+   ],
+   "cta": "Te esperamos"
+  },
+  {
+   "id": "kermes-del-colegio",
+   "idea": "pro-evento",
+   "titulo": "Kermés del colegio",
+   "tema": "kermés escolar",
+   "descripcion": "Invitación a la kermés del colegio con juegos, comida y presentaciones",
+   "claves": "kermés colegio escolar juegos comida evento familia fondos invitación",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "gancho": "Kermés del colegio para toda la familia",
+   "beneficios": [
+    "Juegos, comida y premios",
+    "Presentaciones de los alumnos",
+    "Fondos para el colegio"
+   ],
+   "cta": "Lleva a tu familia"
+  },
+  {
+   "id": "concierto-de-alabanza-al-aire-libre",
+   "idea": "pro-evento",
+   "titulo": "Concierto de alabanza al aire libre",
+   "tema": "concierto de alabanza",
+   "descripcion": "Invitación a un concierto de alabanza al aire libre para toda la familia",
+   "claves": "concierto alabanza iglesia música cristiana fe evento familia invitación",
+   "paleta": "oro",
+   "musica": "coral",
+   "gancho": "Concierto de alabanza al aire libre",
+   "beneficios": [
+    "Música en vivo",
+    "Para toda la familia",
+    "Entrada libre"
+   ],
+   "cta": "Acompáñanos"
+  },
+  {
+   "id": "chocolatada-navidena-para-los-ninos",
+   "idea": "pro-evento",
+   "titulo": "Chocolatada navideña para los niños",
+   "tema": "chocolatada navideña",
+   "descripcion": "Invitación a una chocolatada navideña con regalos y show para los niños",
+   "claves": "chocolatada navideña navidad niños panetón regalos show evento comunidad",
+   "paleta": "teatro",
+   "musica": "coral",
+   "gancho": "Chocolatada navideña para los niños",
+   "beneficios": [
+    "Chocolate caliente y panetón",
+    "Regalos para los niños",
+    "Show infantil"
+   ],
+   "cta": "Trae a tus hijos"
+  },
+  {
+   "id": "feria-de-emprendedores-del-distrito",
+   "idea": "pro-evento",
+   "titulo": "Feria de emprendedores del distrito",
+   "tema": "feria de emprendedores",
+   "descripcion": "Invitación a una feria con productos de emprendedores locales",
+   "claves": "feria emprendedores distrito productos locales talleres evento invitación",
+   "paleta": "limon",
+   "musica": "pop",
+   "gancho": "Feria de emprendedores del distrito",
+   "beneficios": [
+    "Productos hechos aquí",
+    "Talleres gratuitos",
+    "Comida y música"
+   ],
+   "cta": "Visita la feria"
+  },
+  {
+   "id": "corrida-familiar-de-5-kilometros",
+   "idea": "pro-evento",
+   "titulo": "Corrida familiar de 5 kilómetros",
+   "tema": "corrida familiar",
+   "descripcion": "Invitación a una corrida familiar con categorías por edad y medalla para todos",
+   "claves": "corrida familiar carrera 5k maratón running evento deporte inscripción",
+   "paleta": "neon",
+   "musica": "epico",
+   "gancho": "Corrida familiar de 5 kilómetros",
+   "beneficios": [
+    "Polo y medalla para todos",
+    "Categorías por edad",
+    "Hidratación en ruta"
+   ],
+   "cta": "Inscribe a tu familia"
+  },
+  {
+   "id": "invitacion-a-nuestra-boda",
+   "idea": "pro-evento",
+   "titulo": "Invitación a nuestra boda",
+   "tema": "boda",
+   "descripcion": "Invitación a la boda con ceremonia y recepción",
+   "claves": "boda matrimonio invitación casamiento ceremonia recepción novios wedding",
+   "paleta": "oro",
+   "musica": "romantico",
+   "gancho": "Te invitamos a nuestra boda",
+   "beneficios": [
+    "Celebra con nosotros",
+    "Ceremonia y recepción",
+    "Tu presencia es nuestro regalo"
+   ],
+   "cta": "Confirma tu asistencia"
+  },
+  {
+   "id": "invitacion-al-baby-shower",
+   "idea": "pro-evento",
+   "titulo": "Invitación al baby shower",
+   "tema": "baby shower",
+   "descripcion": "Invitación a un baby shower con juegos, bocaditos y sorpresas",
+   "claves": "baby shower invitación bebé juegos bocaditos fiesta mamá",
+   "paleta": "pastel",
+   "musica": "cuna",
+   "gancho": "Te invitamos al baby shower",
+   "beneficios": [
+    "Juegos y sorpresas",
+    "Bocaditos y torta",
+    "Comparte este momento"
+   ],
+   "cta": "Confirma tu asistencia"
+  },
+  {
+   "id": "invitacion-a-mis-quince-anos",
+   "idea": "pro-evento",
+   "titulo": "Invitación a mis quince años",
+   "tema": "quince años",
+   "descripcion": "Invitación a una fiesta de quince años con vals, cena y baile",
+   "claves": "quinceañero quince años fiesta invitación vals cena baile celebración",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "gancho": "Celebra conmigo mis quince años",
+   "beneficios": [
+    "Una noche para recordar",
+    "Vals, cena y baile",
+    "Tu compañía es mi regalo"
+   ],
+   "cta": "Confirma tu asistencia"
+  },
+  {
+   "id": "charla-de-finanzas-para-emprendedores",
+   "idea": "pro-evento",
+   "titulo": "Charla de finanzas para emprendedores",
+   "tema": "charla de finanzas",
+   "descripcion": "Invitación a una charla gratuita para ordenar las finanzas de tu negocio",
+   "claves": "charla finanzas emprendedores conferencia gratuita negocio ahorro evento",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "Charla gratuita: ordena tus finanzas",
+   "beneficios": [
+    "Ponentes con experiencia",
+    "Casos de negocios reales",
+    "Constancia de asistencia"
+   ],
+   "cta": "Reserva tu lugar"
+  },
+  {
+   "id": "torneo-de-fulbito-del-barrio",
+   "idea": "pro-evento",
+   "titulo": "Torneo de fulbito del barrio",
+   "tema": "torneo de fulbito",
+   "descripcion": "Invitación a inscribir equipos en el torneo de fulbito del barrio",
+   "claves": "torneo fulbito fútbol barrio campeonato equipos inscripción deporte",
+   "paleta": "selva",
+   "musica": "epico",
+   "gancho": "Torneo de fulbito del barrio",
+   "beneficios": [
+    "Premios a los tres primeros",
+    "Categorías infantil y libre",
+    "Árbitro en cada partido"
+   ],
+   "cta": "Inscribe a tu equipo"
+  },
+  {
+   "id": "aniversario-de-la-tienda",
+   "idea": "pro-evento",
+   "titulo": "Aniversario de la tienda",
+   "tema": "aniversario del negocio",
+   "descripcion": "Invitación a celebrar el aniversario de un negocio con sorteos y degustaciones",
+   "claves": "aniversario negocio tienda celebración sorteos degustación clientes evento",
+   "paleta": "oro",
+   "musica": "pop",
+   "gancho": "Celebramos un año más contigo",
+   "beneficios": [
+    "Sorteos entre nuestros clientes",
+    "Degustaciones",
+    "Música en vivo"
+   ],
+   "cta": "Ven a celebrar"
+  },
+  {
+   "id": "bingo-solidario-familiar",
+   "idea": "pro-evento",
+   "titulo": "Bingo solidario familiar",
+   "tema": "bingo solidario",
+   "descripcion": "Invitación a un bingo solidario para ayudar a una familia de la comunidad",
+   "claves": "bingo solidario pro fondos comunidad premios evento familia invitación",
+   "paleta": "teatro",
+   "musica": "alegre",
+   "gancho": "Bingo solidario para la familia",
+   "beneficios": [
+    "Premios en cada ronda",
+    "Comida y refrescos",
+    "Ayuda a quien lo necesita"
+   ],
+   "cta": "Compra tu cartilla"
+  },
+  {
+   "id": "campana-de-salud-en-el-barrio",
+   "idea": "pro-evento",
+   "titulo": "Campaña de salud en el barrio",
+   "tema": "campaña de salud",
+   "descripcion": "Invitación a una campaña de salud gratuita con medición de presión y orientación",
+   "claves": "campaña de salud gratuita barrio presión glucosa despistaje comunidad",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "Campaña de salud gratuita en tu barrio",
+   "beneficios": [
+    "Medición de presión y glucosa",
+    "Orientación de profesionales",
+    "Atención gratuita"
+   ],
+   "cta": "Acércate con tu DNI"
+  },
+  {
+   "id": "noche-de-talentos-del-colegio",
+   "idea": "pro-evento",
+   "titulo": "Noche de talentos del colegio",
+   "tema": "noche de talentos",
+   "descripcion": "Invitación a la noche de talentos del colegio con música, baile y teatro",
+   "claves": "noche de talentos colegio show música baile teatro alumnos evento",
+   "paleta": "teatro",
+   "musica": "pop",
+   "gancho": "Noche de talentos del colegio",
+   "beneficios": [
+    "Música, baile y teatro",
+    "Talento de nuestros alumnos",
+    "Entrada para toda la familia"
+   ],
+   "cta": "Separa tu entrada"
+  },
+  {
+   "id": "inauguracion-de-panaderia-en-el-barrio",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de panadería en el barrio",
+   "tema": "nueva panadería",
+   "descripcion": "Anuncio de la apertura de una panadería de barrio con degustación",
+   "claves": "inauguración panadería apertura nuevo local pan barrio abrimos",
+   "paleta": "papel",
+   "musica": "alegre",
+   "gancho": "¡Abrimos nuestra panadería!",
+   "beneficios": [
+    "Pan caliente desde temprano",
+    "Degustación gratis",
+    "Yapa por apertura"
+   ],
+   "cta": "Visítanos"
+  },
+  {
+   "id": "inauguracion-de-cevicheria",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de cevichería",
+   "tema": "nueva cevichería",
+   "descripcion": "Anuncio de la apertura de una cevichería con leche de tigre de bienvenida",
+   "claves": "inauguración cevichería apertura marisquería nuevo local abrimos",
+   "paleta": "mar",
+   "musica": "alegre",
+   "gancho": "¡Abrimos cevichería en tu barrio!",
+   "beneficios": [
+    "Pescado fresco cada día",
+    "Leche de tigre de bienvenida",
+    "Ambiente familiar"
+   ],
+   "cta": "Ven a probar"
+  },
+  {
+   "id": "nueva-botica-cerca-de-tu-casa",
+   "idea": "pro-inauguracion",
+   "titulo": "Nueva botica cerca de tu casa",
+   "tema": "nueva botica",
+   "descripcion": "Anuncio de la apertura de una botica de barrio con atención farmacéutica",
+   "claves": "inauguración botica farmacia apertura nueva barrio abrimos",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "Nueva botica cerca de tu casa",
+   "beneficios": [
+    "Atención farmacéutica",
+    "Medición de presión gratis",
+    "Delivery en la zona"
+   ],
+   "cta": "Visítanos"
+  },
+  {
+   "id": "inauguracion-de-barberia",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de barbería",
+   "tema": "nueva barbería",
+   "descripcion": "Anuncio de la apertura de una barbería con sorteo por inauguración",
+   "claves": "inauguración barbería peluquería apertura nuevo local corte abrimos",
+   "paleta": "neon",
+   "musica": "urbano",
+   "gancho": "¡Abrimos barbería en la zona!",
+   "beneficios": [
+    "Cortes clásicos y modernos",
+    "Ambiente cómodo",
+    "Sorteo por inauguración"
+   ],
+   "cta": "Separa tu turno"
+  },
+  {
+   "id": "inauguracion-de-ferreteria",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de ferretería",
+   "tema": "nueva ferretería",
+   "descripcion": "Anuncio de la apertura de una ferretería con asesoría y delivery de materiales",
+   "claves": "inauguración ferretería apertura materiales construcción nueva abrimos",
+   "paleta": "limon",
+   "musica": "pop",
+   "gancho": "Inauguramos ferretería en tu zona",
+   "beneficios": [
+    "Todo para tu obra",
+    "Te asesoramos en tu compra",
+    "Delivery de materiales"
+   ],
+   "cta": "Visítanos"
+  },
+  {
+   "id": "inauguracion-de-polleria",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de pollería",
+   "tema": "nueva pollería",
+   "descripcion": "Anuncio de la apertura de una pollería con regalos por inauguración",
+   "claves": "inauguración pollería pollo a la brasa apertura nuevo local abrimos",
+   "paleta": "limon",
+   "musica": "alegre",
+   "gancho": "¡Abrimos pollería con sabor de casa!",
+   "beneficios": [
+    "Pollo a la brasa al carbón",
+    "Regalos por apertura",
+    "Salón familiar"
+   ],
+   "cta": "Te esperamos"
+  },
+  {
+   "id": "nueva-tienda-de-ropa-para-la-familia",
+   "idea": "pro-inauguracion",
+   "titulo": "Nueva tienda de ropa para la familia",
+   "tema": "nueva tienda de ropa",
+   "descripcion": "Anuncio de la apertura de una tienda de ropa para damas, varones y niños",
+   "claves": "inauguración tienda de ropa apertura moda boutique nueva abrimos",
+   "paleta": "dulce",
+   "musica": "pop",
+   "gancho": "Nueva tienda de ropa para tu familia",
+   "beneficios": [
+    "Ropa para damas, varones y niños",
+    "Probadores cómodos",
+    "Regalos por apertura"
+   ],
+   "cta": "Ven a conocernos"
+  },
+  {
+   "id": "inauguracion-de-minimarket",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de minimarket",
+   "tema": "nuevo minimarket",
+   "descripcion": "Anuncio de la apertura de un minimarket en la esquina del barrio",
+   "claves": "inauguración minimarket bodega apertura tienda abarrotes nueva abrimos",
+   "paleta": "limon",
+   "musica": "pop",
+   "gancho": "¡Abrimos minimarket en la esquina!",
+   "beneficios": [
+    "Abarrotes, lácteos y limpieza",
+    "Atención rápida",
+    "Paga con tarjeta"
+   ],
+   "cta": "Pásate por aquí"
+  },
+  {
+   "id": "nuevo-taller-mecanico-en-la-avenida",
+   "idea": "pro-inauguracion",
+   "titulo": "Nuevo taller mecánico en la avenida",
+   "tema": "nuevo taller mecánico",
+   "descripcion": "Anuncio de la apertura de un taller mecánico con diagnóstico por computadora",
+   "claves": "inauguración taller mecánico apertura autos mecánica nuevo abrimos",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "gancho": "Nuevo taller mecánico en la avenida",
+   "beneficios": [
+    "Diagnóstico por computadora",
+    "Mecánicos con experiencia",
+    "Presupuesto sin costo"
+   ],
+   "cta": "Trae tu auto"
+  },
+  {
+   "id": "inauguracion-de-academia-de-reforzamiento",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de academia de reforzamiento",
+   "tema": "nueva academia",
+   "descripcion": "Anuncio de la apertura de una academia de reforzamiento escolar",
+   "claves": "inauguración academia reforzamiento escolar apertura clases nueva abrimos",
+   "paleta": "tecno",
+   "musica": "alegre",
+   "gancho": "¡Abrimos academia de reforzamiento!",
+   "beneficios": [
+    "Matemática, lenguaje y ciencias",
+    "Grupos pequeños",
+    "Clase de prueba gratis"
+   ],
+   "cta": "Inscribe a tu hijo"
+  },
+  {
+   "id": "inauguracion-de-lavanderia",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de lavandería",
+   "tema": "nueva lavandería",
+   "descripcion": "Anuncio de la apertura de una lavandería con recojo y entrega",
+   "claves": "inauguración lavandería apertura lavado planchado nueva abrimos",
+   "paleta": "mar",
+   "musica": "pop",
+   "gancho": "¡Abrimos lavandería en tu barrio!",
+   "beneficios": [
+    "Lavado y planchado",
+    "Recojo y entrega",
+    "Cuidado de prendas delicadas"
+   ],
+   "cta": "Trae tu ropa"
+  },
+  {
+   "id": "inauguracion-de-cafeteria",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de cafetería",
+   "tema": "nueva cafetería",
+   "descripcion": "Anuncio de la apertura de una cafetería de barrio con café de altura",
+   "claves": "inauguración cafetería café apertura nuevo local postres abrimos",
+   "paleta": "papel",
+   "musica": "calma",
+   "gancho": "¡Abrimos cafetería en el barrio!",
+   "beneficios": [
+    "Café de altura",
+    "Postres caseros",
+    "Internet gratis para trabajar"
+   ],
+   "cta": "Ven por tu café"
+  },
+  {
+   "id": "inauguracion-de-veterinaria",
+   "idea": "pro-inauguracion",
+   "titulo": "Inauguración de veterinaria",
+   "tema": "nueva veterinaria",
+   "descripcion": "Anuncio de la apertura de una veterinaria con consultas, baño y tienda",
+   "claves": "inauguración veterinaria mascotas apertura perros gatos nueva abrimos",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "gancho": "¡Abrimos veterinaria para tu mascota!",
+   "beneficios": [
+    "Consultas y vacunas",
+    "Baño y corte",
+    "Tienda de alimentos"
+   ],
+   "cta": "Trae a tu mascota"
+  },
+  {
+   "id": "testimonio-de-cliente-de-botica",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de cliente de botica",
+   "tema": "botica del barrio",
+   "descripcion": "Opinión de un cliente que recibió buena orientación en la botica",
+   "claves": "testimonio botica farmacia opinión cliente atención reseña",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "lineas": [
+    "«Me explicaron con paciencia cómo tomar mi tratamiento.»",
+    "«Ahora vengo siempre a esta botica.»"
+   ],
+   "autor": "Cliente de la botica"
+  },
+  {
+   "id": "testimonio-de-cliente-del-taller-mecanico",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de cliente del taller mecánico",
+   "tema": "taller mecánico",
+   "descripcion": "Opinión de un taxista sobre la honestidad del taller mecánico",
+   "claves": "testimonio taller mecánico opinión cliente auto reseña confianza",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "lineas": [
+    "«Me dijeron qué fallaba y cuánto costaba antes de tocar nada.»",
+    "«Mi auto quedó como nuevo.»"
+   ],
+   "autor": "Taxista de la zona"
+  },
+  {
+   "id": "testimonio-de-clienta-de-la-peluqueria",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de clienta de la peluquería",
+   "tema": "peluquería",
+   "descripcion": "Opinión de una clienta contenta con su corte en la peluquería",
+   "claves": "testimonio peluquería salón corte opinión clienta reseña",
+   "paleta": "dulce",
+   "musica": "pop",
+   "lineas": [
+    "«Por fin un corte que me queda como yo quería.»"
+   ],
+   "autor": "Clienta frecuente"
+  },
+  {
+   "id": "testimonio-de-mama-de-un-alumno-de-la-academia",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de mamá de un alumno de la academia",
+   "tema": "academia",
+   "descripcion": "Opinión de una mamá cuyo hijo ingresó a la universidad tras la academia",
+   "claves": "testimonio academia preuniversitaria ingreso opinión mamá alumno reseña",
+   "paleta": "tecno",
+   "musica": "epico",
+   "lineas": [
+    "«Mi hijo ingresó gracias a los simulacros y la tutoría.»",
+    "«Los profes siempre tuvieron tiempo para sus dudas.»"
+   ],
+   "autor": "Mamá de un alumno"
+  },
+  {
+   "id": "testimonio-de-vecina-de-la-panaderia",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de vecina de la panadería",
+   "tema": "panadería",
+   "descripcion": "Opinión de una vecina sobre el pan de la panadería del barrio",
+   "claves": "testimonio panadería pan opinión vecina cliente reseña barrio",
+   "paleta": "papel",
+   "musica": "alegre",
+   "lineas": [
+    "«El pan llega calientito todas las mañanas.»",
+    "«Mis hijos no desayunan sin él.»"
+   ],
+   "autor": "Vecina de la cuadra"
+  },
+  {
+   "id": "testimonio-de-cliente-de-la-cevicheria",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de cliente de la cevichería",
+   "tema": "cevichería",
+   "descripcion": "Opinión de un cliente sobre la frescura del ceviche",
+   "claves": "testimonio cevichería ceviche opinión cliente reseña restaurante",
+   "paleta": "mar",
+   "musica": "alegre",
+   "lineas": [
+    "«El ceviche más fresco que he probado en la zona.»",
+    "«Volví con toda mi familia.»"
+   ],
+   "autor": "Cliente de la cevichería"
+  },
+  {
+   "id": "testimonio-de-un-emprendedor-sobre-su-contador",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de un emprendedor sobre su contador",
+   "tema": "asesoría contable",
+   "descripcion": "Opinión del dueño de una bodega sobre el servicio de su contador",
+   "claves": "testimonio contador asesoría contable emprendedor opinión bodega reseña",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "lineas": [
+    "«Ordenó mis cuentas y ahora trabajo tranquilo.»",
+    "«Recomiendo su asesoría a cualquier emprendedor.»"
+   ],
+   "autor": "Dueño de una bodega"
+  },
+  {
+   "id": "testimonio-de-clienta-de-la-tienda-de-ropa",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de clienta de la tienda de ropa",
+   "tema": "tienda de ropa",
+   "descripcion": "Opinión de una clienta sobre la atención en la tienda de ropa",
+   "claves": "testimonio tienda de ropa moda opinión clienta atención reseña",
+   "paleta": "dulce",
+   "musica": "pop",
+   "lineas": [
+    "«Encontré la talla y el color que buscaba.»",
+    "«Me atendieron con mucha paciencia.»"
+   ],
+   "autor": "Clienta de la tienda"
+  },
+  {
+   "id": "testimonio-de-maestro-de-obra-en-la-ferreteria",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de maestro de obra en la ferretería",
+   "tema": "ferretería",
+   "descripcion": "Opinión de un maestro de obra sobre la asesoría en la ferretería",
+   "claves": "testimonio ferretería maestro de obra opinión asesoría reseña construcción",
+   "paleta": "limon",
+   "musica": "pop",
+   "lineas": [
+    "«Me asesoraron bien y no compré de más.»",
+    "«Encuentro todo para la obra en un solo sitio.»"
+   ],
+   "autor": "Maestro de obra"
+  },
+  {
+   "id": "testimonio-del-servicio-de-gasfiteria",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio del servicio de gasfitería",
+   "tema": "gasfitería",
+   "descripcion": "Opinión de una clienta sobre un gasfitero que llegó a tiempo",
+   "claves": "testimonio gasfitero gasfitería fuga de agua opinión clienta servicio reseña",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "lineas": [
+    "«Llegó a tiempo, arregló la fuga y dejó todo limpio.»"
+   ],
+   "autor": "Clienta del servicio de gasfitería"
+  },
+  {
+   "id": "testimonio-de-exalumna-de-reposteria",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de exalumna de repostería",
+   "tema": "curso de repostería",
+   "descripcion": "Opinión de una exalumna que empezó a vender tortas después del curso",
+   "claves": "testimonio curso repostería exalumna opinión emprender tortas reseña",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "lineas": [
+    "«Empecé sin saber nada y ahora vendo mis tortas.»",
+    "«El curso me abrió un nuevo ingreso.»"
+   ],
+   "autor": "Exalumna de repostería"
+  },
+  {
+   "id": "testimonio-de-cliente-del-delivery-de-pollo",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de cliente del delivery de pollo",
+   "tema": "delivery de pollo",
+   "descripcion": "Opinión de un cliente sobre el delivery de la pollería",
+   "claves": "testimonio pollería delivery pollo a la brasa opinión cliente reseña",
+   "paleta": "limon",
+   "musica": "alegre",
+   "lineas": [
+    "«El pollo siempre llega caliente y bien despresado.»"
+   ],
+   "autor": "Cliente de delivery"
+  },
+  {
+   "id": "testimonio-de-mama-sobre-la-decoracion-del-cumpleanos",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de mamá sobre la decoración del cumpleaños",
+   "tema": "decoración de fiestas",
+   "descripcion": "Opinión de una mamá sobre la decoración del cumpleaños de su hija",
+   "claves": "testimonio decoración fiestas cumpleaños eventos opinión mamá reseña",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "lineas": [
+    "«La decoración del cumpleaños quedó hermosa.»",
+    "«Cumplieron con todo lo que prometieron.»"
+   ],
+   "autor": "Mamá de la cumpleañera"
+  },
+  {
+   "id": "testimonio-de-cliente-de-la-lavanderia",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de cliente de la lavandería",
+   "tema": "lavandería",
+   "descripcion": "Opinión de un cliente sobre el lavado y planchado de su ropa",
+   "claves": "testimonio lavandería lavado planchado opinión cliente reseña",
+   "paleta": "mar",
+   "musica": "calma",
+   "lineas": [
+    "«Mis camisas quedan impecables y huelen rico.»"
+   ],
+   "autor": "Cliente de la lavandería"
+  },
+  {
+   "id": "testimonio-de-recien-casados-sobre-el-fotografo",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de recién casados sobre el fotógrafo",
+   "tema": "fotógrafo de bodas",
+   "descripcion": "Opinión de una pareja de recién casados sobre las fotos de su boda",
+   "claves": "testimonio fotógrafo bodas fotos opinión recién casados reseña",
+   "paleta": "oro",
+   "musica": "romantico",
+   "lineas": [
+    "«Las fotos de nuestra boda superaron lo que imaginamos.»"
+   ],
+   "autor": "Pareja de recién casados"
+  },
+  {
+   "id": "testimonio-de-estudiante-sobre-el-tecnico",
+   "idea": "pro-testimonio",
+   "titulo": "Testimonio de estudiante sobre el técnico",
+   "tema": "técnico de computadoras",
+   "descripcion": "Opinión de una estudiante cuya laptop volvió a funcionar",
+   "claves": "testimonio técnico computadoras laptop reparación opinión estudiante reseña",
+   "paleta": "tecno",
+   "musica": "calma",
+   "lineas": [
+    "«Mi laptop volvió a prender y recuperó mis archivos.»",
+    "«Me cobró lo justo.»"
+   ],
+   "autor": "Estudiante universitaria"
+  },
+  {
+   "id": "fachada-pintada-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Fachada pintada: antes y después",
+   "tema": "fachada pintada",
+   "descripcion": "Antes y después de pintar la fachada de una casa con humedad",
+   "claves": "antes y después fachada pintura casa pintor humedad transformación",
+   "paleta": "limon",
+   "musica": "pop",
+   "items": [
+    "Antes|Pared descascarada y con humedad.",
+    "El trabajo|Lijado, sellado y dos manos de pintura.",
+    "Después|Fachada limpia que luce como nueva."
+   ],
+   "cierre": "¿Pintamos tu casa?"
+  },
+  {
+   "id": "auto-chocado-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Auto chocado: antes y después",
+   "tema": "planchado y pintura",
+   "descripcion": "Antes y después del planchado y pintura de un auto con una puerta hundida",
+   "claves": "antes y después planchado pintura auto choque taller transformación",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "items": [
+    "Antes|Puerta hundida y pintura rayada.",
+    "Planchado|Devolvemos la forma original.",
+    "Pintura|Color igualado al de fábrica.",
+    "Después|Ni se nota el golpe."
+   ],
+   "cierre": "Trae tu auto al taller"
+  },
+  {
+   "id": "corte-de-barberia-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Corte de barbería: antes y después",
+   "tema": "corte de barbería",
+   "descripcion": "Antes y después de un corte degradado en la barbería",
+   "claves": "antes y después corte barbería degradado cabello transformación look",
+   "paleta": "neon",
+   "musica": "urbano",
+   "items": [
+    "Antes|Cabello largo y sin forma.",
+    "Después|Degradado limpio y perfilado."
+   ],
+   "cierre": "Separa tu turno"
+  },
+  {
+   "id": "sofa-retapizado-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Sofá retapizado: antes y después",
+   "tema": "sofá retapizado",
+   "descripcion": "Antes y después de retapizar un sofá gastado",
+   "claves": "antes y después tapicería retapizado sofá mueble transformación",
+   "paleta": "papel",
+   "musica": "pop",
+   "items": [
+    "Antes|Sofá gastado y con manchas.",
+    "El trabajo|Tela nueva y espuma de alta densidad.",
+    "Después|Parece recién comprado."
+   ],
+   "cierre": "Cotiza tu retapizado"
+  },
+  {
+   "id": "cocina-remodelada-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Cocina remodelada: antes y después",
+   "tema": "cocina remodelada",
+   "descripcion": "Antes y después de remodelar una cocina pequeña",
+   "claves": "antes y después remodelación cocina reforma muebles transformación hogar",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Antes|Mayólicas rotas y poco espacio.",
+    "El trabajo|Nueva distribución, tablero y muebles altos.",
+    "Después|Cocina ordenada y fácil de limpiar."
+   ],
+   "cierre": "Remodelamos tu cocina"
+  },
+  {
+   "id": "jardin-recuperado-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Jardín recuperado: antes y después",
+   "tema": "jardín recuperado",
+   "descripcion": "Antes y después de recuperar un jardín seco",
+   "claves": "antes y después jardín jardinería pasto riego transformación casa",
+   "paleta": "selva",
+   "musica": "alegre",
+   "items": [
+    "Antes|Pasto seco y maleza.",
+    "El trabajo|Limpieza, abono y riego por goteo.",
+    "Después|Jardín verde para tu familia."
+   ],
+   "cierre": "Cuidamos tu jardín"
+  },
+  {
+   "id": "bodega-ordenada-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Bodega ordenada: antes y después",
+   "tema": "bodega ordenada",
+   "descripcion": "Antes y después de ordenar los estantes de una bodega",
+   "claves": "antes y después bodega orden estantes vitrina negocio exhibición",
+   "paleta": "limon",
+   "musica": "pop",
+   "items": [
+    "Antes|Productos amontonados.",
+    "Orden|Por categorías y con precios a la vista.",
+    "Después|Tus clientes encuentran todo rápido."
+   ],
+   "cierre": "Te ayudamos a ordenar tu negocio"
+  },
+  {
+   "id": "laptop-lenta-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Laptop lenta: antes y después",
+   "tema": "mantenimiento de laptop",
+   "descripcion": "Antes y después del mantenimiento de una laptop que demoraba en prender",
+   "claves": "antes y después laptop lenta mantenimiento técnico computadora disco",
+   "paleta": "tecno",
+   "musica": "pop",
+   "items": [
+    "Antes|Demoraba minutos en prender.",
+    "El trabajo|Limpieza interna y disco nuevo.",
+    "Después|Prende en segundos."
+   ],
+   "cierre": "Trae tu equipo"
+  },
+  {
+   "id": "logo-renovado-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Logo renovado: antes y después",
+   "tema": "logo renovado",
+   "descripcion": "Antes y después del rediseño del logo de un negocio",
+   "claves": "antes y después logo rediseño marca diseño gráfico negocio imagen",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Antes|Muchos colores y letras difíciles de leer.",
+    "Después|Logo simple que se reconoce de lejos."
+   ],
+   "cierre": "Renueva tu imagen"
+  },
+  {
+   "id": "zapatos-restaurados-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Zapatos restaurados: antes y después",
+   "tema": "zapatos restaurados",
+   "descripcion": "Antes y después de restaurar unos zapatos de cuero",
+   "claves": "antes y después zapatos restauración zapatería cuero suela transformación",
+   "paleta": "papel",
+   "musica": "pop",
+   "items": [
+    "Antes|Cuero opaco y suela gastada.",
+    "El trabajo|Suela nueva, tinte y lustre.",
+    "Después|Listos para otra temporada."
+   ],
+   "cierre": "Recupera tus zapatos"
+  },
+  {
+   "id": "closet-organizado-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Clóset organizado: antes y después",
+   "tema": "clóset organizado",
+   "descripcion": "Antes y después de organizar un clóset desordenado",
+   "claves": "antes y después clóset organización ropa orden hogar transformación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "items": [
+    "Antes|Ropa amontonada y sin espacio.",
+    "El trabajo|Separar, doblar y usar cajas.",
+    "Después|Ves todo de un vistazo."
+   ],
+   "cierre": "Te ayudamos a organizar"
+  },
+  {
+   "id": "faros-del-auto-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Faros del auto: antes y después",
+   "tema": "faros pulidos",
+   "descripcion": "Antes y después de pulir los faros opacos de un auto",
+   "claves": "antes y después faros auto pulido opacos luces taller transformación",
+   "paleta": "noche",
+   "musica": "urbano",
+   "items": [
+    "Antes|Faros amarillos y opacos.",
+    "Pulido|Lijado fino y capa protectora.",
+    "Después|Luz clara para manejar de noche."
+   ],
+   "cierre": "Pule tus faros"
+  },
+  {
+   "id": "piso-de-madera-pulido-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Piso de madera pulido: antes y después",
+   "tema": "piso pulido",
+   "descripcion": "Antes y después de pulir y barnizar un piso de madera",
+   "claves": "antes y después piso parquet madera pulido barnizado transformación",
+   "paleta": "papel",
+   "musica": "calma",
+   "items": [
+    "Antes|Madera rayada y sin brillo.",
+    "El trabajo|Pulido, masillado y barniz.",
+    "Después|Piso brillante como el primer día."
+   ],
+   "cierre": "Cotiza tu piso"
+  },
+  {
+   "id": "alfombra-lavada-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Alfombra lavada: antes y después",
+   "tema": "lavado de alfombras",
+   "descripcion": "Antes y después del lavado profundo de una alfombra",
+   "claves": "antes y después lavado alfombras limpieza profunda tapiz hogar",
+   "paleta": "mar",
+   "musica": "pop",
+   "items": [
+    "Antes|Manchas y polvo acumulado.",
+    "Después|Colores vivos y sin olores."
+   ],
+   "cierre": "Pide tu lavado"
+  },
+  {
+   "id": "pagina-web-del-negocio-antes-y-despues",
+   "idea": "pro-antes-despues",
+   "titulo": "Página web del negocio: antes y después",
+   "tema": "página web",
+   "descripcion": "Antes y después de renovar la página web de un negocio",
+   "claves": "antes y después página web diseño web negocio renovación sitio",
+   "paleta": "tecno",
+   "musica": "pop",
+   "items": [
+    "Antes|Lenta y difícil de leer en el celular.",
+    "El trabajo|Diseño claro y botones grandes.",
+    "Después|Tus clientes te escriben más fácil."
+   ],
+   "cierre": "Renueva tu página web"
+  },
+  {
+   "id": "menu-criollo-del-dia",
+   "idea": "pro-menu",
+   "titulo": "Menú criollo del día",
+   "tema": "menú criollo",
+   "descripcion": "Menú criollo de un restaurante de barrio con entradas, fondos, refresco y postre",
+   "claves": "menú del día criollo restaurante entrada fondo almuerzo comida peruana",
+   "paleta": "limon",
+   "musica": "alegre",
+   "items": [
+    "Entrada: papa a la huancaína|Cremosa, con huevo y aceituna.",
+    "Entrada: sopa de casa|Caliente y con verduras.",
+    "Fondo: ají de gallina|Con arroz graneado y papa.",
+    "Fondo: seco de res|Con frejoles y arroz.",
+    "Refresco: chicha morada|Hecha en casa.",
+    "Postre: mazamorra morada|Para cerrar dulce."
+   ],
+   "cierre": "Pide tu menú para llevar"
+  },
+  {
+   "id": "carta-de-la-cevicheria",
+   "idea": "pro-menu",
+   "titulo": "Carta de la cevichería",
+   "tema": "carta de cevichería",
+   "descripcion": "Carta de una cevichería con ceviches, leche de tigre y platos marinos",
+   "claves": "carta menú cevichería ceviche leche de tigre jalea arroz con pescado chicharrón de pescado",
+   "paleta": "mar",
+   "musica": "alegre",
+   "items": [
+    "Ceviche clásico|Pescado del día con limón y ají limo.",
+    "Ceviche de lenguado|Fino, con limón al momento.",
+    "Leche de tigre|Bien servida y con canchita.",
+    "Arroz con pescado|Graneado y bien sazonado.",
+    "Chicharrón de pescado|Crocante, con salsa criolla.",
+    "Jalea de pescado|Crocante, para compartir."
+   ],
+   "cierre": "Pide para llevar o por delivery"
+  },
+  {
+   "id": "carta-de-la-polleria",
+   "idea": "pro-menu",
+   "titulo": "Carta de la pollería",
+   "tema": "carta de pollería",
+   "descripcion": "Carta de una pollería con pollo entero, medio y cuarto, y acompañamientos",
+   "claves": "carta menú pollería pollo a la brasa mostrito anticuchos papas delivery",
+   "paleta": "limon",
+   "musica": "pop",
+   "items": [
+    "Pollo entero|Con papas fritas y ensalada.",
+    "Medio pollo|Para dos personas.",
+    "Un cuarto de pollo|Con papas y cremas.",
+    "Mostrito|Pollo con arroz chaufa.",
+    "Anticuchos|Con papa dorada y choclo.",
+    "Chicha morada|Jarra para la mesa."
+   ],
+   "cierre": "Delivery en toda la zona"
+  },
+  {
+   "id": "desayunos-de-la-panaderia",
+   "idea": "pro-menu",
+   "titulo": "Desayunos de la panadería",
+   "tema": "desayunos",
+   "descripcion": "Menú de desayunos de una panadería de barrio",
+   "claves": "menú desayunos panadería pan con pollo tamal café jugo quinua",
+   "paleta": "papel",
+   "musica": "alegre",
+   "items": [
+    "Pan con pollo|Deshilachado, con salsa criolla.",
+    "Tamal de pollo|Con su sarza de cebolla.",
+    "Pan con palta|Palta fresca y una pizca de sal.",
+    "Jugo surtido|Con la fruta del día.",
+    "Café pasado|Café de altura recién hecho.",
+    "Quinua con manzana|Caliente y reconfortante."
+   ],
+   "cierre": "Desayuna con nosotros"
+  },
+  {
+   "id": "menu-ejecutivo-del-dia",
+   "idea": "pro-menu",
+   "titulo": "Menú ejecutivo del día",
+   "tema": "menú ejecutivo",
+   "descripcion": "Menú ejecutivo para almorzar cerca de la oficina",
+   "claves": "menú ejecutivo almuerzo oficina restaurante entrada fondo bebida",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "items": [
+    "Entrada: ensalada fresca|Lechuga, tomate y palta.",
+    "Fondo: pescado a la plancha|Con arroz y menestra.",
+    "Fondo: pollo al horno|Con papas doradas.",
+    "Bebida: limonada|Natural y bien helada."
+   ],
+   "cierre": "Reserva tu mesa o pide para llevar"
+  },
+  {
+   "id": "menu-de-comida-de-la-selva",
+   "idea": "pro-menu",
+   "titulo": "Menú de comida de la selva",
+   "tema": "comida de la selva",
+   "descripcion": "Menú de un restaurante amazónico con juane, tacacho y patarashca",
+   "claves": "menú selva amazónico juane tacacho cecina patarashca camu camu comida",
+   "paleta": "selva",
+   "musica": "alegre",
+   "items": [
+    "Juane|Arroz con pollo envuelto en hoja de bijao.",
+    "Tacacho con cecina|Plátano machacado y carne ahumada.",
+    "Patarashca|Pescado en hoja, al carbón.",
+    "Refresco de camu camu|Ácido y refrescante."
+   ],
+   "cierre": "Ven a probar la selva"
+  },
+  {
+   "id": "menu-norteno",
+   "idea": "pro-menu",
+   "titulo": "Menú norteño",
+   "tema": "comida norteña",
+   "descripcion": "Menú de un restaurante norteño con seco de cabrito y arroz con pato",
+   "claves": "menú norteño seco de cabrito arroz con pato espesado chinguirito norte",
+   "paleta": "limon",
+   "musica": "alegre",
+   "items": [
+    "Seco de cabrito|Con frejoles y yuca.",
+    "Arroz con pato|Verde, al culantro.",
+    "Espesado|Sopa espesa de choclo con carne.",
+    "Chinguirito|Ceviche de pescado seco.",
+    "Refresco de maracuyá|Bien frío."
+   ],
+   "cierre": "Haz tu pedido"
+  },
+  {
+   "id": "carta-de-la-picanteria-arequipena",
+   "idea": "pro-menu",
+   "titulo": "Carta de la picantería arequipeña",
+   "tema": "picantería arequipeña",
+   "descripcion": "Carta de una picantería con rocoto relleno, chupe y ocopa",
+   "claves": "carta picantería arequipeña rocoto relleno malaya frita ocopa queso helado",
+   "paleta": "oro",
+   "musica": "andino",
+   "items": [
+    "Rocoto relleno|Con pastel de papa.",
+    "Malaya frita|Carne crocante con papas sancochadas.",
+    "Ocopa|Papa con salsa de huacatay y maní.",
+    "Soltero de queso|Ensalada fresca con habas.",
+    "Queso helado|Postre de leche con canela."
+   ],
+   "cierre": "Te esperamos en la picantería"
+  },
+  {
+   "id": "carta-de-la-sangucheria",
+   "idea": "pro-menu",
+   "titulo": "Carta de la sanguchería",
+   "tema": "sanguchería",
+   "descripcion": "Carta de una sanguchería con pan con asado, pan con pollo y triple",
+   "claves": "carta sanguchería sánguches pan con asado pan con pollo triple lomito",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "items": [
+    "Pan con asado|Carne de res jugosa con salsa criolla.",
+    "Pan con pescado|Filete frito con salsa criolla.",
+    "Pan con pollo|Deshilachado, con lechuga.",
+    "Triple|Palta, huevo y tomate.",
+    "Lomito al jugo|Con cebolla y papas al hilo."
+   ],
+   "cierre": "Pide el tuyo"
+  },
+  {
+   "id": "postres-limenos-de-la-casa",
+   "idea": "pro-menu",
+   "titulo": "Postres limeños de la casa",
+   "tema": "postres limeños",
+   "descripcion": "Carta de postres limeños tradicionales",
+   "claves": "postres limeños suspiro arroz con leche mazamorra picarones alfajores dulces",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "items": [
+    "Suspiro limeño|Manjar blanco y merengue suave.",
+    "Arroz con leche|Con canela y pasas.",
+    "Mazamorra morada|Con frutas secas.",
+    "Picarones|Con miel de chancaca.",
+    "Alfajores|Rellenos de manjar blanco."
+   ],
+   "cierre": "Lleva tu postre"
+  },
+  {
+   "id": "carta-de-la-jugueria",
+   "idea": "pro-menu",
+   "titulo": "Carta de la juguería",
+   "tema": "juguería",
+   "descripcion": "Carta de una juguería con jugos de fruta, surtidos y bebidas calientes",
+   "claves": "carta juguería jugos surtido papaya fresa emoliente fruta bebidas",
+   "paleta": "limon",
+   "musica": "alegre",
+   "items": [
+    "Jugo surtido|Papaya, plátano y piña.",
+    "Jugo de fresa con leche|Cremoso y dulce.",
+    "Jugo de papaya|Solo fruta y hielo.",
+    "Emoliente|Tibio, con hierbas y linaza."
+   ],
+   "cierre": "Pide tu jugo para llevar"
+  },
+  {
+   "id": "loncheras-escolares-saludables",
+   "idea": "pro-menu",
+   "titulo": "Loncheras escolares saludables",
+   "tema": "loncheras escolares",
+   "descripcion": "Menú de loncheras escolares preparadas con comida casera",
+   "claves": "loncheras escolares saludables niños colegio sándwich fruta refrigerio",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "items": [
+    "Sándwich de pollo|Con lechuga y tomate.",
+    "Fruta picada|Manzana, plátano y uva.",
+    "Refresco natural|Sin azúcar añadida.",
+    "Galletas de avena|Horneadas en casa."
+   ],
+   "cierre": "Pide la lonchera de tu hijo"
+  },
+  {
+   "id": "carta-de-la-anticucheria",
+   "idea": "pro-menu",
+   "titulo": "Carta de la anticuchería",
+   "tema": "anticuchería",
+   "descripcion": "Carta de una anticuchería con anticuchos, rachi y picarones",
+   "claves": "carta anticuchería anticuchos rachi pancita picarones parrilla noche",
+   "paleta": "teatro",
+   "musica": "alegre",
+   "items": [
+    "Anticuchos de corazón|Con papa dorada y choclo.",
+    "Rachi|Crocante y bien sazonado.",
+    "Pancita|Al carbón, con su ají.",
+    "Picarones|Para terminar dulce."
+   ],
+   "cierre": "Ven a la anticuchería"
+  },
+  {
+   "id": "menu-vegetariano-casero",
+   "idea": "pro-menu",
+   "titulo": "Menú vegetariano casero",
+   "tema": "menú vegetariano",
+   "descripcion": "Menú vegetariano casero con platos peruanos sin carne",
+   "claves": "menú vegetariano sin carne tallarines verdes causa quinua comida casera",
+   "paleta": "selva",
+   "musica": "calma",
+   "items": [
+    "Tallarines verdes|Con salsa de albahaca y espinaca.",
+    "Causa de verduras|Rellena de palta y verduras.",
+    "Tortilla de verduras|Con arroz y ensalada.",
+    "Quinua atamalada|Cremosa, con queso.",
+    "Refresco de cebada|Natural y fresco."
+   ],
+   "cierre": "Pide tu menú vegetariano"
+  },
+  {
+   "id": "nueva-torta-de-la-casa-muy-pronto",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Nueva torta de la casa muy pronto",
+   "tema": "nueva torta",
+   "descripcion": "Cuenta regresiva para el lanzamiento de una nueva torta en la pastelería",
+   "claves": "cuenta regresiva lanzamiento nueva torta pastelería próximamente pronto",
+   "paleta": "dulce",
+   "musica": "suspenso",
+   "gancho": "Nuestra nueva torta llega pronto",
+   "beneficios": [
+    "Una receta que esperabas",
+    "Edición limitada",
+    "Sepárala antes que nadie"
+   ],
+   "cta": "Activa el recordatorio"
+  },
+  {
+   "id": "falta-poco-para-la-nueva-sede",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Falta poco para la nueva sede",
+   "tema": "nueva sede",
+   "descripcion": "Cuenta regresiva para la apertura de la nueva sede de un negocio",
+   "claves": "cuenta regresiva nueva sede apertura próximamente sucursal local pronto",
+   "paleta": "neon",
+   "musica": "suspenso",
+   "gancho": "Falta poco para abrir nuestra nueva sede",
+   "beneficios": [
+    "Más espacio para atenderte",
+    "Más cerca de tu casa",
+    "Sorpresas en la apertura"
+   ],
+   "cta": "Síguenos para enterarte"
+  },
+  {
+   "id": "la-nueva-coleccion-llega-pronto",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "La nueva colección llega pronto",
+   "tema": "nueva colección",
+   "descripcion": "Cuenta regresiva para el estreno de la nueva colección de una tienda de ropa",
+   "claves": "cuenta regresiva nueva colección tienda de ropa moda estreno próximamente",
+   "paleta": "neon",
+   "musica": "pop",
+   "gancho": "La nueva colección llega pronto",
+   "beneficios": [
+    "Diseños nuevos",
+    "Tallas para todos",
+    "Pocas unidades por modelo"
+   ],
+   "cta": "Sé el primero en verla"
+  },
+  {
+   "id": "inscripciones-del-curso-abren-pronto",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Inscripciones del curso abren pronto",
+   "tema": "inscripciones del curso",
+   "descripcion": "Cuenta regresiva para abrir las inscripciones de un curso",
+   "claves": "cuenta regresiva inscripciones curso taller vacantes próximamente academia",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "gancho": "Las inscripciones abren pronto",
+   "beneficios": [
+    "Vacantes limitadas",
+    "Beneficio para los primeros",
+    "Grupos reducidos"
+   ],
+   "cta": "Únete a la lista"
+  },
+  {
+   "id": "pedidos-por-celular-en-tu-bodega",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Pedidos por celular en tu bodega",
+   "tema": "pedidos por celular",
+   "descripcion": "Cuenta regresiva para que la bodega del barrio reciba pedidos desde el celular",
+   "claves": "cuenta regresiva bodega pedidos celular app próximamente tienda barrio",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "gancho": "Pronto podrás pedir desde tu celular",
+   "beneficios": [
+    "Haz tu pedido en segundos",
+    "Paga como prefieras",
+    "Te avisamos cuando esté listo"
+   ],
+   "cta": "Únete a la lista"
+  },
+  {
+   "id": "gran-remate-de-la-ferreteria",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Gran remate de la ferretería",
+   "tema": "remate de ferretería",
+   "descripcion": "Cuenta regresiva para el gran remate de una ferretería",
+   "claves": "cuenta regresiva remate ferretería herramientas oferta próximamente",
+   "paleta": "neon",
+   "musica": "suspenso",
+   "gancho": "Nuestro gran remate está por empezar",
+   "beneficios": [
+    "Herramientas a precio de remate",
+    "Stock limitado",
+    "Prepara tu lista"
+   ],
+   "cta": "No te lo pierdas"
+  },
+  {
+   "id": "nuevo-plato-en-la-carta-de-la-cevicheria",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Nuevo plato en la carta de la cevichería",
+   "tema": "nuevo plato",
+   "descripcion": "Cuenta regresiva para presentar un nuevo plato en la cevichería",
+   "claves": "cuenta regresiva nuevo plato cevichería carta lanzamiento próximamente",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "gancho": "Un nuevo plato llega a la carta",
+   "beneficios": [
+    "Receta del cocinero de la casa",
+    "Ingredientes del día",
+    "Pruébalo primero"
+   ],
+   "cta": "Activa el recordatorio"
+  },
+  {
+   "id": "concierto-del-coro-muy-pronto",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Concierto del coro muy pronto",
+   "tema": "concierto del coro",
+   "descripcion": "Cuenta regresiva para el concierto anual del coro de la iglesia",
+   "claves": "cuenta regresiva concierto coro iglesia música próximamente evento",
+   "paleta": "oro",
+   "musica": "coral",
+   "gancho": "El concierto del coro está cerca",
+   "beneficios": [
+    "Canciones nuevas",
+    "Entrada libre",
+    "Llega temprano"
+   ],
+   "cta": "Guarda la fecha"
+  },
+  {
+   "id": "delivery-de-la-polleria-llega-pronto",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Delivery de la pollería llega pronto",
+   "tema": "delivery de pollería",
+   "descripcion": "Cuenta regresiva para el inicio del delivery propio de una pollería",
+   "claves": "cuenta regresiva delivery pollería pollo a la brasa próximamente reparto",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "gancho": "Pronto llegamos a tu puerta",
+   "beneficios": [
+    "Delivery propio",
+    "Pollo caliente en tu mesa",
+    "Más zonas de reparto"
+   ],
+   "cta": "Espéralo"
+  },
+  {
+   "id": "campana-escolar-por-empezar",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Campaña escolar por empezar",
+   "tema": "campaña escolar",
+   "descripcion": "Cuenta regresiva para el inicio de la campaña escolar en una librería",
+   "claves": "cuenta regresiva campaña escolar librería útiles uniformes mochilas",
+   "paleta": "pastel",
+   "musica": "suspenso",
+   "gancho": "La campaña escolar está por empezar",
+   "beneficios": [
+    "Útiles, uniformes y mochilas",
+    "Todo en un solo lugar",
+    "Separa tu pedido con tiempo"
+   ],
+   "cta": "Prepara tu lista"
+  },
+  {
+   "id": "gran-sorteo-de-aniversario",
+   "idea": "pro-cuenta-regresiva",
+   "titulo": "Gran sorteo de aniversario",
+   "tema": "sorteo de aniversario",
+   "descripcion": "Cuenta regresiva para el sorteo de aniversario entre los clientes de un negocio",
+   "claves": "cuenta regresiva sorteo aniversario premios clientes próximamente negocio",
+   "paleta": "oro",
+   "musica": "suspenso",
+   "gancho": "Faltan pocos días para el gran sorteo",
+   "beneficios": [
+    "Premios para nuestros clientes",
+    "Participa con tu compra",
+    "Ganadores en vivo"
+   ],
+   "cta": "Participa ya"
+  },
+  {
+   "id": "contador-para-tu-negocio",
+   "idea": "pro-servicio",
+   "titulo": "Contador para tu negocio",
+   "tema": "contador",
+   "descripcion": "Anuncio de un contador que lleva las cuentas e impuestos de pequeños negocios",
+   "claves": "contador contabilidad impuestos declaraciones negocio asesoría contable servicio",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "¿Tu negocio necesita un contador?",
+   "beneficios": [
+    "Declaraciones a tiempo",
+    "Asesoría en impuestos",
+    "Atención presencial o virtual"
+   ],
+   "cta": "Agenda una cita"
+  },
+  {
+   "id": "gasfitero-a-domicilio",
+   "idea": "pro-servicio",
+   "titulo": "Gasfitero a domicilio",
+   "tema": "gasfitería",
+   "descripcion": "Anuncio de un gasfitero que atiende fugas y atoros a domicilio",
+   "claves": "gasfitero gasfitería fuga de agua atoro caño baño plomero servicio domicilio",
+   "paleta": "mar",
+   "musica": "calma",
+   "gancho": "¿Fuga de agua en casa?",
+   "beneficios": [
+    "Atención a domicilio",
+    "Trabajo garantizado",
+    "Presupuesto sin costo"
+   ],
+   "cta": "Llámanos"
+  },
+  {
+   "id": "electricista-para-tu-casa",
+   "idea": "pro-servicio",
+   "titulo": "Electricista para tu casa",
+   "tema": "electricista",
+   "descripcion": "Anuncio de un electricista que revisa tableros y cableado en casa",
+   "claves": "electricista instalaciones eléctricas tablero cableado corto circuito servicio",
+   "paleta": "tecno",
+   "musica": "calma",
+   "gancho": "¿Se te va la luz a cada rato?",
+   "beneficios": [
+    "Revisión del tablero",
+    "Cableado seguro",
+    "Técnicos con experiencia"
+   ],
+   "cta": "Pide tu visita"
+  },
+  {
+   "id": "asesoria-legal-para-tu-familia",
+   "idea": "pro-servicio",
+   "titulo": "Asesoría legal para tu familia",
+   "tema": "asesoría legal",
+   "descripcion": "Anuncio de un estudio de abogados para contratos, trámites y casos de familia",
+   "claves": "abogado asesoría legal estudio jurídico contratos trámites familia laboral",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "gancho": "¿Necesitas asesoría legal?",
+   "beneficios": [
+    "Contratos y trámites",
+    "Casos de familia y laborales",
+    "Primera consulta orientativa"
+   ],
+   "cta": "Agenda una consulta"
+  },
+  {
+   "id": "tecnico-de-computadoras",
+   "idea": "pro-servicio",
+   "titulo": "Técnico de computadoras",
+   "tema": "soporte técnico",
+   "descripcion": "Anuncio de un técnico que da mantenimiento a computadoras y recupera archivos",
+   "claves": "técnico computadoras laptop mantenimiento reparación formateo soporte servicio",
+   "paleta": "tecno",
+   "musica": "pop",
+   "gancho": "¿Tu computadora está lenta?",
+   "beneficios": [
+    "Mantenimiento y limpieza",
+    "Recuperación de archivos",
+    "Servicio a domicilio"
+   ],
+   "cta": "Escríbenos"
+  },
+  {
+   "id": "fotografo-de-eventos",
+   "idea": "pro-servicio",
+   "titulo": "Fotógrafo de eventos",
+   "tema": "fotografía de eventos",
+   "descripcion": "Anuncio de un fotógrafo para bodas, quinceañeros y bautizos",
+   "claves": "fotógrafo eventos bodas quinceañero bautizo fotografía sesión álbum servicio",
+   "paleta": "oro",
+   "musica": "romantico",
+   "gancho": "Fotos que cuentan tu historia",
+   "beneficios": [
+    "Bodas, quince años y bautizos",
+    "Edición profesional",
+    "Álbum digital"
+   ],
+   "cta": "Reserva tu fecha"
+  },
+  {
+   "id": "diseno-de-logos-para-negocios",
+   "idea": "pro-servicio",
+   "titulo": "Diseño de logos para negocios",
+   "tema": "diseño de logos",
+   "descripcion": "Anuncio de un diseñador que crea logos para pequeños negocios",
+   "claves": "diseño de logos logotipo marca diseñador gráfico identidad negocio servicio",
+   "paleta": "neon",
+   "musica": "pop",
+   "gancho": "Tu negocio merece un buen logo",
+   "beneficios": [
+    "Propuestas a tu medida",
+    "Archivos listos para imprimir",
+    "Cambios incluidos"
+   ],
+   "cta": "Cotiza tu logo"
+  },
+  {
+   "id": "decoracion-de-fiestas",
+   "idea": "pro-servicio",
+   "titulo": "Decoración de fiestas",
+   "tema": "decoración de fiestas",
+   "descripcion": "Anuncio de un servicio de decoración para cumpleaños y celebraciones",
+   "claves": "decoración fiestas cumpleaños globos eventos temáticas montaje servicio",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "gancho": "Decoramos tu fiesta de principio a fin",
+   "beneficios": [
+    "Globos, mesas y fondos",
+    "Temáticas para todas las edades",
+    "Montaje y desmontaje"
+   ],
+   "cta": "Cotiza tu evento"
+  },
+  {
+   "id": "limpieza-profunda-de-hogares",
+   "idea": "pro-servicio",
+   "titulo": "Limpieza profunda de hogares",
+   "tema": "limpieza de hogares",
+   "descripcion": "Anuncio de un servicio de limpieza profunda para casas y departamentos",
+   "claves": "limpieza hogares casas departamentos limpieza profunda personal servicio",
+   "paleta": "mar",
+   "musica": "calma",
+   "gancho": "Tu casa limpia sin que muevas un dedo",
+   "beneficios": [
+    "Personal de confianza",
+    "Productos incluidos",
+    "Limpieza profunda"
+   ],
+   "cta": "Agenda tu limpieza"
+  },
+  {
+   "id": "servicio-de-mudanzas",
+   "idea": "pro-servicio",
+   "titulo": "Servicio de mudanzas",
+   "tema": "mudanzas",
+   "descripcion": "Anuncio de un servicio de mudanzas con embalaje, camión y ayudantes",
+   "claves": "mudanzas mudanza camión embalaje traslado muebles servicio carga",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "gancho": "¿Te mudas? Nosotros cargamos",
+   "beneficios": [
+    "Embalaje cuidadoso",
+    "Camión y ayudantes",
+    "Muebles armados en destino"
+   ],
+   "cta": "Cotiza tu mudanza"
+  },
+  {
+   "id": "clases-particulares-de-matematica",
+   "idea": "pro-servicio",
+   "titulo": "Clases particulares de matemática",
+   "tema": "clases particulares",
+   "descripcion": "Anuncio de clases particulares de matemática a domicilio o virtuales",
+   "claves": "clases particulares matemática profesor refuerzo escolar tareas exámenes",
+   "paleta": "tecno",
+   "musica": "calma",
+   "gancho": "Clases particulares de matemática",
+   "beneficios": [
+    "A domicilio o virtual",
+    "Refuerzo para exámenes",
+    "Avances que se notan"
+   ],
+   "cta": "Separa una clase"
+  },
+  {
+   "id": "bocaditos-para-tu-evento",
+   "idea": "pro-servicio",
+   "titulo": "Bocaditos para tu evento",
+   "tema": "bocaditos",
+   "descripcion": "Anuncio de un servicio de bocaditos dulces y salados para eventos",
+   "claves": "bocaditos catering eventos dulces salados fiesta buffet servicio",
+   "paleta": "oro",
+   "musica": "alegre",
+   "gancho": "Bocaditos para tu evento",
+   "beneficios": [
+    "Dulces y salados",
+    "Presentación elegante",
+    "Entrega a tiempo"
+   ],
+   "cta": "Cotiza tu pedido"
+  },
+  {
+   "id": "cerrajeria-de-emergencia",
+   "idea": "pro-servicio",
+   "titulo": "Cerrajería de emergencia",
+   "tema": "cerrajería",
+   "descripcion": "Anuncio de un cerrajero que abre puertas, cambia chapas y saca copias",
+   "claves": "cerrajero cerrajería llaves chapas abrir puerta emergencia servicio",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "gancho": "¿Te quedaste fuera de casa?",
+   "beneficios": [
+    "Atención rápida",
+    "Cambio de chapas",
+    "Copias de llaves"
+   ],
+   "cta": "Llámanos ahora"
+  },
+  {
+   "id": "plan-de-alimentacion-con-nutricionista",
+   "idea": "pro-servicio",
+   "titulo": "Plan de alimentación con nutricionista",
+   "tema": "nutricionista",
+   "descripcion": "Anuncio de un consultorio de nutrición con evaluación y plan personalizado",
+   "claves": "nutricionista nutrición plan de alimentación dieta saludable consulta",
+   "paleta": "limon",
+   "musica": "calma",
+   "gancho": "Come mejor con un plan a tu medida",
+   "beneficios": [
+    "Evaluación con profesional",
+    "Plan según tus hábitos",
+    "Seguimiento constante"
+   ],
+   "cta": "Agenda tu evaluación"
+  },
+  {
+   "id": "lavado-de-autos-a-domicilio",
+   "idea": "pro-servicio",
+   "titulo": "Lavado de autos a domicilio",
+   "tema": "lavado de autos",
+   "descripcion": "Anuncio de un servicio de lavado de autos que va hasta tu casa",
+   "claves": "lavado de autos domicilio carwash limpieza auto encerado servicio",
+   "paleta": "mar",
+   "musica": "pop",
+   "gancho": "Tu auto limpio sin salir de casa",
+   "beneficios": [
+    "Lavado exterior e interior",
+    "Vamos a tu cochera",
+    "Encerado opcional"
+   ],
+   "cta": "Agenda tu lavado"
+  },
+  {
+   "id": "sonido-y-luces-para-tu-fiesta",
+   "idea": "pro-servicio",
+   "titulo": "Sonido y luces para tu fiesta",
+   "tema": "sonido para fiestas",
+   "descripcion": "Anuncio de un servicio de sonido, luces y animación para fiestas",
+   "claves": "sonido luces dj fiesta eventos animación música alquiler servicio",
+   "paleta": "neon",
+   "musica": "urbano",
+   "gancho": "Sonido y luces para tu fiesta",
+   "beneficios": [
+    "Equipos profesionales",
+    "Música para todas las edades",
+    "Animación incluida"
+   ],
+   "cta": "Reserva tu fecha"
+  }
+ ]
+}

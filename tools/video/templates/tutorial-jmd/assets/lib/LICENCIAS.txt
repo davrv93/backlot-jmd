@@ -1,0 +1,7 @@
+Bibliotecas copiadas aquí para que el render no dependa de internet:
+
+- gsap.min.js  GSAP 3.15.0 (GreenSock, licencia estándar sin costo: https://gsap.com/standard-license).
+               Es la misma copia que HyperFrames 0.9.27 trae en dist/vendor/npm/gsap@3.15.0.
+- p5.min.js    p5.js 1.11.3 (LGPL-2.1, https://p5js.org).
+
+Fuentes en ../fonts: Archivo Black e Inter, ambas SIL Open Font License 1.1 (ver OFL-inter.txt).

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backlot · Claves y guía</title>
+<link rel="stylesheet" href="/ui/board.css">
+<link rel="stylesheet" href="/ui/studio.css?v=1">
+<link rel="stylesheet" href="/ui/claves.css">
+</head>
+<body class="claves-pagina">
+<header class="claves-barra">
+  <a class="claves-volver" href="/" aria-label="Volver a tus producciones"></a>
+  <h1>Claves y guía</h1>
+  <p>Qué necesitas para cada tipo de video, y dónde poner tus claves.</p>
+</header>
+<main class="claves-cuerpo">
+
+  <section class="claves-intro" aria-labelledby="t-caminos">
+    <h2 id="t-caminos">Tres formas de crear</h2>
+    <p>Empieza por la que no cuesta nada. Las otras dos usan servicios de IA que se pagan con tu propia clave.</p>
+    <div class="caminos">
+      <article class="camino">
+        <span class="camino-clave libre">Sin clave</span>
+        <h3>Local, con plantillas</h3>
+        <p>Escribes tu idea y el video se arma en tu computadora: plantillas, escenas en 3D, voz y música. No gasta saldo de nadie.</p>
+        <a class="claves-boton" href="/local">Abrir Local</a>
+      </article>
+      <article class="camino">
+        <span class="camino-clave" data-estado="deepseek">Clave de DeepSeek</span>
+        <h3>Estudio con agente</h3>
+        <p>Un agente de IA trabaja tu video por etapas y se detiene en cada una para que la apruebes. Para que el agente trabaje y pase a la siguiente etapa necesita una clave de DeepSeek, o de tu proveedor favorito.</p>
+        <a class="claves-boton secundario" href="#clave-deepseek">Poner mi clave</a>
+      </article>
+      <article class="camino">
+        <span class="camino-clave" data-estado="openrouter">Clave de OpenRouter</span>
+        <h3>Video realista, música y voces</h3>
+        <p>Los clips de video realista (Veo y otros), la música (Lyria), las imágenes y las voces generadas salen por OpenRouter. Cada modelo muestra su precio antes de elegirlo.</p>
+        <a class="claves-boton secundario" href="#clave-openrouter">Poner mi clave</a>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-etapas">
+    <h2 id="t-etapas">Cómo avanza una producción con agente</h2>
+    <ol class="etapas-guia">
+      <li><b>Pides.</b> En «Nuevo video» describes lo que quieres y eliges «Crear con el agente».</li>
+      <li><b>El agente trabaja una etapa.</b> Investigación, propuesta, guion, escenas, voz y música, edición y video. El agente es DeepSeek Harness, viene incluido y usa tu clave de DeepSeek.</li>
+      <li><b>Tú decides.</b> Al terminar cada etapa el tablero te la muestra. Apruebas, o pides cambios con tus palabras.</li>
+      <li><b>Sigue solo hasta la próxima aprobación.</b> Antes de usar un servicio de pago te dice cuántos archivos va a generar, con qué modelo y cuánto cuesta, y espera tu sí.</li>
+    </ol>
+    <p class="claves-nota" id="agente-falta" hidden>En esta instalación no está DeepSeek Harness, así que el tablero no puede abrir al agente. Vuelve a correr el instalador sin la opción «sin agente», o abre esta carpeta con otro agente de IA.</p>
+  </section>
+
+  <section class="claves-forma" id="clave-deepseek" aria-labelledby="t-deepseek">
+    <div class="forma-cabeza">
+      <h2 id="t-deepseek">Clave de DeepSeek</h2>
+      <span class="forma-estado" id="ds-estado">Revisando…</span>
+    </div>
+    <p>Paga al agente que hace las etapas, y también sirve para «Escribir el guion con DeepSeek» en Local. Se crea en <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener">platform.deepseek.com/api_keys</a>, después de recargar saldo en esa misma página.</p>
+    <form id="ds-forma" autocomplete="off">
+      <label for="ds-clave">Pega tu clave</label>
+      <div class="forma-fila">
+        <input id="ds-clave" type="password" name="clave" placeholder="sk-…" spellcheck="false" autocapitalize="off" autocomplete="off">
+        <button class="claves-boton" type="submit">Guardar</button>
+      </div>
+      <details class="otro-proveedor" id="ds-otro">
+        <summary>Usar otro proveedor para el agente</summary>
+        <p>DeepSeek Harness habla con cualquier servicio que ofrezca la misma interfaz que DeepSeek (la «Messages API»). Escribe la dirección de ese servicio y pega arriba la clave que te dio. Si dejas esto vacío, se usa DeepSeek.</p>
+        <label for="ds-base">Dirección del proveedor</label>
+        <input id="ds-base" type="url" name="base" placeholder="https://…" spellcheck="false" autocapitalize="off">
+        <p>Otra opción: abre la carpeta de Backlot con tu agente favorito (Claude Code, Codex, Cursor u otro). Las etapas y las aprobaciones se ven igual en el tablero.</p>
+      </details>
+      <div class="forma-acciones">
+        <button class="claves-boton secundario" type="button" id="ds-probar" hidden>Probar y ver saldo</button>
+        <button class="claves-boton texto" type="button" id="ds-quitar" hidden>Quitar clave</button>
+      </div>
+      <p class="forma-aviso" id="ds-aviso" role="status"></p>
+    </form>
+  </section>
+
+  <section class="claves-forma" id="clave-openrouter" aria-labelledby="t-openrouter">
+    <div class="forma-cabeza">
+      <h2 id="t-openrouter">Clave de OpenRouter</h2>
+      <span class="forma-estado" id="or-estado">Revisando…</span>
+    </div>
+    <p>Una sola clave cubre video realista, imágenes, voces y música. Se crea en <a href="https://openrouter.ai/keys" target="_blank" rel="noopener">openrouter.ai/keys</a> y se recarga en «Credits». Puedes ponerle un tope de gasto a la clave desde esa página.</p>
+    <form id="or-forma" autocomplete="off">
+      <label for="or-clave">Pega tu clave</label>
+      <div class="forma-fila">
+        <input id="or-clave" type="password" name="clave" placeholder="sk-or-…" spellcheck="false" autocapitalize="off" autocomplete="off">
+        <button class="claves-boton" type="submit">Guardar</button>
+      </div>
+      <div class="forma-acciones">
+        <button class="claves-boton secundario" type="button" id="or-probar" hidden>Probar y ver saldo</button>
+        <button class="claves-boton texto" type="button" id="or-quitar" hidden>Quitar clave</button>
+      </div>
+      <p class="forma-aviso" id="or-aviso" role="status"></p>
+    </form>
+  </section>
+
+  <section aria-labelledby="t-precios">
+    <h2 id="t-precios">Modelos y precios</h2>
+    <p>Precios publicados por OpenRouter, en dólares. En cada producción eliges un modelo por tipo desde el botón «OpenRouter» de la barra del agente; aquí los ves todos juntos.</p>
+    <div class="precios" id="precios" aria-busy="true"><p class="claves-nota">Cargando precios…</p></div>
+  </section>
+
+  <section aria-labelledby="t-tabla">
+    <h2 id="t-tabla">¿Qué clave necesito?</h2>
+    <div class="tabla-envoltura">
+      <table class="tabla-claves">
+        <thead><tr><th scope="col">Quiero…</th><th scope="col">Clave</th></tr></thead>
+        <tbody>
+          <tr><td>Un video con plantillas, escenas en 3D, voz y música hechas en mi computadora</td><td>Ninguna</td></tr>
+          <tr><td>Que la IA escriba el guion en Local</td><td>DeepSeek</td></tr>
+          <tr><td>Una producción por etapas con el agente</td><td>DeepSeek, o tu proveedor</td></tr>
+          <tr><td>Clips de video realista (Veo y otros)</td><td>OpenRouter</td></tr>
+          <tr><td>Música con Lyria, voces o imágenes generadas</td><td>OpenRouter</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="claves-nota">Las claves son tuyas: pagas directo a DeepSeek y a OpenRouter solo lo que uses. Se guardan en esta computadora y no se envían a ningún otro lugar.</p>
+  </section>
+</main>
+<script type="module" src="/ui/claves.js"></script>
+</body>
+</html>

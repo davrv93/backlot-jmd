@@ -1,0 +1,2724 @@
+{
+ "categoria": "cuento",
+ "semillas": [
+  {
+   "id": "biblia-la-creacion-en-seis-dias",
+   "idea": "cue-biblia",
+   "titulo": "La creación en seis días",
+   "tema": "la creación del mundo",
+   "descripcion": "Dios crea la luz, el cielo, la tierra, los astros, los animales y a las personas en seis días",
+   "claves": "creación génesis principio dios creó mundo luz animales seis días creation bible story genesis",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Al principio, Dios habló y apareció la luz. Separó la luz de la oscuridad: ese fue el primer día.",
+     "rayos"
+    ],
+    [
+     "El segundo día hizo el cielo. El tercero juntó las aguas en mares, apareció la tierra seca y brotaron plantas y árboles.",
+     "bosque"
+    ],
+    [
+     "El cuarto día puso el sol, la luna y las estrellas. El quinto llenó el mar de peces y el cielo de aves.",
+     "estrellas"
+    ],
+    [
+     "El sexto día hizo los animales de la tierra y, al final, al hombre y a la mujer, a su imagen.",
+     "muneco"
+    ],
+    [
+     "Dios miró todo lo que había hecho, y era bueno en gran manera.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Todo lo que Dios hizo es bueno, y tú también eres obra suya (Génesis 1:1–31)"
+  },
+  {
+   "id": "biblia-el-sabado-dia-de-descanso",
+   "idea": "cue-biblia",
+   "titulo": "El sábado, el día que Dios bendijo",
+   "tema": "el séptimo día de descanso",
+   "descripcion": "Al terminar la creación, Dios descansa el séptimo día, lo bendice y lo santifica para todos",
+   "claves": "sábado séptimo día reposo descanso dios bendijo santificó creación cuarto mandamiento sabbath rest bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "En seis días, Dios terminó de crear el cielo, la tierra y todo lo que hay en ellos.",
+     "estrellas"
+    ],
+    [
+     "El séptimo día, Dios descansó de toda la obra que había hecho.",
+     "ondas"
+    ],
+    [
+     "Dios bendijo ese día y lo hizo santo. Es el sábado, un regalo para pasar tiempo con Él y con la familia.",
+     "corazones"
+    ],
+    [
+     "Jesús enseñó que el sábado fue hecho para el bien de las personas.",
+     "papel"
+    ],
+    [
+     "Por eso, cuando llega el sábado, descansamos, cantamos y recordamos que Dios nos creó con amor.",
+     "notas"
+    ]
+   ],
+   "moraleja": "El sábado es un regalo de Dios para descansar con Él (Génesis 2:1–3; Marcos 2:27)"
+  },
+  {
+   "id": "biblia-adan-y-eva-en-el-eden",
+   "idea": "cue-biblia",
+   "titulo": "Adán y Eva en el jardín del Edén",
+   "tema": "Adán y Eva",
+   "descripcion": "Dios pone a Adán y Eva en el Edén; ellos desobedecen, pero Dios los cuida y promete un Salvador",
+   "claves": "adán eva edén jardín paraíso primer hombre mujer serpiente árbol fruto adam eve garden of eden bible story",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "Dios formó a Adán del polvo de la tierra y sopló en él aliento de vida. Lo puso en un jardín hermoso llamado Edén.",
+     "bosque"
+    ],
+    [
+     "Adán puso nombre a todos los animales. Luego Dios hizo a Eva, y los dos cuidaban juntos el jardín.",
+     "muneco"
+    ],
+    [
+     "Podían comer de todos los árboles, menos de uno. Dios les pidió que no comieran de ese árbol.",
+     "bosque"
+    ],
+    [
+     "Pero la serpiente engañó a Eva, y ella y Adán comieron del fruto. Entonces sintieron miedo y se escondieron.",
+     "lluvia"
+    ],
+    [
+     "Dios los buscó, les hizo ropa para vestirse y les prometió que un día vendría un Salvador.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Obedecer a Dios nos protege, y su amor nunca nos deja (Génesis 2:7–3:21)"
+  },
+  {
+   "id": "biblia-noe-y-el-arca",
+   "idea": "cue-biblia",
+   "titulo": "Noé y el arca",
+   "tema": "Noé y el arca",
+   "descripcion": "Noé obedece a Dios, construye el arca y Dios cuida a su familia y a los animales durante el diluvio",
+   "claves": "noé arca diluvio animales de dos en dos lluvia paloma barco obediencia noah ark flood bible story",
+   "paleta": "mar",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Noé amaba a Dios. Un día, Dios le pidió construir un barco enorme, un arca, para salvar a su familia y a los animales.",
+     "bosque"
+    ],
+    [
+     "Noé obedeció y trabajó mucho tiempo. Los animales llegaron de dos en dos, y Dios mismo cerró la puerta.",
+     "particulas"
+    ],
+    [
+     "Llovió cuarenta días y cuarenta noches. Afuera había mucha agua, pero dentro del arca todos estaban a salvo.",
+     "lluvia"
+    ],
+    [
+     "Cuando bajaron las aguas, Noé soltó una paloma. Volvió con una hojita de olivo en el pico.",
+     "mar"
+    ],
+    [
+     "La tierra se secó y todos salieron del arca. Lo primero que hizo Noé fue adorar a Dios y darle gracias.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Obedecer a Dios nos pone a salvo (Génesis 6:9–8:20)"
+  },
+  {
+   "id": "biblia-el-arcoiris-de-la-promesa",
+   "idea": "cue-biblia",
+   "titulo": "El arcoíris de la promesa",
+   "tema": "el pacto del arcoíris",
+   "descripcion": "Después del diluvio, Dios promete a Noé que nunca más un diluvio cubrirá la tierra y pone el arcoíris como señal",
+   "claves": "arcoíris arco iris promesa pacto noé después del diluvio colores señal nubes rainbow promise bible story",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Después del diluvio, Noé y su familia salieron del arca a una tierra limpia y nueva.",
+     "bosque"
+    ],
+    [
+     "Dios les habló con cariño y les hizo una promesa: nunca más un diluvio cubriría toda la tierra.",
+     "corazones"
+    ],
+    [
+     "Como señal, puso su arco en las nubes: el arcoíris, con todos sus colores.",
+     "rayos"
+    ],
+    [
+     "Cada vez que veas un arcoíris después de la lluvia, recuerda que Dios cumple lo que promete.",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "Dios siempre cumple sus promesas (Génesis 9:8–17)"
+  },
+  {
+   "id": "biblia-la-torre-de-babel",
+   "idea": "cue-biblia",
+   "titulo": "La torre de Babel",
+   "tema": "la torre de Babel",
+   "descripcion": "Las personas construyen una torre para hacerse famosas, y Dios confunde su idioma",
+   "claves": "torre de babel idiomas lenguas orgullo ciudad ladrillos humildad tower of babel languages bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Hace mucho tiempo, todas las personas de la tierra hablaban un solo idioma.",
+     "ciudad"
+    ],
+    [
+     "Decidieron construir una ciudad con una torre altísima, que llegara hasta el cielo, para hacerse famosos.",
+     "cuadricula"
+    ],
+    [
+     "Pero lo hacían por orgullo, sin tomar en cuenta a Dios.",
+     "ciudad"
+    ],
+    [
+     "Entonces Dios confundió su idioma, y ya no se entendían unos a otros.",
+     "particulas"
+    ],
+    [
+     "Dejaron de construir la ciudad y se fueron a vivir por toda la tierra.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Es mejor ser humilde que querer ser famoso (Génesis 11:1–9)"
+  },
+  {
+   "id": "biblia-abraham-y-las-estrellas",
+   "idea": "cue-biblia",
+   "titulo": "Abraham y las estrellas del cielo",
+   "tema": "la promesa a Abraham",
+   "descripcion": "Abraham deja su tierra confiando en Dios, que le promete una familia tan grande como las estrellas",
+   "claves": "abraham abram sara promesa estrellas viaje fe confianza descendencia abraham stars promise bible story",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Dios le dijo a Abram: Sal de tu tierra y ve al lugar que yo te mostraré.",
+     "mapa"
+    ],
+    [
+     "Abram no sabía adónde iba, pero confió. Tomó a Sara, su esposa, y emprendió el viaje.",
+     "mapa"
+    ],
+    [
+     "Vivían en tiendas y no tenían hijos. Una noche, Dios lo sacó afuera.",
+     "estrellas"
+    ],
+    [
+     "Mira al cielo y cuenta las estrellas, si puedes. Así de grande será tu familia.",
+     "estrellas"
+    ],
+    [
+     "Abram le creyó a Dios, aunque todavía no veía cómo podía ser posible.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Confiar en Dios es seguirlo aunque no veas todo el camino (Génesis 12:1–5; Génesis 15:5–6)"
+  },
+  {
+   "id": "biblia-abraham-deja-escoger-a-lot",
+   "idea": "cue-biblia",
+   "titulo": "Abraham deja escoger a Lot",
+   "tema": "Abraham y Lot",
+   "descripcion": "Los pastores de Abraham y de Lot pelean, y Abraham, por la paz, deja que su sobrino escoja primero",
+   "claves": "abraham lot sobrino pastores pelea paz ceder generosidad familia escoger abraham and lot bible story",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "Abram y su sobrino Lot tenían muchas ovejas y vacas. Tantas, que ya no cabían en el mismo lugar.",
+     "bosque"
+    ],
+    [
+     "Sus pastores empezaron a pelear por el pasto y el agua.",
+     "rayos"
+    ],
+    [
+     "Abram le dijo a Lot: No peleemos, somos familia. Escoge tú primero adónde ir.",
+     "corazones"
+    ],
+    [
+     "Lot escogió el valle verde del Jordán, y Abram se quedó con la otra parte, en paz.",
+     "mapa"
+    ],
+    [
+     "Después, Dios le prometió a Abram toda la tierra que sus ojos podían ver.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Ceder con amor trae paz a la familia (Génesis 13:1–18)"
+  },
+  {
+   "id": "biblia-isaac-el-hijo-de-la-risa",
+   "idea": "cue-biblia",
+   "titulo": "Isaac, el hijo de la risa",
+   "tema": "el nacimiento de Isaac",
+   "descripcion": "Abraham y Sara, ya ancianos, reciben el hijo que Dios les prometió, y Sara ríe de alegría",
+   "claves": "isaac sara abraham bebé promesa ancianos risa nada es imposible para dios isaac birth bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Abraham y Sara ya eran muy ancianos y no tenían hijos, pero Dios les había prometido uno.",
+     "estrellas"
+    ],
+    [
+     "Un día llegaron tres visitantes. Uno de ellos dijo: Dentro de un año, Sara tendrá un hijo.",
+     "muneco"
+    ],
+    [
+     "Sara, que escuchaba en la puerta de la tienda, se rió. ¡Le parecía imposible!",
+     "carita"
+    ],
+    [
+     "Pero ¿hay algo difícil para Dios? Nació un bebé, y lo llamaron Isaac, que quiere decir risa.",
+     "corazones"
+    ],
+    [
+     "Sara dijo feliz: Dios me ha hecho reír, y todos los que lo sepan se reirán conmigo.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Para Dios no hay nada imposible (Génesis 18:1–15; Génesis 21:1–7)"
+  },
+  {
+   "id": "biblia-rebeca-y-los-camellos",
+   "idea": "cue-biblia",
+   "titulo": "Rebeca y los camellos sedientos",
+   "tema": "Rebeca en el pozo",
+   "descripcion": "El criado de Abraham ora junto a un pozo y Rebeca le da agua a él y a todos sus camellos",
+   "claves": "rebeca isaac pozo agua camellos criado oración amabilidad esposa cántaro rebekah well camels bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "El criado de Abraham viajó lejos con diez camellos para buscar una esposa para Isaac.",
+     "mapa"
+    ],
+    [
+     "Junto a un pozo, oró: Señor, que la joven que me dé agua y también les dé a mis camellos sea la elegida.",
+     "estrellas"
+    ],
+    [
+     "Antes de terminar de orar, llegó Rebeca con su cántaro y le dio de beber con amabilidad.",
+     "ondas"
+    ],
+    [
+     "Luego dijo: También sacaré agua para tus camellos. ¡Y llenó el bebedero una y otra vez!",
+     "ondas"
+    ],
+    [
+     "El criado dio gracias a Dios. Rebeca aceptó el viaje y se casó con Isaac.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "La amabilidad se nota en los detalles (Génesis 24:10–67)"
+  },
+  {
+   "id": "biblia-la-escalera-de-jacob",
+   "idea": "cue-biblia",
+   "titulo": "Jacob y la escalera al cielo",
+   "tema": "el sueño de Jacob",
+   "descripcion": "Jacob, lejos de casa, sueña con una escalera llena de ángeles y Dios le promete acompañarlo",
+   "claves": "jacob escalera sueño ángeles betel piedra almohada promesa lejos de casa jacob ladder dream bible story",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Jacob tuvo que irse de casa, lejos de su familia. Caminó solo hasta que se hizo de noche.",
+     "mapa"
+    ],
+    [
+     "Tomó una piedra como almohada y se quedó dormido bajo las estrellas.",
+     "estrellas"
+    ],
+    [
+     "Soñó con una escalera que llegaba hasta el cielo. Los ángeles de Dios subían y bajaban por ella.",
+     "particulas"
+    ],
+    [
+     "Dios le dijo: Yo estoy contigo y te cuidaré dondequiera que vayas.",
+     "estrellas"
+    ],
+    [
+     "Jacob despertó y dijo: ¡Dios está en este lugar, y yo no lo sabía!",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Dios te acompaña aunque estés lejos de casa (Génesis 28:10–22)"
+  },
+  {
+   "id": "biblia-jacob-y-esau-se-abrazan",
+   "idea": "cue-biblia",
+   "titulo": "Jacob y Esaú se abrazan",
+   "tema": "la reconciliación de Jacob y Esaú",
+   "descripcion": "Después de muchos años separados, Jacob vuelve a casa con miedo y su hermano Esaú corre a abrazarlo",
+   "claves": "jacob esaú hermanos perdón reconciliación abrazo regreso pelea familia jacob esau forgiveness bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Años atrás, Jacob había engañado a su hermano Esaú, y los dos se separaron.",
+     "mapa"
+    ],
+    [
+     "Mucho tiempo después, Jacob volvió a casa. Tenía miedo de que su hermano siguiera enojado.",
+     "lluvia"
+    ],
+    [
+     "Oró a Dios y envió regalos por delante: cabras, ovejas, camellos, vacas y burros.",
+     "particulas"
+    ],
+    [
+     "Pero Esaú corrió a su encuentro, lo abrazó, y los dos hermanos lloraron juntos.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Pedir perdón y perdonar vuelve a unir a la familia (Génesis 33:1–11)"
+  },
+  {
+   "id": "biblia-jose-y-su-tunica-de-colores",
+   "idea": "cue-biblia",
+   "titulo": "José y su túnica de colores",
+   "tema": "José y sus hermanos",
+   "descripcion": "José recibe una túnica de colores, sueña cosas grandes, y sus hermanos por envidia lo venden",
+   "claves": "josé túnica de colores hermanos envidia sueños jacob egipto vendido joseph coat of many colors bible story",
+   "paleta": "dulce",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jacob le regaló a su hijo José una túnica de muchos colores. Sus hermanos sintieron envidia.",
+     "particulas"
+    ],
+    [
+     "José soñó que el sol, la luna y once estrellas se inclinaban ante él. Sus hermanos se molestaron más.",
+     "estrellas"
+    ],
+    [
+     "Un día, lejos de casa, los hermanos lo vendieron a unos comerciantes que iban a Egipto.",
+     "mapa"
+    ],
+    [
+     "José estaba solo y lejos, pero no estaba abandonado: Dios estaba con él.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "La envidia hace daño, pero Dios no te abandona (Génesis 37:3–28)"
+  },
+  {
+   "id": "biblia-jose-y-los-suenos-del-faraon",
+   "idea": "cue-biblia",
+   "titulo": "José y los sueños del faraón",
+   "tema": "José en Egipto",
+   "descripcion": "José, fiel aun en la cárcel, explica los sueños del faraón y ayuda a guardar comida para los años de hambre",
+   "claves": "josé faraón sueños vacas gordas flacas egipto cárcel trigo gobernador joseph pharaoh dreams bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "En Egipto, José terminó en la cárcel sin haber hecho nada malo. Aun allí, trabajaba con honradez.",
+     "reloj"
+    ],
+    [
+     "Una noche, el faraón soñó con siete vacas gordas y siete vacas flacas. Nadie sabía qué significaba.",
+     "estrellas"
+    ],
+    [
+     "Llamaron a José. Él dijo: No soy yo quien sabe; es Dios quien dará la respuesta.",
+     "rayos"
+    ],
+    [
+     "Vendrán siete años de buena cosecha y siete años de hambre. Hay que guardar trigo.",
+     "barras"
+    ],
+    [
+     "El faraón puso a José a cargo de todo Egipto, y gracias a él hubo comida para muchos.",
+     "ciudad"
+    ]
+   ],
+   "moraleja": "Sé honrado siempre: Dios ve tu esfuerzo (Génesis 41:1–49)"
+  },
+  {
+   "id": "biblia-jose-perdona-a-sus-hermanos",
+   "idea": "cue-biblia",
+   "titulo": "José perdona a sus hermanos",
+   "tema": "el perdón de José",
+   "descripcion": "Los hermanos de José llegan a Egipto a comprar comida, y José, ya gobernador, los perdona y los abraza",
+   "claves": "josé perdona hermanos egipto hambre gobernador abrazo reencuentro jacob joseph forgives brothers bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Llegó el hambre a toda la tierra. Los hermanos de José viajaron a Egipto a comprar comida.",
+     "mapa"
+    ],
+    [
+     "No reconocieron a José, que ahora era gobernador. Pero él sí los reconoció.",
+     "ciudad"
+    ],
+    [
+     "José vio que sus hermanos estaban arrepentidos. Ya no podía esconder lo que sentía.",
+     "lluvia"
+    ],
+    [
+     "Lloró y les dijo: ¡Yo soy José, su hermano! No tengan miedo. Dios me envió aquí para salvar vidas.",
+     "corazones"
+    ],
+    [
+     "Los abrazó a todos, y su padre Jacob vino a vivir con ellos en Egipto.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Perdonar convierte el dolor en un abrazo (Génesis 45:1–15)"
+  },
+  {
+   "id": "biblia-moises-en-la-canastita-del-rio",
+   "idea": "cue-biblia",
+   "titulo": "Moisés en la canastita del río",
+   "tema": "el bebé Moisés",
+   "descripcion": "Una mamá esconde a su bebé en una canasta en el río, su hermana lo cuida y la hija del faraón lo encuentra",
+   "claves": "moisés bebé canasta río nilo hermana hija del faraón juncos egipto baby moses basket river bible story",
+   "paleta": "mar",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En Egipto, el faraón dio una orden muy dura contra los bebés hebreos. Una mamá escondió a su bebé tres meses.",
+     "reloj"
+    ],
+    [
+     "Cuando ya no pudo esconderlo, hizo una canastita de juncos, la tapó para que no entrara agua y la puso en el río.",
+     "ondas"
+    ],
+    [
+     "La hermana mayor del bebé se quedó mirando de lejos, para ver qué pasaba.",
+     "bosque"
+    ],
+    [
+     "La hija del faraón bajó al río, vio la canastita y oyó llorar al bebé. Sintió compasión de él.",
+     "ondas"
+    ],
+    [
+     "La hermanita ofreció buscar quién lo cuidara, ¡y trajo a su propia mamá! Al niño lo llamaron Moisés.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios cuida a los pequeños con amor (Éxodo 2:1–10)"
+  },
+  {
+   "id": "biblia-moises-y-la-zarza",
+   "idea": "cue-biblia",
+   "titulo": "Moisés y la zarza que ardía",
+   "tema": "la zarza ardiente",
+   "descripcion": "Dios llama a Moisés desde una zarza que arde sin quemarse y lo envía a liberar a su pueblo",
+   "claves": "moisés zarza ardiente fuego monte llamado dios sandalias lugar santo aarón burning bush moses bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Moisés cuidaba ovejas en el desierto, cerca del monte de Dios.",
+     "bosque"
+    ],
+    [
+     "Vio una zarza que ardía en fuego, pero no se quemaba. Se acercó a mirar.",
+     "rayos"
+    ],
+    [
+     "Dios lo llamó desde la zarza: Moisés, quítate las sandalias, porque este lugar es santo.",
+     "rayos"
+    ],
+    [
+     "Te envío a sacar a mi pueblo de Egipto. Moisés tuvo miedo: ¿Quién soy yo para ir?",
+     "muneco"
+    ],
+    [
+     "Dios le respondió: Yo estaré contigo. Y le dio a su hermano Aarón para que lo ayudara.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Cuando Dios te pide algo, también te acompaña (Éxodo 3:1–12)"
+  },
+  {
+   "id": "biblia-el-paso-del-mar-rojo",
+   "idea": "cue-biblia",
+   "titulo": "El paso del mar Rojo",
+   "tema": "el cruce del mar Rojo",
+   "descripcion": "Dios abre el mar Rojo para que su pueblo cruce por tierra seca y lo guía con una nube y fuego",
+   "claves": "mar rojo moisés cruce camino seco israel egipto milagro nube columna de fuego red sea crossing bible story",
+   "paleta": "mar",
+   "musica": "coral",
+   "partes": [
+    [
+     "El pueblo de Israel salió de Egipto. De día los guiaba una nube y de noche, una columna de fuego.",
+     "rayos"
+    ],
+    [
+     "Llegaron al mar Rojo y vieron que el ejército del faraón venía detrás. Tuvieron mucho miedo.",
+     "mar"
+    ],
+    [
+     "Moisés les dijo: No teman. Quédense tranquilos y verán cómo Dios los salva.",
+     "ondas"
+    ],
+    [
+     "Moisés extendió su mano, sopló un viento fuerte toda la noche y el mar se abrió en dos.",
+     "mar"
+    ],
+    [
+     "Cruzaron por tierra seca, con paredes de agua a cada lado. Del otro lado, cantaron y dieron gracias a Dios.",
+     "notas"
+    ]
+   ],
+   "moraleja": "Cuando tengas miedo, confía: Dios abre caminos (Éxodo 14:10–31)"
+  },
+  {
+   "id": "biblia-el-mana-del-cielo",
+   "idea": "cue-biblia",
+   "titulo": "El maná que caía del cielo",
+   "tema": "el maná en el desierto",
+   "descripcion": "En el desierto Dios alimenta a su pueblo con maná cada mañana, el doble el sexto día y nada el sábado",
+   "claves": "maná desierto pan del cielo comida israel moisés hambre provisión sábado manna from heaven bible story",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En el desierto no había chacras ni mercados. El pueblo tenía hambre y empezó a quejarse.",
+     "mapa"
+    ],
+    [
+     "Dios dijo: Haré llover pan del cielo. Cada mañana, el suelo amanecía cubierto de algo blanquito.",
+     "particulas"
+    ],
+    [
+     "Lo llamaron maná. Era como semillitas blancas y sabía a galletas con miel.",
+     "particulas"
+    ],
+    [
+     "Cada familia recogía solo lo que necesitaba para el día. Al día siguiente, Dios les daba otra vez.",
+     "reloj"
+    ],
+    [
+     "El sexto día recogían el doble, porque el sábado no caía maná: era el día de descanso.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Dios te da cada día lo que necesitas (Éxodo 16:1–30)"
+  },
+  {
+   "id": "biblia-los-diez-mandamientos",
+   "idea": "cue-biblia",
+   "titulo": "Los diez mandamientos",
+   "tema": "los diez mandamientos",
+   "descripcion": "En el monte Sinaí Dios da a su pueblo los diez mandamientos, escritos en tablas de piedra",
+   "claves": "diez mandamientos ley de dios sinaí moisés tablas de piedra obedecer amar ten commandments bible story",
+   "paleta": "papel",
+   "musica": "coral",
+   "partes": [
+    [
+     "El pueblo llegó al monte Sinaí. El monte se cubrió con una nube, con truenos y relámpagos.",
+     "rayos"
+    ],
+    [
+     "Dios habló y dio sus diez mandamientos, una ley de amor para vivir bien.",
+     "papel"
+    ],
+    [
+     "Los primeros enseñan a amar a Dios: adorarlo solo a Él, no hacer ídolos, respetar su nombre y santificar el sábado.",
+     "papel"
+    ],
+    [
+     "Los demás enseñan a amar a los demás: honrar a papá y mamá, cuidar la vida, ser fieles, no robar, no mentir, no codiciar.",
+     "corazones"
+    ],
+    [
+     "Dios los escribió con su propio dedo en dos tablas de piedra.",
+     "papel"
+    ]
+   ],
+   "moraleja": "Los mandamientos de Dios nos enseñan a amar (Éxodo 19:16–20:17)"
+  },
+  {
+   "id": "biblia-josue-y-caleb-espias-valientes",
+   "idea": "cue-biblia",
+   "titulo": "Josué y Caleb, los espías valientes",
+   "tema": "los doce espías",
+   "descripcion": "De doce espías, solo Josué y Caleb confían en que Dios les dará la tierra prometida",
+   "claves": "josué caleb doce espías tierra prometida uvas gigantes valentía fe joshua caleb spies bible story",
+   "paleta": "selva",
+   "musica": "coral",
+   "partes": [
+    [
+     "Moisés envió doce espías a conocer la tierra que Dios les había prometido.",
+     "mapa"
+    ],
+    [
+     "Volvieron con un racimo de uvas tan grande que lo cargaban dos hombres en un palo.",
+     "bosque"
+    ],
+    [
+     "Diez espías dijeron: Allí viven gigantes; a su lado parecemos saltamontes. El pueblo se asustó.",
+     "lluvia"
+    ],
+    [
+     "Pero Josué y Caleb dijeron: ¡No tengan miedo! Si Dios está con nosotros, Él nos llevará.",
+     "rayos"
+    ],
+    [
+     "Dios premió su confianza: años después, Josué y Caleb entraron a la tierra prometida.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Mira los problemas con los ojos de la fe (Números 13:17–14:9)"
+  },
+  {
+   "id": "biblia-josue-y-los-muros-de-jerico",
+   "idea": "cue-biblia",
+   "titulo": "Josué y los muros de Jericó",
+   "tema": "la caída de Jericó",
+   "descripcion": "El pueblo obedece el plan de Dios, marcha alrededor de Jericó con trompetas y las murallas caen",
+   "claves": "josué jericó murallas muros trompetas marchar siete vueltas obediencia joshua jericho walls bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "La ciudad de Jericó tenía murallas altas y las puertas bien cerradas.",
+     "ciudad"
+    ],
+    [
+     "Dios le dio a Josué un plan extraño: dar una vuelta alrededor de la ciudad cada día, durante seis días.",
+     "mapa"
+    ],
+    [
+     "Los sacerdotes tocaban trompetas y el pueblo caminaba en silencio, obedeciendo.",
+     "notas"
+    ],
+    [
+     "El séptimo día dieron siete vueltas. Sonaron las trompetas, el pueblo gritó… ¡y las murallas cayeron!",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Obedece a Dios aunque no entiendas todo su plan (Josué 6:1–20)"
+  },
+  {
+   "id": "biblia-rut-y-noemi",
+   "idea": "cue-biblia",
+   "titulo": "Rut y Noemí",
+   "tema": "la fidelidad de Rut",
+   "descripcion": "Rut no deja sola a su suegra Noemí, la acompaña a Belén y Dios bendice su fidelidad",
+   "claves": "rut noemí suegra belén booz espigas cebada fidelidad lealtad familia ruth naomi loyalty bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Noemí se quedó sin esposo y sin hijos, y quiso volver a su tierra, Belén.",
+     "mapa"
+    ],
+    [
+     "Su nuera Rut no la dejó sola: A donde tú vayas, iré yo. Tu pueblo será mi pueblo y tu Dios, mi Dios.",
+     "corazones"
+    ],
+    [
+     "En Belén, Rut recogía espigas de cebada en el campo para que las dos tuvieran qué comer.",
+     "bosque"
+    ],
+    [
+     "Booz, el dueño del campo, vio su bondad y pidió que dejaran caer espigas para ella.",
+     "particulas"
+    ],
+    [
+     "Booz y Rut se casaron y tuvieron un hijo, Obed. ¡Fue el abuelo del rey David!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Ser fiel a quien amas trae bendición (Rut 1:1–22)"
+  },
+  {
+   "id": "biblia-ana-y-el-pequeno-samuel",
+   "idea": "cue-biblia",
+   "titulo": "Ana y el pequeño Samuel",
+   "tema": "la oración de Ana",
+   "descripcion": "Ana ora con todo el corazón por un hijo, Dios le da a Samuel y ella lo dedica a servir en el templo",
+   "claves": "ana samuel oración hijo templo silo elí promesa túnica mamá hannah prayer samuel bible story",
+   "paleta": "pastel",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Ana deseaba mucho tener un hijo. Fue a la casa de Dios en Silo y oró llorando, con todo el corazón.",
+     "lluvia"
+    ],
+    [
+     "Prometió: Si me das un hijo, te lo dedicaré toda su vida.",
+     "estrellas"
+    ],
+    [
+     "Dios escuchó su oración. Nació un niño y lo llamó Samuel, porque se lo había pedido a Dios.",
+     "corazones"
+    ],
+    [
+     "Cuando creció un poco, Ana lo llevó a la casa de Dios para que sirviera junto al sacerdote Elí.",
+     "muneco"
+    ],
+    [
+     "Cada año, Ana le cosía una tuniquita nueva y se la llevaba con amor.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios escucha cuando le hablas con el corazón (1 Samuel 1:1–28)"
+  },
+  {
+   "id": "biblia-dios-llama-a-samuel",
+   "idea": "cue-biblia",
+   "titulo": "Dios llama a Samuel de noche",
+   "tema": "el llamado de Samuel",
+   "descripcion": "El niño Samuel oye una voz en la noche y aprende a responder: Habla, Señor, que tu siervo escucha",
+   "claves": "samuel niño llamado voz de noche elí templo escuchar a dios obedecer samuel hears god bible story",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "El niño Samuel servía en la casa de Dios y dormía cerca de la lámpara que seguía encendida.",
+     "estrellas"
+    ],
+    [
+     "Una noche oyó una voz: ¡Samuel! Corrió donde Elí: Aquí estoy. Elí dijo: Yo no te llamé, vuelve a dormir.",
+     "estrellas"
+    ],
+    [
+     "Pasó lo mismo tres veces. Entonces Elí entendió que era Dios quien llamaba al niño.",
+     "reloj"
+    ],
+    [
+     "Si te vuelve a llamar, dile: Habla, Señor, que tu siervo escucha.",
+     "ondas"
+    ],
+    [
+     "Dios lo llamó otra vez, y Samuel respondió así. Desde entonces, Samuel escuchó y obedeció a Dios.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Nunca eres muy pequeño para escuchar a Dios (1 Samuel 3:1–19)"
+  },
+  {
+   "id": "biblia-david-el-pastorcito-elegido",
+   "idea": "cue-biblia",
+   "titulo": "David, el pastorcito elegido",
+   "tema": "la unción de David",
+   "descripcion": "Samuel busca al futuro rey entre los hijos de Isaí, y Dios elige al menor, el pastorcito David",
+   "claves": "david pastor ovejas ungido samuel isaí belén rey dios mira el corazón young david shepherd bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Dios envió a Samuel a Belén, a la casa de Isaí, para ungir al futuro rey.",
+     "mapa"
+    ],
+    [
+     "Pasaron siete hijos de Isaí, altos y fuertes. Pero Dios dijo: Yo no miro lo de afuera; yo miro el corazón.",
+     "muneco"
+    ],
+    [
+     "¿No tienes más hijos? Queda el menor, David, que está cuidando las ovejas.",
+     "bosque"
+    ],
+    [
+     "Llamaron a David, y Dios dijo: Es él. Samuel derramó aceite sobre su cabeza.",
+     "particulas"
+    ],
+    [
+     "David siguió cuidando sus ovejas y tocando el arpa, mientras aprendía a confiar en Dios.",
+     "notas"
+    ]
+   ],
+   "moraleja": "Dios mira tu corazón, no tu tamaño (1 Samuel 16:1–13)"
+  },
+  {
+   "id": "biblia-david-y-goliat",
+   "idea": "cue-biblia",
+   "titulo": "David y Goliat",
+   "tema": "David y Goliat",
+   "descripcion": "El joven pastor David enfrenta al gigante Goliat con una honda y su confianza en Dios",
+   "claves": "david goliat gigante honda piedras valentía fe pastor filisteo victoria david and goliath bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "El gigante Goliat se burlaba del pueblo de Dios. Todos los soldados le tenían miedo.",
+     "rayos"
+    ],
+    [
+     "David, un joven pastor, llegó a llevar comida a sus hermanos y oyó al gigante.",
+     "mapa"
+    ],
+    [
+     "El rey Saúl le prestó su armadura, pero le quedaba muy pesada. David se la quitó.",
+     "muneco"
+    ],
+    [
+     "Escogió cinco piedras lisas del arroyo y dijo: Tú vienes con espada; yo vengo en el nombre de Dios.",
+     "ondas"
+    ],
+    [
+     "Lanzó una piedra con su honda, y el gigante cayó al suelo. ¡Dios dio la victoria!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Con Dios a tu lado, no hay gigante que dé miedo (1 Samuel 17:17–50)"
+  },
+  {
+   "id": "biblia-david-y-jonatan-amigos-fieles",
+   "idea": "cue-biblia",
+   "titulo": "David y Jonatán, amigos fieles",
+   "tema": "la amistad de David y Jonatán",
+   "descripcion": "Jonatán, hijo del rey Saúl, quiere a David como a sí mismo, lo protege y le es fiel",
+   "claves": "david jonatán amistad amigos fieles saúl flechas pacto lealtad david and jonathan friendship bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Después de vencer a Goliat, David conoció a Jonatán, el hijo del rey Saúl. Se hicieron grandes amigos.",
+     "corazones"
+    ],
+    [
+     "Jonatán quería a David como a sí mismo. Le regaló su manto, su espada y su arco.",
+     "corazones"
+    ],
+    [
+     "El rey Saúl sintió celos de David y quería hacerle daño. Jonatán defendió a su amigo.",
+     "rayos"
+    ],
+    [
+     "Con una señal de flechas en el campo, Jonatán le avisó a David que debía esconderse.",
+     "bosque"
+    ],
+    [
+     "Se despidieron con un abrazo y prometieron ser amigos para siempre, ellos y sus familias.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Un buen amigo te cuida y te dice la verdad (1 Samuel 18:1–4; 1 Samuel 20:35–42)"
+  },
+  {
+   "id": "biblia-david-y-mefiboset",
+   "idea": "cue-biblia",
+   "titulo": "David y Mefiboset en la mesa del rey",
+   "tema": "la bondad de David",
+   "descripcion": "El rey David recuerda a su amigo Jonatán y recibe a su hijo Mefiboset en su mesa para siempre",
+   "claves": "david mefiboset jonatán bondad rey mesa promesa cumplir discapacidad cojo david mephibosheth kindness bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Cuando David ya era rey, se acordó de su amigo Jonatán, que ya no estaba.",
+     "estrellas"
+    ],
+    [
+     "Preguntó: ¿Queda alguien de su familia a quien yo pueda mostrarle bondad?",
+     "muneco"
+    ],
+    [
+     "Le hablaron de Mefiboset, hijo de Jonatán, que no podía caminar desde que era pequeño.",
+     "carita"
+    ],
+    [
+     "Mefiboset llegó asustado, pero David le dijo: No tengas miedo. Te devolveré las tierras de tu familia.",
+     "corazones"
+    ],
+    [
+     "Y desde entonces, Mefiboset comió siempre en la mesa del rey, como uno de sus hijos.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "La bondad cumple sus promesas y no olvida a nadie (2 Samuel 9:1–13)"
+  },
+  {
+   "id": "biblia-salomon-pide-sabiduria",
+   "idea": "cue-biblia",
+   "titulo": "Salomón pide sabiduría",
+   "tema": "la sabiduría de Salomón",
+   "descripcion": "Dios le dice al joven rey Salomón que pida lo que quiera, y él pide un corazón sabio",
+   "claves": "salomón sabiduría rey sueño pedir corazón sabio riquezas oración wise king solomon wisdom bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Salomón era joven cuando llegó a ser rey. Una noche, Dios le habló en un sueño: Pídeme lo que quieras.",
+     "estrellas"
+    ],
+    [
+     "Salomón no pidió riquezas ni una vida larga.",
+     "papel"
+    ],
+    [
+     "Pidió: Dame un corazón sabio para gobernar bien a tu pueblo y saber distinguir lo bueno de lo malo.",
+     "corazones"
+    ],
+    [
+     "A Dios le agradó su pedido. Le dio sabiduría, y además riquezas y honra.",
+     "rayos"
+    ],
+    [
+     "Gente de muchos lugares venía para escuchar la sabiduría que Dios le había dado.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Pide a Dios sabiduría: Él la da con gusto (1 Reyes 3:5–14)"
+  },
+  {
+   "id": "biblia-elias-y-los-cuervos",
+   "idea": "cue-biblia",
+   "titulo": "Elías y los cuervos",
+   "tema": "Elías junto al arroyo",
+   "descripcion": "Durante la sequía, Dios cuida al profeta Elías junto a un arroyo y le envía comida con los cuervos",
+   "claves": "elías cuervos arroyo querit pan carne sequía profeta dios provee elijah ravens bible story",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "Por orden de Dios, el profeta Elías anunció al rey que no llovería por un tiempo.",
+     "rayos"
+    ],
+    [
+     "Dios le dijo: Escóndete junto al arroyo de Querit. Allí beberás agua.",
+     "ondas"
+    ],
+    [
+     "Y mandó a los cuervos a llevarle comida: pan y carne en la mañana y en la tarde.",
+     "bosque"
+    ],
+    [
+     "Elías no pasó hambre. Los cuervos nunca se olvidaron de él, porque Dios no se olvidaba.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios encuentra la forma de cuidarte (1 Reyes 17:1–7)"
+  },
+  {
+   "id": "biblia-elias-y-la-viuda-de-sarepta",
+   "idea": "cue-biblia",
+   "titulo": "Elías y la viuda de Sarepta",
+   "tema": "la harina y el aceite que no se acabaron",
+   "descripcion": "Una viuda pobre comparte su último pan con Elías y Dios hace que su harina y su aceite no se acaben",
+   "claves": "elías viuda sarepta harina aceite pan compartir fe milagro sequía elijah widow zarephath bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Cuando se secó el arroyo, Dios envió a Elías a Sarepta, donde una viuda le daría de comer.",
+     "mapa"
+    ],
+    [
+     "La viuda solo tenía un puñado de harina y un poquito de aceite para ella y su hijo.",
+     "reloj"
+    ],
+    [
+     "Elías le pidió: Hazme primero un pancito a mí. Dios promete que no te faltará harina ni aceite.",
+     "papel"
+    ],
+    [
+     "Ella confió y compartió. ¡Y la harina y el aceite no se acabaron, día tras día!",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Quien comparte confiando en Dios nunca queda vacío (1 Reyes 17:8–16)"
+  },
+  {
+   "id": "biblia-elias-y-la-nubecita-de-lluvia",
+   "idea": "cue-biblia",
+   "titulo": "Elías y la nubecita de lluvia",
+   "tema": "la oración de Elías por lluvia",
+   "descripcion": "Después de años sin lluvia, Elías ora siete veces en el monte Carmelo hasta que aparece una nubecita",
+   "claves": "elías lluvia nube carmelo oración siete veces paciencia sequía perseverar elijah prays for rain bible story",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "Hacía más de tres años que no llovía. La tierra estaba seca y la gente tenía sed.",
+     "reloj"
+    ],
+    [
+     "Elías subió al monte Carmelo y se inclinó a orar para que Dios enviara lluvia.",
+     "bosque"
+    ],
+    [
+     "Le dijo a su ayudante: Ve y mira hacia el mar. El ayudante volvió: No hay nada.",
+     "mar"
+    ],
+    [
+     "Elías siguió orando. Siete veces lo mandó a mirar. A la séptima: ¡Veo una nube chiquita, como una mano!",
+     "estrellas"
+    ],
+    [
+     "Al poco rato el cielo se llenó de nubes y cayó una lluvia fuerte. ¡Dios respondió!",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "Sigue orando con paciencia: Dios escucha (1 Reyes 18:41–46)"
+  },
+  {
+   "id": "biblia-eliseo-y-las-vasijas-de-aceite",
+   "idea": "cue-biblia",
+   "titulo": "Eliseo y las vasijas de aceite",
+   "tema": "el aceite de la viuda",
+   "descripcion": "Una viuda con una deuda pide ayuda a Eliseo y Dios llena de aceite todas las vasijas que consigue",
+   "claves": "eliseo viuda aceite vasijas deuda milagro multiplicar vecinos hijos elisha widow oil jars bible story",
+   "paleta": "oro",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Una viuda tenía una deuda muy grande y temía que se llevaran a sus dos hijos como sirvientes.",
+     "lluvia"
+    ],
+    [
+     "El profeta Eliseo le preguntó: ¿Qué tienes en casa? Solo una vasija con un poco de aceite.",
+     "muneco"
+    ],
+    [
+     "Pide vasijas vacías a tus vecinos, ¡muchas! Luego cierra la puerta y llénalas con tu aceite.",
+     "cuadricula"
+    ],
+    [
+     "Echaban aceite, y el aceite seguía saliendo, hasta que no quedó ni una vasija vacía.",
+     "particulas"
+    ],
+    [
+     "Vendió el aceite, pagó toda su deuda y le quedó para vivir con sus hijos.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Dios multiplica lo poco que pones en sus manos (2 Reyes 4:1–7)"
+  },
+  {
+   "id": "biblia-eliseo-y-la-sunamita",
+   "idea": "cue-biblia",
+   "titulo": "Eliseo y el cuartito de la sunamita",
+   "tema": "la mujer sunamita",
+   "descripcion": "Una mujer de Sunem prepara un cuarto para Eliseo; Dios le da un hijo y, cuando el niño muere, le devuelve la vida",
+   "claves": "eliseo sunamita sunem cuarto hospitalidad hijo milagro estornudó siete veces elisha shunammite bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Una mujer de Sunem invitaba a comer al profeta Eliseo cada vez que pasaba por allí.",
+     "muneco"
+    ],
+    [
+     "Le dijo a su esposo: Hagamos un cuartito arriba, con cama, mesa, silla y lámpara, para que descanse.",
+     "corazones"
+    ],
+    [
+     "Eliseo quiso agradecerle. Supo que no tenía hijos y le dijo: El próximo año abrazarás a un hijo. ¡Y así fue!",
+     "estrellas"
+    ],
+    [
+     "Años después, el niño se enfermó y murió. Su mamá fue enseguida a buscar a Eliseo.",
+     "lluvia"
+    ],
+    [
+     "Eliseo oró a Dios. El niño estornudó siete veces, abrió los ojos ¡y volvió a los brazos de su mamá!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Dios ve cada gesto de bondad (2 Reyes 4:8–37)"
+  },
+  {
+   "id": "biblia-naaman-y-la-nina-valiente",
+   "idea": "cue-biblia",
+   "titulo": "Naamán y la niña valiente",
+   "tema": "la sanidad de Naamán",
+   "descripcion": "Una niña israelita le cuenta a su señora que el profeta de Dios puede sanar a Naamán, y Naamán se sana en el Jordán",
+   "claves": "naamán niña cautiva eliseo lepra río jordán siete veces sanidad obediencia naaman little girl bible story",
+   "paleta": "mar",
+   "musica": "coral",
+   "partes": [
+    [
+     "Naamán era un general muy importante de Siria, pero tenía una enfermedad de la piel llamada lepra.",
+     "muneco"
+    ],
+    [
+     "En su casa servía una niña israelita, lejos de su tierra. Ella dijo: El profeta de Dios en Israel lo sanaría.",
+     "carita"
+    ],
+    [
+     "Naamán viajó, y el profeta Eliseo le mandó decir: Lávate siete veces en el río Jordán.",
+     "mapa"
+    ],
+    [
+     "Al principio Naamán se enojó, pero sus siervos lo convencieron de obedecer.",
+     "rayos"
+    ],
+    [
+     "Se sumergió siete veces ¡y su piel quedó sana, como la de un niño! Entonces reconoció al Dios de Israel.",
+     "ondas"
+    ]
+   ],
+   "moraleja": "Aunque seas pequeño, puedes hablar de Dios con valor (2 Reyes 5:1–15)"
+  },
+  {
+   "id": "biblia-josias-el-nino-rey",
+   "idea": "cue-biblia",
+   "titulo": "Josías, el niño rey",
+   "tema": "el rey Josías",
+   "descripcion": "Josías llega a ser rey a los ocho años, arregla el templo, encuentra el libro de la ley y guía al pueblo a Dios",
+   "claves": "josías niño rey ocho años templo libro de la ley rollo obedecer reforma king josiah boy king bible story",
+   "paleta": "papel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Josías tenía solo ocho años cuando llegó a ser rey. Desde niño quiso hacer lo correcto ante Dios.",
+     "estrellas"
+    ],
+    [
+     "Ya más grande, mandó arreglar la casa de Dios, que estaba descuidada.",
+     "cuadricula"
+    ],
+    [
+     "Mientras trabajaban, el sacerdote encontró un rollo: ¡era el libro de la ley de Dios!",
+     "papel"
+    ],
+    [
+     "Josías lo escuchó con atención y se puso muy triste al ver que el pueblo se había olvidado de Dios.",
+     "lluvia"
+    ],
+    [
+     "Reunió a todos, les leyó el libro y prometieron juntos obedecer a Dios con todo el corazón.",
+     "papel"
+    ]
+   ],
+   "moraleja": "Leer la Palabra de Dios te guía desde pequeño (2 Reyes 22:1–23:3)"
+  },
+  {
+   "id": "biblia-ester-la-reina-valiente",
+   "idea": "cue-biblia",
+   "titulo": "Ester, la reina valiente",
+   "tema": "la valentía de Ester",
+   "descripcion": "La reina Ester se arriesga a hablar con el rey para salvar a su pueblo, después de ayunar y orar",
+   "claves": "ester reina valiente mardoqueo rey cetro ayuno oración salvar a su pueblo persia queen esther bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Ester era una joven judía que llegó a ser reina de Persia. Su primo Mardoqueo la había criado.",
+     "particulas"
+    ],
+    [
+     "Un hombre malo, Amán, convenció al rey de dar una orden contra todo el pueblo judío.",
+     "rayos"
+    ],
+    [
+     "Mardoqueo le dijo: ¿Y quién sabe si para un momento como este has llegado a ser reina?",
+     "reloj"
+    ],
+    [
+     "Presentarse ante el rey sin ser llamada era peligroso. Ester pidió a todos que ayunaran por ella tres días.",
+     "estrellas"
+    ],
+    [
+     "Ester fue valiente. El rey le extendió su cetro de oro, la escuchó, y su pueblo se salvó.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Dios te pone en el lugar justo para ayudar a otros (Ester 4:1–5:3)"
+  },
+  {
+   "id": "biblia-nehemias-reconstruye-el-muro",
+   "idea": "cue-biblia",
+   "titulo": "Nehemías reconstruye el muro",
+   "tema": "el muro de Jerusalén",
+   "descripcion": "Nehemías ora, pide permiso al rey y anima al pueblo a reconstruir el muro de Jerusalén en equipo",
+   "claves": "nehemías muro jerusalén reconstruir trabajo en equipo oración no rendirse burlas nehemiah rebuilds wall bible story",
+   "paleta": "papel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Nehemías servía al rey de Persia. Supo que los muros de Jerusalén estaban rotos y se puso muy triste.",
+     "lluvia"
+    ],
+    [
+     "Oró a Dios. Cuando el rey le preguntó qué le pasaba, oró otra vez en silencio y le pidió permiso para ir.",
+     "estrellas"
+    ],
+    [
+     "El rey le dio cartas y madera. Nehemías llegó y animó a todos: ¡Levantémonos y edifiquemos!",
+     "mapa"
+    ],
+    [
+     "Cada familia arreglaba la parte del muro que le tocaba. Algunos se burlaban, pero ellos siguieron.",
+     "cuadricula"
+    ],
+    [
+     "En cincuenta y dos días, ¡el muro estuvo terminado! Todos supieron que Dios los había ayudado.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Ora, trabaja en equipo y no te rindas (Nehemías 2:1–6:16)"
+  },
+  {
+   "id": "biblia-daniel-y-la-comida-sana",
+   "idea": "cue-biblia",
+   "titulo": "Daniel y la comida sana",
+   "tema": "Daniel y sus amigos en Babilonia",
+   "descripcion": "Daniel y sus amigos piden legumbres y agua en vez de la comida del rey, y Dios los bendice con salud y sabiduría",
+   "claves": "daniel comida sana legumbres agua diez días babilonia salud amigos sabiduría daniel healthy food bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Daniel y tres amigos fueron llevados lejos, a Babilonia, para servir en el palacio del rey.",
+     "ciudad"
+    ],
+    [
+     "Les ofrecieron la comida y el vino del rey. Pero Daniel decidió en su corazón no contaminarse.",
+     "corazones"
+    ],
+    [
+     "Pidió con respeto: Pruébanos diez días. Danos solo legumbres para comer y agua para beber.",
+     "reloj"
+    ],
+    [
+     "A los diez días, Daniel y sus amigos se veían más sanos y fuertes que todos los demás jóvenes.",
+     "carita"
+    ],
+    [
+     "Dios les dio sabiduría, y el rey los encontró diez veces más sabios que a los otros.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Cuida tu cuerpo como Dios enseña, y Él te bendice (Daniel 1:3–20)"
+  },
+  {
+   "id": "biblia-los-tres-jovenes-en-el-horno",
+   "idea": "cue-biblia",
+   "titulo": "Los tres jóvenes en el horno de fuego",
+   "tema": "Sadrac, Mesac y Abed-nego",
+   "descripcion": "Tres jóvenes no se arrodillan ante una estatua de oro, y Dios los protege en el horno de fuego",
+   "claves": "sadrac mesac abed-nego horno de fuego estatua de oro fidelidad ángel babilonia fiery furnace bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "El rey hizo una estatua de oro enorme y ordenó que todos se arrodillaran ante ella al oír la música.",
+     "notas"
+    ],
+    [
+     "Sadrac, Mesac y Abed-nego no se arrodillaron. Ellos solo adoraban al Dios verdadero.",
+     "corazones"
+    ],
+    [
+     "Dijeron al rey: Nuestro Dios puede salvarnos. Y el rey, enojado, los mandó echar a un horno de fuego.",
+     "rayos"
+    ],
+    [
+     "De pronto, el rey vio a cuatro hombres caminando dentro del fuego. ¡Dios había enviado a su ángel!",
+     "particulas"
+    ],
+    [
+     "Salieron sin una sola quemadura, ni olor a humo. El rey dijo: No hay otro dios que pueda salvar así.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Sé fiel a Dios aunque todos hagan lo contrario (Daniel 3:1–30)"
+  },
+  {
+   "id": "biblia-daniel-en-el-foso-de-los-leones",
+   "idea": "cue-biblia",
+   "titulo": "Daniel en el foso de los leones",
+   "tema": "Daniel y los leones",
+   "descripcion": "Daniel sigue orando aunque está prohibido, y Dios envía a su ángel a cerrar la boca de los leones",
+   "claves": "daniel foso leones oración ventana fidelidad ángel rey darío valentía daniel lions den bible story",
+   "paleta": "noche",
+   "musica": "coral",
+   "partes": [
+    [
+     "Daniel servía al rey Darío con honradez. Otros jefes, por envidia, buscaron cómo acusarlo.",
+     "ciudad"
+    ],
+    [
+     "Convencieron al rey de dar una ley: durante treinta días, nadie podía orar a ningún dios, solo al rey.",
+     "papel"
+    ],
+    [
+     "Daniel siguió orando tres veces al día junto a su ventana abierta, como siempre.",
+     "estrellas"
+    ],
+    [
+     "Lo echaron al foso de los leones. El rey, preocupado, no pudo dormir en toda la noche.",
+     "reloj"
+    ],
+    [
+     "Al amanecer corrió al foso. Daniel respondió: ¡Mi Dios envió a su ángel y cerró la boca de los leones!",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Dios cuida a quien confía en Él (Daniel 6:1–23)"
+  },
+  {
+   "id": "biblia-jonas-y-el-gran-pez",
+   "idea": "cue-biblia",
+   "titulo": "Jonás y el gran pez",
+   "tema": "Jonás huye de Dios",
+   "descripcion": "Jonás huye en un barco, una tormenta lo detiene, un gran pez lo traga y Dios le da otra oportunidad",
+   "claves": "jonás gran pez ballena barco tormenta huir desobediencia segunda oportunidad jonah big fish whale bible story",
+   "paleta": "mar",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Dios le pidió a Jonás que fuera a la gran ciudad de Nínive. Pero Jonás subió a un barco que iba lejos de allí.",
+     "mar"
+    ],
+    [
+     "En el mar se levantó una tormenta enorme. Los marineros tenían miedo, y Jonás dormía abajo.",
+     "lluvia"
+    ],
+    [
+     "Jonás reconoció que huía de Dios y dijo: Échenme al mar y se calmará. Así pasó.",
+     "mar"
+    ],
+    [
+     "Dios preparó un gran pez que se lo tragó. Tres días y tres noches estuvo Jonás dentro, orando.",
+     "ondas"
+    ],
+    [
+     "Dios le habló al pez, y este dejó a Jonás en tierra seca. ¡Dios le daba otra oportunidad!",
+     "particulas"
+    ]
+   ],
+   "moraleja": "No huyas de Dios: Él te da otra oportunidad (Jonás 1:1–2:10)"
+  },
+  {
+   "id": "biblia-jonas-y-la-ciudad-de-ninive",
+   "idea": "cue-biblia",
+   "titulo": "Jonás y la ciudad de Nínive",
+   "tema": "Jonás en Nínive",
+   "descripcion": "Jonás por fin obedece, Nínive se arrepiente y Dios le enseña a Jonás que ama a toda la gente",
+   "claves": "jonás nínive arrepentimiento compasión planta sombra obedecer amor de dios por todos jonah nineveh bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Por segunda vez, Dios le dijo a Jonás: Ve a Nínive. Esta vez Jonás obedeció.",
+     "ciudad"
+    ],
+    [
+     "Anunció que la ciudad estaba en peligro por su maldad. La gente creyó a Dios y cambió, ¡hasta el rey!",
+     "ciudad"
+    ],
+    [
+     "Dios vio que se arrepintieron y tuvo compasión de ellos. Pero Jonás se enojó.",
+     "rayos"
+    ],
+    [
+     "Dios hizo crecer una planta para darle sombra. Al otro día se secó, y Jonás se puso triste.",
+     "bosque"
+    ],
+    [
+     "Dios le dijo: Tú tuviste lástima de una planta. ¿Cómo no voy a amar a toda una ciudad llena de gente?",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios ama a todos y quiere que tú también los ames (Jonás 3:1–4:11)"
+  },
+  {
+   "id": "biblia-el-angel-gabriel-visita-a-maria",
+   "idea": "cue-biblia",
+   "titulo": "El ángel Gabriel visita a María",
+   "tema": "el anuncio a María",
+   "descripcion": "El ángel Gabriel le anuncia a María que tendrá un hijo, Jesús, y ella acepta con fe",
+   "claves": "ángel gabriel maría nazaret anuncio jesús hijo de dios nada es imposible fe sí annunciation mary angel bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "En el pueblo de Nazaret vivía María, una joven que amaba a Dios. Iba a casarse con José.",
+     "bosque"
+    ],
+    [
+     "Un día se le apareció el ángel Gabriel: No tengas miedo, María. Dios te ha mirado con amor.",
+     "rayos"
+    ],
+    [
+     "Tendrás un hijo y lo llamarás Jesús. Será llamado Hijo de Dios.",
+     "estrellas"
+    ],
+    [
+     "María preguntó cómo podía ser eso. El ángel respondió: Para Dios no hay nada imposible.",
+     "particulas"
+    ],
+    [
+     "María dijo: Aquí estoy, soy la sierva del Señor. Que se haga conmigo como tú dices.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Decir sí a Dios es el mejor comienzo (Lucas 1:26–38)"
+  },
+  {
+   "id": "biblia-el-nacimiento-de-jesus",
+   "idea": "cue-biblia",
+   "titulo": "El nacimiento de Jesús en Belén",
+   "tema": "la Navidad",
+   "descripcion": "José y María viajan a Belén, no hay lugar en el mesón y Jesús nace y es acostado en un pesebre",
+   "claves": "nacimiento de jesús navidad belén pesebre maría josé bebé mesón niño jesús nativity birth of jesus bible story",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "El emperador mandó que todos fueran a registrarse en su ciudad. José y María viajaron a Belén.",
+     "mapa"
+    ],
+    [
+     "El camino era largo y María esperaba un bebé. Al llegar, no había lugar para ellos en el mesón.",
+     "ciudad"
+    ],
+    [
+     "Esa noche nació Jesús, el Hijo de Dios. María lo envolvió en pañales.",
+     "estrellas"
+    ],
+    [
+     "Como no había cuna, lo acostó en un pesebre, donde comían los animales.",
+     "corazones"
+    ],
+    [
+     "El Rey del cielo nació en un lugar humilde, por amor a ti y a mí.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Jesús vino al mundo porque te ama (Lucas 2:1–7)"
+  },
+  {
+   "id": "biblia-los-pastores-y-los-angeles",
+   "idea": "cue-biblia",
+   "titulo": "Los pastores y el canto de los ángeles",
+   "tema": "los pastores de Belén",
+   "descripcion": "Un ángel anuncia a los pastores que nació el Salvador, los ángeles cantan y ellos corren a verlo",
+   "claves": "pastores ángeles belén noche gloria a dios buena noticia salvador pesebre navidad shepherds angels bible story",
+   "paleta": "noche",
+   "musica": "coral",
+   "partes": [
+    [
+     "Cerca de Belén, unos pastores cuidaban sus ovejas en el campo durante la noche.",
+     "estrellas"
+    ],
+    [
+     "De pronto, un ángel apareció y la luz de Dios los rodeó. Los pastores tuvieron mucho miedo.",
+     "rayos"
+    ],
+    [
+     "No teman, les traigo una gran noticia: ¡hoy nació el Salvador! Lo encontrarán acostado en un pesebre.",
+     "estrellas"
+    ],
+    [
+     "Muchos ángeles aparecieron cantando: ¡Gloria a Dios en las alturas, y en la tierra paz!",
+     "notas"
+    ],
+    [
+     "Los pastores fueron corriendo, encontraron al niño y luego contaron a todos lo que habían visto.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Las buenas noticias de Jesús son para compartirlas (Lucas 2:8–20)"
+  },
+  {
+   "id": "biblia-los-magos-siguen-la-estrella",
+   "idea": "cue-biblia",
+   "titulo": "Los magos siguen la estrella",
+   "tema": "los magos de Oriente",
+   "descripcion": "Unos sabios de Oriente siguen una estrella hasta el niño Jesús y le llevan oro, incienso y mirra",
+   "claves": "magos de oriente sabios estrella belén regalos oro incienso mirra adorar a jesús wise men star bible story",
+   "paleta": "noche",
+   "musica": "coral",
+   "partes": [
+    [
+     "Unos sabios de Oriente vieron en el cielo una estrella especial. Entendieron que había nacido un rey.",
+     "estrellas"
+    ],
+    [
+     "Viajaron mucho tiempo. Al llegar a Jerusalén preguntaron: ¿Dónde está el rey que ha nacido?",
+     "mapa"
+    ],
+    [
+     "La estrella iba delante de ellos y se detuvo sobre la casa donde estaba el niño. ¡Qué alegría sintieron!",
+     "estrellas"
+    ],
+    [
+     "Entraron, vieron a Jesús con María, su madre, se arrodillaron y le dieron regalos: oro, incienso y mirra.",
+     "particulas"
+    ],
+    [
+     "Dios les avisó en un sueño que volvieran a su tierra por otro camino, y así lo hicieron.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Busca a Jesús con alegría y dale lo mejor de ti (Mateo 2:1–12)"
+  },
+  {
+   "id": "biblia-jesus-a-los-doce-anos-en-el-templo",
+   "idea": "cue-biblia",
+   "titulo": "Jesús a los doce años en el templo",
+   "tema": "el niño Jesús en el templo",
+   "descripcion": "A los doce años, Jesús se queda en el templo conversando con los maestros, y luego vuelve a obedecer a sus padres",
+   "claves": "jesús niño doce años templo jerusalén maestros preguntas obediencia crecer sabiduría boy jesus temple bible story",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Cuando Jesús tenía doce años, viajó con su familia a Jerusalén para la fiesta de la Pascua.",
+     "mapa"
+    ],
+    [
+     "Al volver, José y María pensaron que Jesús iba con los parientes. ¡Pero se había quedado!",
+     "reloj"
+    ],
+    [
+     "Lo buscaron tres días y lo encontraron en el templo, escuchando y haciendo preguntas a los maestros.",
+     "papel"
+    ],
+    [
+     "Todos se admiraban de lo que entendía. Jesús dijo: Debo ocuparme de las cosas de mi Padre.",
+     "rayos"
+    ],
+    [
+     "Volvió a Nazaret y obedecía a sus padres. Y crecía en sabiduría, en estatura y en amor con Dios y la gente.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Puedes amar a Dios y obedecer a tus papás desde niño (Lucas 2:41–52)"
+  },
+  {
+   "id": "biblia-juan-el-bautista-y-el-bautismo",
+   "idea": "cue-biblia",
+   "titulo": "Juan el Bautista y el bautismo de Jesús",
+   "tema": "Juan el Bautista",
+   "descripcion": "Juan prepara el camino en el desierto, bautiza en el Jordán y bautiza a Jesús, sobre quien baja el Espíritu",
+   "claves": "juan el bautista bautismo jesús río jordán paloma espíritu santo desierto humildad john the baptist bible story",
+   "paleta": "mar",
+   "musica": "coral",
+   "partes": [
+    [
+     "Juan nació cuando sus papás, Zacarías y Elisabet, ya eran ancianos. Dios tenía un trabajo especial para él.",
+     "estrellas"
+    ],
+    [
+     "Ya grande, vivía en el desierto, vestía ropa de pelo de camello y comía langostas y miel silvestre.",
+     "bosque"
+    ],
+    [
+     "Invitaba a la gente a cambiar su vida y los bautizaba en el río Jordán.",
+     "ondas"
+    ],
+    [
+     "Un día llegó Jesús para ser bautizado. Juan le dijo: Yo necesito que tú me bautices a mí.",
+     "muneco"
+    ],
+    [
+     "Cuando Jesús salió del agua, el Espíritu bajó como una paloma y se oyó: Este es mi Hijo amado.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "La humildad deja que Jesús sea el centro (Mateo 3:1–17)"
+  },
+  {
+   "id": "biblia-jesus-en-la-boda-de-cana",
+   "idea": "cue-biblia",
+   "titulo": "Jesús en la boda de Caná",
+   "tema": "el primer milagro de Jesús",
+   "descripcion": "En una boda se acaba el vino, María pide ayuda a Jesús y Él convierte el agua de seis tinajas en el mejor vino",
+   "claves": "boda de caná jesús agua en vino primer milagro tinajas maría fiesta haced lo que él diga wedding at cana bible story",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Jesús, su madre María y sus discípulos fueron invitados a una boda en Caná.",
+     "confeti"
+    ],
+    [
+     "En plena fiesta se acabó el vino. María le dijo a Jesús: No tienen vino.",
+     "reloj"
+    ],
+    [
+     "Y a los que servían les dijo: Hagan todo lo que él les diga.",
+     "muneco"
+    ],
+    [
+     "Jesús pidió llenar de agua seis tinajas de piedra. Las llenaron hasta el borde.",
+     "ondas"
+    ],
+    [
+     "Cuando el encargado probó, ¡el agua se había vuelto el mejor vino! Fue el primer milagro de Jesús.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Haz lo que Jesús te diga: Él cuida hasta los detalles (Juan 2:1–11)"
+  },
+  {
+   "id": "biblia-la-pesca-milagrosa-de-pedro",
+   "idea": "cue-biblia",
+   "titulo": "La pesca milagrosa de Pedro",
+   "tema": "la pesca milagrosa",
+   "descripcion": "Pedro no pescó nada en toda la noche, pero obedece a Jesús, echa la red y la llena de peces",
+   "claves": "pesca milagrosa pedro redes barca peces lago obediencia pescadores de personas miraculous catch fish bible story",
+   "paleta": "mar",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Pedro y sus compañeros habían pescado toda la noche sin atrapar ni un solo pez.",
+     "mar"
+    ],
+    [
+     "Jesús subió a la barca de Pedro y le dijo: Lleva la barca a lo hondo y echa las redes.",
+     "ondas"
+    ],
+    [
+     "Pedro respondió: Maestro, no hemos pescado nada, pero porque tú lo dices, echaré la red.",
+     "muneco"
+    ],
+    [
+     "¡Atraparon tantos peces que las redes se rompían! Llenaron dos barcas.",
+     "particulas"
+    ],
+    [
+     "Jesús le dijo: Desde ahora serás pescador de personas. Y lo dejaron todo para seguirlo.",
+     "mar"
+    ]
+   ],
+   "moraleja": "Obedecer a Jesús, aunque estés cansado, trae bendición (Lucas 5:1–11)"
+  },
+  {
+   "id": "biblia-jesus-calma-la-tormenta",
+   "idea": "cue-biblia",
+   "titulo": "Jesús calma la tormenta",
+   "tema": "la tempestad en el lago",
+   "descripcion": "Una tormenta sacude la barca de los discípulos, Jesús despierta y calma el viento y el mar con su palabra",
+   "claves": "jesús calma la tormenta tempestad barca lago viento olas miedo fe discípulos jesus calms the storm bible story",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "Al caer la tarde, Jesús y sus discípulos cruzaban el lago en una barca. Jesús, cansado, se durmió en un cojín.",
+     "mar"
+    ],
+    [
+     "De pronto vino una tormenta muy fuerte. Las olas entraban en la barca.",
+     "lluvia"
+    ],
+    [
+     "Los discípulos lo despertaron: ¡Maestro! ¿No te importa que nos hundamos?",
+     "rayos"
+    ],
+    [
+     "Jesús se levantó y dijo al viento y al mar: ¡Calla, quédate quieto! Y todo quedó en calma.",
+     "ondas"
+    ],
+    [
+     "Los discípulos se preguntaban: ¿Quién es este, que hasta el viento y el mar le obedecen?",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "En tus tormentas, Jesús está contigo en la barca (Marcos 4:35–41)"
+  },
+  {
+   "id": "biblia-los-panes-y-peces-del-nino",
+   "idea": "cue-biblia",
+   "titulo": "Los cinco panes y dos peces de un niño",
+   "tema": "la multiplicación de los panes",
+   "descripcion": "Un niño tiene cinco panes y dos peces, Jesús da gracias y alcanza para más de cinco mil personas",
+   "claves": "panes y peces multiplicación niño cinco panes dos peces cinco mil compartir canastas loaves and fishes bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Mucha gente siguió a Jesús hasta un monte. Se hizo tarde y todos tenían hambre.",
+     "bosque"
+    ],
+    [
+     "Andrés dijo: Aquí hay un niño con cinco panes de cebada y dos pescaditos. Pero ¿qué es eso para tantos?",
+     "carita"
+    ],
+    [
+     "Jesús tomó los panes del niño, hizo sentar a la gente sobre la hierba y dio gracias a Dios.",
+     "bosque"
+    ],
+    [
+     "Repartieron pan y pescado, ¡y alcanzó para más de cinco mil personas! Todos comieron hasta quedar satisfechos.",
+     "particulas"
+    ],
+    [
+     "Con lo que sobró llenaron doce canastas. ¡Lo poco del niño se volvió mucho en las manos de Jesús!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Lo poco que das a Jesús, Él lo multiplica (Juan 6:1–14)"
+  },
+  {
+   "id": "biblia-jesus-y-pedro-caminan-sobre-el-agua",
+   "idea": "cue-biblia",
+   "titulo": "Jesús y Pedro caminan sobre el agua",
+   "tema": "Jesús camina sobre el mar",
+   "descripcion": "Jesús camina sobre el agua hacia la barca, Pedro camina hacia Él y, cuando se hunde, Jesús lo sostiene",
+   "claves": "jesús camina sobre el agua pedro barca viento hundirse fe mirar a jesús sálvame walking on water bible story",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "De madrugada, los discípulos remaban con el viento en contra. De pronto vieron a alguien caminando sobre el agua.",
+     "mar"
+    ],
+    [
+     "Se asustaron, pero Jesús les dijo: ¡Ánimo! Soy yo, no tengan miedo.",
+     "estrellas"
+    ],
+    [
+     "Pedro dijo: Señor, si eres tú, mándame ir hacia ti. Jesús respondió: Ven.",
+     "ondas"
+    ],
+    [
+     "Pedro caminó sobre el agua hacia Jesús. Pero al ver el viento tuvo miedo y empezó a hundirse.",
+     "lluvia"
+    ],
+    [
+     "¡Señor, sálvame! Jesús le tomó la mano enseguida, subieron juntos a la barca y el viento se calmó.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Mantén tus ojos en Jesús y Él te sostendrá (Mateo 14:22–33)"
+  },
+  {
+   "id": "biblia-jesus-bendice-a-los-ninos",
+   "idea": "cue-biblia",
+   "titulo": "Jesús bendice a los niños",
+   "tema": "Jesús y los niños",
+   "descripcion": "Los discípulos quieren alejar a los niños, pero Jesús los llama, los abraza y los bendice",
+   "claves": "jesús bendice a los niños dejad a los niños venir a mí abrazo amor infancia reino jesus blesses children bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Unas familias llevaron a sus niños para que Jesús los tocara y los bendijera.",
+     "carita"
+    ],
+    [
+     "Los discípulos los reprendieron y quisieron alejarlos.",
+     "rayos"
+    ],
+    [
+     "Jesús se molestó con ellos y dijo: Dejen que los niños vengan a mí, no se lo impidan.",
+     "corazones"
+    ],
+    [
+     "El reino de Dios es de los que son como ellos.",
+     "estrellas"
+    ],
+    [
+     "Jesús los tomó en sus brazos, puso sus manos sobre ellos y los bendijo.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Jesús siempre tiene tiempo para ti y te ama mucho (Marcos 10:13–16)"
+  },
+  {
+   "id": "biblia-zaqueo-y-el-arbol-sicomoro",
+   "idea": "cue-biblia",
+   "titulo": "Zaqueo y el árbol sicómoro",
+   "tema": "Zaqueo",
+   "descripcion": "Zaqueo, un cobrador de impuestos bajito, sube a un árbol para ver a Jesús, y Jesús se queda en su casa",
+   "claves": "zaqueo árbol sicómoro jericó cobrador de impuestos bajito cambio de vida devolver perdón zacchaeus tree bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Zaqueo cobraba impuestos en Jericó. Era rico, pero muchos no lo querían porque cobraba de más.",
+     "ciudad"
+    ],
+    [
+     "Quería ver a Jesús, pero era bajito y la gente no lo dejaba. ¡Entonces se subió a un árbol!",
+     "bosque"
+    ],
+    [
+     "Jesús se detuvo, miró arriba y dijo: Zaqueo, baja rápido, porque hoy me quedaré en tu casa.",
+     "carita"
+    ],
+    [
+     "Zaqueo bajó feliz y dijo: Daré la mitad de lo que tengo a los pobres, y devolveré cuatro veces lo que cobré de más.",
+     "corazones"
+    ],
+    [
+     "Jesús dijo: Vine a buscar y a salvar a los que estaban perdidos.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "El amor de Jesús cambia los corazones (Lucas 19:1–10)"
+  },
+  {
+   "id": "biblia-bartimeo-el-ciego-que-grito",
+   "idea": "cue-biblia",
+   "titulo": "Bartimeo, el ciego que gritó",
+   "tema": "la sanidad de Bartimeo",
+   "descripcion": "Bartimeo, ciego junto al camino, grita a Jesús aunque lo mandan callar, y Jesús le devuelve la vista",
+   "claves": "bartimeo ciego jericó grito hijo de david vista sanidad fe insistir jesús blind bartimaeus bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Bartimeo era ciego y pedía limosna al borde del camino, cerca de Jericó.",
+     "bokeh"
+    ],
+    [
+     "Oyó que pasaba Jesús y gritó: ¡Jesús, Hijo de David, ten compasión de mí!",
+     "ondas"
+    ],
+    [
+     "Muchos le decían que se callara, pero él gritaba todavía más fuerte.",
+     "rayos"
+    ],
+    [
+     "Jesús se detuvo y lo llamó. Bartimeo tiró su manto, se levantó de un salto y fue hacia Él.",
+     "muneco"
+    ],
+    [
+     "¿Qué quieres que haga por ti? Maestro, que pueda ver. Tu fe te ha sanado. ¡Y Bartimeo vio y siguió a Jesús!",
+     "rayos"
+    ]
+   ],
+   "moraleja": "No dejes de buscar a Jesús, aunque otros quieran callarte (Marcos 10:46–52)"
+  },
+  {
+   "id": "biblia-la-hija-de-jairo-despierta",
+   "idea": "cue-biblia",
+   "titulo": "La hija de Jairo se despierta",
+   "tema": "la hija de Jairo",
+   "descripcion": "Jairo pide a Jesús que sane a su hijita; Jesús dice que la niña duerme, la toma de la mano y ella se levanta",
+   "claves": "jairo hija niña doce años jesús duerme levántate talita no temas solo cree milagro jairus daughter bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jairo era un jefe de la sinagoga. Su hijita de doce años estaba muy enferma.",
+     "lluvia"
+    ],
+    [
+     "Se arrodilló ante Jesús: Ven, por favor, pon tus manos sobre ella para que se sane y viva.",
+     "corazones"
+    ],
+    [
+     "En el camino le avisaron: Tu hija ya murió. Jesús le dijo: No tengas miedo, solo cree.",
+     "estrellas"
+    ],
+    [
+     "En la casa, Jesús dijo: La niña no está muerta, está dormida. Algunos se rieron de Él.",
+     "ondas"
+    ],
+    [
+     "Jesús la tomó de la mano: Niña, levántate. ¡Ella se levantó y caminó! Y Jesús pidió que le dieran de comer.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "No tengas miedo: solo cree en Jesús (Marcos 5:21–43)"
+  },
+  {
+   "id": "biblia-jesus-despierta-a-lazaro",
+   "idea": "cue-biblia",
+   "titulo": "Jesús despierta a su amigo Lázaro",
+   "tema": "la resurrección de Lázaro",
+   "descripcion": "Jesús dice que su amigo Lázaro duerme, llora con sus hermanas y lo llama a salir de la tumba",
+   "claves": "lázaro jesús amigo betania marta maría duerme despertar resurrección y vida tumba lazarus raised bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Lázaro, con sus hermanas Marta y María, era muy amigo de Jesús. Un día Lázaro se enfermó gravemente.",
+     "corazones"
+    ],
+    [
+     "Jesús dijo a sus discípulos: Nuestro amigo Lázaro duerme, pero voy a despertarlo.",
+     "estrellas"
+    ],
+    [
+     "Cuando llegó a Betania, Lázaro llevaba cuatro días en la tumba. Jesús vio a todos tristes y lloró.",
+     "lluvia"
+    ],
+    [
+     "Le dijo a Marta: Yo soy la resurrección y la vida. Luego pidió quitar la piedra y llamó: ¡Lázaro, sal fuera!",
+     "rayos"
+    ],
+    [
+     "¡Y Lázaro salió vivo! Jesús despertó a su amigo, tal como lo había dicho.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Jesús es la vida y despertará a los que duermen (Juan 11:1–44)"
+  },
+  {
+   "id": "biblia-el-leproso-que-volvio-a-dar-gracias",
+   "idea": "cue-biblia",
+   "titulo": "El leproso que volvió a dar gracias",
+   "tema": "los diez leprosos",
+   "descripcion": "Jesús sana a diez hombres con lepra, pero solo uno vuelve a darle las gracias",
+   "claves": "diez leprosos sanidad gratitud dar gracias agradecido uno volvió jesús samaritano ten lepers thankful bible story",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Diez hombres enfermos de lepra vivían apartados. Desde lejos gritaron: ¡Jesús, Maestro, ten compasión!",
+     "ondas"
+    ],
+    [
+     "Jesús les dijo: Vayan y preséntense a los sacerdotes.",
+     "mapa"
+    ],
+    [
+     "Mientras caminaban, ¡quedaron sanos! Su piel estaba limpia.",
+     "particulas"
+    ],
+    [
+     "Uno solo volvió, alabando a Dios en voz alta. Se arrodilló ante Jesús y le dio las gracias.",
+     "notas"
+    ],
+    [
+     "Jesús preguntó: ¿No eran diez los que quedaron sanos? ¿Dónde están los otros nueve?",
+     "carita"
+    ]
+   ],
+   "moraleja": "No olvides decir gracias a Dios y a los demás (Lucas 17:11–19)"
+  },
+  {
+   "id": "biblia-los-amigos-que-abrieron-el-techo",
+   "idea": "cue-biblia",
+   "titulo": "Los amigos que abrieron el techo",
+   "tema": "el paralítico de Capernaúm",
+   "descripcion": "Cuatro amigos bajan por el techo a un hombre que no puede caminar, y Jesús lo perdona y lo sana",
+   "claves": "paralítico cuatro amigos techo camilla capernaúm jesús sana perdona ayudar amistad friends through the roof bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Jesús enseñaba en una casa tan llena que no cabía nadie más, ni siquiera en la puerta.",
+     "ciudad"
+    ],
+    [
+     "Cuatro amigos llevaban en una camilla a un hombre que no podía caminar. ¡No lograban entrar!",
+     "muneco"
+    ],
+    [
+     "Entonces subieron al techo, abrieron un hueco y bajaron la camilla justo delante de Jesús.",
+     "cuadricula"
+    ],
+    [
+     "Jesús vio la fe de los amigos y le dijo al hombre: Tus pecados te son perdonados. Levántate y camina.",
+     "rayos"
+    ],
+    [
+     "El hombre tomó su camilla y salió caminando. ¡Todos alababan a Dios!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Ayudar a un amigo a llegar a Jesús es el mejor regalo (Marcos 2:1–12)"
+  },
+  {
+   "id": "biblia-marta-y-maria-reciben-a-jesus",
+   "idea": "cue-biblia",
+   "titulo": "Marta y María reciben a Jesús",
+   "tema": "Marta y María",
+   "descripcion": "Marta se afana con el trabajo mientras María escucha a Jesús, y Jesús enseña qué es lo más importante",
+   "claves": "marta maría betania visita escuchar a jesús afán lo más importante tiempo con dios martha mary bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jesús llegó de visita a la casa de Marta y María.",
+     "muneco"
+    ],
+    [
+     "Marta corría de un lado a otro preparando todo. María se sentó a los pies de Jesús para escucharlo.",
+     "reloj"
+    ],
+    [
+     "Marta, cansada, dijo: Señor, ¿no te importa que mi hermana me deje sola con todo el trabajo?",
+     "rayos"
+    ],
+    [
+     "Jesús le respondió con cariño: Marta, Marta, te preocupas por muchas cosas, pero solo una es necesaria.",
+     "corazones"
+    ],
+    [
+     "María escogió lo mejor: estar con Jesús y escucharlo.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Haz un tiempo cada día para escuchar a Jesús (Lucas 10:38–42)"
+  },
+  {
+   "id": "biblia-las-dos-moneditas-de-la-viuda",
+   "idea": "cue-biblia",
+   "titulo": "Las dos moneditas de la viuda",
+   "tema": "la ofrenda de la viuda",
+   "descripcion": "Una viuda pobre da dos moneditas en el templo, y Jesús dice que dio más que todos",
+   "claves": "ofrenda de la viuda dos moneditas blancas templo dar con amor generosidad pobre widow's mite offering bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "En el templo, Jesús se sentó a mirar cómo la gente daba sus ofrendas.",
+     "muneco"
+    ],
+    [
+     "Muchos ricos echaban mucho dinero.",
+     "barras"
+    ],
+    [
+     "Luego llegó una viuda pobre y echó solo dos moneditas de muy poco valor.",
+     "particulas"
+    ],
+    [
+     "Jesús dijo: Esta viuda dio más que todos. Ellos dieron de lo que les sobraba; ella dio todo lo que tenía.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios mira el amor con que das, no la cantidad (Marcos 12:41–44)"
+  },
+  {
+   "id": "biblia-jesus-lava-los-pies-de-sus-amigos",
+   "idea": "cue-biblia",
+   "titulo": "Jesús lava los pies de sus amigos",
+   "tema": "Jesús lava los pies",
+   "descripcion": "En la última cena, Jesús se pone una toalla y lava los pies de sus discípulos para enseñarles a servir",
+   "claves": "jesús lava los pies discípulos última cena toalla servir humildad pedro ejemplo jesus washes feet bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Durante la cena con sus discípulos, Jesús se levantó, se puso una toalla y echó agua en una vasija.",
+     "ondas"
+    ],
+    [
+     "Empezó a lavar los pies de sus discípulos, uno por uno. ¡Era el trabajo de un sirviente!",
+     "corazones"
+    ],
+    [
+     "Pedro dijo: ¡Tú nunca me lavarás los pies! Jesús respondió: Si no te los lavo, no tendrás parte conmigo.",
+     "muneco"
+    ],
+    [
+     "Entonces Pedro dijo: Señor, ¡lávame también las manos y la cabeza!",
+     "carita"
+    ],
+    [
+     "Jesús les dijo: Les he dado el ejemplo. Sírvanse unos a otros como yo los he servido.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Servir a los demás con humildad es seguir a Jesús (Juan 13:1–17)"
+  },
+  {
+   "id": "biblia-los-ninos-cantan-hosanna",
+   "idea": "cue-biblia",
+   "titulo": "Los niños cantan hosanna a Jesús",
+   "tema": "la entrada a Jerusalén",
+   "descripcion": "Jesús entra en Jerusalén montado en un burrito, la gente agita ramas y los niños cantan hosanna en el templo",
+   "claves": "hosanna entrada triunfal jerusalén burrito ramas mantos niños cantan alabanza rey humilde palm entry bible story",
+   "paleta": "selva",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Jesús llegó a Jerusalén montado en un burrito, como un rey humilde.",
+     "mapa"
+    ],
+    [
+     "La gente tendía sus mantos en el camino y agitaba ramas de los árboles.",
+     "bosque"
+    ],
+    [
+     "Todos gritaban: ¡Hosanna! ¡Bendito el que viene en el nombre del Señor!",
+     "notas"
+    ],
+    [
+     "En el templo, los niños también cantaban: ¡Hosanna al Hijo de David! A algunos jefes no les gustó.",
+     "notas"
+    ],
+    [
+     "Jesús dijo que Dios recibe con agrado la alabanza que sale de la boca de los niños.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Tu voz de niño también alaba a Dios (Mateo 21:1–16)"
+  },
+  {
+   "id": "biblia-la-cruz-y-la-tumba-vacia",
+   "idea": "cue-biblia",
+   "titulo": "La cruz y la tumba vacía",
+   "tema": "la muerte y resurrección de Jesús",
+   "descripcion": "Jesús da su vida por amor, descansa en la tumba y al tercer día resucita: la tumba está vacía",
+   "claves": "cruz tumba vacía resurrección jesús resucitó dio su vida amor perdón ángeles mujeres easter resurrection bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Jesús amaba tanto a las personas que aceptó dar su vida por todos en una cruz.",
+     "corazones"
+    ],
+    [
+     "Aun allí oró por los que le hacían daño: Padre, perdónalos, porque no saben lo que hacen.",
+     "estrellas"
+    ],
+    [
+     "Jesús murió, y sus amigos pusieron su cuerpo en una tumba nueva. El sábado descansaron, como manda Dios.",
+     "reloj"
+    ],
+    [
+     "El primer día de la semana, muy temprano, unas mujeres fueron a la tumba. ¡La piedra estaba movida!",
+     "rayos"
+    ],
+    [
+     "Dos ángeles les dijeron: ¿Por qué buscan entre los muertos al que vive? ¡No está aquí, ha resucitado!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Jesús dio su vida por amor y resucitó: ¡está vivo! (Lucas 23:33–24:9)"
+  },
+  {
+   "id": "biblia-maria-magdalena-y-jesus-resucitado",
+   "idea": "cue-biblia",
+   "titulo": "María Magdalena y Jesús resucitado",
+   "tema": "María Magdalena en el huerto",
+   "descripcion": "María Magdalena llora junto a la tumba vacía hasta que Jesús la llama por su nombre",
+   "claves": "maría magdalena jesús resucitado tumba vacía huerto jardinero me llamó por mi nombre mary magdalene risen jesus bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Muy de madrugada, María Magdalena fue a la tumba de Jesús y la encontró vacía.",
+     "estrellas"
+    ],
+    [
+     "Se quedó afuera llorando. No sabía dónde estaba su Señor.",
+     "lluvia"
+    ],
+    [
+     "Alguien le preguntó: ¿Por qué lloras? Ella pensó que era el jardinero.",
+     "bosque"
+    ],
+    [
+     "Entonces Él la llamó por su nombre: ¡María! Y ella lo reconoció: ¡Maestro! ¡Era Jesús, vivo!",
+     "rayos"
+    ],
+    [
+     "María corrió a contar a los discípulos: ¡He visto al Señor!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Jesús está vivo y te llama por tu nombre (Juan 20:1–18)"
+  },
+  {
+   "id": "biblia-desayuno-con-jesus-en-la-playa",
+   "idea": "cue-biblia",
+   "titulo": "Desayuno con Jesús en la playa",
+   "tema": "Jesús y Pedro junto al lago",
+   "descripcion": "Jesús resucitado prepara desayuno a sus discípulos en la orilla y le da a Pedro una nueva oportunidad",
+   "claves": "desayuno playa orilla jesús resucitado pedro me amas pesca red perdón nueva oportunidad breakfast on the beach bible story",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "Pedro y otros discípulos pescaron toda la noche y no sacaron nada.",
+     "mar"
+    ],
+    [
+     "Al amanecer, alguien en la orilla les dijo: Echen la red a la derecha de la barca. ¡Y se llenó de peces!",
+     "particulas"
+    ],
+    [
+     "Un discípulo gritó: ¡Es el Señor! Pedro se lanzó al agua y nadó hasta la orilla.",
+     "ondas"
+    ],
+    [
+     "Jesús tenía un fuego con pescado y pan: Vengan a desayunar.",
+     "corazones"
+    ],
+    [
+     "Pedro había dicho tres veces que no lo conocía. Jesús le preguntó tres veces: ¿Me amas? Y le dijo: Cuida mis ovejas.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Jesús perdona y te da una nueva oportunidad (Juan 21:1–17)"
+  },
+  {
+   "id": "biblia-jesus-sube-al-cielo-y-promete-volver",
+   "idea": "cue-biblia",
+   "titulo": "Jesús sube al cielo y promete volver",
+   "tema": "la ascensión de Jesús",
+   "descripcion": "Jesús resucitado sube al cielo desde el monte de los Olivos y los ángeles prometen que volverá",
+   "claves": "ascensión jesús sube al cielo nube monte de los olivos ángeles volverá promesa espíritu santo ascension bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Después de resucitar, Jesús estuvo cuarenta días con sus amigos, enseñándoles.",
+     "reloj"
+    ],
+    [
+     "Les prometió: Recibirán el poder del Espíritu Santo y hablarán de mí en todo el mundo.",
+     "mapa"
+    ],
+    [
+     "En el monte de los Olivos, mientras lo miraban, Jesús subió al cielo y una nube lo cubrió.",
+     "estrellas"
+    ],
+    [
+     "Dos ángeles vestidos de blanco dijeron: Este mismo Jesús volverá, así como lo han visto irse.",
+     "rayos"
+    ],
+    [
+     "Los discípulos volvieron a Jerusalén llenos de alegría, alabando a Dios.",
+     "notas"
+    ]
+   ],
+   "moraleja": "Jesús volverá, tal como lo prometió (Hechos 1:3–11)"
+  },
+  {
+   "id": "biblia-jesus-volvera-la-gran-promesa",
+   "idea": "cue-biblia",
+   "titulo": "Jesús volverá: la gran promesa",
+   "tema": "la segunda venida de Jesús",
+   "descripcion": "Jesús promete volver por los suyos; los que murieron confiando en Él despertarán y Dios secará toda lágrima",
+   "claves": "jesús volverá segunda venida promesa cielo nubes trompeta despertar resurrección esperanza second coming bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Antes de irse, Jesús dijo a sus amigos: No se preocupen. Voy a prepararles un lugar.",
+     "estrellas"
+    ],
+    [
+     "Y vendré otra vez para llevarlos conmigo, para que donde yo esté, ustedes también estén.",
+     "corazones"
+    ],
+    [
+     "La Biblia dice que Jesús volverá en las nubes, con sonido de trompeta, y todos lo verán.",
+     "rayos"
+    ],
+    [
+     "Los que murieron confiando en Él despertarán de su sueño, y juntos iremos a su encuentro.",
+     "particulas"
+    ],
+    [
+     "Allí Dios secará toda lágrima. Ya no habrá dolor ni tristeza.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Jesús viene pronto: vive cada día listo para abrazarlo (Juan 14:1–3)"
+  },
+  {
+   "id": "biblia-la-oveja-perdida",
+   "idea": "cue-biblia",
+   "titulo": "La oveja perdida",
+   "tema": "la parábola de la oveja perdida",
+   "descripcion": "Un pastor deja a sus noventa y nueve ovejas para buscar a la única que se perdió, y se alegra al encontrarla",
+   "claves": "oveja perdida parábola pastor cien ovejas noventa y nueve buscar encontrar alegría lost sheep parable bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Un pastor tenía cien ovejas. Un día, al contarlas, ¡faltaba una!",
+     "bosque"
+    ],
+    [
+     "Dejó a las noventa y nueve en el campo y salió a buscar a la que se había perdido.",
+     "mapa"
+    ],
+    [
+     "La buscó y la buscó, hasta que por fin la encontró.",
+     "bosque"
+    ],
+    [
+     "Feliz, la cargó sobre sus hombros y llamó a sus amigos: ¡Alégrense conmigo, encontré mi oveja!",
+     "corazones"
+    ],
+    [
+     "Jesús contó esta historia para decirnos que así se alegra el cielo cuando alguien vuelve a Dios.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Jesús te busca y se alegra cuando vuelves a Él (Lucas 15:3–7)"
+  },
+  {
+   "id": "biblia-la-moneda-perdida",
+   "idea": "cue-biblia",
+   "titulo": "La moneda perdida",
+   "tema": "la parábola de la moneda perdida",
+   "descripcion": "Una mujer enciende una lámpara y barre toda la casa hasta encontrar la moneda que perdió",
+   "claves": "moneda perdida parábola mujer lámpara barrer buscar encontrar alegría valioso lost coin parable bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Una mujer tenía diez monedas de plata, muy valiosas para ella. Un día perdió una.",
+     "particulas"
+    ],
+    [
+     "Encendió una lámpara para ver mejor.",
+     "bokeh"
+    ],
+    [
+     "Barrió toda la casa con cuidado, rincón por rincón, buscando sin parar.",
+     "cuadricula"
+    ],
+    [
+     "¡Por fin la encontró! Llamó a sus amigas y vecinas: Alégrense conmigo.",
+     "confeti"
+    ],
+    [
+     "Así, dijo Jesús, hay alegría entre los ángeles de Dios por cada persona que vuelve a Él.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Para Dios eres valioso, y nunca deja de buscarte (Lucas 15:8–10)"
+  },
+  {
+   "id": "biblia-el-hijo-prodigo-vuelve-a-casa",
+   "idea": "cue-biblia",
+   "titulo": "El hijo pródigo vuelve a casa",
+   "tema": "la parábola del hijo pródigo",
+   "descripcion": "Un hijo se va lejos y lo pierde todo; al volver arrepentido, su papá corre a abrazarlo y hace una fiesta",
+   "claves": "hijo pródigo parábola padre perdón volver a casa abrazo arrepentimiento fiesta prodigal son parable bible story",
+   "paleta": "dulce",
+   "musica": "coral",
+   "partes": [
+    [
+     "Un joven le pidió a su papá su parte de la herencia y se fue lejos de casa.",
+     "mapa"
+    ],
+    [
+     "Gastó todo su dinero. Llegó el hambre y terminó cuidando cerdos, ¡con ganas de comer lo que ellos comían!",
+     "lluvia"
+    ],
+    [
+     "Entonces pensó: En casa de mi papá hasta los trabajadores tienen pan. Volveré y le pediré perdón.",
+     "reloj"
+    ],
+    [
+     "Su papá lo vio de lejos, corrió hacia él, lo abrazó y lo besó.",
+     "corazones"
+    ],
+    [
+     "Le dio ropa nueva, un anillo y sandalias, e hizo una fiesta: ¡Mi hijo estaba perdido y lo encontré!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Nunca es tarde para volver: Dios te recibe con los brazos abiertos (Lucas 15:11–32)"
+  },
+  {
+   "id": "biblia-el-buen-samaritano",
+   "idea": "cue-biblia",
+   "titulo": "El buen samaritano",
+   "tema": "la parábola del buen samaritano",
+   "descripcion": "Un viajero herido queda junto al camino; dos pasan de largo y un samaritano se detiene a ayudarlo",
+   "claves": "buen samaritano parábola prójimo ayudar compasión camino herido posada amor al prójimo good samaritan bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Un hombre viajaba de Jerusalén a Jericó. Unos ladrones le quitaron todo y lo dejaron herido junto al camino.",
+     "mapa"
+    ],
+    [
+     "Pasó un sacerdote, lo vio y siguió de largo. Luego pasó un levita, que servía en el templo, y tampoco se detuvo.",
+     "muneco"
+    ],
+    [
+     "Después llegó un samaritano, de un pueblo que no se llevaba bien con los judíos. Él sí se detuvo.",
+     "corazones"
+    ],
+    [
+     "Le curó las heridas, lo subió a su animal, lo llevó a una posada y pagó para que lo cuidaran.",
+     "corazones"
+    ],
+    [
+     "Jesús preguntó: ¿Quién fue el prójimo de aquel hombre? El que tuvo compasión. Ve y haz tú lo mismo.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Ayuda a quien te necesita, sin importar quién sea (Lucas 10:25–37)"
+  },
+  {
+   "id": "biblia-la-semilla-de-mostaza",
+   "idea": "cue-biblia",
+   "titulo": "La semilla de mostaza",
+   "tema": "la parábola de la semilla de mostaza",
+   "descripcion": "La semilla de mostaza, una de las más pequeñas, crece hasta ser un árbol donde anidan los pájaros",
+   "claves": "semilla de mostaza parábola pequeña crecer árbol pájaros nidos reino de dios fe mustard seed parable bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Jesús habló de una semillita de mostaza, una de las más pequeñas que existen.",
+     "particulas"
+    ],
+    [
+     "Un hombre la sembró en su campo. Parecía que una semilla tan chiquita no podía hacer mucho.",
+     "bosque"
+    ],
+    [
+     "Pero creció y creció, hasta hacerse más grande que las demás plantas del huerto.",
+     "bosque"
+    ],
+    [
+     "Se volvió como un árbol, ¡y los pájaros venían a hacer nidos en sus ramas!",
+     "bosque"
+    ],
+    [
+     "Así es el reino de Dios: empieza pequeño en el corazón y crece para bendecir a muchos.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Lo pequeño que haces por Dios puede crecer muchísimo (Mateo 13:31–32)"
+  },
+  {
+   "id": "biblia-las-dos-casas-roca-y-arena",
+   "idea": "cue-biblia",
+   "titulo": "Las dos casas: en la roca y en la arena",
+   "tema": "la parábola de las dos casas",
+   "descripcion": "Un hombre prudente construye su casa sobre la roca y otro sobre la arena; llega la tormenta y solo una queda firme",
+   "claves": "dos casas roca arena parábola prudente insensato tormenta cimiento obedecer wise and foolish builders bible story",
+   "paleta": "mar",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Jesús contó la historia de dos hombres que construyeron una casa cada uno.",
+     "ciudad"
+    ],
+    [
+     "El hombre prudente cavó hondo y la construyó sobre la roca.",
+     "cuadricula"
+    ],
+    [
+     "El otro hombre la construyó sobre la arena.",
+     "mar"
+    ],
+    [
+     "Llegaron la lluvia, los ríos crecidos y los vientos fuertes, y golpearon las dos casas.",
+     "lluvia"
+    ],
+    [
+     "La casa sobre la roca quedó firme. La de la arena se cayó.",
+     "rayos"
+    ],
+    [
+     "Jesús dijo: Quien escucha mis palabras y las practica es como el que construyó sobre la roca.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Escuchar y obedecer a Jesús te da una vida firme (Mateo 7:24–27)"
+  },
+  {
+   "id": "biblia-pedro-y-juan-en-la-puerta-hermosa",
+   "idea": "cue-biblia",
+   "titulo": "Pedro y Juan en la puerta la Hermosa",
+   "tema": "Pedro y Juan sanan al cojo",
+   "descripcion": "Pedro y Juan no tienen dinero para darle a un hombre que no puede caminar, pero en el nombre de Jesús lo sanan",
+   "claves": "pedro juan puerta la hermosa templo cojo no tengo plata ni oro sanidad nombre de jesús peter john lame man bible story",
+   "paleta": "oro",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Pedro y Juan subían al templo a orar. En la puerta llamada la Hermosa había un hombre que nunca había caminado.",
+     "ciudad"
+    ],
+    [
+     "Él pedía limosna, y también les pidió a ellos.",
+     "muneco"
+    ],
+    [
+     "Pedro le dijo: Míranos. No tengo plata ni oro, pero lo que tengo te doy.",
+     "rayos"
+    ],
+    [
+     "En el nombre de Jesús, levántate y camina. Lo tomó de la mano, y sus pies se hicieron fuertes.",
+     "particulas"
+    ],
+    [
+     "¡El hombre saltaba, caminaba y alababa a Dios! Toda la gente se llenó de asombro.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Da lo mejor que tienes: el amor de Jesús (Hechos 3:1–10)"
+  },
+  {
+   "id": "biblia-pedro-el-angel-y-rode",
+   "idea": "cue-biblia",
+   "titulo": "Pedro, el ángel y la puerta de Rode",
+   "tema": "Pedro liberado de la cárcel",
+   "descripcion": "La iglesia ora por Pedro en la cárcel, un ángel lo libera y Rode, de la emoción, no le abre la puerta",
+   "claves": "pedro cárcel ángel cadenas oración iglesia rode puerta liberado milagro peter angel prison rhoda bible story",
+   "paleta": "noche",
+   "musica": "infantil",
+   "partes": [
+    [
+     "El rey metió a Pedro en la cárcel, vigilado por soldados y atado con dos cadenas.",
+     "cuadricula"
+    ],
+    [
+     "Mientras tanto, la iglesia oraba a Dios por él sin parar.",
+     "corazones"
+    ],
+    [
+     "De noche, un ángel llenó la celda de luz: ¡Levántate rápido! Y las cadenas se cayeron de sus manos.",
+     "rayos"
+    ],
+    [
+     "Pasaron a los guardias, y la gran puerta de hierro se abrió sola. Pedro quedó libre en la calle.",
+     "ciudad"
+    ],
+    [
+     "Fue a la casa donde oraban. Rode, una muchacha, reconoció su voz y, de la alegría, ¡corrió sin abrirle!",
+     "carita"
+    ],
+    [
+     "Al fin le abrieron, y todos se asombraron. ¡Dios había respondido sus oraciones!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Ora con fe: Dios escucha y responde (Hechos 12:1–17)"
+  },
+  {
+   "id": "biblia-dorcas-y-sus-vestidos",
+   "idea": "cue-biblia",
+   "titulo": "Dorcas y sus vestidos para los pobres",
+   "tema": "Dorcas",
+   "descripcion": "Dorcas cosía ropa para las viudas y ayudaba a los pobres; cuando muere, Pedro ora y Dios le devuelve la vida",
+   "claves": "dorcas tabita jope coser vestidos ayudar a los pobres viudas pedro oración milagro dorcas tabitha bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "En la ciudad de Jope vivía Tabita, también llamada Dorcas. Siempre hacía el bien y ayudaba a los pobres.",
+     "corazones"
+    ],
+    [
+     "Con sus manos cosía túnicas y vestidos para las viudas.",
+     "papel"
+    ],
+    [
+     "Un día Dorcas se enfermó y murió. Todos estaban muy tristes, y mandaron llamar a Pedro.",
+     "lluvia"
+    ],
+    [
+     "Las viudas le mostraron, llorando, la ropa que Dorcas había hecho.",
+     "corazones"
+    ],
+    [
+     "Pedro se arrodilló, oró y dijo: Tabita, levántate. ¡Ella abrió los ojos y se sentó! Muchos creyeron en Jesús.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Tus manos pueden ayudar a otros, como las de Dorcas (Hechos 9:36–42)"
+  },
+  {
+   "id": "biblia-pablo-y-silas-cantan-en-la-carcel",
+   "idea": "cue-biblia",
+   "titulo": "Pablo y Silas cantan en la cárcel",
+   "tema": "Pablo y Silas en Filipos",
+   "descripcion": "Pablo y Silas, encerrados injustamente, cantan a Dios a medianoche; un terremoto abre las puertas y el carcelero cree",
+   "claves": "pablo silas cárcel filipos cantar himnos medianoche terremoto carcelero alabanza paul silas prison singing bible story",
+   "paleta": "noche",
+   "musica": "coral",
+   "partes": [
+    [
+     "En la ciudad de Filipos, Pablo y Silas fueron encerrados en la cárcel sin haber hecho nada malo.",
+     "cuadricula"
+    ],
+    [
+     "A medianoche, en vez de quejarse, oraban y cantaban himnos a Dios. Los otros presos los escuchaban.",
+     "notas"
+    ],
+    [
+     "De pronto hubo un gran terremoto. Las puertas se abrieron y las cadenas de todos se soltaron.",
+     "rayos"
+    ],
+    [
+     "El carcelero se asustó, pensando que todos habían escapado. Pablo le gritó: ¡Tranquilo, todos estamos aquí!",
+     "muneco"
+    ],
+    [
+     "El carcelero creyó en Jesús, se bautizó con toda su familia y se llenó de alegría.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Canta a Dios aun en los días difíciles (Hechos 16:22–34)"
+  },
+  {
+   "id": "biblia-pablo-y-el-naufragio",
+   "idea": "cue-biblia",
+   "titulo": "Pablo y el naufragio en Malta",
+   "tema": "el naufragio de Pablo",
+   "descripcion": "En una tormenta de muchos días, Pablo anima a todos porque confía en Dios, y todos llegan a salvo a la isla de Malta",
+   "claves": "pablo naufragio barco tormenta malta ángel ánimo confianza víbora todos salvos paul shipwreck bible story",
+   "paleta": "mar",
+   "musica": "coral",
+   "partes": [
+    [
+     "Pablo viajaba en barco hacia Roma. Una tormenta terrible duró muchos días, sin sol ni estrellas.",
+     "lluvia"
+    ],
+    [
+     "Todos perdieron la esperanza. Pero un ángel le dijo a Pablo: No temas, nadie perderá la vida.",
+     "rayos"
+    ],
+    [
+     "Pablo animó a todos: ¡Ánimo! Yo confío en Dios. Y les pidió que comieran para tener fuerzas.",
+     "muneco"
+    ],
+    [
+     "El barco encalló y se rompió, pero todos llegaron a tierra, nadando o sobre tablas. ¡No faltó nadie!",
+     "mar"
+    ],
+    [
+     "En la isla de Malta los recibieron con una fogata. Una víbora se prendió de la mano de Pablo, pero no le hizo daño.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "En medio de la tormenta, Dios cumple su palabra (Hechos 27:13–28:6)"
+  },
+  {
+   "id": "biblia-timoteo-aprende-la-biblia-de-nino",
+   "idea": "cue-biblia",
+   "titulo": "Timoteo aprende la Biblia de niño",
+   "tema": "la niñez de Timoteo",
+   "descripcion": "Timoteo aprende las Escrituras desde niño con su abuela Loida y su mamá Eunice, y luego acompaña a Pablo",
+   "claves": "timoteo niño abuela loida mamá eunice escrituras fe familia pablo ejemplo joven timothy childhood bible story",
+   "paleta": "papel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Timoteo creció en una casa donde se amaba a Dios. Su abuela Loida y su mamá Eunice tenían una fe sincera.",
+     "corazones"
+    ],
+    [
+     "Desde que era niño, ellas le enseñaron las Sagradas Escrituras.",
+     "papel"
+    ],
+    [
+     "Timoteo creció confiando en Dios, y todos hablaban bien de él.",
+     "carita"
+    ],
+    [
+     "El apóstol Pablo lo invitó a viajar con él para contar de Jesús en muchas ciudades.",
+     "mapa"
+    ],
+    [
+     "Pablo le escribió: Que nadie te menosprecie por ser joven; sé ejemplo en lo que dices y en lo que haces.",
+     "papel"
+    ]
+   ],
+   "moraleja": "Lo que aprendes de Dios desde niño te acompaña siempre (2 Timoteo 1:5; 2 Timoteo 3:14–15)"
+  }
+ ]
+}

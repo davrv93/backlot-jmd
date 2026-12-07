@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f5f7">
+<title>Backlot · Tu estudio</title>
+<link rel="stylesheet" href="/ui/board.css">
+<link rel="stylesheet" href="/ui/studio.css?v=1">
+<link rel="stylesheet" href="/ui/claves.css">
+<script src="/ui/vendor/gsap-3.15.1.min.js" defer></script>
+</head>
+<body class="studio-library">
+<a class="skip-link" href="#studio-content">Saltar a las producciones</a>
+<aside class="studio-side" aria-label="Navegación del estudio">
+  <a class="studio-brand" href="/" aria-label="Backlot, inicio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Backlot<span class="brand-caption">ESTUDIO DE PRODUCCIÓN</span></a>
+  <span class="side-label">TU ESPACIO</span>
+  <nav class="studio-nav" aria-label="Biblioteca">
+    <button type="button" data-view="all" aria-pressed="true"><span data-icon="library"></span>Producciones<span class="nav-count" id="navAll">0</span></button>
+    <button type="button" data-view="review" aria-pressed="false"><span data-icon="review"></span>Por revisar<span class="nav-count" id="navReview">0</span></button>
+    <button type="button" data-view="rendered" aria-pressed="false"><span data-icon="film"></span>Con video<span class="nav-count" id="navRendered">0</span></button>
+    <a class="studio-nav-link" href="/agente"><span data-icon="review"></span>Agente</a>
+    <a class="studio-nav-link" href="/local"><span data-icon="aperture"></span>Local · sin IA</a>
+    <a class="studio-nav-link" href="/claves"><span data-icon="review"></span>Claves y guía</a>
+  </nav>
+  <div class="side-note"><span data-icon="aperture"></span><strong>Un espacio para crear.</strong><p>De la primera idea al último corte, sigue cada parte de tu historia.</p></div>
+  <div class="side-foot"><span class="local-dot" aria-hidden="true"></span>Espacio local<span>OpenMontage</span></div>
+</aside>
+<main class="wrap studio-main" id="studio-content">
+  <header class="slate">
+    <div class="studio-breadcrumb">Tu estudio<span aria-hidden="true">/</span><strong>Producciones</strong></div>
+    <span class="chip" id="count"></span><div class="spacer"></div>
+    <span class="live idle" id="liveBadge"><span class="dot"></span><span id="liveText">En pausa</span></span>
+    <button class="nuevo" id="nuevo" type="button"><span aria-hidden="true">＋</span>Nuevo video</button>
+  </header>
+  <section class="studio-hero" aria-labelledby="studio-title">
+    <div class="hero-copy"><span class="studio-eyebrow">IDEAS QUE MERECEN PANTALLA</span><h1 id="studio-title">Tu próxima<br>gran historia.</h1><p>Un lugar para imaginar, dar forma y ver<br class="desktop-break"> cómo tu producción cobra vida.</p><div class="hero-status"><span class="hero-status-dot" aria-hidden="true"></span><span id="studio-summary">Preparando tu estudio…</span></div></div>
+    <div class="hero-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-frame frame-back"><span>01 / IDEA</span><div class="frame-lines"><i></i><i></i><i></i></div></div><div class="art-frame frame-front"><div class="frame-top"><span>BACKLOT ORIGINAL</span><span>REC <i></i></span></div><div class="art-aperture"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="frame-bottom">EVERY STORY STARTS HERE.<span>00:00:01:24</span></span></div><span class="art-caption">IMAGINA. PRODUCE. ESTRENA.</span></div>
+  </section>
+  <div id="aviso-claves"></div>
+  <div id="pendientes"></div>
+  <div id="guia"></div>
+  <section class="studio-collection" aria-labelledby="collection-title">
+    <div class="collection-title"><div><span class="studio-eyebrow">LA MESA DE TRABAJO</span><h2 id="collection-title">Tus producciones</h2></div><p id="collection-count" aria-live="polite"></p></div>
+    <div class="collection-tools"><div class="studio-segments" role="group" aria-label="Filtrar producciones"><button type="button" data-view="all" aria-pressed="true">Todas</button><button type="button" data-view="review" aria-pressed="false">Por revisar</button><button type="button" data-view="rendered" aria-pressed="false">Con video</button></div><label class="studio-search"><span data-icon="search"></span><input id="project-search" type="search" name="search" placeholder="Buscar producción…" aria-label="Buscar producción" autocomplete="off"></label><label class="studio-sort"><span class="sr-only">Ordenar producciones</span><select id="project-sort"><option value="recent">Más recientes</option><option value="title">Por nombre</option></select></label></div>
+    <div class="lib-grid" id="grid" aria-busy="true"></div>
+    <div class="studio-empty" id="library-empty" hidden><span data-icon="film"></span><h3 id="empty-title">Tu historia empieza aquí</h3><p id="empty-description">Crea el pedido de tu primer video para comenzar.</p><button type="button" id="clear-filters">Restablecer filtros</button></div>
+    <p class="studio-error" id="library-error" role="alert" hidden>No se pudo cargar la biblioteca. <button type="button" id="retry-library">Volver a intentar</button></p>
+  </section>
+  <footer class="studio-footer"><span>Backlot <span class="footer-divider">/</span> Un buen comienzo para una gran historia.</span><span>Hecho con OpenMontage</span></footer>
+</main>
+<script type="module" src="/ui/library.js"></script>
+<script type="module" src="/ui/aviso-claves.js"></script>
+</body>
+</html>

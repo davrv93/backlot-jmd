@@ -1,0 +1,6964 @@
+{
+ "categoria": "quiz",
+ "semillas": [
+  {
+   "id": "capitales-de-sudamerica",
+   "idea": "quiz-trivia",
+   "titulo": "Capitales de Sudamérica",
+   "tema": "capitales de Sudamérica",
+   "descripcion": "Trivia de geografía: adivina la capital de cada país de Sudamérica",
+   "claves": "trivia quiz capitales sudamérica países geografía preguntas capital ciudad south america capitals",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es la capital de Argentina?",
+     [
+      "Córdoba",
+      "Rosario",
+      "Mendoza",
+      "Buenos Aires"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es la capital de Colombia?",
+     [
+      "Medellín",
+      "Cali",
+      "Bogotá",
+      "Cartagena"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es la capital de Brasil?",
+     [
+      "Brasilia",
+      "Río de Janeiro",
+      "São Paulo",
+      "Salvador"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es la capital de Ecuador?",
+     [
+      "Quito",
+      "Guayaquil",
+      "Cuenca",
+      "Loja"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es la capital de Uruguay?",
+     [
+      "Salto",
+      "Montevideo",
+      "Colonia",
+      "Paysandú"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "capitales-del-mundo",
+   "idea": "quiz-trivia",
+   "titulo": "Capitales del mundo",
+   "tema": "capitales del mundo",
+   "descripcion": "Trivia con capitales de países de distintos continentes",
+   "claves": "trivia quiz capitales mundo países geografía japón australia canadá italia egipto world capitals",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es la capital de Japón?",
+     [
+      "Osaka",
+      "Kioto",
+      "Tokio",
+      "Seúl"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es la capital de Australia?",
+     [
+      "Sídney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la capital de Canadá?",
+     [
+      "Toronto",
+      "Ottawa",
+      "Montreal",
+      "Vancouver"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la capital de Italia?",
+     [
+      "Milán",
+      "Roma",
+      "Venecia",
+      "Nápoles"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la capital de Egipto?",
+     [
+      "Alejandría",
+      "Luxor",
+      "El Cairo",
+      "Asuán"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "capitales-de-departamentos-del-peru",
+   "idea": "quiz-trivia",
+   "titulo": "Capitales de departamentos del Perú",
+   "tema": "capitales del Perú",
+   "descripcion": "Trivia sobre las capitales de departamentos del norte, centro y oriente del Perú",
+   "claves": "trivia quiz perú departamentos capitales regiones trujillo iquitos huancayo chiclayo huaraz geografía",
+   "paleta": "papel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es la capital del departamento de La Libertad?",
+     [
+      "Trujillo",
+      "Chiclayo",
+      "Chimbote",
+      "Huaraz"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es la capital del departamento de Loreto?",
+     [
+      "Iquitos",
+      "Pucallpa",
+      "Tarapoto",
+      "Yurimaguas"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es la capital del departamento de Junín?",
+     [
+      "Huancayo",
+      "Tarma",
+      "Jauja",
+      "La Oroya"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es la capital del departamento de Lambayeque?",
+     [
+      "Jaén",
+      "Tumbes",
+      "Piura",
+      "Chiclayo"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es la capital del departamento de Áncash?",
+     [
+      "Chimbote",
+      "Caraz",
+      "Casma",
+      "Huaraz"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "capitales-del-sur-y-la-selva",
+   "idea": "quiz-trivia",
+   "titulo": "Capitales del sur y la selva del Perú",
+   "tema": "capitales de la selva",
+   "descripcion": "Trivia de capitales de departamentos de la selva y el sur del Perú",
+   "claves": "trivia quiz perú capitales selva madre de dios ucayali san martín apurímac amazonas departamentos",
+   "paleta": "selva",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es la capital del departamento de Madre de Dios?",
+     [
+      "Iñapari",
+      "Iquitos",
+      "Puerto Maldonado",
+      "Quillabamba"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es la capital del departamento de Ucayali?",
+     [
+      "Atalaya",
+      "Tingo María",
+      "Satipo",
+      "Pucallpa"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es la capital del departamento de San Martín?",
+     [
+      "Tarapoto",
+      "Moyobamba",
+      "Juanjuí",
+      "Rioja"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la capital del departamento de Apurímac?",
+     [
+      "Andahuaylas",
+      "Abancay",
+      "Chalhuanca",
+      "Ayacucho"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la capital del departamento de Amazonas?",
+     [
+      "Bagua",
+      "Jaén",
+      "Chachapoyas",
+      "Moyobamba"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "geografia-del-peru",
+   "idea": "quiz-trivia",
+   "titulo": "Geografía del Perú",
+   "tema": "geografía del Perú",
+   "descripcion": "Trivia sobre el mar, las fronteras, la montaña más alta, el Titicaca y el río Amazonas",
+   "claves": "trivia quiz geografía perú océano pacífico fronteras huascarán titicaca amazonas preguntas",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Qué océano baña la costa del Perú?",
+     [
+      "Atlántico",
+      "Índico",
+      "Pacífico",
+      "Ártico"
+     ],
+     2
+    ],
+    [
+     "¿Con cuántos países limita el Perú?",
+     [
+      "3",
+      "4",
+      "6",
+      "5"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es la montaña más alta del Perú?",
+     [
+      "Misti",
+      "Ausangate",
+      "Huascarán",
+      "Coropuna"
+     ],
+     2
+    ],
+    [
+     "¿Qué lago comparten el Perú y Bolivia?",
+     [
+      "Junín",
+      "Parinacochas",
+      "Titicaca",
+      "Sandoval"
+     ],
+     2
+    ],
+    [
+     "¿Qué río se forma por la unión del Marañón y el Ucayali?",
+     [
+      "Amazonas",
+      "Huallaga",
+      "Napo",
+      "Madre de Dios"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "lugares-famosos-del-peru",
+   "idea": "quiz-trivia",
+   "titulo": "Lugares famosos del Perú",
+   "tema": "lugares del Perú",
+   "descripcion": "Trivia sobre Machu Picchu, las líneas de Nasca, Chan Chan, Kuélap y el cañón del Colca",
+   "claves": "trivia quiz perú turismo machu picchu nasca chan chan kuélap colca lugares famosos viajes",
+   "paleta": "oro",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "¿En qué departamento está Machu Picchu?",
+     [
+      "Puno",
+      "Cusco",
+      "Apurímac",
+      "Ayacucho"
+     ],
+     1
+    ],
+    [
+     "¿En qué departamento están las líneas de Nasca?",
+     [
+      "Arequipa",
+      "Lima",
+      "Ayacucho",
+      "Ica"
+     ],
+     3
+    ],
+    [
+     "¿Qué cultura construyó la ciudadela de Chan Chan?",
+     [
+      "Inca",
+      "Chimú",
+      "Nasca",
+      "Paracas"
+     ],
+     1
+    ],
+    [
+     "¿En qué departamento está la fortaleza de Kuélap?",
+     [
+      "Cajamarca",
+      "San Martín",
+      "Loreto",
+      "Amazonas"
+     ],
+     3
+    ],
+    [
+     "¿En qué departamento está el cañón del Colca?",
+     [
+      "Arequipa",
+      "Cusco",
+      "Puno",
+      "Moquegua"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "el-sistema-solar",
+   "idea": "quiz-trivia",
+   "titulo": "El sistema solar",
+   "tema": "sistema solar",
+   "descripcion": "Trivia de astronomía escolar sobre los planetas del sistema solar",
+   "claves": "trivia quiz sistema solar planetas mercurio marte saturno júpiter espacio astronomía space planets",
+   "paleta": "noche",
+   "musica": "misterio",
+   "preguntas": [
+    [
+     "¿Cuál es el planeta más cercano al Sol?",
+     [
+      "Venus",
+      "Mercurio",
+      "Marte",
+      "Tierra"
+     ],
+     1
+    ],
+    [
+     "¿Qué planeta es conocido como el planeta rojo?",
+     [
+      "Júpiter",
+      "Venus",
+      "Marte",
+      "Saturno"
+     ],
+     2
+    ],
+    [
+     "¿Cuántos planetas tiene el sistema solar?",
+     [
+      "7",
+      "9",
+      "10",
+      "8"
+     ],
+     3
+    ],
+    [
+     "¿Qué planeta es famoso por sus grandes anillos?",
+     [
+      "Saturno",
+      "Mercurio",
+      "Marte",
+      "Venus"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es el planeta más grande del sistema solar?",
+     [
+      "Saturno",
+      "Júpiter",
+      "Tierra",
+      "Neptuno"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "la-tierra-y-la-luna",
+   "idea": "quiz-trivia",
+   "titulo": "La Tierra y la Luna",
+   "tema": "Tierra y Luna",
+   "descripcion": "Trivia sobre la Luna, la rotación, la traslación y el lugar de la Tierra junto al Sol",
+   "claves": "trivia quiz tierra luna sol rotación traslación satélite estrella día noche año ciencia",
+   "paleta": "noche",
+   "musica": "misterio",
+   "preguntas": [
+    [
+     "¿Cuál es el satélite natural de la Tierra?",
+     [
+      "La Luna",
+      "El Sol",
+      "Marte",
+      "Venus"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto tarda la Tierra en dar una vuelta al Sol?",
+     [
+      "Un mes",
+      "Un año",
+      "Un día",
+      "Una semana"
+     ],
+     1
+    ],
+    [
+     "¿Qué movimiento de la Tierra produce el día y la noche?",
+     [
+      "Traslación",
+      "Eclipse",
+      "Marea",
+      "Rotación"
+     ],
+     3
+    ],
+    [
+     "¿Qué lugar ocupa la Tierra en distancia al Sol?",
+     [
+      "Tercero",
+      "Primero",
+      "Segundo",
+      "Cuarto"
+     ],
+     0
+    ],
+    [
+     "¿Qué es el Sol?",
+     [
+      "Un planeta",
+      "Una estrella",
+      "Un cometa",
+      "Un satélite"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "el-cuerpo-humano",
+   "idea": "quiz-trivia",
+   "titulo": "El cuerpo humano",
+   "tema": "cuerpo humano",
+   "descripcion": "Trivia sobre huesos, órganos y dientes del cuerpo humano",
+   "claves": "trivia quiz cuerpo humano huesos piel fémur corazón dientes de leche anatomía salud body",
+   "paleta": "pastel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuántos huesos tiene el cuerpo de un adulto?",
+     [
+      "150",
+      "206",
+      "180",
+      "250"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es el órgano más grande del cuerpo?",
+     [
+      "El hígado",
+      "La piel",
+      "El corazón",
+      "El cerebro"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es el hueso más largo del cuerpo?",
+     [
+      "El húmero",
+      "El fémur",
+      "La tibia",
+      "El radio"
+     ],
+     1
+    ],
+    [
+     "¿Qué órgano bombea la sangre?",
+     [
+      "El pulmón",
+      "El hígado",
+      "El riñón",
+      "El corazón"
+     ],
+     3
+    ],
+    [
+     "¿Cuántos dientes de leche tiene un niño?",
+     [
+      "20",
+      "16",
+      "24",
+      "32"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "organos-y-sentidos",
+   "idea": "quiz-trivia",
+   "titulo": "Órganos y sentidos",
+   "tema": "órganos y sentidos",
+   "descripcion": "Trivia sobre pulmones, riñones, el olfato, el oído y el cráneo",
+   "claves": "trivia quiz órganos sentidos pulmones riñones olfato oído cráneo cuerpo humano ciencia",
+   "paleta": "pastel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Qué órganos usamos para respirar?",
+     [
+      "Los pulmones",
+      "Los riñones",
+      "El estómago",
+      "El hígado"
+     ],
+     0
+    ],
+    [
+     "¿Qué órganos filtran la sangre y forman la orina?",
+     [
+      "Los pulmones",
+      "Los riñones",
+      "El corazón",
+      "El páncreas"
+     ],
+     1
+    ],
+    [
+     "¿Con qué sentido percibimos los olores?",
+     [
+      "Gusto",
+      "Tacto",
+      "Oído",
+      "Olfato"
+     ],
+     3
+    ],
+    [
+     "¿Dónde está el hueso más pequeño del cuerpo?",
+     [
+      "En la mano",
+      "En el pie",
+      "En la nariz",
+      "En el oído"
+     ],
+     3
+    ],
+    [
+     "¿Qué hueso protege el cerebro?",
+     [
+      "La columna",
+      "Las costillas",
+      "La pelvis",
+      "El cráneo"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "animales-de-record",
+   "idea": "quiz-trivia",
+   "titulo": "Animales de récord",
+   "tema": "animales de récord",
+   "descripcion": "Trivia de animales récord: el más grande, el más rápido, el más alto y el ave más grande",
+   "claves": "trivia quiz animales récord ballena azul guepardo jirafa avestruz pulpo naturaleza animals",
+   "paleta": "selva",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es el animal más grande del mundo?",
+     [
+      "El elefante",
+      "El tiburón ballena",
+      "La jirafa",
+      "La ballena azul"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es el animal terrestre más rápido?",
+     [
+      "El guepardo",
+      "El león",
+      "El caballo",
+      "El avestruz"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es el animal más alto?",
+     [
+      "El elefante",
+      "El camello",
+      "El avestruz",
+      "La jirafa"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es el ave más grande del mundo?",
+     [
+      "El avestruz",
+      "El cóndor",
+      "El águila",
+      "El pelícano"
+     ],
+     0
+    ],
+    [
+     "¿Cuántos corazones tiene un pulpo?",
+     [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "patas-brazos-y-trompas",
+   "idea": "quiz-trivia",
+   "titulo": "Patas, brazos y trompas",
+   "tema": "anatomía animal",
+   "descripcion": "Trivia sobre cuántas patas tienen arañas e insectos, los brazos del pulpo y más",
+   "claves": "trivia quiz animales patas araña insecto pulpo trompa elefante murciélago mamífero naturaleza",
+   "paleta": "selva",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuántas patas tiene una araña?",
+     [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     2
+    ],
+    [
+     "¿Cuántas patas tiene un insecto?",
+     [
+      "4",
+      "8",
+      "6",
+      "10"
+     ],
+     2
+    ],
+    [
+     "¿Cuántos brazos tiene un pulpo?",
+     [
+      "6",
+      "10",
+      "8",
+      "12"
+     ],
+     2
+    ],
+    [
+     "¿Qué animal tiene trompa?",
+     [
+      "El rinoceronte",
+      "El hipopótamo",
+      "La jirafa",
+      "El elefante"
+     ],
+     3
+    ],
+    [
+     "¿Qué tipo de animal es el murciélago?",
+     [
+      "Ave",
+      "Reptil",
+      "Insecto",
+      "Mamífero"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "fauna-del-peru",
+   "idea": "quiz-trivia",
+   "titulo": "Fauna del Perú",
+   "tema": "fauna peruana",
+   "descripcion": "Trivia sobre el ave nacional, el escudo, el delfín rosado, el oso de anteojos y el cuy",
+   "claves": "trivia quiz perú animales fauna gallito de las rocas vicuña delfín rosado oso de anteojos cuy",
+   "paleta": "selva",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "¿Cuál es el ave nacional del Perú?",
+     [
+      "Cóndor andino",
+      "Colibrí",
+      "Gallito de las rocas",
+      "Pelícano"
+     ],
+     2
+    ],
+    [
+     "¿Qué animal aparece en el escudo del Perú?",
+     [
+      "La llama",
+      "El cóndor",
+      "La vicuña",
+      "El puma"
+     ],
+     2
+    ],
+    [
+     "¿Dónde vive el delfín rosado?",
+     [
+      "En el mar",
+      "En lagos andinos",
+      "En el desierto",
+      "En ríos amazónicos"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es el único oso nativo de Sudamérica?",
+     [
+      "Oso pardo",
+      "Oso polar",
+      "Oso de anteojos",
+      "Oso panda"
+     ],
+     2
+    ],
+    [
+     "¿Qué tipo de animal es el cuy?",
+     [
+      "Reptil",
+      "Roedor",
+      "Ave",
+      "Marsupial"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "animales-de-los-andes",
+   "idea": "quiz-trivia",
+   "titulo": "Animales de los Andes",
+   "tema": "animales andinos",
+   "descripcion": "Trivia sobre camélidos, el cóndor, la vizcacha y el puma de los Andes",
+   "claves": "trivia quiz animales andes sierra alpaca vicuña cóndor vizcacha puma camélidos perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "¿Cuál de estos animales es un camélido sudamericano?",
+     [
+      "La vizcacha",
+      "El puma",
+      "La alpaca",
+      "El cóndor"
+     ],
+     2
+    ],
+    [
+     "¿Qué ave andina se alimenta de animales muertos?",
+     [
+      "El cóndor",
+      "El colibrí",
+      "El flamenco",
+      "El gallito de las rocas"
+     ],
+     0
+    ],
+    [
+     "¿Qué roedor andino vive entre rocas y se parece a un conejo?",
+     [
+      "El zorrino",
+      "El venado",
+      "La vizcacha",
+      "El puma"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el camélido sudamericano más pequeño?",
+     [
+      "La llama",
+      "El guanaco",
+      "La vicuña",
+      "La alpaca"
+     ],
+     2
+    ],
+    [
+     "¿Qué felino salvaje vive en los Andes peruanos?",
+     [
+      "El león",
+      "El tigre",
+      "El leopardo",
+      "El puma"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ciencia-del-colegio",
+   "idea": "quiz-trivia",
+   "titulo": "Ciencia del colegio",
+   "tema": "ciencia escolar",
+   "descripcion": "Trivia de ciencia: el agua, su fórmula, la fotosíntesis y los estados de la materia",
+   "claves": "trivia quiz ciencia colegio agua hervir congelar fórmula fotosíntesis oxígeno materia science",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿A cuántos grados hierve el agua a nivel del mar?",
+     [
+      "50 °C",
+      "80 °C",
+      "120 °C",
+      "100 °C"
+     ],
+     3
+    ],
+    [
+     "¿A cuántos grados se congela el agua?",
+     [
+      "10 °C",
+      "-10 °C",
+      "4 °C",
+      "0 °C"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es la fórmula química del agua?",
+     [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+     ],
+     0
+    ],
+    [
+     "¿Qué gas liberan las plantas en la fotosíntesis?",
+     [
+      "Nitrógeno",
+      "Oxígeno",
+      "Helio",
+      "Dióxido de carbono"
+     ],
+     1
+    ],
+    [
+     "¿Cuáles son los tres estados más comunes de la materia?",
+     [
+      "Frío, tibio y caliente",
+      "Duro, blando y suave",
+      "Agua, aire y tierra",
+      "Sólido, líquido y gaseoso"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "elementos-quimicos",
+   "idea": "quiz-trivia",
+   "titulo": "Elementos químicos",
+   "tema": "símbolos químicos",
+   "descripcion": "Trivia sobre los símbolos químicos del oro, el hierro, el oxígeno y la plata",
+   "claves": "trivia quiz química elementos símbolos oro hierro oxígeno plata tabla periódica chemistry",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es el símbolo químico del oro?",
+     [
+      "Ag",
+      "Au",
+      "Or",
+      "Go"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es el símbolo químico del hierro?",
+     [
+      "Hi",
+      "Fe",
+      "Ir",
+      "F"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es el símbolo químico del oxígeno?",
+     [
+      "Ox",
+      "Oi",
+      "O",
+      "Xo"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el símbolo químico de la plata?",
+     [
+      "Pt",
+      "Pl",
+      "Au",
+      "Ag"
+     ],
+     3
+    ],
+    [
+     "¿Qué gas necesitamos respirar para vivir?",
+     [
+      "Helio",
+      "Nitrógeno",
+      "Oxígeno",
+      "Hidrógeno"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "plantas-y-naturaleza",
+   "idea": "quiz-trivia",
+   "titulo": "Plantas y naturaleza",
+   "tema": "plantas",
+   "descripcion": "Trivia sobre raíces, clorofila, fotosíntesis, abejas y cactus",
+   "claves": "trivia quiz plantas naturaleza raíz clorofila fotosíntesis abeja polinizar cactus botánica plants",
+   "paleta": "selva",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué parte de la planta absorbe el agua del suelo?",
+     [
+      "La flor",
+      "La raíz",
+      "La hoja",
+      "El fruto"
+     ],
+     1
+    ],
+    [
+     "¿Cómo se llama el pigmento verde de las plantas?",
+     [
+      "Clorofila",
+      "Melanina",
+      "Hemoglobina",
+      "Caroteno"
+     ],
+     0
+    ],
+    [
+     "¿Qué energía usan las plantas para la fotosíntesis?",
+     [
+      "El viento",
+      "La luz del sol",
+      "La sal",
+      "El sonido"
+     ],
+     1
+    ],
+    [
+     "¿Qué insecto poliniza flores y produce miel?",
+     [
+      "La abeja",
+      "La hormiga",
+      "La mosca",
+      "El grillo"
+     ],
+     0
+    ],
+    [
+     "¿Qué planta guarda agua en su tallo y vive en zonas secas?",
+     [
+      "El cactus",
+      "El helecho",
+      "El musgo",
+      "El nenúfar"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "trivia-de-cocina-peruana",
+   "idea": "quiz-trivia",
+   "titulo": "Trivia de cocina peruana",
+   "tema": "cocina peruana",
+   "descripcion": "Trivia sobre ceviche, chicha morada, juane, causa y papa a la huancaína",
+   "claves": "trivia quiz cocina peruana comida ceviche chicha morada juane causa huancaína ají gastronomía food",
+   "paleta": "limon",
+   "musica": "alegre",
+   "preguntas": [
+    [
+     "¿Con qué fruta se «cocina» el pescado del ceviche?",
+     [
+      "Naranja",
+      "Mango",
+      "Piña",
+      "Limón"
+     ],
+     3
+    ],
+    [
+     "¿Con qué maíz se prepara la chicha morada?",
+     [
+      "Maíz amarillo",
+      "Maíz morado",
+      "Maíz blanco",
+      "Maíz chulpe"
+     ],
+     1
+    ],
+    [
+     "¿En qué hojas se envuelve el juane?",
+     [
+      "Maíz",
+      "Bijao",
+      "Col",
+      "Lechuga"
+     ],
+     1
+    ],
+    [
+     "¿Qué tubérculo es la base de la causa limeña?",
+     [
+      "Yuca",
+      "Camote",
+      "Papa amarilla",
+      "Olluco"
+     ],
+     2
+    ],
+    [
+     "¿Qué ají da color a la papa a la huancaína?",
+     [
+      "Ají amarillo",
+      "Rocoto",
+      "Ají panca",
+      "Ají limo"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "postres-y-bebidas-del-peru",
+   "idea": "quiz-trivia",
+   "titulo": "Postres y bebidas del Perú",
+   "tema": "postres peruanos",
+   "descripcion": "Trivia sobre picarones, miel de chancaca, mazamorra morada y lúcuma",
+   "claves": "trivia quiz postres peruanos dulces picarones chancaca mazamorra morada lúcuma cocina peruana dessert",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "preguntas": [
+    [
+     "¿De qué se hace la masa tradicional de los picarones?",
+     [
+      "Zapallo y camote",
+      "Arroz y leche",
+      "Maíz morado",
+      "Quinua y maca"
+     ],
+     0
+    ],
+    [
+     "¿Con qué miel se bañan los picarones?",
+     [
+      "Miel de abeja",
+      "Leche condensada",
+      "Miel de chancaca",
+      "Manjar blanco"
+     ],
+     2
+    ],
+    [
+     "¿Qué postre se prepara con maíz morado y frutas?",
+     [
+      "Arroz con leche",
+      "Suspiro",
+      "Turrón",
+      "Mazamorra morada"
+     ],
+     3
+    ],
+    [
+     "¿Qué fruta peruana de pulpa amarilla y harinosa se usa en helados?",
+     [
+      "Lúcuma",
+      "Maracuyá",
+      "Granadilla",
+      "Tuna"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "continentes-y-oceanos",
+   "idea": "quiz-trivia",
+   "titulo": "Continentes y océanos",
+   "tema": "continentes y océanos",
+   "descripcion": "Trivia sobre el océano más grande, el continente más grande, África y la Antártida",
+   "claves": "trivia quiz continentes océanos pacífico asia áfrica atlántico antártida geografía mundo world",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es el océano más grande del mundo?",
+     [
+      "Atlántico",
+      "Índico",
+      "Pacífico",
+      "Ártico"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el continente más grande?",
+     [
+      "África",
+      "América",
+      "Asia",
+      "Europa"
+     ],
+     2
+    ],
+    [
+     "¿En qué continente está Kenia?",
+     [
+      "África",
+      "Asia",
+      "Europa",
+      "Oceanía"
+     ],
+     0
+    ],
+    [
+     "¿Qué océano separa América de Europa?",
+     [
+      "Pacífico",
+      "Índico",
+      "Atlántico",
+      "Antártico"
+     ],
+     2
+    ],
+    [
+     "¿Qué continente está cubierto casi todo de hielo?",
+     [
+      "Oceanía",
+      "Antártida",
+      "Europa",
+      "Asia"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "monumentos-del-mundo",
+   "idea": "quiz-trivia",
+   "titulo": "Monumentos del mundo",
+   "tema": "monumentos",
+   "descripcion": "Trivia sobre las pirámides de Giza, la Gran Muralla, el Coliseo, Chichén Itzá y la isla de Pascua",
+   "claves": "trivia quiz monumentos mundo pirámides gran muralla coliseo chichén itzá isla de pascua viajes historia",
+   "paleta": "oro",
+   "musica": "epico",
+   "preguntas": [
+    [
+     "¿En qué país están las pirámides de Giza?",
+     [
+      "México",
+      "Egipto",
+      "Perú",
+      "Grecia"
+     ],
+     1
+    ],
+    [
+     "¿En qué país está la Gran Muralla?",
+     [
+      "China",
+      "Japón",
+      "India",
+      "Corea del Sur"
+     ],
+     0
+    ],
+    [
+     "¿En qué ciudad está el Coliseo romano?",
+     [
+      "Atenas",
+      "Roma",
+      "Madrid",
+      "París"
+     ],
+     1
+    ],
+    [
+     "¿Qué cultura construyó Chichén Itzá?",
+     [
+      "Inca",
+      "Maya",
+      "Azteca",
+      "Olmeca"
+     ],
+     1
+    ],
+    [
+     "¿A qué país pertenece la isla de Pascua?",
+     [
+      "Perú",
+      "Ecuador",
+      "Argentina",
+      "Chile"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "trivia-de-deportes",
+   "idea": "quiz-trivia",
+   "titulo": "Trivia de deportes",
+   "tema": "deportes",
+   "descripcion": "Trivia sobre jugadores por equipo en fútbol, vóley y básquet, y los Juegos Olímpicos",
+   "claves": "trivia quiz deportes fútbol vóley básquet jugadores partido juegos olímpicos reglas sports",
+   "paleta": "neon",
+   "musica": "epico",
+   "preguntas": [
+    [
+     "¿Cuántos jugadores tiene en cancha un equipo de fútbol?",
+     [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     2
+    ],
+    [
+     "¿Cuántos jugadores tiene en cancha un equipo de vóley?",
+     [
+      "5",
+      "7",
+      "6",
+      "8"
+     ],
+     2
+    ],
+    [
+     "¿Cuántos jugadores tiene en cancha un equipo de básquet?",
+     [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     1
+    ],
+    [
+     "¿Cuántos minutos dura un partido de fútbol sin contar descuento?",
+     [
+      "90",
+      "60",
+      "80",
+      "100"
+     ],
+     0
+    ],
+    [
+     "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?",
+     [
+      "2",
+      "3",
+      "5",
+      "4"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ajedrez-y-juegos-de-mesa",
+   "idea": "quiz-trivia",
+   "titulo": "Ajedrez y juegos de mesa",
+   "tema": "juegos de mesa",
+   "descripcion": "Trivia sobre el tablero y las piezas de ajedrez, el dado y el dominó",
+   "claves": "trivia quiz ajedrez juegos de mesa tablero piezas caballo dado dominó fichas chess",
+   "paleta": "papel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuántas casillas tiene un tablero de ajedrez?",
+     [
+      "48",
+      "64",
+      "72",
+      "100"
+     ],
+     1
+    ],
+    [
+     "¿Con cuántas piezas empieza cada jugador de ajedrez?",
+     [
+      "12",
+      "14",
+      "20",
+      "16"
+     ],
+     3
+    ],
+    [
+     "¿Qué pieza de ajedrez se mueve en forma de L?",
+     [
+      "La torre",
+      "El alfil",
+      "La dama",
+      "El caballo"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto suman los puntos de las seis caras de un dado?",
+     [
+      "21",
+      "18",
+      "20",
+      "24"
+     ],
+     0
+    ],
+    [
+     "¿Cuántas fichas tiene un dominó de doble seis?",
+     [
+      "24",
+      "32",
+      "36",
+      "28"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "colores-y-arte",
+   "idea": "quiz-trivia",
+   "titulo": "Colores y arte",
+   "tema": "colores",
+   "descripcion": "Trivia sobre mezcla de colores y colores primarios tradicionales",
+   "claves": "trivia quiz colores arte pintura mezclar primarios verde naranja morado gris dibujo colors",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "preguntas": [
+    [
+     "¿Qué color sale al mezclar azul y amarillo?",
+     [
+      "Morado",
+      "Verde",
+      "Naranja",
+      "Marrón"
+     ],
+     1
+    ],
+    [
+     "¿Qué color sale al mezclar rojo y amarillo?",
+     [
+      "Naranja",
+      "Verde",
+      "Morado",
+      "Celeste"
+     ],
+     0
+    ],
+    [
+     "¿Qué color sale al mezclar rojo y azul?",
+     [
+      "Verde",
+      "Naranja",
+      "Celeste",
+      "Morado"
+     ],
+     3
+    ],
+    [
+     "¿Qué color sale al mezclar blanco y negro?",
+     [
+      "Gris",
+      "Marrón",
+      "Beige",
+      "Azul"
+     ],
+     0
+    ],
+    [
+     "¿Cuáles son los colores primarios tradicionales de la pintura?",
+     [
+      "Verde, morado y naranja",
+      "Blanco, negro y gris",
+      "Rosa, celeste y lila",
+      "Rojo, azul y amarillo"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "musica-e-instrumentos",
+   "idea": "quiz-trivia",
+   "titulo": "Música e instrumentos",
+   "tema": "instrumentos musicales",
+   "descripcion": "Trivia sobre la guitarra, la quena, el cajón, la zampoña y las notas musicales",
+   "claves": "trivia quiz música instrumentos guitarra quena cajón zampoña notas musicales andina music",
+   "paleta": "noche",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "¿Cuántas cuerdas tiene una guitarra clásica?",
+     [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     2
+    ],
+    [
+     "¿Qué tipo de instrumento es la quena?",
+     [
+      "De cuerda",
+      "De viento",
+      "De percusión",
+      "De teclado"
+     ],
+     1
+    ],
+    [
+     "¿Qué tipo de instrumento es el cajón peruano?",
+     [
+      "De viento",
+      "De percusión",
+      "De cuerda",
+      "De teclado"
+     ],
+     1
+    ],
+    [
+     "¿Cuántas notas musicales básicas hay (do, re, mi…)?",
+     [
+      "7",
+      "5",
+      "6",
+      "8"
+     ],
+     0
+    ],
+    [
+     "¿Qué instrumento andino está hecho de varios tubos de caña?",
+     [
+      "Charango",
+      "Zampoña",
+      "Cajón",
+      "Bombo"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "tiempo-y-calendario",
+   "idea": "quiz-trivia",
+   "titulo": "Tiempo y calendario",
+   "tema": "calendario",
+   "descripcion": "Trivia sobre el año bisiesto, los meses de 31 días, febrero y el verano en el Perú",
+   "claves": "trivia quiz tiempo calendario año bisiesto meses días febrero verano minutos estaciones",
+   "paleta": "pastel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuántos días tiene un año bisiesto?",
+     [
+      "360",
+      "364",
+      "366",
+      "365"
+     ],
+     2
+    ],
+    [
+     "¿Cuántos meses del año tienen 31 días?",
+     [
+      "5",
+      "7",
+      "6",
+      "8"
+     ],
+     1
+    ],
+    [
+     "¿Qué mes tiene menos días?",
+     [
+      "Abril",
+      "Febrero",
+      "Junio",
+      "Noviembre"
+     ],
+     1
+    ],
+    [
+     "¿En qué mes empieza el verano en el Perú?",
+     [
+      "Junio",
+      "Diciembre",
+      "Marzo",
+      "Setiembre"
+     ],
+     1
+    ],
+    [
+     "¿Cuántos minutos tiene un día completo?",
+     [
+      "1240",
+      "1400",
+      "2400",
+      "1440"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "banderas-del-mundo",
+   "idea": "quiz-trivia",
+   "titulo": "Banderas del mundo",
+   "tema": "banderas",
+   "descripcion": "Trivia sobre los colores y figuras de banderas del Perú, Japón, Brasil, Chile y Colombia",
+   "claves": "trivia quiz banderas países colores perú japón brasil chile colombia geografía flags",
+   "paleta": "sobrio",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿De qué colores es la bandera del Perú?",
+     [
+      "Azul y blanco",
+      "Rojo y blanco",
+      "Rojo y amarillo",
+      "Verde y blanco"
+     ],
+     1
+    ],
+    [
+     "¿Qué figura tiene en el centro la bandera de Japón?",
+     [
+      "Un círculo rojo",
+      "Una estrella",
+      "Un sol amarillo",
+      "Una luna"
+     ],
+     0
+    ],
+    [
+     "¿Qué país tiene una bandera verde con un rombo amarillo?",
+     [
+      "Colombia",
+      "Bolivia",
+      "Brasil",
+      "México"
+     ],
+     2
+    ],
+    [
+     "¿Qué país sudamericano tiene una estrella blanca en un cuadro azul?",
+     [
+      "Chile",
+      "Perú",
+      "Ecuador",
+      "Paraguay"
+     ],
+     0
+    ],
+    [
+     "¿Qué color ocupa la mitad superior de la bandera de Colombia?",
+     [
+      "Amarillo",
+      "Azul",
+      "Rojo",
+      "Verde"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "tecnologia-basica",
+   "idea": "quiz-trivia",
+   "titulo": "Tecnología básica",
+   "tema": "tecnología",
+   "descripcion": "Trivia sobre bits, bytes, el sistema binario, el teclado, el monitor y el microscopio",
+   "claves": "trivia quiz tecnología computadora bits bytes binario teclado monitor microscopio informática tech",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuántos bits tiene un byte?",
+     [
+      "2",
+      "4",
+      "8",
+      "16"
+     ],
+     2
+    ],
+    [
+     "¿Qué dos dígitos usa el sistema binario?",
+     [
+      "1 y 2",
+      "0 y 9",
+      "0 y 1",
+      "1 y 10"
+     ],
+     2
+    ],
+    [
+     "¿Qué dispositivo sirve para escribir texto en la computadora?",
+     [
+      "El monitor",
+      "El parlante",
+      "El teclado",
+      "La impresora"
+     ],
+     2
+    ],
+    [
+     "¿Qué parte de la computadora muestra la imagen?",
+     [
+      "El monitor",
+      "El teclado",
+      "El mouse",
+      "El micrófono"
+     ],
+     0
+    ],
+    [
+     "¿Qué instrumento sirve para ver objetos muy pequeños?",
+     [
+      "Microscopio",
+      "Telescopio",
+      "Periscopio",
+      "Estetoscopio"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "quiz-biblico-basico",
+   "idea": "quiz-trivia",
+   "titulo": "Quiz bíblico básico",
+   "tema": "Biblia",
+   "descripcion": "Trivia bíblica básica sobre el primer y el último libro, los mandamientos y los evangelios",
+   "claves": "trivia quiz biblia bíblico fe génesis apocalipsis mandamientos evangelios salmos iglesia escuela sabática",
+   "paleta": "oro",
+   "musica": "coral",
+   "preguntas": [
+    [
+     "¿Cuál es el primer libro de la Biblia?",
+     [
+      "Génesis",
+      "Éxodo",
+      "Salmos",
+      "Proverbios"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es el último libro de la Biblia?",
+     [
+      "Hechos",
+      "Romanos",
+      "Génesis",
+      "Apocalipsis"
+     ],
+     3
+    ],
+    [
+     "Según la Biblia, ¿cuántos mandamientos dio Dios en el monte Sinaí?",
+     [
+      "10",
+      "5",
+      "7",
+      "12"
+     ],
+     0
+    ],
+    [
+     "¿Cuántos evangelios hay en el Nuevo Testamento?",
+     [
+      "3",
+      "5",
+      "4",
+      "12"
+     ],
+     2
+    ],
+    [
+     "¿En qué parte de la Biblia está el libro de los Salmos?",
+     [
+      "Nuevo Testamento",
+      "Antiguo Testamento"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "instrumentos-de-medida",
+   "idea": "quiz-trivia",
+   "titulo": "Instrumentos de medida",
+   "tema": "instrumentos de medida",
+   "descripcion": "Trivia sobre qué mide el termómetro, el barómetro, la brújula, la balanza y el sismógrafo",
+   "claves": "trivia quiz instrumentos medir termómetro barómetro brújula balanza sismógrafo ciencia",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Qué instrumento mide la temperatura?",
+     [
+      "Barómetro",
+      "Termómetro",
+      "Balanza",
+      "Regla"
+     ],
+     1
+    ],
+    [
+     "¿Qué instrumento mide la presión del aire?",
+     [
+      "Termómetro",
+      "Cronómetro",
+      "Barómetro",
+      "Brújula"
+     ],
+     2
+    ],
+    [
+     "¿Qué instrumento indica el norte?",
+     [
+      "El reloj",
+      "La brújula",
+      "La balanza",
+      "La regla"
+     ],
+     1
+    ],
+    [
+     "¿Qué instrumento mide la masa de un objeto?",
+     [
+      "El termómetro",
+      "La regla",
+      "El reloj",
+      "La balanza"
+     ],
+     3
+    ],
+    [
+     "¿Qué instrumento registra los sismos?",
+     [
+      "Sismógrafo",
+      "Barómetro",
+      "Anemómetro",
+      "Pluviómetro"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "rios-desiertos-y-montanas",
+   "idea": "quiz-trivia",
+   "titulo": "Ríos, desiertos y montañas",
+   "tema": "geografía del mundo",
+   "descripcion": "Trivia de geografía mundial: el río más caudaloso, el Sahara, el Himalaya y los países más grandes",
+   "claves": "trivia quiz geografía mundo río amazonas sahara himalaya rusia brasil desierto montaña país grande",
+   "paleta": "mar",
+   "musica": "epico",
+   "preguntas": [
+    [
+     "¿Cuál es el río más caudaloso del mundo?",
+     [
+      "Nilo",
+      "Amazonas",
+      "Misisipi",
+      "Danubio"
+     ],
+     1
+    ],
+    [
+     "¿Qué gran desierto está en el norte de África?",
+     [
+      "Atacama",
+      "Gobi",
+      "Sahara",
+      "Sechura"
+     ],
+     2
+    ],
+    [
+     "¿En qué cordillera está la montaña más alta del mundo?",
+     [
+      "Andes",
+      "Alpes",
+      "Himalaya",
+      "Rocosas"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el país más grande del mundo por superficie?",
+     [
+      "Canadá",
+      "China",
+      "Rusia",
+      "Brasil"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el país más grande de Sudamérica?",
+     [
+      "Brasil",
+      "Argentina",
+      "Perú",
+      "Colombia"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "culturas-del-antiguo-peru",
+   "idea": "quiz-trivia",
+   "titulo": "Culturas del antiguo Perú",
+   "tema": "culturas antiguas",
+   "descripcion": "Trivia sobre incas, Paracas, Moche, Chavín y los quipus",
+   "claves": "trivia quiz historia perú culturas incas paracas moche chavín quipu antiguo perú preincas",
+   "paleta": "oro",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "¿Qué cultura construyó Machu Picchu?",
+     [
+      "Inca",
+      "Chimú",
+      "Moche",
+      "Nasca"
+     ],
+     0
+    ],
+    [
+     "¿Qué cultura es famosa por sus mantos y sus cirugías de cráneo?",
+     [
+      "Inca",
+      "Chimú",
+      "Paracas",
+      "Chavín"
+     ],
+     2
+    ],
+    [
+     "¿Qué cultura hizo los huacos retrato?",
+     [
+      "Moche",
+      "Nasca",
+      "Paracas",
+      "Inca"
+     ],
+     0
+    ],
+    [
+     "¿En qué departamento está Chavín de Huántar?",
+     [
+      "Cusco",
+      "Puno",
+      "Áncash",
+      "Junín"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se llamaba el sistema inca de cuerdas con nudos?",
+     [
+      "Ayllu",
+      "Quipu",
+      "Chasqui",
+      "Tambo"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-animales",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: animales",
+   "tema": "animales",
+   "descripcion": "Verdadero o falso sobre murciélagos, arañas, ballenas, pingüinos y ranas",
+   "claves": "verdadero falso quiz animales murciélago araña ballena pingüino rana naturaleza true false",
+   "paleta": "selva",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "El murciélago es un mamífero.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las arañas son insectos.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La ballena respira con pulmones.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Los pingüinos pueden volar.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La rana nace de un huevo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-cuerpo-humano",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: cuerpo humano",
+   "tema": "cuerpo humano",
+   "descripcion": "Verdadero o falso sobre el corazón, los huesos, los pulmones y la piel",
+   "claves": "verdadero falso quiz cuerpo humano corazón huesos pulmones fémur piel salud true false",
+   "paleta": "pastel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "El corazón es un músculo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Un adulto tiene 206 huesos.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Los pulmones sirven para digerir la comida.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El fémur es el hueso más pequeño del cuerpo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La piel es el órgano más grande del cuerpo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-el-espacio",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: el espacio",
+   "tema": "espacio",
+   "descripcion": "Verdadero o falso sobre el Sol, la Luna y los planetas",
+   "claves": "verdadero falso quiz espacio sol luna júpiter marte tierra planetas astronomía true false",
+   "paleta": "noche",
+   "musica": "misterio",
+   "preguntas": [
+    [
+     "El Sol es una estrella.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La Luna tiene luz propia.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Júpiter es el planeta más grande del sistema solar.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Marte es el planeta más cercano al Sol.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La Tierra gira alrededor del Sol.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-geografia-del-peru",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: geografía del Perú",
+   "tema": "geografía del Perú",
+   "descripcion": "Verdadero o falso sobre las fronteras, la capital, el Titicaca, el mar y el Huascarán",
+   "claves": "verdadero falso quiz geografía perú brasil lima titicaca atlántico huascarán áncash true false",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "El Perú limita con Brasil.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Arequipa es la capital del Perú.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El lago Titicaca está entre el Perú y Bolivia.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El Perú tiene costa en el océano Atlántico.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El Huascarán está en Áncash.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-cocina-peruana",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: cocina peruana",
+   "tema": "cocina peruana",
+   "descripcion": "Verdadero o falso sobre chicha morada, ceviche, causa, juane y anticuchos",
+   "claves": "verdadero falso quiz cocina peruana comida chicha morada ceviche causa juane anticucho true false",
+   "paleta": "limon",
+   "musica": "alegre",
+   "preguntas": [
+    [
+     "La chicha morada se hace con maíz morado.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El ceviche se prepara con jugo de naranja.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La causa se hace con papa amarilla.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El juane es un plato típico de la selva.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El anticucho tradicional es de pescado.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-ciencia",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: ciencia",
+   "tema": "ciencia",
+   "descripcion": "Verdadero o falso sobre el agua, el hielo, la fotosíntesis, el sonido y los imanes",
+   "claves": "verdadero falso quiz ciencia agua hielo fotosíntesis sonido luz imán colegio true false",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "El agua hierve a 100 °C a nivel del mar.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El hielo es agua en estado sólido.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las plantas absorben oxígeno para hacer la fotosíntesis.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El sonido viaja más rápido que la luz.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Los imanes atraen el hierro.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-ortografia",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: ortografía",
+   "tema": "ortografía",
+   "descripcion": "Verdadero o falso sobre tildes, esdrújulas, plurales y el uso de la b",
+   "claves": "verdadero falso quiz ortografía tilde acento esdrújulas plural lápiz caballo lenguaje true false",
+   "paleta": "papel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "La palabra «árbol» lleva tilde.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las palabras esdrújulas siempre llevan tilde.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La palabra «examen» lleva tilde.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El plural de «lápiz» es «lápices».",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La palabra «caballo» se escribe con v.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-matematica",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: matemática",
+   "tema": "matemática",
+   "descripcion": "Verdadero o falso sobre figuras, tablas, mitades y ángulos",
+   "claves": "verdadero falso quiz matemática triángulo multiplicar mitad hexágono ángulos números true false",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "Un triángulo tiene tres lados.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "7 × 8 = 54",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La mitad de 50 es 25.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Un hexágono tiene ocho lados.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Los ángulos de un triángulo suman 180 grados.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-el-mar",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: el mar",
+   "tema": "mar",
+   "descripcion": "Verdadero o falso sobre tiburones, delfines, caballitos de mar y estrellas de mar",
+   "claves": "verdadero falso quiz mar océano tiburón delfín caballito de mar estrella de mar sal true false",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "El tiburón es un pez.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El delfín es un pez.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El agua del mar es salada.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "En los caballitos de mar, el macho lleva las crías.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las estrellas de mar son peces.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-historia-del-peru",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: historia del Perú",
+   "tema": "historia del Perú",
+   "descripcion": "Verdadero o falso sobre Machu Picchu, Nasca, el Tahuantinsuyo, la independencia y Chan Chan",
+   "claves": "verdadero falso quiz historia perú incas machu picchu nasca cusco independencia chan chan chimú",
+   "paleta": "oro",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "Machu Picchu fue construido por los incas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las líneas de Nasca están en Cusco.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La capital del Tahuantinsuyo era Cusco.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La independencia del Perú se proclamó en 1821.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Chan Chan fue construida por los incas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-geografia-del-mundo",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: geografía del mundo",
+   "tema": "geografía mundial",
+   "descripcion": "Verdadero o falso sobre océanos, capitales, continentes y ríos",
+   "claves": "verdadero falso quiz geografía mundo pacífico brasilia australia amazonas tokio capitales true false",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "El océano Pacífico es el más grande del mundo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Brasilia es la capital de Brasil.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Australia es un país de Europa.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El Amazonas es el río más caudaloso del mundo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Tokio es la capital de China.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-plantas",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: plantas",
+   "tema": "plantas",
+   "descripcion": "Verdadero o falso sobre raíces, flores, clorofila, cactus y hongos",
+   "claves": "verdadero falso quiz plantas raíces flores clorofila cactus hongos naturaleza botánica true false",
+   "paleta": "selva",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "Las raíces absorben agua del suelo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Todas las plantas tienen flores.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La clorofila da el color verde a las plantas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Los cactus guardan agua en sus tallos.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Los hongos son plantas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-tecnologia",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: tecnología",
+   "tema": "tecnología",
+   "descripcion": "Verdadero o falso sobre bytes, teclado, monitor, sistema binario e impresora",
+   "claves": "verdadero falso quiz tecnología computadora byte bits teclado monitor binario impresora true false",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "Un byte tiene 8 bits.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El teclado es un dispositivo de salida.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El monitor muestra la información en pantalla.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El sistema binario usa los dígitos 0 y 1.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La impresora es un dispositivo de entrada.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-deportes",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: deportes",
+   "tema": "deportes",
+   "descripcion": "Verdadero o falso sobre jugadores por equipo, la maratón y los Juegos Olímpicos",
+   "claves": "verdadero falso quiz deportes fútbol vóley básquet maratón juegos olímpicos jugadores true false",
+   "paleta": "neon",
+   "musica": "epico",
+   "preguntas": [
+    [
+     "Un equipo de fútbol juega con 11 jugadores en cancha.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "En el vóley cada equipo tiene 8 jugadores en cancha.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Una maratón mide unos 42 kilómetros.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "En el básquet cada equipo tiene 5 jugadores en cancha.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Los Juegos Olímpicos de verano se celebran cada dos años.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-animales-del-peru",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: animales del Perú",
+   "tema": "fauna peruana",
+   "descripcion": "Verdadero o falso sobre el gallito de las rocas, el cóndor, la vicuña, el delfín rosado y el cuy",
+   "claves": "verdadero falso quiz perú animales gallito de las rocas cóndor vicuña delfín rosado cuy fauna",
+   "paleta": "selva",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "El gallito de las rocas es el ave nacional del Perú.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El cóndor es un mamífero.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La vicuña aparece en el escudo del Perú.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El delfín rosado vive en ríos de la Amazonía.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El cuy es un reptil.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-musica",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: música",
+   "tema": "música",
+   "descripcion": "Verdadero o falso sobre la quena, el cajón, la guitarra, el charango y las notas",
+   "claves": "verdadero falso quiz música instrumentos quena cajón guitarra charango notas musicales true false",
+   "paleta": "noche",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "La quena es un instrumento de viento.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El cajón es un instrumento de cuerda.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Una guitarra clásica tiene seis cuerdas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El charango es un instrumento de percusión.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Las notas musicales básicas son siete.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-colores",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: colores",
+   "tema": "colores",
+   "descripcion": "Verdadero o falso sobre mezclas de colores y colores primarios",
+   "claves": "verdadero falso quiz colores mezclar pintura primarios verde naranja gris arte true false",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "preguntas": [
+    [
+     "El azul y el amarillo forman verde.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El rojo y el azul forman naranja.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El blanco y el negro forman gris.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El rojo es un color primario.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El verde es un color primario en la pintura tradicional.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-tiempo-y-calendario",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: tiempo y calendario",
+   "tema": "calendario",
+   "descripcion": "Verdadero o falso sobre meses, febrero, horas, años bisiestos y semanas",
+   "claves": "verdadero falso quiz tiempo calendario meses febrero hora minutos bisiesto semana true false",
+   "paleta": "pastel",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "Un año tiene 12 meses.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Febrero tiene 31 días.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Una hora tiene 60 minutos.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Un año bisiesto tiene 366 días.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Una semana tiene 8 días.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-el-agua",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: el agua",
+   "tema": "agua",
+   "descripcion": "Verdadero o falso sobre el agua: congelación, fórmula, nubes, evaporación y agua de mar",
+   "claves": "verdadero falso quiz agua hielo fórmula nubes evaporación lluvia mar ciclo del agua true false",
+   "paleta": "mar",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "El agua se congela a 0 °C.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La fórmula del agua es H2O.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las nubes están formadas por gotitas de agua o cristales de hielo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La evaporación convierte el vapor en lluvia.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El agua del mar se puede tomar sin problema.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-habitos-saludables",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: hábitos saludables",
+   "tema": "hábitos saludables",
+   "descripcion": "Verdadero o falso sobre agua, lavado de manos, sueño, frutas y golosinas",
+   "claves": "verdadero falso quiz salud hábitos saludables agua manos dormir frutas vitaminas golosinas true false",
+   "paleta": "limon",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "Tomar agua ayuda a mantener el cuerpo hidratado.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Lavarse las manos ayuda a prevenir enfermedades.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Dormir poco mejora la concentración.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Las frutas aportan vitaminas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las golosinas son la mejor fuente de vitaminas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-el-planeta-tierra",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: el planeta Tierra",
+   "tema": "planeta Tierra",
+   "descripcion": "Verdadero o falso sobre la rotación, el orden de los planetas, el ecuador y las estaciones en el Perú",
+   "claves": "verdadero falso quiz tierra planeta rotación ecuador hemisferio sur estaciones invierno verano perú",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "La Tierra tarda un día en girar sobre sí misma.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La Tierra es el cuarto planeta desde el Sol.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El ecuador divide la Tierra en hemisferio norte y sur.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La mayor parte del Perú está en el hemisferio sur.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "En el Perú, el invierno empieza en diciembre.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-capitales",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: capitales",
+   "tema": "capitales",
+   "descripcion": "Verdadero o falso sobre capitales de Francia, Portugal, Colombia, Australia y Ecuador",
+   "claves": "verdadero falso quiz capitales países parís madrid bogotá sídney quito geografía true false",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "París es la capital de Francia.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Madrid es la capital de Portugal.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Bogotá es la capital de Colombia.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Sídney es la capital de Australia.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Quito es la capital de Ecuador.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-bichitos",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: bichitos",
+   "tema": "insectos",
+   "descripcion": "Verdadero o falso sobre insectos, orugas, arañas, hormigas y caracoles",
+   "claves": "verdadero falso quiz insectos bichos patas mariposa oruga araña hormiga caracol niños true false",
+   "paleta": "limon",
+   "musica": "infantil",
+   "preguntas": [
+    [
+     "Los insectos tienen seis patas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La mariposa antes fue una oruga.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las arañas tienen ocho patas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Las hormigas viven solas, sin colonia.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El caracol es un insecto.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-ingles-basico",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: inglés básico",
+   "tema": "inglés básico",
+   "descripcion": "Verdadero o falso con palabras básicas en inglés: colores, animales, saludos y números",
+   "claves": "verdadero falso quiz inglés básico vocabulario red dog thank you monday seven english true false",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "preguntas": [
+    [
+     "«Red» significa rojo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "«Dog» significa gato.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "«Thank you» significa gracias.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "«Monday» significa domingo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "«Seven» es el número siete.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "vf-culturas-andinas",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: culturas andinas",
+   "tema": "culturas andinas",
+   "descripcion": "Verdadero o falso sobre quipus, Paracas, los moches, Kuélap y Caral",
+   "claves": "verdadero falso quiz historia perú culturas andinas quipu paracas moche kuélap caral incas preincas",
+   "paleta": "oro",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "Los incas usaban quipus para registrar información.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La cultura Paracas es famosa por sus mantos.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Los moches construyeron Machu Picchu.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Kuélap está en el departamento de Amazonas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Caral es más reciente que el imperio inca.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-monumentos",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: monumentos",
+   "tema": "monumentos",
+   "descripcion": "Verdadero o falso sobre pirámides, la Gran Muralla, el Coliseo, Chichén Itzá y la isla de Pascua",
+   "claves": "verdadero falso quiz monumentos mundo pirámides egipto gran muralla coliseo chichén itzá isla de pascua",
+   "paleta": "oro",
+   "musica": "epico",
+   "preguntas": [
+    [
+     "Las pirámides de Giza están en Egipto.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La Gran Muralla está en Japón.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "El Coliseo está en Roma.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Chichén Itzá fue construida por los mayas.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "La isla de Pascua pertenece al Perú.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-luz-sonido-y-energia",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: luz, sonido y energía",
+   "tema": "luz y energía",
+   "descripcion": "Verdadero o falso sobre la luz, el sonido en el espacio, la energía solar, los imanes y los metales",
+   "claves": "verdadero falso quiz física luz sonido vacío energía solar renovable imán metales electricidad true false",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "La luz viaja más rápido que el sonido.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El sonido puede viajar en el vacío del espacio.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "La energía solar es una energía renovable.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Un imán tiene polo norte y polo sur.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Los metales son malos conductores de la electricidad.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "vf-numeros",
+   "idea": "quiz-vf",
+   "titulo": "Verdadero o falso: números",
+   "tema": "números",
+   "descripcion": "Verdadero o falso sobre números primos, la docena, el metro y los números romanos",
+   "claves": "verdadero falso quiz números primos docena metro centímetros romanos matemática true false",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "El 2 es el único número primo par.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El 9 es un número primo.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ],
+    [
+     "Una docena son 12 unidades.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "Un metro tiene 100 centímetros.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     0
+    ],
+    [
+     "El número romano X vale 5.",
+     [
+      "Verdadero",
+      "Falso"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "reto-tabla-del-7",
+   "idea": "quiz-mate",
+   "titulo": "Reto: tabla del 7",
+   "tema": "tabla del 7",
+   "descripcion": "Cálculo mental con la tabla de multiplicar del 7",
+   "claves": "cálculo mental matemáticas tabla del 7 multiplicar multiplicación reto números quiz math",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 7 × 6?",
+     [
+      "42",
+      "36",
+      "48",
+      "49"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 7 × 8?",
+     [
+      "54",
+      "56",
+      "58",
+      "63"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 7 × 9?",
+     [
+      "63",
+      "56",
+      "64",
+      "72"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 7 × 7?",
+     [
+      "42",
+      "47",
+      "56",
+      "49"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 7 × 12?",
+     [
+      "74",
+      "82",
+      "96",
+      "84"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "reto-tabla-del-8",
+   "idea": "quiz-mate",
+   "titulo": "Reto: tabla del 8",
+   "tema": "tabla del 8",
+   "descripcion": "Cálculo mental con la tabla de multiplicar del 8",
+   "claves": "cálculo mental matemáticas tabla del 8 multiplicar multiplicación reto números quiz math",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 8 × 4?",
+     [
+      "24",
+      "28",
+      "32",
+      "36"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 8 × 7?",
+     [
+      "54",
+      "63",
+      "64",
+      "56"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 8 × 9?",
+     [
+      "64",
+      "76",
+      "81",
+      "72"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 8 × 6?",
+     [
+      "42",
+      "46",
+      "54",
+      "48"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 8 × 11?",
+     [
+      "81",
+      "88",
+      "86",
+      "96"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "reto-tabla-del-9",
+   "idea": "quiz-mate",
+   "titulo": "Reto: tabla del 9",
+   "tema": "tabla del 9",
+   "descripcion": "Cálculo mental con la tabla de multiplicar del 9",
+   "claves": "cálculo mental matemáticas tabla del 9 multiplicar multiplicación reto números quiz math",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 9 × 3?",
+     [
+      "24",
+      "29",
+      "27",
+      "36"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 9 × 6?",
+     [
+      "45",
+      "56",
+      "63",
+      "54"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 9 × 8?",
+     [
+      "63",
+      "64",
+      "81",
+      "72"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 9 × 9?",
+     [
+      "72",
+      "89",
+      "99",
+      "81"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 9 × 12?",
+     [
+      "98",
+      "106",
+      "118",
+      "108"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "reto-tabla-del-6",
+   "idea": "quiz-mate",
+   "titulo": "Reto: tabla del 6",
+   "tema": "tabla del 6",
+   "descripcion": "Cálculo mental con la tabla de multiplicar del 6",
+   "claves": "cálculo mental matemáticas tabla del 6 multiplicar multiplicación reto números quiz math",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 6 × 4?",
+     [
+      "18",
+      "26",
+      "30",
+      "24"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 6 × 7?",
+     [
+      "36",
+      "42",
+      "44",
+      "48"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 6 × 8?",
+     [
+      "42",
+      "48",
+      "46",
+      "54"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 6 × 9?",
+     [
+      "48",
+      "56",
+      "54",
+      "63"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 6 × 6?",
+     [
+      "36",
+      "30",
+      "32",
+      "42"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sumas-rapidas",
+   "idea": "quiz-mate",
+   "titulo": "Sumas rápidas",
+   "tema": "sumas",
+   "descripcion": "Cálculo mental con sumas de dos y tres cifras",
+   "claves": "cálculo mental matemáticas sumas sumar adición rápido reto números quiz math addition",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 25 + 38?",
+     [
+      "53",
+      "61",
+      "63",
+      "73"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 47 + 36?",
+     [
+      "73",
+      "81",
+      "84",
+      "83"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 59 + 27?",
+     [
+      "86",
+      "76",
+      "84",
+      "96"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 64 + 19?",
+     [
+      "73",
+      "82",
+      "83",
+      "93"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 128 + 45?",
+     [
+      "163",
+      "173",
+      "172",
+      "183"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "restas-rapidas",
+   "idea": "quiz-mate",
+   "titulo": "Restas rápidas",
+   "tema": "restas",
+   "descripcion": "Cálculo mental con restas de dos y tres cifras",
+   "claves": "cálculo mental matemáticas restas restar sustracción rápido reto números quiz math subtraction",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 82 − 37?",
+     [
+      "35",
+      "44",
+      "55",
+      "45"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 100 − 46?",
+     [
+      "54",
+      "44",
+      "56",
+      "64"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 73 − 28?",
+     [
+      "35",
+      "51",
+      "55",
+      "45"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 150 − 75?",
+     [
+      "65",
+      "85",
+      "125",
+      "75"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 91 − 59?",
+     [
+      "22",
+      "32",
+      "38",
+      "42"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dobles-mitades-y-triples",
+   "idea": "quiz-mate",
+   "titulo": "Dobles, mitades y triples",
+   "tema": "dobles y mitades",
+   "descripcion": "Cálculo mental con el doble, la mitad y el triple de un número",
+   "claves": "cálculo mental matemáticas doble mitad triple dividir multiplicar reto números quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es el doble de 35?",
+     [
+      "70",
+      "60",
+      "65",
+      "75"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es la mitad de 84?",
+     [
+      "41",
+      "44",
+      "42",
+      "48"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el doble de 125?",
+     [
+      "225",
+      "250",
+      "240",
+      "260"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la mitad de 150?",
+     [
+      "65",
+      "70",
+      "75",
+      "85"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el triple de 15?",
+     [
+      "30",
+      "35",
+      "55",
+      "45"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "divisiones-exactas",
+   "idea": "quiz-mate",
+   "titulo": "Divisiones exactas",
+   "tema": "divisiones",
+   "descripcion": "Cálculo mental con divisiones exactas de las tablas",
+   "claves": "cálculo mental matemáticas división dividir divisiones exactas tablas reto números quiz division",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 56 ÷ 8?",
+     [
+      "6",
+      "8",
+      "7",
+      "9"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 81 ÷ 9?",
+     [
+      "9",
+      "7",
+      "8",
+      "11"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 72 ÷ 6?",
+     [
+      "11",
+      "13",
+      "14",
+      "12"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 144 ÷ 12?",
+     [
+      "11",
+      "12",
+      "13",
+      "14"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 63 ÷ 7?",
+     [
+      "7",
+      "9",
+      "8",
+      "11"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "porcentajes-faciles",
+   "idea": "quiz-mate",
+   "titulo": "Porcentajes fáciles",
+   "tema": "porcentajes",
+   "descripcion": "Cálculo mental con porcentajes sencillos: 10, 20, 25, 50 y 75 por ciento",
+   "claves": "cálculo mental matemáticas porcentaje por ciento descuento 10 50 25 reto quiz percent",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es el 10 % de 250?",
+     [
+      "25",
+      "20",
+      "30",
+      "50"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es el 50 % de 90?",
+     [
+      "40",
+      "50",
+      "45",
+      "55"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es el 25 % de 80?",
+     [
+      "16",
+      "25",
+      "40",
+      "20"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es el 20 % de 150?",
+     [
+      "30",
+      "15",
+      "20",
+      "50"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es el 75 % de 40?",
+     [
+      "20",
+      "25",
+      "30",
+      "35"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "cuanto-es-tu-vuelto",
+   "idea": "quiz-mate",
+   "titulo": "¿Cuánto es tu vuelto?",
+   "tema": "vuelto en soles",
+   "descripcion": "Cálculo mental de vueltos y pagos en soles en compras del día a día",
+   "claves": "cálculo mental matemáticas vuelto soles dinero compras pagar bodega mercado reto quiz money",
+   "paleta": "oro",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "Compras pan por S/ 3.50 y pagas con S/ 10. ¿Cuánto es tu vuelto?",
+     [
+      "S/ 5.50",
+      "S/ 7.50",
+      "S/ 6.50",
+      "S/ 6"
+     ],
+     2
+    ],
+    [
+     "Un jugo cuesta S/ 7 y pagas con S/ 20. ¿Cuánto te devuelven?",
+     [
+      "S/ 12",
+      "S/ 14",
+      "S/ 13",
+      "S/ 17"
+     ],
+     2
+    ],
+    [
+     "Gastas S/ 12.50 y pagas con S/ 50. ¿Cuál es tu vuelto?",
+     [
+      "S/ 38.50",
+      "S/ 37.50",
+      "S/ 37",
+      "S/ 32.50"
+     ],
+     1
+    ],
+    [
+     "Compras 3 panes de S/ 0.50 cada uno. ¿Cuánto pagas?",
+     [
+      "S/ 1",
+      "S/ 1.50",
+      "S/ 2",
+      "S/ 1.20"
+     ],
+     1
+    ],
+    [
+     "Un menú cuesta S/ 15 y pagas con S/ 100. ¿Cuánto es tu vuelto?",
+     [
+      "S/ 75",
+      "S/ 80",
+      "S/ 95",
+      "S/ 85"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "fracciones-de-una-cantidad",
+   "idea": "quiz-mate",
+   "titulo": "Fracciones de una cantidad",
+   "tema": "fracciones",
+   "descripcion": "Cálculo mental de fracciones de un número: mitad, cuarto, tres cuartos, tercio y dos quintos",
+   "claves": "cálculo mental matemáticas fracciones mitad cuarto tercio quinto cantidad reto quiz fractions",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 1/2 de 30?",
+     [
+      "15",
+      "10",
+      "12",
+      "20"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 1/4 de 100?",
+     [
+      "20",
+      "40",
+      "50",
+      "25"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 3/4 de 40?",
+     [
+      "25",
+      "32",
+      "30",
+      "35"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 1/3 de 27?",
+     [
+      "6",
+      "7",
+      "12",
+      "9"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 2/5 de 50?",
+     [
+      "10",
+      "25",
+      "20",
+      "30"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "numeros-al-cuadrado",
+   "idea": "quiz-mate",
+   "titulo": "Números al cuadrado",
+   "tema": "cuadrados",
+   "descripcion": "Cálculo mental de números al cuadrado",
+   "claves": "cálculo mental matemáticas cuadrado potencia elevar al cuadrado reto números quiz squares",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 5 al cuadrado?",
+     [
+      "25",
+      "10",
+      "20",
+      "30"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 9 al cuadrado?",
+     [
+      "18",
+      "72",
+      "90",
+      "81"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 12 al cuadrado?",
+     [
+      "144",
+      "124",
+      "132",
+      "154"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 11 al cuadrado?",
+     [
+      "111",
+      "112",
+      "121",
+      "131"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 15 al cuadrado?",
+     [
+      "150",
+      "225",
+      "215",
+      "255"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "operaciones-combinadas",
+   "idea": "quiz-mate",
+   "titulo": "Operaciones combinadas",
+   "tema": "jerarquía de operaciones",
+   "descripcion": "Cálculo mental con operaciones combinadas: primero multiplicaciones, divisiones y paréntesis",
+   "claves": "cálculo mental matemáticas operaciones combinadas jerarquía paréntesis multiplicar primero reto quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 3 + 4 × 2?",
+     [
+      "9",
+      "10",
+      "11",
+      "14"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 20 − 6 ÷ 2?",
+     [
+      "7",
+      "13",
+      "14",
+      "17"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es (5 + 3) × 4?",
+     [
+      "17",
+      "28",
+      "32",
+      "36"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 10 × 2 + 5 × 3?",
+     [
+      "30",
+      "35",
+      "45",
+      "75"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 36 ÷ (4 + 2)?",
+     [
+      "6",
+      "8",
+      "11",
+      "12"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "horas-minutos-y-segundos",
+   "idea": "quiz-mate",
+   "titulo": "Horas, minutos y segundos",
+   "tema": "tiempo",
+   "descripcion": "Cálculo mental para convertir horas, minutos, segundos y días",
+   "claves": "cálculo mental matemáticas horas minutos segundos días convertir tiempo reto quiz time",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuántos minutos hay en 2 horas?",
+     [
+      "100",
+      "140",
+      "120",
+      "200"
+     ],
+     2
+    ],
+    [
+     "¿Cuántos minutos son tres cuartos de hora?",
+     [
+      "30",
+      "45",
+      "40",
+      "75"
+     ],
+     1
+    ],
+    [
+     "¿Cuántos segundos hay en 3 minutos?",
+     [
+      "120",
+      "150",
+      "180",
+      "300"
+     ],
+     2
+    ],
+    [
+     "¿Cuántas horas son 180 minutos?",
+     [
+      "2",
+      "4",
+      "3",
+      "18"
+     ],
+     2
+    ],
+    [
+     "¿Cuántas horas hay en 3 días?",
+     [
+      "48",
+      "60",
+      "96",
+      "72"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "medidas-y-unidades",
+   "idea": "quiz-mate",
+   "titulo": "Medidas y unidades",
+   "tema": "unidades de medida",
+   "descripcion": "Cálculo mental para convertir metros, centímetros, gramos, litros y kilómetros",
+   "claves": "cálculo mental matemáticas medidas unidades metro centímetro kilo gramo litro kilómetro convertir quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuántos centímetros hay en 2 metros?",
+     [
+      "20",
+      "100",
+      "2000",
+      "200"
+     ],
+     3
+    ],
+    [
+     "¿Cuántos gramos hay en medio kilo?",
+     [
+      "500",
+      "50",
+      "250",
+      "5000"
+     ],
+     0
+    ],
+    [
+     "¿Cuántos metros hay en 3 kilómetros?",
+     [
+      "30",
+      "3000",
+      "300",
+      "30000"
+     ],
+     1
+    ],
+    [
+     "¿Cuántos mililitros hay en 1 litro?",
+     [
+      "10",
+      "100",
+      "500",
+      "1000"
+     ],
+     3
+    ],
+    [
+     "¿Cuántos milímetros hay en 5 centímetros?",
+     [
+      "5",
+      "50",
+      "15",
+      "500"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "multiplicar-por-10-y-100",
+   "idea": "quiz-mate",
+   "titulo": "Multiplica por 10 y por 100",
+   "tema": "multiplicar por 10",
+   "descripcion": "Cálculo mental multiplicando y dividiendo por 10 y por 100",
+   "claves": "cálculo mental matemáticas multiplicar por 10 por 100 dividir ceros reto números quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 45 × 10?",
+     [
+      "145",
+      "450",
+      "405",
+      "4500"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 7 × 100?",
+     [
+      "70",
+      "107",
+      "7000",
+      "700"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 36 × 100?",
+     [
+      "136",
+      "360",
+      "36000",
+      "3600"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 250 × 10?",
+     [
+      "260",
+      "2050",
+      "2500",
+      "25000"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 1200 ÷ 10?",
+     [
+      "120",
+      "12",
+      "1190",
+      "12000"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "sumas-de-tres-numeros",
+   "idea": "quiz-mate",
+   "titulo": "Sumas de tres números",
+   "tema": "sumas de tres",
+   "descripcion": "Cálculo mental sumando tres números seguidos",
+   "claves": "cálculo mental matemáticas sumas tres números sumar rápido reto quiz addition",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 15 + 25 + 30?",
+     [
+      "60",
+      "65",
+      "80",
+      "70"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 12 + 18 + 20?",
+     [
+      "40",
+      "48",
+      "50",
+      "52"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 45 + 35 + 20?",
+     [
+      "90",
+      "95",
+      "110",
+      "100"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 9 + 16 + 25?",
+     [
+      "40",
+      "45",
+      "50",
+      "52"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 100 + 250 + 75?",
+     [
+      "425",
+      "325",
+      "415",
+      "435"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "numeros-romanos",
+   "idea": "quiz-mate",
+   "titulo": "Números romanos",
+   "tema": "números romanos",
+   "descripcion": "Reto para leer números romanos: XV, XL, IX, LX y C",
+   "claves": "cálculo mental matemáticas números romanos leer convertir xv xl ix lx reto quiz roman numerals",
+   "paleta": "oro",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Qué número es XV?",
+     [
+      "15",
+      "5",
+      "10",
+      "16"
+     ],
+     0
+    ],
+    [
+     "¿Qué número es XL?",
+     [
+      "35",
+      "60",
+      "40",
+      "90"
+     ],
+     2
+    ],
+    [
+     "¿Qué número es IX?",
+     [
+      "4",
+      "11",
+      "19",
+      "9"
+     ],
+     3
+    ],
+    [
+     "¿Qué número es LX?",
+     [
+      "40",
+      "60",
+      "55",
+      "110"
+     ],
+     1
+    ],
+    [
+     "¿Qué número es C?",
+     [
+      "50",
+      "500",
+      "100",
+      "1000"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "que-numero-sigue",
+   "idea": "quiz-mate",
+   "titulo": "¿Qué número sigue?",
+   "tema": "secuencias",
+   "descripcion": "Reto de secuencias numéricas: encuentra el número que sigue",
+   "claves": "cálculo mental matemáticas secuencias series patrones qué número sigue lógica reto quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Qué número sigue? 2, 4, 6, 8…",
+     [
+      "9",
+      "12",
+      "16",
+      "10"
+     ],
+     3
+    ],
+    [
+     "¿Qué número sigue? 5, 10, 15, 20…",
+     [
+      "22",
+      "30",
+      "25",
+      "40"
+     ],
+     2
+    ],
+    [
+     "¿Qué número sigue? 1, 2, 4, 8…",
+     [
+      "10",
+      "16",
+      "12",
+      "32"
+     ],
+     1
+    ],
+    [
+     "¿Qué número sigue? 3, 6, 9, 12…",
+     [
+      "15",
+      "14",
+      "16",
+      "18"
+     ],
+     0
+    ],
+    [
+     "¿Qué número sigue? 100, 90, 80, 70…",
+     [
+      "50",
+      "65",
+      "60",
+      "69"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "perimetros",
+   "idea": "quiz-mate",
+   "titulo": "Perímetros",
+   "tema": "perímetro",
+   "descripcion": "Cálculo mental de perímetros de cuadrados, rectángulos y triángulos",
+   "claves": "cálculo mental matemáticas geometría perímetro cuadrado rectángulo triángulo lados reto quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "Un cuadrado mide 5 cm por lado. ¿Cuál es su perímetro?",
+     [
+      "20 cm",
+      "10 cm",
+      "15 cm",
+      "25 cm"
+     ],
+     0
+    ],
+    [
+     "Un rectángulo mide 8 cm de largo y 3 cm de ancho. ¿Cuál es su perímetro?",
+     [
+      "11 cm",
+      "22 cm",
+      "24 cm",
+      "26 cm"
+     ],
+     1
+    ],
+    [
+     "Un triángulo tiene lados de 4, 5 y 6 cm. ¿Cuál es su perímetro?",
+     [
+      "14 cm",
+      "16 cm",
+      "15 cm",
+      "120 cm"
+     ],
+     2
+    ],
+    [
+     "Un cuadrado tiene 36 cm de perímetro. ¿Cuánto mide cada lado?",
+     [
+      "9 cm",
+      "6 cm",
+      "12 cm",
+      "18 cm"
+     ],
+     0
+    ],
+    [
+     "Un rectángulo mide 10 m por 4 m. ¿Cuál es su perímetro?",
+     [
+      "14 m",
+      "28 m",
+      "24 m",
+      "40 m"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "areas-de-figuras",
+   "idea": "quiz-mate",
+   "titulo": "Áreas de figuras",
+   "tema": "área",
+   "descripcion": "Cálculo mental de áreas de cuadrados, rectángulos y triángulos",
+   "claves": "cálculo mental matemáticas geometría área superficie cuadrado rectángulo triángulo base altura quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es el área de un cuadrado de 6 cm de lado?",
+     [
+      "12 cm²",
+      "24 cm²",
+      "36 cm²",
+      "30 cm²"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el área de un rectángulo de 7 m por 4 m?",
+     [
+      "11 m²",
+      "22 m²",
+      "32 m²",
+      "28 m²"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es el área de un triángulo de base 10 cm y altura 6 cm?",
+     [
+      "16 cm²",
+      "36 cm²",
+      "30 cm²",
+      "60 cm²"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el área de un cuadrado de 9 m de lado?",
+     [
+      "18 m²",
+      "36 m²",
+      "81 m²",
+      "72 m²"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el área de un rectángulo de 12 cm por 5 cm?",
+     [
+      "17 cm²",
+      "34 cm²",
+      "60 cm²",
+      "65 cm²"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "compras-en-la-bodega",
+   "idea": "quiz-mate",
+   "titulo": "Compras en la bodega",
+   "tema": "compras",
+   "descripcion": "Cálculo mental del total de compras en la bodega del barrio",
+   "claves": "cálculo mental matemáticas compras bodega precio cantidad total soles multiplicar dinero quiz",
+   "paleta": "oro",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "Compras 4 panes a S/ 0.30 cada uno. ¿Cuánto pagas?",
+     [
+      "S/ 0.70",
+      "S/ 1",
+      "S/ 1.20",
+      "S/ 1.40"
+     ],
+     2
+    ],
+    [
+     "Compras 3 kilos de arroz a S/ 4 el kilo. ¿Cuánto pagas?",
+     [
+      "S/ 7",
+      "S/ 10",
+      "S/ 12",
+      "S/ 16"
+     ],
+     2
+    ],
+    [
+     "Compras 2 litros de leche a S/ 4.50 cada uno. ¿Cuánto pagas?",
+     [
+      "S/ 6.50",
+      "S/ 9",
+      "S/ 8.50",
+      "S/ 9.50"
+     ],
+     1
+    ],
+    [
+     "Compras 5 huevos a S/ 0.60 cada uno. ¿Cuánto pagas?",
+     [
+      "S/ 2.50",
+      "S/ 3",
+      "S/ 3.50",
+      "S/ 3.60"
+     ],
+     1
+    ],
+    [
+     "Compras 6 mandarinas a S/ 0.50 cada una. ¿Cuánto pagas?",
+     [
+      "S/ 2",
+      "S/ 3",
+      "S/ 3.50",
+      "S/ 6.50"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "restas-de-tres-cifras",
+   "idea": "quiz-mate",
+   "titulo": "Restas de tres cifras",
+   "tema": "restas grandes",
+   "descripcion": "Cálculo mental con restas de números de tres y cuatro cifras",
+   "claves": "cálculo mental matemáticas restas tres cifras restar llevar números reto quiz subtraction",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 500 − 125?",
+     [
+      "375",
+      "325",
+      "385",
+      "475"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 742 − 318?",
+     [
+      "414",
+      "434",
+      "524",
+      "424"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 1000 − 365?",
+     [
+      "625",
+      "645",
+      "635",
+      "735"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 860 − 270?",
+     [
+      "580",
+      "590",
+      "610",
+      "690"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 615 − 208?",
+     [
+      "407",
+      "397",
+      "413",
+      "417"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "tablas-del-11-y-del-12",
+   "idea": "quiz-mate",
+   "titulo": "Tablas del 11 y del 12",
+   "tema": "tablas del 11 y 12",
+   "descripcion": "Cálculo mental con las tablas de multiplicar del 11 y del 12",
+   "claves": "cálculo mental matemáticas tabla del 11 tabla del 12 multiplicar multiplicación reto quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 11 × 7?",
+     [
+      "66",
+      "76",
+      "77",
+      "87"
+     ],
+     2
+    ],
+    [
+     "¿Cuánto es 12 × 6?",
+     [
+      "72",
+      "62",
+      "66",
+      "84"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 11 × 11?",
+     [
+      "111",
+      "112",
+      "122",
+      "121"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 12 × 9?",
+     [
+      "108",
+      "96",
+      "98",
+      "118"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 12 × 12?",
+     [
+      "144",
+      "124",
+      "132",
+      "156"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "raices-cuadradas",
+   "idea": "quiz-mate",
+   "titulo": "Raíces cuadradas",
+   "tema": "raíces cuadradas",
+   "descripcion": "Cálculo mental de raíces cuadradas exactas",
+   "claves": "cálculo mental matemáticas raíz cuadrada raíces exactas cuadrado perfecto reto quiz square root",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuál es la raíz cuadrada de 49?",
+     [
+      "6",
+      "8",
+      "9",
+      "7"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es la raíz cuadrada de 81?",
+     [
+      "9",
+      "7",
+      "8",
+      "18"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es la raíz cuadrada de 100?",
+     [
+      "20",
+      "25",
+      "50",
+      "10"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es la raíz cuadrada de 144?",
+     [
+      "11",
+      "12",
+      "14",
+      "72"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la raíz cuadrada de 64?",
+     [
+      "8",
+      "6",
+      "7",
+      "32"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "multiplica-de-cabeza",
+   "idea": "quiz-mate",
+   "titulo": "Multiplica de cabeza",
+   "tema": "multiplicar dos cifras",
+   "descripcion": "Cálculo mental multiplicando números de dos cifras por una cifra",
+   "claves": "cálculo mental matemáticas multiplicar dos cifras por una cifra multiplicación reto números quiz",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "preguntas": [
+    [
+     "¿Cuánto es 15 × 4?",
+     [
+      "60",
+      "45",
+      "54",
+      "64"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 25 × 3?",
+     [
+      "75",
+      "65",
+      "70",
+      "85"
+     ],
+     0
+    ],
+    [
+     "¿Cuánto es 12 × 5?",
+     [
+      "50",
+      "55",
+      "65",
+      "60"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto es 14 × 3?",
+     [
+      "32",
+      "42",
+      "44",
+      "52"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 23 × 2?",
+     [
+      "43",
+      "44",
+      "56",
+      "46"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-hoja-de-calculo-basica",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: hoja de cálculo básica",
+   "tema": "hoja de cálculo",
+   "descripcion": "Repaso de la clase de hoja de cálculo: fórmulas, celdas, columnas, SUMA y PROMEDIO",
+   "claves": "repaso clase ofimática hoja de cálculo fórmulas celda columna suma promedio evaluación alumnos spreadsheet",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Con qué signo empieza una fórmula en una hoja de cálculo?",
+     [
+      "#",
+      "=",
+      "@",
+      "*"
+     ],
+     1
+    ],
+    [
+     "¿Cómo se llama el cruce de una fila y una columna?",
+     [
+      "Rango",
+      "Hoja",
+      "Libro",
+      "Celda"
+     ],
+     3
+    ],
+    [
+     "¿Con qué se identifican las columnas?",
+     [
+      "Con números",
+      "Con colores",
+      "Con símbolos",
+      "Con letras"
+     ],
+     3
+    ],
+    [
+     "En español, ¿qué función suma un grupo de celdas?",
+     [
+      "CONTAR",
+      "SUMA",
+      "PROMEDIO",
+      "MAX"
+     ],
+     1
+    ],
+    [
+     "En español, ¿qué función calcula el promedio?",
+     [
+      "SUMA",
+      "MAX",
+      "CONTAR",
+      "PROMEDIO"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-formulas-y-referencias",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: fórmulas y referencias",
+   "tema": "referencias de celda",
+   "descripcion": "Repaso de hoja de cálculo: filas, columnas, referencias absolutas y la función MAX",
+   "claves": "repaso clase ofimática hoja de cálculo referencia absoluta dólar fila columna max fórmulas evaluación",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "En la celda B3, ¿qué indica la letra B?",
+     [
+      "La fila",
+      "La columna",
+      "La hoja",
+      "El libro"
+     ],
+     1
+    ],
+    [
+     "En la celda B3, ¿qué indica el número 3?",
+     [
+      "La columna",
+      "La hoja",
+      "La fila",
+      "El valor"
+     ],
+     2
+    ],
+    [
+     "¿Qué símbolo se usa para fijar una referencia absoluta?",
+     [
+      "$",
+      "%",
+      "#",
+      "&"
+     ],
+     0
+    ],
+    [
+     "En español, ¿qué función devuelve el valor más alto de un rango?",
+     [
+      "MIN",
+      "SUMA",
+      "CONTAR",
+      "MAX"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-procesador-de-textos",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: procesador de textos",
+   "tema": "procesador de textos",
+   "descripcion": "Repaso de la clase de procesador de textos: negrita, cursiva, alineación y guardar como",
+   "claves": "repaso clase ofimática procesador de textos negrita cursiva justificar alinear guardar como documento evaluación",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué formato hace las letras más gruesas?",
+     [
+      "Cursiva",
+      "Subrayado",
+      "Tachado",
+      "Negrita"
+     ],
+     3
+    ],
+    [
+     "¿Qué formato inclina las letras?",
+     [
+      "Negrita",
+      "Subrayado",
+      "Tachado",
+      "Cursiva"
+     ],
+     3
+    ],
+    [
+     "¿Qué alineación deja el texto parejo en ambos márgenes?",
+     [
+      "Justificada",
+      "Izquierda",
+      "Centrada",
+      "Derecha"
+     ],
+     0
+    ],
+    [
+     "¿Qué opción guarda una copia con otro nombre?",
+     [
+      "Guardar",
+      "Imprimir",
+      "Guardar como",
+      "Deshacer"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-atajos-de-teclado",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: atajos de teclado",
+   "tema": "atajos de teclado",
+   "descripcion": "Repaso de atajos con la tecla Ctrl para copiar, pegar, cortar y deshacer",
+   "claves": "repaso clase ofimática atajos teclado ctrl copiar pegar cortar deshacer computadora evaluación shortcuts",
+   "paleta": "tecno",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué atajo con Ctrl copia lo seleccionado?",
+     [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + C"
+     ],
+     3
+    ],
+    [
+     "¿Qué atajo con Ctrl pega lo copiado?",
+     [
+      "Ctrl + V",
+      "Ctrl + C",
+      "Ctrl + X",
+      "Ctrl + Z"
+     ],
+     0
+    ],
+    [
+     "¿Qué atajo con Ctrl corta lo seleccionado?",
+     [
+      "Ctrl + X",
+      "Ctrl + C",
+      "Ctrl + V",
+      "Ctrl + Z"
+     ],
+     0
+    ],
+    [
+     "¿Qué atajo con Ctrl deshace la última acción?",
+     [
+      "Ctrl + Z",
+      "Ctrl + C",
+      "Ctrl + V",
+      "Ctrl + X"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "repaso-archivos-y-extensiones",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: archivos y extensiones",
+   "tema": "archivos",
+   "descripcion": "Repaso de computación: extensiones de archivo pdf, jpg, mp3, mp4 y carpetas",
+   "claves": "repaso clase computación archivos extensiones pdf jpg mp3 mp4 carpeta formatos evaluación files",
+   "paleta": "tecno",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué extensión tiene un documento portátil para compartir?",
+     [
+      ".mp3",
+      ".jpg",
+      ".exe",
+      ".pdf"
+     ],
+     3
+    ],
+    [
+     "¿Qué tipo de archivo es uno .jpg?",
+     [
+      "Audio",
+      "Imagen",
+      "Video",
+      "Texto"
+     ],
+     1
+    ],
+    [
+     "¿Qué tipo de archivo es uno .mp3?",
+     [
+      "Imagen",
+      "Audio",
+      "Hoja de cálculo",
+      "Presentación"
+     ],
+     1
+    ],
+    [
+     "¿Qué tipo de archivo es uno .mp4?",
+     [
+      "Video",
+      "Imagen",
+      "Texto",
+      "Hoja de cálculo"
+     ],
+     0
+    ],
+    [
+     "¿Dónde guardas y ordenas varios archivos?",
+     [
+      "En una celda",
+      "En una diapositiva",
+      "En una pestaña",
+      "En una carpeta"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-correo-electronico",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: correo electrónico",
+   "tema": "correo electrónico",
+   "descripcion": "Repaso de la clase de correo electrónico: arroba, CC, CCO y asunto",
+   "claves": "repaso clase ofimática correo electrónico email arroba cc cco asunto mensaje evaluación",
+   "paleta": "tecno",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué signo separa el usuario del dominio en un correo?",
+     [
+      "#",
+      "&",
+      "@",
+      "$"
+     ],
+     2
+    ],
+    [
+     "¿Qué significa CC en un correo?",
+     [
+      "Con copia",
+      "Correo cerrado",
+      "Carta corta",
+      "Cuenta común"
+     ],
+     0
+    ],
+    [
+     "¿Qué significa CCO en un correo?",
+     [
+      "Copia corta",
+      "Correo con orden",
+      "Cuenta oculta",
+      "Con copia oculta"
+     ],
+     3
+    ],
+    [
+     "¿Dónde se escribe el tema del mensaje?",
+     [
+      "En la firma",
+      "En el adjunto",
+      "En la papelera",
+      "En el asunto"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-seguridad-digital",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: seguridad digital",
+   "tema": "seguridad digital",
+   "descripcion": "Repaso de seguridad digital: contraseñas, phishing, el candado del navegador y adjuntos",
+   "claves": "repaso clase seguridad digital contraseña segura phishing candado https adjunto ciberseguridad evaluación",
+   "paleta": "tecno",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuál es la contraseña más segura?",
+     [
+      "123456",
+      "password",
+      "Lu9#rT2!mQ",
+      "Tu fecha de cumpleaños"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se llama el engaño por correo para robar tus datos?",
+     [
+      "Respaldo",
+      "Cortafuegos",
+      "Navegador",
+      "Phishing"
+     ],
+     3
+    ],
+    [
+     "¿Qué indica el candado junto a la dirección web?",
+     [
+      "Página gratis",
+      "Sitio sin anuncios",
+      "Página oficial",
+      "Conexión cifrada"
+     ],
+     3
+    ],
+    [
+     "¿Qué haces antes de abrir un adjunto de un desconocido?",
+     [
+      "Abrirlo rápido",
+      "Verificar el remitente",
+      "Reenviarlo a todos",
+      "Responder con tu clave"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "repaso-partes-de-la-computadora",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: partes de la computadora",
+   "tema": "partes de la computadora",
+   "descripcion": "Repaso de computación: dispositivos de entrada y salida, procesador y disco",
+   "claves": "repaso clase computación hardware teclado impresora procesador disco duro entrada salida evaluación",
+   "paleta": "tecno",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuál de estos es un dispositivo de entrada?",
+     [
+      "Monitor",
+      "Teclado",
+      "Impresora",
+      "Parlante"
+     ],
+     1
+    ],
+    [
+     "¿Cuál de estos es un dispositivo de salida?",
+     [
+      "Teclado",
+      "Mouse",
+      "Impresora",
+      "Micrófono"
+     ],
+     2
+    ],
+    [
+     "¿Qué componente procesa las instrucciones?",
+     [
+      "Monitor",
+      "Teclado",
+      "Procesador",
+      "Parlante"
+     ],
+     2
+    ],
+    [
+     "¿Dónde quedan guardados los archivos al apagar la computadora?",
+     [
+      "Disco duro",
+      "Memoria RAM",
+      "Monitor",
+      "Teclado"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ingles-colores",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de inglés: colores",
+   "tema": "colores en inglés",
+   "descripcion": "Repaso de inglés básico con los colores",
+   "claves": "repaso clase inglés básico colores red yellow green black white vocabulario english colors evaluación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cómo se dice «rojo» en inglés?",
+     [
+      "Blue",
+      "Red",
+      "Green",
+      "Yellow"
+     ],
+     1
+    ],
+    [
+     "¿Qué significa «yellow»?",
+     [
+      "Verde",
+      "Amarillo",
+      "Azul",
+      "Blanco"
+     ],
+     1
+    ],
+    [
+     "¿Cómo se dice «verde» en inglés?",
+     [
+      "Gray",
+      "Brown",
+      "Green",
+      "Black"
+     ],
+     2
+    ],
+    [
+     "¿Qué significa «black»?",
+     [
+      "Negro",
+      "Blanco",
+      "Marrón",
+      "Gris"
+     ],
+     0
+    ],
+    [
+     "¿Cómo se dice «blanco» en inglés?",
+     [
+      "Pink",
+      "Purple",
+      "White",
+      "Orange"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ingles-numeros",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de inglés: números",
+   "tema": "números en inglés",
+   "descripcion": "Repaso de inglés básico con los números",
+   "claves": "repaso clase inglés básico números twelve fifteen thirty eight hundred english numbers evaluación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué número es «twelve»?",
+     [
+      "2",
+      "11",
+      "12",
+      "20"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se dice 15 en inglés?",
+     [
+      "Fifty",
+      "Fifteen",
+      "Five",
+      "Fourteen"
+     ],
+     1
+    ],
+    [
+     "¿Qué número es «thirty»?",
+     [
+      "3",
+      "13",
+      "30",
+      "33"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se dice 8 en inglés?",
+     [
+      "Eighty",
+      "Eight",
+      "Six",
+      "Nine"
+     ],
+     1
+    ],
+    [
+     "¿Qué número es «one hundred»?",
+     [
+      "10",
+      "101",
+      "1000",
+      "100"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ingles-dias-y-meses",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de inglés: días y meses",
+   "tema": "días y meses en inglés",
+   "descripcion": "Repaso de inglés básico con los días de la semana y los meses",
+   "claves": "repaso clase inglés básico días semana meses monday friday sunday january august english evaluación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué día es «Monday»?",
+     [
+      "Lunes",
+      "Martes",
+      "Domingo",
+      "Sábado"
+     ],
+     0
+    ],
+    [
+     "¿Qué día es «Friday»?",
+     [
+      "Jueves",
+      "Lunes",
+      "Sábado",
+      "Viernes"
+     ],
+     3
+    ],
+    [
+     "¿Cómo se dice «domingo» en inglés?",
+     [
+      "Sunday",
+      "Saturday",
+      "Monday",
+      "Tuesday"
+     ],
+     0
+    ],
+    [
+     "¿Qué mes es «January»?",
+     [
+      "Junio",
+      "Julio",
+      "Febrero",
+      "Enero"
+     ],
+     3
+    ],
+    [
+     "¿Cómo se dice «agosto» en inglés?",
+     [
+      "April",
+      "August",
+      "October",
+      "June"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ingles-saludos",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de inglés: saludos",
+   "tema": "saludos en inglés",
+   "descripcion": "Repaso de inglés básico con saludos y frases de cortesía",
+   "claves": "repaso clase inglés básico saludos good morning thank you please see you later how are you english evaluación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué significa «Good morning»?",
+     [
+      "Buenas noches",
+      "Buenos días",
+      "Buenas tardes",
+      "Hasta luego"
+     ],
+     1
+    ],
+    [
+     "¿Cómo se dice «gracias» en inglés?",
+     [
+      "Please",
+      "Thank you",
+      "Sorry",
+      "Welcome"
+     ],
+     1
+    ],
+    [
+     "¿Qué significa «See you later»?",
+     [
+      "Buenos días",
+      "Hasta luego",
+      "Mucho gusto",
+      "Bienvenido"
+     ],
+     1
+    ],
+    [
+     "¿Qué significa «Please»?",
+     [
+      "Gracias",
+      "Perdón",
+      "De nada",
+      "Por favor"
+     ],
+     3
+    ],
+    [
+     "¿Cómo respondes a «How are you?»?",
+     [
+      "I'm ten years old",
+      "Goodbye",
+      "I'm from Peru",
+      "I'm fine, thank you"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ingles-familia",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de inglés: la familia",
+   "tema": "familia en inglés",
+   "descripcion": "Repaso de inglés básico con los miembros de la familia",
+   "claves": "repaso clase inglés básico familia mother brother grandfather daughter family vocabulario evaluación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué significa «mother»?",
+     [
+      "Padre",
+      "Hermana",
+      "Madre",
+      "Abuela"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se dice «hermano» en inglés?",
+     [
+      "Sister",
+      "Father",
+      "Cousin",
+      "Brother"
+     ],
+     3
+    ],
+    [
+     "¿Qué significa «grandfather»?",
+     [
+      "Tío",
+      "Padre",
+      "Abuelo",
+      "Primo"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se dice «hija» en inglés?",
+     [
+      "Son",
+      "Aunt",
+      "Daughter",
+      "Niece"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ingles-verbo-to-be",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de inglés: verbo to be",
+   "tema": "verbo to be",
+   "descripcion": "Repaso de inglés básico: completa con am, is o are",
+   "claves": "repaso clase inglés básico verbo to be am is are gramática completar oraciones english grammar evaluación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "Completa: I ___ a student.",
+     [
+      "is",
+      "are",
+      "am",
+      "be"
+     ],
+     2
+    ],
+    [
+     "Completa: She ___ my teacher.",
+     [
+      "am",
+      "are",
+      "be",
+      "is"
+     ],
+     3
+    ],
+    [
+     "Completa: They ___ happy.",
+     [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     2
+    ],
+    [
+     "Completa: We ___ from Peru.",
+     [
+      "is",
+      "am",
+      "are",
+      "be"
+     ],
+     2
+    ],
+    [
+     "Completa: It ___ a cat.",
+     [
+      "am",
+      "is",
+      "are",
+      "be"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ingles-plurales-irregulares",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de inglés: plurales irregulares",
+   "tema": "plurales en inglés",
+   "descripcion": "Repaso de inglés con plurales irregulares: children, men, feet, mice y teeth",
+   "claves": "repaso clase inglés plurales irregulares child children man men foot feet mouse mice tooth teeth grammar",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuál es el plural de «child»?",
+     [
+      "Childs",
+      "Children",
+      "Childes",
+      "Childen"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es el plural de «man»?",
+     [
+      "Mans",
+      "Men",
+      "Mens",
+      "Manes"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es el plural de «foot»?",
+     [
+      "Feet",
+      "Foots",
+      "Feets",
+      "Footes"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es el plural de «mouse» (el animal)?",
+     [
+      "Mouses",
+      "Mices",
+      "Mousen",
+      "Mice"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es el plural de «tooth»?",
+     [
+      "Tooths",
+      "Teeths",
+      "Toothes",
+      "Teeth"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-culturas-preincas",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de historia: culturas preincas",
+   "tema": "culturas preincas",
+   "descripcion": "Repaso de historia del Perú: Caral, Nasca, Chavín y Chimú",
+   "claves": "repaso clase historia del perú culturas preincas caral supe nasca chavín cabezas clavas chimú chan chan evaluación",
+   "paleta": "oro",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "¿En qué valle está la ciudad sagrada de Caral?",
+     [
+      "Rímac",
+      "Mantaro",
+      "Colca",
+      "Supe"
+     ],
+     3
+    ],
+    [
+     "¿Por qué es famosa la cultura Nasca?",
+     [
+      "Por Machu Picchu",
+      "Por Chan Chan",
+      "Por los quipus",
+      "Por sus líneas en el desierto"
+     ],
+     3
+    ],
+    [
+     "¿Qué cultura es conocida por sus cabezas clavas?",
+     [
+      "Paracas",
+      "Nasca",
+      "Chavín",
+      "Inca"
+     ],
+     2
+    ],
+    [
+     "¿Cuál de estas culturas es la más antigua?",
+     [
+      "Caral",
+      "Chimú",
+      "Inca",
+      "Wari"
+     ],
+     0
+    ],
+    [
+     "¿Qué cultura construyó Chan Chan?",
+     [
+      "Moche",
+      "Inca",
+      "Chimú",
+      "Chachapoyas"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-los-incas",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de historia: los incas",
+   "tema": "los incas",
+   "descripcion": "Repaso de historia del Perú: capital, suyos, chasquis, idioma y andenes del imperio inca",
+   "claves": "repaso clase historia del perú incas tahuantinsuyo cusco suyos chasquis quechua andenes evaluación",
+   "paleta": "oro",
+   "musica": "andino",
+   "preguntas": [
+    [
+     "¿Cuál era la capital del Tahuantinsuyo?",
+     [
+      "Lima",
+      "Cajamarca",
+      "Cusco",
+      "Quito"
+     ],
+     2
+    ],
+    [
+     "¿En cuántos suyos se dividía el Tahuantinsuyo?",
+     [
+      "2",
+      "4",
+      "3",
+      "5"
+     ],
+     1
+    ],
+    [
+     "¿Cómo se llamaban los mensajeros incas?",
+     [
+      "Quipus",
+      "Amautas",
+      "Chasquis",
+      "Curacas"
+     ],
+     2
+    ],
+    [
+     "¿Qué lengua difundieron los incas como idioma general?",
+     [
+      "Latín",
+      "Castellano",
+      "Quechua",
+      "Guaraní"
+     ],
+     2
+    ],
+    [
+     "¿Para qué servían los andenes?",
+     [
+      "Para defender la ciudad",
+      "Para guardar el oro",
+      "Para cultivar en laderas",
+      "Para mirar las estrellas"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-virreinato-e-independencia",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de historia: virreinato e independencia",
+   "tema": "independencia del Perú",
+   "descripcion": "Repaso de historia del Perú: capital del virreinato, independencia, Ayacucho y símbolos patrios",
+   "claves": "repaso clase historia del perú virreinato independencia 1821 ayacucho 1824 símbolos patrios fiestas patrias",
+   "paleta": "oro",
+   "musica": "epico",
+   "preguntas": [
+    [
+     "¿Cuál fue la capital del virreinato del Perú?",
+     [
+      "Lima",
+      "Cusco",
+      "Arequipa",
+      "Trujillo"
+     ],
+     0
+    ],
+    [
+     "¿En qué año se proclamó la independencia del Perú?",
+     [
+      "1810",
+      "1824",
+      "1879",
+      "1821"
+     ],
+     3
+    ],
+    [
+     "¿En qué año fue la batalla de Ayacucho?",
+     [
+      "1821",
+      "1825",
+      "1879",
+      "1824"
+     ],
+     3
+    ],
+    [
+     "¿Cuáles son los símbolos patrios del Perú?",
+     [
+      "Bandera, mapa y moneda",
+      "Bandera, escudo e himno",
+      "Escudo, flor y ave",
+      "Himno, mapa y escudo"
+     ],
+     1
+    ],
+    [
+     "¿En qué mes se celebran las Fiestas Patrias del Perú?",
+     [
+      "Agosto",
+      "Junio",
+      "Diciembre",
+      "Julio"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-regiones-del-peru",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de geografía: regiones del Perú",
+   "tema": "regiones naturales",
+   "descripcion": "Repaso de geografía del Perú: costa, sierra y selva, los Andes y la región más extensa",
+   "claves": "repaso clase geografía del perú regiones naturales costa sierra selva andes iquitos huancayo evaluación",
+   "paleta": "selva",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuáles son las tres regiones naturales tradicionales del Perú?",
+     [
+      "Norte, centro y sur",
+      "Valle, río y mar",
+      "Playa, cerro y lago",
+      "Costa, sierra y selva"
+     ],
+     3
+    ],
+    [
+     "¿En qué región natural está la ciudad de Iquitos?",
+     [
+      "Costa",
+      "Sierra",
+      "Selva"
+     ],
+     2
+    ],
+    [
+     "¿En qué región natural está la ciudad de Huancayo?",
+     [
+      "Sierra",
+      "Costa",
+      "Selva"
+     ],
+     0
+    ],
+    [
+     "¿Qué cordillera recorre el Perú de norte a sur?",
+     [
+      "Los Alpes",
+      "El Himalaya",
+      "Las Rocosas",
+      "Los Andes"
+     ],
+     3
+    ],
+    [
+     "¿Qué región natural ocupa la mayor parte del Perú?",
+     [
+      "Costa",
+      "Selva",
+      "Sierra"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "repaso-rios-y-lagos-del-peru",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de geografía: ríos y lagos del Perú",
+   "tema": "ríos y lagos",
+   "descripcion": "Repaso de geografía del Perú: el Rímac, el Titicaca, el Urubamba y la vertiente del Amazonas",
+   "claves": "repaso clase geografía del perú ríos lagos rímac titicaca puno urubamba amazonas atlántico evaluación",
+   "paleta": "mar",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué río atraviesa el centro histórico de Lima?",
+     [
+      "Rímac",
+      "Santa",
+      "Mantaro",
+      "Urubamba"
+     ],
+     0
+    ],
+    [
+     "¿En qué departamento está el lado peruano del lago Titicaca?",
+     [
+      "Cusco",
+      "Arequipa",
+      "Tacna",
+      "Puno"
+     ],
+     3
+    ],
+    [
+     "¿Qué río pasa al pie de Machu Picchu?",
+     [
+      "Urubamba",
+      "Rímac",
+      "Ucayali",
+      "Santa"
+     ],
+     0
+    ],
+    [
+     "¿A qué océano llevan sus aguas los ríos de la cuenca amazónica?",
+     [
+      "Pacífico",
+      "Índico",
+      "Ártico",
+      "Atlántico"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-la-celula",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de ciencias: la célula",
+   "tema": "la célula",
+   "descripcion": "Repaso de ciencias: la célula, el núcleo, la pared celular y los cloroplastos",
+   "claves": "repaso clase ciencias biología célula núcleo pared celular cloroplasto organelos evaluación cell",
+   "paleta": "selva",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuál es la unidad básica de los seres vivos?",
+     [
+      "La célula",
+      "El átomo",
+      "El órgano",
+      "El tejido"
+     ],
+     0
+    ],
+    [
+     "¿Qué parte de la célula guarda el material genético?",
+     [
+      "El núcleo",
+      "La membrana",
+      "La pared",
+      "El citoplasma"
+     ],
+     0
+    ],
+    [
+     "¿Qué tienen las células vegetales que no tienen las animales?",
+     [
+      "Núcleo",
+      "Membrana",
+      "Citoplasma",
+      "Pared celular"
+     ],
+     3
+    ],
+    [
+     "¿Qué organelo realiza la fotosíntesis?",
+     [
+      "Mitocondria",
+      "Núcleo",
+      "Ribosoma",
+      "Cloroplasto"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ciclo-del-agua",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de ciencias: el ciclo del agua",
+   "tema": "ciclo del agua",
+   "descripcion": "Repaso de ciencias: evaporación, condensación, precipitación y el Sol",
+   "claves": "repaso clase ciencias ciclo del agua evaporación condensación precipitación nubes lluvia sol evaluación",
+   "paleta": "mar",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cómo se llama el paso del agua líquida a vapor?",
+     [
+      "Condensación",
+      "Evaporación",
+      "Precipitación",
+      "Solidificación"
+     ],
+     1
+    ],
+    [
+     "¿Cómo se llama el paso del vapor a gotitas que forman nubes?",
+     [
+      "Condensación",
+      "Evaporación",
+      "Fusión",
+      "Filtración"
+     ],
+     0
+    ],
+    [
+     "¿Cómo se llama la caída de agua desde las nubes?",
+     [
+      "Evaporación",
+      "Precipitación",
+      "Condensación",
+      "Infiltración"
+     ],
+     1
+    ],
+    [
+     "¿Qué astro da la energía que mueve el ciclo del agua?",
+     [
+      "El Sol",
+      "La Luna",
+      "Marte",
+      "Las estrellas"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "repaso-sistemas-del-cuerpo",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de ciencias: sistemas del cuerpo",
+   "tema": "sistemas del cuerpo",
+   "descripcion": "Repaso de ciencias: sistema digestivo, respiratorio, nervioso y la sangre",
+   "claves": "repaso clase ciencias cuerpo humano sistemas digestivo respiratorio nervioso circulatorio sangre evaluación",
+   "paleta": "pastel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿A qué sistema pertenece el estómago?",
+     [
+      "Respiratorio",
+      "Nervioso",
+      "Óseo",
+      "Digestivo"
+     ],
+     3
+    ],
+    [
+     "¿A qué sistema pertenecen los pulmones?",
+     [
+      "Digestivo",
+      "Circulatorio",
+      "Respiratorio",
+      "Muscular"
+     ],
+     2
+    ],
+    [
+     "¿Qué órgano dirige el sistema nervioso?",
+     [
+      "El hígado",
+      "El estómago",
+      "El cerebro",
+      "El riñón"
+     ],
+     2
+    ],
+    [
+     "¿Qué transporta la sangre por el cuerpo?",
+     [
+      "Solo agua",
+      "Solo aire",
+      "Oxígeno y nutrientes",
+      "Solo grasa"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-clasificacion-de-animales",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de ciencias: clasificación de animales",
+   "tema": "clasificación animal",
+   "descripcion": "Repaso de ciencias: vertebrados, invertebrados, ovíparos y herbívoros",
+   "claves": "repaso clase ciencias animales vertebrados invertebrados ovíparos herbívoros clasificación evaluación",
+   "paleta": "selva",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cómo se llaman los animales con columna vertebral?",
+     [
+      "Invertebrados",
+      "Ovíparos",
+      "Herbívoros",
+      "Vertebrados"
+     ],
+     3
+    ],
+    [
+     "¿Cuál de estos animales es invertebrado?",
+     [
+      "El perro",
+      "La rana",
+      "El pulpo",
+      "El loro"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se llaman los animales que nacen de huevos?",
+     [
+      "Vivíparos",
+      "Mamíferos",
+      "Ovíparos",
+      "Carnívoros"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se llaman los animales que comen solo plantas?",
+     [
+      "Carnívoros",
+      "Omnívoros",
+      "Herbívoros",
+      "Ovíparos"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-cadena-alimenticia",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de ciencias: cadena alimenticia",
+   "tema": "cadena alimenticia",
+   "descripcion": "Repaso de ciencias: productores, carnívoros, descomponedores y la energía del Sol",
+   "claves": "repaso clase ciencias cadena alimenticia productores consumidores carnívoros descomponedores ecosistema evaluación",
+   "paleta": "selva",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "En una cadena alimenticia, ¿quiénes son los productores?",
+     [
+      "Las plantas",
+      "Los zorros",
+      "Las águilas",
+      "Los hongos"
+     ],
+     0
+    ],
+    [
+     "¿Cuál de estos animales es carnívoro?",
+     [
+      "La vaca",
+      "La llama",
+      "El conejo",
+      "El puma"
+     ],
+     3
+    ],
+    [
+     "¿Qué hacen los descomponedores?",
+     [
+      "Degradan restos orgánicos",
+      "Producen luz",
+      "Cazan presas",
+      "Fabrican semillas"
+     ],
+     0
+    ],
+    [
+     "¿De dónde obtienen su energía las plantas?",
+     [
+      "De otros animales",
+      "Del viento",
+      "Del Sol",
+      "De la Luna"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-materia-y-energia",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de ciencias: materia y energía",
+   "tema": "materia y energía",
+   "descripcion": "Repaso de ciencias: estados del agua, fusión, energías renovables y conductores",
+   "claves": "repaso clase ciencias materia energía estados gaseoso fusión renovable solar conductor cobre evaluación",
+   "paleta": "tecno",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿En qué estado está el vapor de agua?",
+     [
+      "Sólido",
+      "Líquido",
+      "Gaseoso"
+     ],
+     2
+    ],
+    [
+     "¿Cómo se llama el paso de sólido a líquido?",
+     [
+      "Evaporación",
+      "Condensación",
+      "Solidificación",
+      "Fusión"
+     ],
+     3
+    ],
+    [
+     "¿Cuál de estas es una energía renovable?",
+     [
+      "Petróleo",
+      "Carbón",
+      "Solar",
+      "Gas natural"
+     ],
+     2
+    ],
+    [
+     "¿Qué material conduce bien la electricidad?",
+     [
+      "Madera",
+      "Cobre",
+      "Plástico",
+      "Vidrio"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "repaso-clases-de-palabras",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de comunicación: clases de palabras",
+   "tema": "gramática",
+   "descripcion": "Repaso de comunicación: verbo, adjetivo, sustantivo, artículo y sujeto",
+   "claves": "repaso clase comunicación lenguaje gramática verbo adjetivo sustantivo artículo sujeto oración evaluación",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "En «El perro corre», ¿qué palabra es el verbo?",
+     [
+      "El",
+      "corre",
+      "perro"
+     ],
+     1
+    ],
+    [
+     "¿Qué clase de palabra es «hermoso»?",
+     [
+      "Adjetivo",
+      "Verbo",
+      "Sustantivo",
+      "Artículo"
+     ],
+     0
+    ],
+    [
+     "¿Qué clase de palabra es «mesa»?",
+     [
+      "Sustantivo",
+      "Verbo",
+      "Adjetivo",
+      "Adverbio"
+     ],
+     0
+    ],
+    [
+     "¿Cuál de estas palabras es un artículo?",
+     [
+      "casa",
+      "correr",
+      "la",
+      "bonita"
+     ],
+     2
+    ],
+    [
+     "En «Ana come pan», ¿cuál es el sujeto?",
+     [
+      "come",
+      "pan",
+      "Ana"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-la-tilde",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de comunicación: la tilde",
+   "tema": "acentuación",
+   "descripcion": "Repaso de comunicación: palabras agudas, llanas y esdrújulas",
+   "claves": "repaso clase comunicación ortografía tilde acento agudas llanas graves esdrújulas evaluación",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué tipo de palabra es «canción»?",
+     [
+      "Llana",
+      "Esdrújula",
+      "Aguda"
+     ],
+     2
+    ],
+    [
+     "¿Qué tipo de palabra es «árbol»?",
+     [
+      "Aguda",
+      "Llana",
+      "Esdrújula"
+     ],
+     1
+    ],
+    [
+     "¿Qué tipo de palabra es «música»?",
+     [
+      "Esdrújula",
+      "Aguda",
+      "Llana"
+     ],
+     0
+    ],
+    [
+     "¿Cuál está bien escrita?",
+     [
+      "camíon",
+      "cámion",
+      "camion",
+      "camión"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "id": "repaso-ortografia-b-v-h-ll",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de ortografía: b, v, h y ll",
+   "tema": "ortografía",
+   "descripcion": "Repaso de ortografía: elige la palabra bien escrita",
+   "claves": "repaso clase comunicación ortografía b v h ll palabras bien escritas escritura evaluación spelling",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué palabra está bien escrita?",
+     [
+      "vicicleta",
+      "bisicleta",
+      "bicicletta",
+      "bicicleta"
+     ],
+     3
+    ],
+    [
+     "¿Cuál de estas palabras está bien escrita?",
+     [
+      "uevo",
+      "huevo",
+      "huebo",
+      "hueevo"
+     ],
+     1
+    ],
+    [
+     "Elige la palabra bien escrita.",
+     [
+      "yover",
+      "llover",
+      "llober",
+      "yober"
+     ],
+     1
+    ],
+    [
+     "¿Qué forma es la correcta?",
+     [
+      "hermano",
+      "ermano",
+      "hermanno",
+      "hermamo"
+     ],
+     0
+    ],
+    [
+     "Marca la palabra con buena ortografía.",
+     [
+      "cavallo",
+      "cabayo",
+      "caballo",
+      "caballlo"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-mayusculas-y-signos",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de comunicación: mayúsculas y signos",
+   "tema": "puntuación",
+   "descripcion": "Repaso de comunicación: nombres propios, signos de interrogación, punto y coma",
+   "claves": "repaso clase comunicación mayúsculas nombres propios signos puntuación interrogación punto coma evaluación",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuál de estas palabras es un nombre propio?",
+     [
+      "Arequipa",
+      "ciudad",
+      "río",
+      "montaña"
+     ],
+     0
+    ],
+    [
+     "¿Qué signos abren y cierran una pregunta en español?",
+     [
+      "¡ !",
+      "¿ ?",
+      "« »",
+      "( )"
+     ],
+     1
+    ],
+    [
+     "¿Qué signo va al final de una oración?",
+     [
+      "La coma",
+      "El punto",
+      "El guion",
+      "La tilde"
+     ],
+     1
+    ],
+    [
+     "En «pan, leche y huevos», ¿qué signo separa los elementos?",
+     [
+      "La coma",
+      "El punto final",
+      "Las comillas",
+      "El guion"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "id": "repaso-sinonimos-y-antonimos",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de comunicación: sinónimos y antónimos",
+   "tema": "sinónimos y antónimos",
+   "descripcion": "Repaso de comunicación con sinónimos y antónimos de palabras comunes",
+   "claves": "repaso clase comunicación vocabulario sinónimos antónimos palabras significado contrario evaluación",
+   "paleta": "papel",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuál es un sinónimo de «feliz»?",
+     [
+      "Contento",
+      "Triste",
+      "Cansado",
+      "Enojado"
+     ],
+     0
+    ],
+    [
+     "¿Cuál es el antónimo de «alto»?",
+     [
+      "Grande",
+      "Largo",
+      "Ancho",
+      "Bajo"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es un sinónimo de «rápido»?",
+     [
+      "Lento",
+      "Pesado",
+      "Veloz",
+      "Tranquilo"
+     ],
+     2
+    ],
+    [
+     "¿Cuál es el antónimo de «día»?",
+     [
+      "Tarde",
+      "Mañana",
+      "Sol",
+      "Noche"
+     ],
+     3
+    ],
+    [
+     "¿Cuál es un sinónimo de «hermoso»?",
+     [
+      "Feo",
+      "Bello",
+      "Pequeño",
+      "Viejo"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "id": "repaso-fracciones",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de matemática: fracciones",
+   "tema": "fracciones",
+   "descripcion": "Repaso de matemática: la mitad, comparar fracciones, sumarlas y sus partes",
+   "claves": "repaso clase matemática fracciones mitad numerador denominador comparar sumar evaluación fractions",
+   "paleta": "limon",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Qué fracción representa la mitad?",
+     [
+      "1/3",
+      "1/2",
+      "1/4",
+      "2/3"
+     ],
+     1
+    ],
+    [
+     "¿Cuál de estas fracciones es la mayor?",
+     [
+      "1/3",
+      "1/2",
+      "1/4",
+      "1/5"
+     ],
+     1
+    ],
+    [
+     "¿Cuánto es 1/4 + 1/4?",
+     [
+      "2/8",
+      "1/8",
+      "1/3",
+      "1/2"
+     ],
+     3
+    ],
+    [
+     "En la fracción 3/5, ¿cómo se llama el 5?",
+     [
+      "Numerador",
+      "Cociente",
+      "Denominador",
+      "Factor"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-figuras-geometricas",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso de matemática: figuras geométricas",
+   "tema": "geometría",
+   "descripcion": "Repaso de matemática: pentágono, ángulo recto, triángulos y cubo",
+   "claves": "repaso clase matemática geometría figuras pentágono ángulo recto triángulo equilátero cubo evaluación",
+   "paleta": "limon",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cuántos lados tiene un pentágono?",
+     [
+      "4",
+      "6",
+      "8",
+      "5"
+     ],
+     3
+    ],
+    [
+     "¿Cuántos grados mide un ángulo recto?",
+     [
+      "45°",
+      "180°",
+      "360°",
+      "90°"
+     ],
+     3
+    ],
+    [
+     "¿Cuánto suman los ángulos internos de un triángulo?",
+     [
+      "180°",
+      "90°",
+      "270°",
+      "360°"
+     ],
+     0
+    ],
+    [
+     "¿Cómo se llama el triángulo con tres lados iguales?",
+     [
+      "Isósceles",
+      "Escaleno",
+      "Rectángulo",
+      "Equilátero"
+     ],
+     3
+    ],
+    [
+     "¿Cuántas caras tiene un cubo?",
+     [
+      "4",
+      "8",
+      "6",
+      "12"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "id": "repaso-finanzas-personales",
+   "idea": "quiz-repaso",
+   "titulo": "Repaso: finanzas personales",
+   "tema": "finanzas personales",
+   "descripcion": "Repaso de educación financiera: ingreso, presupuesto, gastos hormiga y la moneda del Perú",
+   "claves": "repaso clase educación financiera finanzas personales ingreso presupuesto gastos hormiga ahorro sol evaluación",
+   "paleta": "oro",
+   "musica": "calma",
+   "preguntas": [
+    [
+     "¿Cómo se llama el dinero que recibes por tu trabajo?",
+     [
+      "Gasto",
+      "Ingreso",
+      "Deuda",
+      "Interés"
+     ],
+     1
+    ],
+    [
+     "¿Cómo se llama el plan de ingresos y gastos del mes?",
+     [
+      "Préstamo",
+      "Recibo",
+      "Vuelto",
+      "Presupuesto"
+     ],
+     3
+    ],
+    [
+     "¿Qué son los «gastos hormiga»?",
+     [
+      "Gastos grandes y únicos",
+      "Pequeños gastos diarios",
+      "Pagos de impuestos",
+      "Ahorros escondidos"
+     ],
+     1
+    ],
+    [
+     "¿Cuál es la moneda del Perú?",
+     [
+      "El peso",
+      "El dólar",
+      "El real",
+      "El sol"
+     ],
+     3
+    ]
+   ]
+  }
+ ]
+}

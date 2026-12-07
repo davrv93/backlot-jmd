@@ -1,0 +1,23 @@
+/* Común a los estilos de animación de Backlot Local (carpetas estilo-<id>). Fuentes OFL locales: nada se baja de internet. */
+@font-face { font-family: "BL Anton"; src: url(fonts/anton-400.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "BL Barlow"; src: url(fonts/barlow-600.woff2) format("woff2"); font-weight: 600; }
+@font-face { font-family: "BL Barlow Condensed"; src: url(fonts/barlow-condensed-700.woff2) format("woff2"); font-weight: 700; }
+@font-face { font-family: "BL Mono"; src: url(fonts/jetbrains-mono.woff2) format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "BL Serif"; src: url(fonts/InstrumentSerif-Regular.woff2) format("woff2"); font-style: normal; }
+@font-face { font-family: "BL Serif"; src: url(fonts/InstrumentSerif-Italic.woff2) format("woff2"); font-style: italic; }
+@font-face { font-family: "BL Inter"; src: url(fonts/Inter-400.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: "BL Inter"; src: url(fonts/Inter-700.woff2) format("woff2"); font-weight: 700; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { overflow: hidden; background: #000; }
+#root { position: relative; overflow: hidden; -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+.beat { position: absolute; inset: 0; overflow: hidden; }
+.b-capa, .b-fondo, .b-deco { position: absolute; inset: 0; }
+.b-deco { pointer-events: none; }
+.b-deco svg, .b-borde { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.b-borde { pointer-events: none; z-index: 5; }
+.b-cuerpo { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.b-titulo .w, .b-texto .w { display: inline-block; }
+.b-lista { list-style: none; }
+.b-logo img, .b-qr img { display: block; max-width: 100%; height: auto; }
+.b-qr img { image-rendering: pixelated; }

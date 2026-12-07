@@ -1,0 +1,209 @@
+@ flotar *
+{Actor} flota en {lugar} {momento}. | Sube y baja despacio, sin ningún apuro. | Flotar es dejarse cuidar por el entorno.
+{Actor} se mece con suavidad en {lugar} {momento}. | Nada tiene prisa en este momento. | La calma también es un lugar.
+Allí flota {un_actor} {momento}. | Un vaivén lento, casi como una canción de cuna. | A veces basta con dejarse llevar.
+{Actor} flota y se balancea {momento}. | En {lugar}, el tiempo parece detenerse. | Flotar es descansar en movimiento.
+
+@ flotar mar
+{Actor} flota sobre el mar {momento}. | Las olas suben y bajan con un vaivén suave. | El mar sabe mecer como nadie.
+{Actor} se mece sobre las olas {momento}. | La espuma pasa cerca y unas gaviotas descansan en el agua. | Un descanso en medio del mar abierto.
+En el mar flota {un_actor} {momento}. | Mar adentro, el agua se mueve en ondas largas. | Dejarse llevar por el mar es aprender a confiar.
+
+@ flotar rio
+{Actor} flota en el río {momento}. | La corriente empuja suave entre las orillas. | El río lleva todo a su destino.
+{Actor} se deja llevar por la corriente del río {momento}. | Las cañas de la orilla pasan despacio, una a una. | El agua conoce el camino.
+En el río flota {un_actor} {momento}. | El agua suena al bajar entre las piedras. | Flotar río abajo es viajar sin esfuerzo.
+
+@ flotar lago
+{Actor} flota en el lago {momento}. | El agua está tan quieta que parece un espejo. | La calma del lago se siente en todo.
+{Actor} se mece entre los totorales del lago {momento}. | Los juncos se mueven apenas con el aire. | El lago es un lugar para descansar.
+En medio del lago flota {un_actor} {momento}. | Las islas de totora se ven cerca de la orilla. | Un momento de paz sobre el agua.
+
+@ flotar cielo
+{Actor} flota en el cielo {momento}. | Las nubes pasan despacio a su alrededor. | Arriba, el silencio es un regalo.
+{Actor} se mece suave entre las nubes {momento}. | Abajo, el mundo sigue su camino. | Hay momentos para subir y quedarse un rato.
+En lo alto del cielo flota {un_actor} {momento}. | El aire es fresco y el horizonte se ve redondo. | Mirar desde arriba cambia la forma de ver.
+
+@ navegar *
+{Actor} navega por {lugar} {momento}. | El agua se abre en dos y deja una estela blanca. | Navegar es avanzar con paciencia.
+{Actor} avanza sobre el agua {momento}. | Cada ola se recibe con calma. | El rumbo lo marca el corazón.
+Con rumbo firme, {actor} navega {momento}. | El agua acompaña el viaje, ola tras ola. | Toda travesía empieza con una decisión.
+{Actor} sigue su ruta por el agua {momento}. | Atrás queda una estela y adelante, el horizonte. | El viaje se disfruta tanto como la llegada.
+
+@ navegar mar
+{Actor} navega por el mar {momento}. | La proa abre las olas y la costa se aleja. | El mar es un camino sin fin.
+{Actor} navega mar adentro {momento}. | Las gaviotas siguen la estela y la espuma salta. | Mar adentro, todo es horizonte.
+Por el mar abierto navega {un_actor} {momento}. | Un faro se ve en la costa, pequeño y firme. | Cada ola es un paso más en el viaje.
+
+@ navegar rio
+{Actor} navega por el río {momento}. | La corriente acompaña y las orillas verdes pasan despacio. | El río es el camino de muchos pueblos.
+{Actor} avanza río abajo {momento}. | Pasan casitas en la orilla y árboles que se inclinan al agua. | Navegar el río es conocer a su gente.
+Por el río navega {un_actor} {momento}. | Las curvas del río se abren una tras otra. | Siempre hay algo nuevo en la siguiente curva.
+
+@ navegar lago
+{Actor} navega por el lago {momento}. | El agua está en calma y los totorales pasan a los lados. | Navegar en calma es un regalo de la naturaleza.
+{Actor} navega entre islas de totora {momento}. | Las orillas se ven lejos y el agua refleja el cielo. | Cada isla tiene su propia historia.
+Por el lago navega {un_actor} {momento}. | Los cerros rodean el agua como un abrazo. | La quietud hace el viaje más bonito.
+
+@ remar *
+{Actor} avanza a remo por {lugar} {momento}. | Los remos entran y salen del agua con ritmo. | Remar juntos es avanzar mejor.
+Remada tras remada, {actor} sigue adelante {momento}. | El agua se abre en pequeños remolinos. | La constancia lleva lejos.
+{Actor} se desliza al ritmo de los remos {momento}. | Cada remada empuja el viaje un poco más. | Despacio y con fuerza se llega.
+Con calma, {actor} avanza al compás del remo {momento}. | El agua suena suave con cada remada. | Remar es conversar con el agua.
+
+@ remar mar
+{Actor} avanza a remo por el mar {momento}. | Las olas suben y la costa queda atrás despacio. | Remar en el mar pide paciencia y valor.
+{Actor} va a remo entre las olas, cerca de la caleta {momento}. | Los botes de pescadores se mecen junto al muelle. | El mar enseña a quien rema con respeto.
+Por el mar avanza a remo {un_actor} {momento}. | La espuma moja los bordes y el horizonte espera. | Hay viajes que se hacen a puro brazo.
+
+@ remar rio
+{Actor} avanza a remo por el río {momento}. | La corriente ayuda y las orillas verdes acompañan. | El río lleva, el remo guía.
+{Actor} baja a remo por el río {momento}. | Pasan cañas, piedras y árboles inclinados sobre el agua. | Bajar el río a remo es una aventura tranquila.
+Río abajo va a remo {un_actor} {momento}. | Bajo un puente colgante, el agua corre clara. | Cada curva del río trae un paisaje nuevo.
+
+@ remar lago
+{Actor} avanza a remo por el lago {momento}. | El agua quieta se abre en ondas con cada remada. | En el lago, el remo marca el ritmo del silencio.
+{Actor} se abre paso a remo entre los totorales {momento}. | Los juncos rozan los costados y unas islas flotan cerca. | Así se recorre el lago desde siempre.
+Sobre el lago avanza a remo {un_actor} {momento}. | Los cerros se reflejan en el agua en calma. | Remar despacio también es llegar.
+
+@ manejar *
+{Actor} avanza {por_lugar} {momento}. | El camino se abre y el paisaje pasa a su lado. | Cada kilómetro trae algo nuevo.
+{Actor} rueda {por_lugar} {momento}. | Las ruedas giran y el mundo se mueve alrededor. | Hay viajes que se disfrutan desde el primer metro.
+{Actor} sigue su ruta {por_lugar} {momento}. | Adelante, el camino; atrás, lo ya recorrido. | Lo importante es disfrutar el trayecto.
+En marcha va {un_actor} {por_lugar} {momento}. | El paisaje cambia poco a poco mientras avanza. | Viajar es coleccionar paisajes.
+
+@ manejar carretera
+{Actor} avanza por la carretera {momento}. | El camino se abre y los cerros pasan despacio a su lado. | Cada kilómetro trae un paisaje nuevo.
+{Actor} rueda por la Panamericana {momento}. | Los postes pasan rápido y la pista dibuja curvas suaves. | La ruta larga se disfruta sin apuro.
+Por la carretera va {un_actor} {momento}. | La línea blanca marca el camino entre los cerros. | Hay caminos que invitan a seguir.
+
+@ manejar calle
+{Actor} avanza por la calle {momento}. | Pasan edificios, semáforos y esquinas llenas de vida. | La ciudad se recorre cuadra a cuadra.
+{Actor} rueda entre los edificios de la ciudad {momento}. | El semáforo da verde y la vereda queda a un lado. | Cada esquina es una pequeña sorpresa.
+Por la avenida va {un_actor} {momento}. | Las ventanas y los postes de luz pasan en fila. | La ciudad nunca deja de moverse.
+
+@ manejar campo
+{Actor} avanza por un camino de tierra en el campo {momento}. | Los sembríos pasan a los lados y el polvo se levanta un poco. | En el campo, el viaje va a otro ritmo.
+{Actor} rueda entre las chacras {momento}. | Un maizal alto y un riachuelo acompañan el camino. | El camino rural siempre tiene algo que mostrar.
+Por la trocha del campo va {un_actor} {momento}. | El pasto crece a los costados y los cerros se ven cerca. | Lejos de la ciudad, el camino respira.
+
+@ manejar desierto
+{Actor} avanza por el desierto {momento}. | Las dunas se suceden a los lados del camino. | En el desierto, el horizonte es el destino.
+{Actor} rueda por una pista entre las dunas {momento}. | La arena se levanta un poco con el paso. | Un viaje largo, amplio y lleno de calma.
+Por el desierto va {un_actor} {momento}. | Un huarango aparece y se queda atrás. | El camino en la arena se hace al andar.
+
+@ manejar montana
+{Actor} avanza por la carretera de la montaña {momento}. | Las curvas suben entre cerros y cumbres nevadas. | Cada curva revela una vista nueva.
+{Actor} sube por la montaña {momento}. | La puna se abre a los lados y el aire se pone frío. | Arriba espera un paisaje que quita el aliento.
+Por las curvas de la sierra va {un_actor} {momento}. | Las quebradas se ven abajo, profundas y verdes. | La sierra se recorre con calma y con asombro.
+
+@ manejar playa
+{Actor} avanza junto a la playa {momento}. | A un lado el mar, al otro la arena y el malecón. | Un viaje con vista al mar es un regalo.
+{Actor} rueda por la costa {momento}. | Las olas llegan a la orilla y las gaviotas pasan. | La brisa del mar acompaña todo el camino.
+Por la orilla del mar va {un_actor} {momento}. | La espuma blanca dibuja la línea de la playa. | El mar siempre está a la vuelta del camino.
+
+@ manejar nieve
+{Actor} avanza por un camino nevado {momento}. | A los lados todo es blanco y el aire está helado. | Despacio se llega lejos, incluso en el frío.
+{Actor} rueda despacio sobre la nieve {momento}. | Las huellas quedan marcadas en el camino blanco. | Un viaje fresco en un mundo blanco.
+Por el paisaje nevado va {un_actor} {momento}. | Los picos blancos rodean el camino. | Hasta el frío se disfruta en buena compañía.
+
+@ manejar selva
+{Actor} avanza por un camino de la selva {momento}. | Los árboles altos forman un túnel verde. | En la selva, el camino también es aventura.
+{Actor} rueda entre la vegetación de la selva {momento}. | El aire está húmedo y se escuchan aves por todos lados. | Cada tramo es más verde que el anterior.
+Por la trocha de la selva va {un_actor} {momento}. | Las hojas grandes rozan el camino y un río se ve cerca. | La Amazonía se descubre poco a poco.
+
+@ manejar parque
+{Actor} avanza por el sendero del parque {momento}. | Los árboles pasan a los lados y las bancas esperan. | Un paseo sobre ruedas por el rincón más verde.
+{Actor} rueda entre los jardines del parque {momento}. | La pileta, las flores y el pasto completan el paseo. | El parque también se disfruta sobre ruedas.
+Por el parque va {un_actor} {momento}. | Las ramas se mueven con el aire del paseo. | Dar vueltas en el parque nunca aburre.
+
+@ manejar plaza
+{Actor} avanza alrededor de la plaza {momento}. | La pileta queda al centro y los balcones rodean todo. | Dar la vuelta a la plaza es una tradición.
+{Actor} rueda despacio junto a la plaza {momento}. | Los faroles y las bancas pasan a un costado. | El centro del pueblo se recorre sin prisa.
+Por la plaza va {un_actor} {momento}. | Los adoquines suenan bajo las ruedas. | Cada vuelta a la plaza trae un saludo.
+
+@ cruzar *
+{Actor} cruza {lugar} de un lado a otro {momento}. | Entra por un costado y sale por el otro, sin detenerse. | Hay caminos que se recorren de una sola vez.
+De lado a lado, {actor} atraviesa {lugar} {momento}. | El paisaje se queda quieto mientras pasa. | Pasar también deja huella.
+{Actor} pasa frente a nosotros {momento}. | Atraviesa {lugar} con calma y sigue su camino. | Un instante que vale la pena mirar.
+Ahí pasa {un_actor}, cruzando {lugar} {momento}. | Un momento aquí, y luego sigue su rumbo. | Lo bonito a veces dura un instante.
+
+@ cruzar carretera
+{Actor} cruza la carretera con cuidado {momento}. | La pista está despejada y los postes se alinean al fondo. | Cruzar con calma siempre es lo mejor.
+{Actor} pasa de un lado a otro de la carretera {momento}. | Las curvas se pierden entre los cerros del fondo. | Del otro lado, el camino continúa.
+Por la carretera cruza {un_actor} {momento}. | La línea blanca divide la pista en dos. | Un paso seguro, y a seguir.
+
+@ cruzar calle
+{Actor} cruza la calle por el paso de cebra {momento}. | El semáforo está en verde y los edificios observan. | Cruzar con calma es cuidar de todos.
+{Actor} pasa de una vereda a otra {momento}. | Las fachadas y los postes de luz enmarcan la calle. | Cada cruce lleva a un lugar nuevo.
+Por la calle cruza {un_actor} {momento}. | Los semáforos y las esquinas marcan el ritmo de la ciudad. | La ciudad se mueve, y todos llegan a su destino.
+
+@ cruzar parque
+{Actor} cruza el parque {momento}. | Pasa entre árboles, bancas y senderos de tierra. | El parque se recorre en un suspiro.
+{Actor} atraviesa el parque de un lado a otro {momento}. | La pileta queda atrás y el pasto se extiende. | Un atajo verde en medio de la ciudad.
+Por el parque cruza {un_actor} {momento}. | Los jardines y las flores se ven al pasar. | Pasar por el parque siempre alegra el camino.
+
+@ cruzar plaza
+{Actor} cruza la plaza {momento}. | Pasa junto a la pileta, entre bancas y faroles. | Todos los caminos del pueblo pasan por aquí.
+{Actor} atraviesa la plaza sobre los adoquines {momento}. | Las palomas se apartan y vuelven a juntarse. | La plaza es el corazón del pueblo.
+Por la plaza cruza {un_actor} {momento}. | Los portales y los balcones miran el paso. | En el centro, cada paso tiene su historia.
+
+@ cruzar campo
+{Actor} cruza el campo {momento}. | Pasa entre sembríos, cercos de piedra y pasto alto. | El campo abre camino a quien pasa.
+{Actor} atraviesa la chacra de lado a lado {momento}. | Un eucalipto y una casita de adobe quedan al fondo. | La tierra del campo siempre recibe bien.
+Por el valle cruza {un_actor} {momento}. | Los cultivos forman franjas de colores a su paso. | El campo se ve más bonito en movimiento.
+
+@ cruzar playa
+{Actor} cruza la playa {momento}. | Pasa sobre la arena, cerca de la orilla. | La playa tiene espacio para todos los caminos.
+{Actor} atraviesa la arena de lado a lado {momento}. | Las olas siguen su vaivén sin hacer caso. | El mar mira pasar a todos.
+Por la playa cruza {un_actor} {momento}. | El malecón y las gaviotas completan el paisaje. | Un paso más en la arena, un recuerdo más.
+
+@ cruzar mar
+{Actor} cruza el mar {momento}. | Las olas acompañan el paso de un lado a otro. | El mar es grande, pero se cruza con paciencia.
+{Actor} atraviesa el mar abierto {momento}. | La espuma blanca marca el camino recorrido. | Cruzar el mar es una aventura de las grandes.
+Sobre el mar cruza {un_actor} {momento}. | El horizonte se mantiene firme mientras pasa. | Del otro lado siempre hay algo esperando.
+
+@ cruzar rio
+{Actor} cruza el río {momento}. | El agua corre entre las piedras y las orillas esperan. | Cruzar el río es llegar a otra orilla del camino.
+{Actor} pasa de una orilla a otra del río {momento}. | Los juncos se inclinan y el agua murmura. | Cada orilla tiene su propio paisaje.
+Sobre el río cruza {un_actor} {momento}. | Un puente colgante se mece cerca. | El agua sigue su camino y cada quien el suyo.
+
+@ cruzar lago
+{Actor} cruza el lago {momento}. | El agua quieta se abre apenas al paso. | La calma del lago se recupera enseguida.
+{Actor} atraviesa el lago de orilla a orilla {momento}. | Los totorales quedan a un lado y los cerros al fondo. | Un paseo de agua tranquila.
+Sobre el lago cruza {un_actor} {momento}. | Las ondas dibujan círculos que se alejan. | El lago guarda el recuerdo de cada paso.
+
+@ cruzar montana
+{Actor} cruza la montaña {momento}. | Pasa entre picos, piedras e ichu. | Al otro lado, otro valle espera.
+{Actor} atraviesa la puna de lado a lado {momento}. | El frío se siente y las cumbres nevadas rodean todo. | La montaña se cruza con paciencia.
+Por la cordillera cruza {un_actor} {momento}. | Las quebradas se abren a un lado y al otro. | Cruzar los Andes es una gran historia.
+
+@ cruzar desierto
+{Actor} cruza el desierto {momento}. | Pasa entre dunas que el viento mueve sin parar. | El desierto se cruza con calma y constancia.
+{Actor} atraviesa las dunas de un lado a otro {momento}. | La arena forma ondas suaves bajo el cielo abierto. | Hasta lo más seco tiene su camino.
+Por el desierto cruza {un_actor} {momento}. | Un oasis se ve a lo lejos, verde entre la arena. | La paciencia hace corto el desierto.
+
+@ cruzar nieve
+{Actor} cruza la nieve {momento}. | Deja un rastro de huellas sobre el blanco. | El paisaje blanco guarda el paso.
+{Actor} atraviesa el campo nevado {momento}. | El hielo cubre las piedras y el blanco no termina. | Cruzar la nieve es escribir en una hoja nueva.
+Por la nieve cruza {un_actor} {momento}. | Los picos blancos asoman al fondo. | Un paso firme en medio del frío.
+
+@ cruzar selva
+{Actor} cruza la selva {momento}. | Pasa entre hojas grandes, lianas y árboles altos. | La selva se abre a quien pasa con cuidado.
+{Actor} atraviesa el verde de la selva {momento}. | La humedad se siente y las aves cantan alrededor. | En la selva todo está vivo.
+Por la selva cruza {un_actor} {momento}. | Un río ancho se ve entre los árboles. | Atravesar la Amazonía es abrazar la vida.
+
+@ cruzar cielo
+{Actor} cruza el cielo {momento}. | Pasa entre las nubes de un lado a otro. | El cielo es un camino sin señales.
+{Actor} atraviesa el cielo abierto {momento}. | Las nubes se apartan y el aire es fresco. | Arriba no hay fronteras.
+Por el cielo cruza {un_actor} {momento}. | Abajo, el mundo sigue su rutina. | Mirar hacia arriba siempre trae sorpresas.
+
+@ cruzar estadio
+{Actor} cruza la cancha del estadio {momento}. | Las tribunas miran desde todos los lados. | Hasta un paso por la cancha se siente especial.
+{Actor} atraviesa el estadio de arco a arco {momento}. | El césped verde y las líneas blancas pasan al costado. | El estadio tiene espacio para grandes recorridos.
+Por el estadio cruza {un_actor} {momento}. | Las graderías se elevan como un gran anillo. | Cada cruce por la cancha suena a jugada.
+
+@ cruzar espacio
+{Actor} cruza el espacio entre las estrellas. | La Tierra se ve a lo lejos, azul y pequeña. | El universo tiene caminos infinitos.
+{Actor} pasa frente a un planeta enorme. | Las estrellas brillan en el fondo negro. | Hay viajes que no tienen fin.
+Por el espacio cruza {un_actor}. | No hay sonido, solo luz de estrellas. | Lejos de casa, pero con rumbo.

@@ -1,0 +1,10 @@
+{
+  "nota": "Productos reales de clientes, con su foto. Van aparte de marcas.json, que solo tiene marcas ficticias. La cara del empaque vive en <id>/cara.jpg (foto enderezada, sin fondo).",
+  "marcas": [
+    {"id": "garoto-caju", "marca": "GAROTO", "categoria": "chocolate", "producto": "Caju", "forma": {"tipo": "barra"}, "margen": 0.12, "velo_claro": true,
+     "colores": {"primario": "#f2c400", "sello": "#c48c00", "secundario": "#e8741c", "pantalla": ["#4a2412", "#e8741c", "#f0a860"], "grado": [1.0, 0.86, 0.62, 0.4], "cinta": "#f0b450", "cinta_luz": 0.3},
+     "fondos": ["seda", "cromo", "pedestal"],
+     "palabras": ["CREMOSO.", "CROCANTE.", "IRRESISTIBLE.", "ANTOJO."],
+     "frases": ["CHOCOLATE CON LECHE Y CAJÚ", "CADA BOCADO CRUJE", "EL GUSTO DE COMPARTIR"], "precio": "80 g"}
+  ]
+}

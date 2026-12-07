@@ -1,0 +1,2 @@
+{ "name": "backlot-capas-js", "private": true, "type": "module", "description": "Capas del anuncio editorial en JavaScript puro (recorte + relleno Telea), sin OpenCV",
+  "dependencies": { "pngjs": "^7.0.0", "jpeg-js": "^0.4.4" } }

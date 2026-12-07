@@ -1,0 +1,103 @@
+# Prueba el instalador de Backlot JMD en Windows y macOS limpios: instala desde el paquete publicado como release
+# «paquete» de este repo, comprueba cada pieza, hace videos de prueba y arranca el estudio y el agente.
+name: probar-instalador
+on:
+  workflow_dispatch:
+    inputs:
+      sistemas:
+        description: "windows, macos o todos"
+        default: todos
+jobs:
+  windows:
+    if: ${{ inputs.sistemas != 'macos' }}
+    runs-on: windows-latest
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BACKLOT_SIN_ABRIR: "1"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar el paquete
+        shell: pwsh
+        run: gh release download paquete --repo $env:GITHUB_REPOSITORY -p "*.tar.gz" -D paquete
+      - name: Poner encima los archivos de parche/ (cambios posteriores al paquete publicado)
+        shell: bash
+        run: |
+          mkdir etapa && tar -xzf paquete/*.tar.gz -C etapa && rm paquete/*.tar.gz
+          if [ -d parche ]; then cp -R parche/. etapa/; fi
+          tar -czf paquete/backlot-jmd-ci.tar.gz -C etapa . && rm -rf etapa
+      - name: Instalar (Windows PowerShell 5.1, como «irm | iex»)
+        shell: powershell
+        run: |
+          $env:BACKLOT_PAQUETE = (Get-ChildItem paquete\*.tar.gz | Select-Object -First 1).FullName
+          Get-Content -Raw -Encoding UTF8 instalar.ps1 | Invoke-Expression
+      - name: Segunda corrida (actualizar encima; debe conservar .env y projects)
+        shell: powershell
+        run: |
+          $raiz = Join-Path $env:LOCALAPPDATA "BacklotJMD"
+          Set-Content -Path (Join-Path $raiz "app\projects\marca.txt") -Value "mio"
+          Add-Content -Path (Join-Path $raiz "app\.env") -Value "MARCA_DE_PRUEBA=1"
+          $env:BACKLOT_PAQUETE = (Get-ChildItem paquete\*.tar.gz | Select-Object -First 1).FullName
+          Get-Content -Raw -Encoding UTF8 instalar.ps1 | Invoke-Expression
+          if (-not (Test-Path (Join-Path $raiz "app\projects\marca.txt"))) { throw "se perdio projects" }
+          if (-not (Select-String -Path (Join-Path $raiz "app\.env") -Pattern "MARCA_DE_PRUEBA" -Quiet)) { throw "se perdio .env" }
+          if (-not (Test-Path ([Environment]::GetFolderPath("Desktop") + "\Backlot JMD.lnk"))) { throw "falta el acceso directo" }
+      - name: Comprobar piezas
+        shell: cmd
+        run: call "%LOCALAPPDATA%\BacklotJMD\Backlot.cmd" comprobar
+      - name: Video de prueba 1 (plantilla realista 3D, voz Piper)
+        shell: cmd
+        run: call "%LOCALAPPDATA%\BacklotJMD\Backlot.cmd" probar-render "un perro corre por la playa al atardecer" --voz piper
+      - name: Video de prueba 2 (tutorial con voz)
+        shell: cmd
+        run: call "%LOCALAPPDATA%\BacklotJMD\Backlot.cmd" probar-render
+      - name: Estilos, anuncio editorial, estudio y agente
+        shell: cmd
+        run: call "%LOCALAPPDATA%\BacklotJMD\Backlot.cmd" entorno "%LOCALAPPDATA%\BacklotJMD\app\.venv\Scripts\python.exe" "%GITHUB_WORKSPACE%\prueba_ci.py"
+      - name: Guardar videos y registro
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-resultado
+          path: |
+            ~\AppData\Local\BacklotJMD\app\projects\**\renders\*.mp4
+            ~\AppData\Local\BacklotJMD\registro.log
+            ~\AppData\Local\BacklotJMD\app\projects\.agente\web.log
+          if-no-files-found: warn
+  macos:
+    if: ${{ inputs.sistemas != 'windows' }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-13]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 75
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar el paquete
+        run: gh release download paquete --repo "$GITHUB_REPOSITORY" -p "*.tar.gz" -D paquete
+      - name: Poner encima los archivos de parche/
+        run: |
+          mkdir etapa && tar -xzf paquete/*.tar.gz -C etapa && rm paquete/*.tar.gz
+          if [ -d parche ]; then cp -R parche/. etapa/; fi
+          tar -czf paquete/backlot-jmd-ci.tar.gz -C etapa . && rm -rf etapa
+      - name: Instalar
+        run: BACKLOT_PAQUETE=$(ls $PWD/paquete/*.tar.gz) bash instalar.sh --sin-abrir
+      - name: Comprobar piezas
+        run: ~/BacklotJMD/backlot comprobar
+      - name: Video de prueba (plantilla realista 3D, voz Piper)
+        run: ~/BacklotJMD/backlot probar-render "un perro corre por la playa al atardecer" --voz piper
+      - name: Estilos, anuncio editorial, estudio y agente
+        run: ~/BacklotJMD/backlot entorno ~/BacklotJMD/app/.venv/bin/python "$GITHUB_WORKSPACE/prueba_ci.py"
+      - name: Guardar videos y registro
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.os }}-resultado
+          path: |
+            ~/BacklotJMD/app/projects/**/renders/*.mp4
+            ~/BacklotJMD/registro.log
+          if-no-files-found: warn

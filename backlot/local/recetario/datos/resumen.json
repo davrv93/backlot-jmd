@@ -1,0 +1,51 @@
+{
+ "modelo": "multilingual-e5-small",
+ "dimension": 384,
+ "semillas": {
+  "cancion": 147,
+  "cuento": 1095,
+  "datos": 134,
+  "educativo": 131,
+  "frase": 153,
+  "mimica": 126,
+  "novela": 108,
+  "promo": 149,
+  "quiz": 120,
+  "render": 156,
+  "top": 145,
+  "tutorial": 147
+ },
+ "contextos": 12,
+ "escenarios": {
+  "cancion": 1764,
+  "cuento": 13140,
+  "datos": 1608,
+  "educativo": 1572,
+  "frase": 1836,
+  "mimica": 1512,
+  "novela": 1296,
+  "promo": 1788,
+  "quiz": 1440,
+  "render": 1872,
+  "top": 1740,
+  "tutorial": 1764
+ },
+ "variantes": {
+  "cancion": 4680,
+  "cuento": 4680,
+  "datos": 4680,
+  "educativo": 14040,
+  "frase": 7800,
+  "mimica": 4680,
+  "novela": 4680,
+  "promo": 12480,
+  "quiz": 4680,
+  "render": 4680,
+  "top": 7800,
+  "tutorial": 9360
+ },
+ "total_escenarios": 31332,
+ "total_variantes": 84240,
+ "segundos": 14.6,
+ "firma": "fc6fa474e93e596a"
+}

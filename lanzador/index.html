@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Estudio JMD</title>
+<link rel="icon" href="/icono/icono.png">
+<script>try { var t = localStorage.getItem('estudio-tema'); if (t === 'claro' || t === 'oscuro') document.documentElement.dataset.tema = t; } catch (e) {}</script>
+<link rel="stylesheet" href="/lanzador.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="i-atras3" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/></symbol>
+  <symbol id="i-marca" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M10 9.5v5l4-2.5z"/></symbol>
+  <symbol id="i-capas" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-imagen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
+  <symbol id="i-musica" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+  <symbol id="i-subir" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v2.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V16"/></symbol>
+  <symbol id="i-bajar" viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5"/><path d="M4 20h16"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17.2v.3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-izq" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-der" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-enchufe" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5"/><path d="M6 8h12v3a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></symbol>
+  <symbol id="i-pincel" viewBox="0 0 24 24"><path d="M14.5 4.5 19.5 9.5 10 19H5v-5z"/><path d="m12.5 6.5 5 5"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+  <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+  <symbol id="i-pantalla" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-copiar" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></symbol>
+  <symbol id="i-revisar" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4.5h-4.5"/></symbol>
+  <symbol id="i-escritorio" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><path d="M16.5 14v6M13.5 17h6"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="m7 9 3 3-3 3M12.5 15H17"/></symbol>
+  <symbol id="i-persona" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.5"/><path d="M5 6.5 9.5 10h5L19 6.5M9.5 10l-.5 5.5L7 21M14.5 10l.5 5.5L17 21M9 15.5h6"/></symbol>
+  <symbol id="i-letra" viewBox="0 0 24 24"><path d="M4 17h16M6 13l4-9 4 9M7.3 10h5.4"/><path d="M15 9h5M15 13h5"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="barra-sup">
+  <a class="marca" href="/" data-ir="inicio"><img src="/icono/icono.png" alt="" width="28" height="28"><span>Estudio JMD</span></a>
+  <button id="tema" class="icono-btn" type="button" aria-label="Tema: igual que el sistema">
+    <svg class="ico"><use href="#i-pantalla"/></svg>
+  </button>
+</header>
+
+<div id="aviso-version" class="aviso-version" hidden role="status">
+  <svg class="ico"><use href="#i-bajar"/></svg>
+  <span id="aviso-texto">Hay una versión nueva del estudio.</span>
+  <button id="actualizar" class="boton principal chico" type="button">Actualizar</button>
+</div>
+
+<main id="contenido">
+
+  <!-- ===================================================== INICIO -->
+  <div id="vista-inicio">
+    <section class="portada" aria-labelledby="t-portada">
+      <div class="portada-texto">
+        <h1 id="t-portada" tabindex="-1">Haz el video de tu canción</h1>
+        <p class="entrada">Mímicas, con una persona que baila al centro, o karaoke, con la letra grande. Pones la canción y su letra; el estudio dibuja el fondo y arma el video en tu computadora.</p>
+        <div class="portada-acciones">
+          <button class="boton principal grande" type="button" data-ir="cancion">Empezar un video</button>
+          <span class="nota">Puedes probar primero con la canción de ejemplo.</span>
+        </div>
+      </div>
+      <div class="portada-visual" aria-hidden="true">
+        <div class="pantalla demo" data-plantilla="mimicas" style="--cielo:#8fe3f0;--suelo:#136cad;--borde:#0b3d6b;--resalte:#fff1a1">
+          <div class="pantalla-degradado"></div>
+          <div class="pantalla-part burbujas"><i style="left:12%;top:70%"></i><i style="left:22%;top:30%"></i><i style="left:78%;top:58%"></i><i style="left:86%;top:22%"></i><i style="left:65%;top:80%"></i><i style="left:34%;top:84%"></i></div>
+          <svg class="silueta" viewBox="0 0 100 160"><use href="#silueta"/></svg>
+          <p class="pantalla-letra"><span>Bajo el mar</span><span>todo <b>BRILLA</b></span></p>
+        </div>
+        <div class="pantalla demo karaoke-demo" data-plantilla="karaoke" style="--cielo:#2a1b5e;--suelo:#0d0b2b;--borde:#120a3a;--resalte:#ffe86b">
+          <div class="pantalla-degradado"></div>
+          <div class="pantalla-part estrellas"><i style="left:10%;top:20%"></i><i style="left:30%;top:12%"></i><i style="left:70%;top:18%"></i><i style="left:88%;top:34%"></i><i style="left:52%;top:8%"></i></div>
+          <p class="pantalla-letra"><span><b class="p">Cada</b> <b class="p">gota</b> tiene</span><span>vida</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque" aria-labelledby="t-herr">
+      <h2 id="t-herr">Otras herramientas del estudio</h2>
+      <ul class="apps">
+        <li class="app" data-app="backlot-local">
+          <span class="app-ico"><svg class="ico"><use href="#i-film"/></svg></span>
+          <div class="app-texto"><h3>Backlot</h3><p>Escribe una idea y arma un video con escenas, voz y música, paso a paso.</p></div>
+          <span class="estado" data-de="backlot">Revisando…</span>
+          <button class="boton" type="button" data-abrir="backlot" data-url="http://localhost:4799/local"><span class="txt">Abrir Backlot</span></button>
+        </li>
+        <li class="app" data-app="openmontage">
+          <span class="app-ico"><svg class="ico"><use href="#i-capas"/></svg></span>
+          <div class="app-texto"><h3>OpenMontage</h3><p>El estudio por etapas con el agente: investigación, guion, escenas y render.</p></div>
+          <span class="estado" data-de="backlot">Revisando…</span>
+          <button class="boton" type="button" data-abrir="backlot" data-url="http://localhost:4799/"><span class="txt">Abrir OpenMontage</span></button>
+        </li>
+        <li class="app" data-app="dreamlite">
+          <span class="app-ico"><svg class="ico"><use href="#i-imagen"/></svg></span>
+          <div class="app-texto"><h3>DreamLite</h3><p>Genera imágenes a partir de un texto, sin internet y sin claves.</p>
+            <p id="dl-progreso" class="nota dl-progreso" hidden aria-live="polite"></p></div>
+          <span class="estado" data-de="dreamlite">Revisando…</span>
+          <span class="app-botones">
+            <button class="boton" type="button" data-abrir="dreamlite" data-url="http://127.0.0.1:8791/"><span class="txt">Abrir DreamLite</span></button>
+            <button id="instalar-dl" class="boton principal" type="button" hidden>Instalar DreamLite</button>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="revision" class="bloque revision" aria-labelledby="t-rev">
+      <div class="rev-cabeza">
+        <div>
+          <h2 id="t-rev">Revisar instalación</h2>
+          <p class="nota">Comprueba que tengas todo lo necesario para crear videos e imágenes.</p>
+        </div>
+        <button id="revisar" class="boton" type="button"><svg class="ico"><use href="#i-revisar"/></svg><span class="txt">Revisar ahora</span></button>
+      </div>
+
+      <div class="ia-fila rev-ia">
+        <div class="ia-fila-texto">
+          <strong>IA para diseñar los fondos</strong>
+          <span class="nota">Opcional. Sin IA se usan temas incluidos.</span>
+        </div>
+        <button class="chip-ia" type="button" data-chip-ia><span class="punto"></span><span class="chip-texto">Revisando la IA…</span><span class="chip-accion">Conectar IA</span></button>
+      </div>
+
+      <ul id="puntos" class="puntos" aria-live="polite"></ul>
+
+      <div class="extras">
+        <button id="crear-icono" class="boton" type="button"><svg class="ico"><use href="#i-escritorio"/></svg><span class="txt">Crear ícono en el escritorio</span></button>
+        <button id="instalar-skill" class="boton" type="button"><svg class="ico"><use href="#i-terminal"/></svg><span class="txt">Instalar la skill en mi agente</span></button>
+      </div>
+      <div id="agentes" class="agentes" hidden>
+        <h3>Que tu agente de IA lo arregle por ti</h3>
+        <p class="nota">Abre una terminal, pega esta orden y pulsa Enter. El agente revisa la instalación y corrige lo que falte.</p>
+        <ul id="lista-agentes"></ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===================================================== CANCIÓN -->
+  <section id="cancion" class="asistente" hidden aria-labelledby="t-cancion">
+    <div class="asis-cabeza">
+      <button class="volver" type="button" data-ir="inicio"><svg class="ico"><use href="#i-izq"/></svg>Inicio</button>
+      <h1 id="t-cancion" tabindex="-1">Video de canción</h1>
+    </div>
+
+    <div class="asis-cuerpo" id="asis-cuerpo">
+      <ol class="pasos" id="pasos">
+
+        <!-- 1 · Estilo -->
+        <li class="paso abierto" data-paso="estilo">
+          <h2 class="paso-cabeza"><button class="paso-btn" type="button" aria-expanded="true" aria-controls="c-estilo">
+            <span class="paso-num" aria-hidden="true"><span class="n">1</span><svg class="ico"><use href="#i-ok"/></svg></span>
+            <span class="paso-titulo">Estilo</span><span class="paso-resumen" id="r-estilo"></span></button></h2>
+          <div class="paso-cuerpo" id="c-estilo">
+            <div class="estilos" role="radiogroup" aria-label="Estilo del video">
+              <label class="estilo">
+                <input type="radio" name="plantilla" value="mimicas" checked>
+                <span class="mini" data-plantilla="mimicas" aria-hidden="true"><svg class="silueta" viewBox="0 0 100 160"><use href="#silueta"/></svg><span class="mini-letra">Bajo el mar</span></span>
+                <span class="estilo-texto"><strong>Mímicas</strong><span>Letra pequeña arriba y el centro libre para la persona que baila con pantalla verde.</span></span>
+              </label>
+              <label class="estilo">
+                <input type="radio" name="plantilla" value="karaoke">
+                <span class="mini" data-plantilla="karaoke" aria-hidden="true"><span class="mini-letra"><b>Agua</b> viva que</span></span>
+                <span class="estilo-texto"><strong>Karaoke</strong><span>Letra grande que se va pintando palabra por palabra.</span></span>
+              </label>
+            </div>
+            <div class="paso-pie"><span></span><button class="boton principal" type="button" data-ir-paso="fondo">Continuar con el fondo</button></div>
+          </div>
+        </li>
+
+        <!-- 2 · Fondo -->
+        <li class="paso" data-paso="fondo">
+          <h2 class="paso-cabeza"><button class="paso-btn" type="button" aria-expanded="false" aria-controls="c-fondo">
+            <span class="paso-num" aria-hidden="true"><span class="n">2</span><svg class="ico"><use href="#i-ok"/></svg></span>
+            <span class="paso-titulo">Fondo</span><span class="paso-resumen" id="r-fondo"></span></button></h2>
+          <div class="paso-cuerpo" id="c-fondo" hidden>
+            <label class="etiqueta" for="descripcion">Describe cómo quieres el video</label>
+            <textarea id="descripcion" rows="3" maxlength="1500" placeholder="Por ejemplo: peces de colores bajo el mar, con burbujas y rayos de sol"></textarea>
+            <div class="ideas" role="group" aria-label="Ideas para el fondo">
+              <button type="button" class="idea">Peces de colores bajo el mar</button>
+              <button type="button" class="idea">Selva con monos y loros</button>
+              <button type="button" class="idea">Noche de estrellas con planetas</button>
+              <button type="button" class="idea">Granja con animales al amanecer</button>
+              <button type="button" class="idea">Jardín de flores y mariposas</button>
+              <button type="button" class="idea">Montañas de los Andes con llamas</button>
+              <button type="button" class="idea">Nieve con pingüinos</button>
+              <button type="button" class="idea">Ciudad de juguete con trenes</button>
+            </div>
+
+            <fieldset class="selector" id="sel-estilo">
+              <legend class="etiqueta">Estilo de los fondos</legend>
+              <label><input type="radio" name="estilo" value="foto" checked><span>Foto de cine</span></label>
+              <label><input type="radio" name="estilo" value="ilustracion"><span>Ilustración</span></label>
+              <label><input type="radio" name="estilo" value="acuarela"><span>Acuarela</span></label>
+              <label><input type="radio" name="estilo" value="caricatura"><span>Caricatura 3D</span></label>
+              <label><input type="radio" name="estilo" value="paisaje"><span>Solo paisaje</span></label>
+            </fieldset>
+            <p class="nota">«Solo paisaje» no dibuja animales: es lo más limpio si en tu prueba salen raros.</p>
+
+            <fieldset class="selector" id="sel-motor">
+              <legend class="etiqueta">Motor de imágenes</legend>
+              <label data-motor="klein"><input type="radio" name="motor" value="klein" checked><span>Calidad · FLUX.2 klein</span></label>
+              <label data-motor="dreamlite"><input type="radio" name="motor" value="dreamlite"><span>Rápido · DreamLite</span></label>
+            </fieldset>
+
+            <div class="ia-fila">
+              <button class="chip-ia" type="button" data-chip-ia><span class="punto"></span><span class="chip-texto">Revisando la IA…</span><span class="chip-accion">Conectar IA</span></button>
+              <p class="nota">La IA solo escribe el diseño; las imágenes se dibujan en esta computadora.</p>
+            </div>
+
+            <div class="ver-fila">
+              <button id="ver-fondos" class="boton" type="button"><svg class="ico"><use href="#i-pincel"/></svg><span class="txt">Ver fondos</span></button>
+              <p class="nota" id="ver-nota">Opcional: si no los ves ahora, se dibujan al crear el video.</p>
+            </div>
+            <p id="sin-dreamlite" class="aviso-suave" hidden><svg class="ico"><use href="#i-alerta"/></svg><span>Para dibujar los fondos hace falta DreamLite. Puedes instalarlo desde el inicio.</span></p>
+
+            <div id="diseno" class="diseno" hidden>
+              <div class="diseno-estado">
+                <p id="diseno-fase" aria-live="polite"></p>
+                <div class="barra fina" id="diseno-barra-caja" hidden><span id="diseno-barra"></span></div>
+              </div>
+              <ul id="fondos" class="fondos" aria-label="Fondos del video"></ul>
+              <div id="diseno-info" class="diseno-info" hidden>
+                <p id="diseno-resumen" class="diseno-resumen"></p>
+                <ul id="paleta" class="paleta" aria-label="Colores"></ul>
+                <p id="diseno-part" class="nota"></p>
+              </div>
+              <p id="diseno-aviso" class="aviso-suave" hidden><svg class="ico"><use href="#i-alerta"/></svg><span></span></p>
+            </div>
+            <div class="paso-pie"><button class="boton texto" type="button" data-ir-paso="estilo">Atrás</button><button class="boton principal" type="button" data-ir-paso="cancion">Continuar con la canción</button></div>
+          </div>
+        </li>
+
+        <!-- 3 · Canción -->
+        <li class="paso" data-paso="cancion">
+          <h2 class="paso-cabeza"><button class="paso-btn" type="button" aria-expanded="false" aria-controls="c-cancion">
+            <span class="paso-num" aria-hidden="true"><span class="n">3</span><svg class="ico"><use href="#i-ok"/></svg></span>
+            <span class="paso-titulo">Canción</span><span class="paso-resumen" id="r-cancion"></span></button></h2>
+          <div class="paso-cuerpo" id="c-cancion" hidden>
+            <div class="fuentes" role="radiogroup" aria-label="Canción">
+              <label class="fuente" id="zona">
+                <input type="radio" name="fuente" value="mia">
+                <span class="fuente-ico"><svg class="ico"><use href="#i-subir"/></svg></span>
+                <strong>Sube tu canción</strong>
+                <span>Arrástrala aquí o haz clic para elegirla. MP3, WAV o M4A.</span>
+              </label>
+              <label class="fuente">
+                <input type="radio" name="fuente" value="ejemplo" checked>
+                <span class="fuente-ico"><svg class="ico"><use href="#i-musica"/></svg></span>
+                <strong>Usar la del ejemplo</strong>
+                <span>30 segundos de música propia, ya con su letra.</span>
+              </label>
+            </div>
+            <input id="archivo" type="file" accept="audio/*,.mp3,.wav,.m4a" hidden>
+            <div id="subida-caja" class="subida" hidden>
+              <svg class="ico"><use href="#i-musica"/></svg>
+              <div class="subida-texto">
+                <p id="subida" aria-live="polite"></p>
+                <div class="barra fina" id="subida-barra-caja" hidden><span id="subida-barra"></span></div>
+              </div>
+            </div>
+            <p class="nota">Escúchala con el reproductor de la vista previa.</p>
+            <div class="paso-pie"><button class="boton texto" type="button" data-ir-paso="fondo">Atrás</button><button class="boton principal" type="button" data-ir-paso="letra">Continuar con la letra</button></div>
+          </div>
+        </li>
+
+        <!-- 4 · Letra -->
+        <li class="paso" data-paso="letra">
+          <h2 class="paso-cabeza"><button class="paso-btn" type="button" aria-expanded="false" aria-controls="c-letra">
+            <span class="paso-num" aria-hidden="true"><span class="n">4</span><svg class="ico"><use href="#i-ok"/></svg></span>
+            <span class="paso-titulo">Letra</span><span class="paso-resumen" id="r-letra"></span></button></h2>
+          <div class="paso-cuerpo" id="c-letra" hidden>
+            <div class="auto-letra">
+              <button id="letra-auto" class="boton principal" type="button" aria-describedby="letra-auto-nota"><svg class="ico"><use href="#i-letra"/></svg><span>Detectar letra y tiempos</span></button>
+              <p id="letra-auto-nota" class="nota">La IA escucha la canción y escribe cada frase con el segundo en que se canta. Si pegas la letra sin tiempos, la respeta tal cual y solo le pone los tiempos.</p>
+              <div id="letra-auto-estado" class="auto-letra-estado" aria-live="polite" hidden><span id="letra-auto-texto"></span><button id="letra-deshacer" class="boton texto chico" type="button" hidden>Volver a mi letra</button></div>
+            </div>
+            <p class="ayuda">También puedes escribirla tú: una frase por línea, empezando por el minuto y segundo en que se canta: <code>0:12 Agua viva que da vida</code></p>
+            <details class="trucos">
+              <summary>Más formas de escribir la letra</summary>
+              <ul>
+                <li><code>/</code> parte la frase en dos filas: <code>0:06 Nadan peces / de colores</code></li>
+                <li>Las palabras en MAYÚSCULAS salen resaltadas.</li>
+                <li>Una línea con solo el tiempo deja la pantalla sin letra desde ahí: <code>0:29.5</code></li>
+                <li>Una línea que empieza con <code>#</code> es una nota y no sale en el video.</li>
+              </ul>
+            </details>
+
+            <div class="marcador">
+              <div class="transporte" data-transporte>
+                <button class="icono-btn t-play" type="button" aria-label="Reproducir"><svg class="ico"><use href="#i-play"/></svg></button>
+                <button class="icono-btn t-atras" type="button" aria-label="Volver 3 segundos"><svg class="ico"><use href="#i-atras3"/></svg></button>
+                <span class="t-tiempo">0:00</span>
+              </div>
+              <button id="marcar" class="boton principal" type="button" aria-describedby="marcar-ayuda"><svg class="ico"><use href="#i-marca"/></svg><span>Marcar tiempo</span><kbd id="atajo">Alt T</kbd></button>
+            </div>
+            <p id="marcar-ayuda" class="nota">Reproduce la canción, pon el cursor en una frase y pulsa «Marcar tiempo» justo cuando empieza a cantarse. El tiempo se escribe al inicio de la línea y el cursor pasa a la siguiente.</p>
+            <p id="marcar-sig" class="marcar-sig" aria-live="polite"></p>
+
+            <label class="etiqueta" for="letra">Letra con sus tiempos</label>
+            <textarea id="letra" rows="12" spellcheck="false" aria-describedby="letra-revision"></textarea>
+            <p id="letra-revision" class="letra-revision" aria-live="polite"></p>
+            <div class="paso-pie"><button class="boton texto" type="button" data-ir-paso="cancion">Atrás</button><button class="boton principal" type="button" data-ir-paso="crear">Continuar</button></div>
+          </div>
+        </li>
+
+        <!-- 5 · Crear -->
+        <li class="paso" data-paso="crear">
+          <h2 class="paso-cabeza"><button class="paso-btn" type="button" aria-expanded="false" aria-controls="c-crear">
+            <span class="paso-num" aria-hidden="true"><span class="n">5</span><svg class="ico"><use href="#i-ok"/></svg></span>
+            <span class="paso-titulo">Crear el video</span><span class="paso-resumen" id="r-crear"></span></button></h2>
+          <div class="paso-cuerpo" id="c-crear" hidden>
+            <label class="etiqueta" for="titulo">Título del video</label>
+            <input id="titulo" type="text" value="Bajo el mar" autocomplete="off">
+            <details class="recortar">
+              <summary>Usar solo una parte de la canción</summary>
+              <div class="fila">
+                <label>Desde (segundos) <input id="desde" type="number" min="0" step="0.5" placeholder="inicio" inputmode="decimal"></label>
+                <label>Hasta (segundos) <input id="hasta" type="number" min="0" step="0.5" placeholder="final" inputmode="decimal"></label>
+              </div>
+            </details>
+            <p id="crear-aviso" class="aviso-suave" hidden><svg class="ico"><use href="#i-alerta"/></svg><span></span></p>
+            <button id="crear" class="boton principal grande ancho" type="button">Crear video</button>
+
+            <div id="progreso" class="progreso" hidden>
+              <div class="barra"><span id="barra"></span></div>
+              <p id="fase" class="fase" aria-live="polite"></p>
+              <ol id="fases" class="fases"></ol>
+              <details id="error-detalle" class="error-detalle" hidden><summary>Ver el detalle del error</summary><pre></pre></details>
+            </div>
+            <div class="paso-pie"><button class="boton texto" type="button" data-ir-paso="letra">Atrás</button><span></span></div>
+          </div>
+        </li>
+      </ol>
+
+      <aside class="monitor" aria-label="Vista previa">
+        <div class="pantalla" id="pantalla" data-plantilla="mimicas">
+          <div class="pantalla-degradado"></div>
+          <div class="pantalla-fondos" id="pantalla-fondos"></div>
+          <div class="pantalla-part" id="pantalla-part"></div>
+          <svg class="silueta" viewBox="0 0 100 160" aria-hidden="true"><use href="#silueta"/></svg>
+          <p class="pantalla-letra" id="pantalla-letra"></p>
+          <span class="pantalla-marca">Vista previa</span>
+        </div>
+        <div class="transporte grande" data-transporte>
+          <button class="icono-btn t-play" type="button" aria-label="Reproducir"><svg class="ico"><use href="#i-play"/></svg></button>
+          <span class="t-tiempo">0:00</span>
+          <input class="t-barra" type="range" min="0" max="100" step="0.1" value="0" aria-label="Posición en la canción">
+          <span class="t-total">0:00</span>
+        </div>
+        <audio id="oir" preload="metadata"></audio>
+        <p class="monitor-nota" id="monitor-nota">Así se verá, de forma aproximada. Reproduce la canción para ver la letra a su ritmo.</p>
+      </aside>
+    </div>
+
+    <div id="resultado" class="resultado" hidden>
+      <div class="resultado-video"><video id="video" controls playsinline></video></div>
+      <div class="resultado-texto">
+        <h2 id="res-titulo" tabindex="-1">Tu video está listo</h2>
+        <p id="res-meta" class="nota"></p>
+        <div class="resultado-acciones">
+          <a id="bajar" class="boton principal grande" download><svg class="ico"><use href="#i-bajar"/></svg>Descargar video</a>
+          <button id="editar" class="boton grande" type="button">Cambiar algo y volver a crear</button>
+        </div>
+        <p class="nota">El video también queda guardado en la carpeta <code>proyectos</code> del estudio.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">Estudio JMD · versión <span id="version">…</span></footer>
+
+<!-- ===================================================== CONECTAR IA -->
+<dialog id="dlg-ia" class="dialogo" aria-labelledby="dlg-ia-t" aria-describedby="dlg-ia-d">
+  <form id="form-ia" novalidate>
+    <div class="dialogo-cabeza">
+      <h2 id="dlg-ia-t">Conectar IA</h2>
+      <button class="icono-btn" type="button" data-cerrar aria-label="Cerrar"><svg class="ico"><use href="#i-x"/></svg></button>
+    </div>
+    <p id="dlg-ia-d" class="nota">Sin IA el estudio funciona igual, con temas incluidos. Con IA, ella escribe el diseño del fondo a partir de tu descripción; las imágenes se dibujan en esta computadora.</p>
+    <p id="ia-actual" class="ia-actual" hidden></p>
+    <div id="ia-no-disponible" class="aviso-suave" hidden><svg class="ico"><use href="#i-alerta"/></svg><span>Esta versión del estudio todavía no puede conectar una IA. Cuando aparezca el aviso de versión nueva, pulsa «Actualizar».</span></div>
+    <div id="ia-campos">
+      <fieldset class="proveedores">
+        <legend class="etiqueta">Proveedor</legend>
+        <div id="ia-proveedores" class="proveedores-lista"></div>
+      </fieldset>
+      <p id="ia-ayuda" class="ia-ayuda"></p>
+      <div id="campo-clave" class="campo">
+        <label class="etiqueta" for="ia-clave">Clave de API</label>
+        <input id="ia-clave" type="password" autocomplete="off" spellcheck="false" autocapitalize="off">
+        <p id="ia-clave-nota" class="nota"></p>
+      </div>
+      <div id="campo-modelo" class="campo">
+        <label class="etiqueta" for="ia-modelo" id="ia-modelo-etq">Modelo</label>
+        <input id="ia-modelo" type="text" autocomplete="off" spellcheck="false" autocapitalize="off">
+        <select id="ia-modelo-sel" hidden aria-labelledby="ia-modelo-etq"></select>
+        <p id="ia-modelo-nota" class="nota" hidden></p>
+      </div>
+      <div id="campo-base" class="campo" hidden>
+        <label class="etiqueta" for="ia-base">Dirección del servicio</label>
+        <input id="ia-base" type="url" autocomplete="off" spellcheck="false" placeholder="https://mi-servidor/v1/chat/completions">
+      </div>
+    </div>
+    <p id="ia-msg" class="ia-msg" role="status" hidden></p>
+    <div class="dialogo-pie">
+      <button id="ia-desconectar" class="boton texto peligro" type="button" hidden>Desconectar</button>
+      <span class="hueco"></span>
+      <button id="ia-probar" class="boton" type="button" hidden>Probar</button>
+      <button id="ia-conectar" class="boton principal" type="submit">Conectar y probar</button>
+    </div>
+  </form>
+</dialog>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="silueta" viewBox="0 0 100 160">
+    <circle cx="50" cy="20" r="11" fill="currentColor"/>
+    <path fill="currentColor" d="M38 40c3-4 8-6 12-6s9 2 12 6l4 44c0 4-3 6-6 6H40c-3 0-6-2-6-6z"/>
+    <path fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M40 42 22 14M60 42l18-22M43 88l-5 64M57 88l7 64"/>
+  </symbol>
+</svg>
+<script src="/lanzador.js"></script>
+</body>
+</html>

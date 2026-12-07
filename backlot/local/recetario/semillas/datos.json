@@ -1,0 +1,4000 @@
+{
+ "categoria": "datos",
+ "semillas": [
+  {
+   "id": "botica-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra botica en cifras",
+   "tema": "botica",
+   "descripcion": "Cifras clave de una botica de barrio: clientes, productos, recetas y delivery",
+   "claves": "botica farmacia cifras estadísticas clientes recetas medicamentos delivery números pharmacy stats",
+   "paleta": "mar",
+   "cifras": [
+    [
+     3200,
+     "",
+     "",
+     "clientes atendidos al mes"
+    ],
+    [
+     1500,
+     "",
+     "",
+     "productos en stock"
+    ],
+    [
+     98,
+     "",
+     " %",
+     "recetas atendidas completas"
+    ],
+    [
+     30,
+     "",
+     " min",
+     "entrega a domicilio"
+    ]
+   ]
+  },
+  {
+   "id": "colegio-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro colegio en cifras",
+   "tema": "colegio",
+   "descripcion": "Cifras de un colegio: alumnos, docentes, asistencia y talleres",
+   "claves": "colegio escuela cifras estadísticas alumnos docentes asistencia talleres institución educativa school stats",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     850,
+     "",
+     "",
+     "alumnos matriculados"
+    ],
+    [
+     42,
+     "",
+     "",
+     "docentes"
+    ],
+    [
+     96,
+     "",
+     " %",
+     "asistencia promedio"
+    ],
+    [
+     12,
+     "",
+     "",
+     "talleres extracurriculares"
+    ]
+   ]
+  },
+  {
+   "id": "cafeteria-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra cafetería en cifras",
+   "tema": "cafetería",
+   "descripcion": "Cifras de una cafetería: tazas servidas, café tostado, calificación y clientes que vuelven",
+   "claves": "cafetería café cifras estadísticas tazas clientes calificación negocio coffee shop stats",
+   "paleta": "papel",
+   "cifras": [
+    [
+     9800,
+     "",
+     "",
+     "tazas servidas al mes"
+    ],
+    [
+     120,
+     "",
+     " kg",
+     "de café peruano tostado"
+    ],
+    [
+     4.8,
+     "",
+     " de 5",
+     "calificación de clientes"
+    ],
+    [
+     65,
+     "",
+     " %",
+     "clientes que vuelven"
+    ]
+   ]
+  },
+  {
+   "id": "panaderia-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra panadería en cifras",
+   "tema": "panadería",
+   "descripcion": "Cifras de una panadería de barrio: panes al día, variedades y años de tradición",
+   "claves": "panadería pan cifras estadísticas producción variedades tradición negocio bakery stats",
+   "paleta": "papel",
+   "cifras": [
+    [
+     4500,
+     "",
+     "",
+     "panes horneados al día"
+    ],
+    [
+     18,
+     "",
+     "",
+     "variedades de pan"
+    ],
+    [
+     25,
+     "",
+     "",
+     "años de tradición"
+    ]
+   ]
+  },
+  {
+   "id": "taller-mecanico-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro taller mecánico en cifras",
+   "tema": "taller mecánico",
+   "descripcion": "Cifras de un taller mecánico: autos atendidos, técnicos y satisfacción",
+   "claves": "taller mecánico autos cifras estadísticas mantenimiento técnicos clientes car repair shop stats",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     140,
+     "",
+     "",
+     "autos atendidos al mes"
+    ],
+    [
+     6,
+     "",
+     "",
+     "técnicos certificados"
+    ],
+    [
+     97,
+     "",
+     " %",
+     "clientes satisfechos"
+    ]
+   ]
+  },
+  {
+   "id": "veterinaria-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra veterinaria en cifras",
+   "tema": "veterinaria",
+   "descripcion": "Cifras de una veterinaria: mascotas atendidas, vacunas y emergencias",
+   "claves": "veterinaria mascotas cifras estadísticas vacunas consultas emergencias perros gatos vet stats",
+   "paleta": "dulce",
+   "cifras": [
+    [
+     620,
+     "",
+     "",
+     "mascotas atendidas al mes"
+    ],
+    [
+     380,
+     "",
+     "",
+     "vacunas aplicadas"
+    ],
+    [
+     24,
+     "",
+     " h",
+     "atención de emergencias"
+    ]
+   ]
+  },
+  {
+   "id": "reforestacion-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Campaña de reforestación en cifras",
+   "tema": "campaña de reforestación",
+   "descripcion": "Cifras de una campaña ambiental: árboles plantados, voluntarios y hectáreas recuperadas",
+   "claves": "reforestación árboles campaña ambiental voluntarios hectáreas medio ambiente cifras reforestation stats",
+   "paleta": "selva",
+   "cifras": [
+    [
+     5000,
+     "",
+     "",
+     "árboles plantados"
+    ],
+    [
+     320,
+     "",
+     "",
+     "voluntarios"
+    ],
+    [
+     12,
+     "",
+     "",
+     "hectáreas recuperadas"
+    ],
+    [
+     8,
+     "",
+     "",
+     "colegios participantes"
+    ]
+   ]
+  },
+  {
+   "id": "biblioteca-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "La biblioteca del barrio en cifras",
+   "tema": "biblioteca",
+   "descripcion": "Cifras de una biblioteca comunal: libros, préstamos y niños en talleres de lectura",
+   "claves": "biblioteca libros préstamos lectura talleres niños comunidad cifras estadísticas library stats",
+   "paleta": "papel",
+   "cifras": [
+    [
+     12000,
+     "",
+     "",
+     "libros disponibles"
+    ],
+    [
+     2300,
+     "",
+     "",
+     "préstamos al mes"
+    ],
+    [
+     450,
+     "",
+     "",
+     "niños en talleres de lectura"
+    ]
+   ]
+  },
+  {
+   "id": "academia-virtual-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra academia virtual en cifras",
+   "tema": "academia virtual",
+   "descripcion": "Cifras de una academia en línea: alumnos, horas de clase, certificados y satisfacción",
+   "claves": "academia virtual cursos online alumnos clases en vivo certificados satisfacción cifras e-learning stats",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     2400,
+     "",
+     "",
+     "alumnos"
+    ],
+    [
+     180,
+     "",
+     " h",
+     "de clases en vivo"
+    ],
+    [
+     1350,
+     "",
+     "",
+     "certificados entregados"
+    ],
+    [
+     92,
+     "",
+     " %",
+     "satisfacción"
+    ]
+   ]
+  },
+  {
+   "id": "restaurante-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro restaurante en cifras",
+   "tema": "restaurante",
+   "descripcion": "Cifras de un restaurante: platos servidos, delivery y calificación de clientes",
+   "claves": "restaurante platos cifras estadísticas delivery calificación comensales negocio restaurant stats",
+   "paleta": "limon",
+   "cifras": [
+    [
+     6500,
+     "",
+     "",
+     "platos servidos al mes"
+    ],
+    [
+     35,
+     "",
+     " %",
+     "pedidos por delivery"
+    ],
+    [
+     4.7,
+     "",
+     " de 5",
+     "calificación promedio"
+    ]
+   ]
+  },
+  {
+   "id": "gimnasio-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro gimnasio en cifras",
+   "tema": "gimnasio",
+   "descripcion": "Cifras de un gimnasio: socios activos, clases grupales y entrenadores",
+   "claves": "gimnasio socios clases grupales entrenadores fitness cifras estadísticas gym stats",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     780,
+     "",
+     "",
+     "socios activos"
+    ],
+    [
+     45,
+     "",
+     "",
+     "clases grupales por semana"
+    ],
+    [
+     12,
+     "",
+     "",
+     "entrenadores"
+    ]
+   ]
+  },
+  {
+   "id": "feria-gastronomica-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "La feria gastronómica en cifras",
+   "tema": "feria gastronómica",
+   "descripcion": "Cifras de una feria de comida peruana: visitantes, puestos y regiones",
+   "claves": "feria gastronómica comida peruana visitantes puestos regiones evento cifras food fair stats",
+   "paleta": "limon",
+   "musica": "alegre",
+   "cifras": [
+    [
+     25000,
+     "",
+     "",
+     "visitantes"
+    ],
+    [
+     60,
+     "",
+     "",
+     "puestos de comida"
+    ],
+    [
+     14,
+     "",
+     "",
+     "regiones representadas"
+    ]
+   ]
+  },
+  {
+   "id": "reciclaje-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Campaña de reciclaje en cifras",
+   "tema": "campaña de reciclaje",
+   "descripcion": "Cifras de una campaña de reciclaje vecinal: kilos, familias y puntos de acopio",
+   "claves": "reciclaje campaña plástico kilos familias puntos de acopio medio ambiente cifras recycling stats",
+   "paleta": "selva",
+   "cifras": [
+    [
+     3800,
+     "",
+     " kg",
+     "de plástico reciclado"
+    ],
+    [
+     1200,
+     "",
+     "",
+     "familias participantes"
+    ],
+    [
+     25,
+     "",
+     "",
+     "puntos de acopio"
+    ]
+   ]
+  },
+  {
+   "id": "campana-de-salud-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Campaña de salud comunitaria en cifras",
+   "tema": "campaña de salud",
+   "descripcion": "Cifras de una campaña de salud gratuita: personas atendidas, controles y voluntarios",
+   "claves": "campaña de salud comunidad atención gratuita controles de presión voluntarios cifras health campaign",
+   "paleta": "mar",
+   "cifras": [
+    [
+     1600,
+     "",
+     "",
+     "personas atendidas"
+    ],
+    [
+     900,
+     "",
+     "",
+     "controles de presión"
+    ],
+    [
+     40,
+     "",
+     "",
+     "profesionales voluntarios"
+    ]
+   ]
+  },
+  {
+   "id": "soporte-tecnico-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Soporte técnico en cifras",
+   "tema": "soporte técnico",
+   "descripcion": "Cifras de un área de soporte: tickets resueltos, tiempo de respuesta y resolución",
+   "claves": "soporte técnico mesa de ayuda tickets tiempo de respuesta resolución ti cifras help desk stats",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     2150,
+     "",
+     "",
+     "tickets resueltos"
+    ],
+    [
+     18,
+     "",
+     " min",
+     "tiempo medio de respuesta"
+    ],
+    [
+     94,
+     "",
+     " %",
+     "resueltos al primer contacto"
+    ]
+   ]
+  },
+  {
+   "id": "delivery-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro delivery en cifras",
+   "tema": "servicio de delivery",
+   "descripcion": "Cifras de un servicio de reparto: pedidos, tiempo de entrega y pedidos sin incidentes",
+   "claves": "delivery reparto pedidos entregas tiempo de entrega logística cifras estadísticas delivery stats",
+   "paleta": "neon",
+   "cifras": [
+    [
+     8200,
+     "",
+     "",
+     "pedidos entregados"
+    ],
+    [
+     28,
+     "",
+     " min",
+     "tiempo promedio de entrega"
+    ],
+    [
+     99,
+     "",
+     " %",
+     "pedidos sin incidentes"
+    ]
+   ]
+  },
+  {
+   "id": "hostal-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro hostal en cifras",
+   "tema": "hostal",
+   "descripcion": "Cifras de un hostal u hotel pequeño: ocupación, huéspedes y calificación",
+   "claves": "hostal hotel hospedaje ocupación huéspedes turismo calificación cifras estadísticas hotel stats",
+   "paleta": "mar",
+   "cifras": [
+    [
+     78,
+     "",
+     " %",
+     "ocupación promedio"
+    ],
+    [
+     3400,
+     "",
+     "",
+     "huéspedes al año"
+    ],
+    [
+     4.6,
+     "",
+     " de 5",
+     "calificación de huéspedes"
+    ]
+   ]
+  },
+  {
+   "id": "club-deportivo-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro club deportivo en cifras",
+   "tema": "club deportivo",
+   "descripcion": "Cifras de un club deportivo: socios, partidos, trofeos y categorías juveniles",
+   "claves": "club deportivo fútbol socios partidos trofeos categorías juveniles cifras sports club stats",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     260,
+     "",
+     "",
+     "socios"
+    ],
+    [
+     35,
+     "",
+     "",
+     "partidos jugados"
+    ],
+    [
+     12,
+     "",
+     "",
+     "trofeos ganados"
+    ],
+    [
+     4,
+     "",
+     "",
+     "categorías juveniles"
+    ]
+   ]
+  },
+  {
+   "id": "ayuda-solidaria-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra ayuda solidaria en cifras",
+   "tema": "ayuda solidaria",
+   "descripcion": "Cifras de la labor solidaria de una comunidad o iglesia: canastas, familias y voluntarios",
+   "claves": "ayuda solidaria iglesia comunidad canastas familias voluntarios servicio obra social cifras charity",
+   "paleta": "oro",
+   "musica": "coral",
+   "cifras": [
+    [
+     450,
+     "",
+     "",
+     "canastas entregadas"
+    ],
+    [
+     180,
+     "",
+     "",
+     "familias acompañadas"
+    ],
+    [
+     60,
+     "",
+     "",
+     "voluntarios"
+    ]
+   ]
+  },
+  {
+   "id": "carrera-solidaria-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "La carrera solidaria en cifras",
+   "tema": "carrera solidaria",
+   "descripcion": "Cifras de una carrera con causa: corredores, recorrido y dinero recaudado",
+   "claves": "carrera solidaria maratón corredores recaudación causa benéfica evento deportivo cifras charity run",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     3500,
+     "",
+     "",
+     "corredores"
+    ],
+    [
+     10,
+     "",
+     " km",
+     "de recorrido"
+    ],
+    [
+     85,
+     "S/ ",
+     " mil",
+     "recaudados para la causa"
+    ]
+   ]
+  },
+  {
+   "id": "consultorio-dental-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro consultorio dental en cifras",
+   "tema": "consultorio dental",
+   "descripcion": "Cifras de un consultorio odontológico: pacientes, recomendación y experiencia",
+   "claves": "consultorio dental dentista odontología pacientes experiencia cifras estadísticas dental clinic stats",
+   "paleta": "mar",
+   "cifras": [
+    [
+     1100,
+     "",
+     "",
+     "pacientes al año"
+    ],
+    [
+     98,
+     "",
+     " %",
+     "volvería a atenderse"
+    ],
+    [
+     15,
+     "",
+     "",
+     "años de experiencia"
+    ]
+   ]
+  },
+  {
+   "id": "cooperativa-de-cafe-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra cooperativa de café en cifras",
+   "tema": "cooperativa de café",
+   "descripcion": "Cifras de una cooperativa cafetalera: familias productoras, hectáreas y producción orgánica",
+   "claves": "cooperativa café agricultores familias productoras hectáreas orgánico selva cifras coffee cooperative",
+   "paleta": "selva",
+   "musica": "andino",
+   "cifras": [
+    [
+     350,
+     "",
+     "",
+     "familias productoras"
+    ],
+    [
+     1200,
+     "",
+     "",
+     "hectáreas de café"
+    ],
+    [
+     85,
+     "",
+     " %",
+     "producción orgánica"
+    ]
+   ]
+  },
+  {
+   "id": "pueblo-turistico-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro pueblo turístico en cifras",
+   "tema": "pueblo turístico",
+   "descripcion": "Cifras del turismo en un pueblo: visitantes, hospedajes familiares y empleos locales",
+   "claves": "turismo pueblo visitantes hospedajes familiares empleos locales turismo rural cifras tourism stats",
+   "paleta": "oro",
+   "musica": "andino",
+   "cifras": [
+    [
+     42000,
+     "",
+     "",
+     "visitantes al año"
+    ],
+    [
+     30,
+     "",
+     "",
+     "hospedajes familiares"
+    ],
+    [
+     120,
+     "",
+     "",
+     "empleos locales"
+    ]
+   ]
+  },
+  {
+   "id": "canal-de-videos-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro canal de videos en cifras",
+   "tema": "canal de videos",
+   "descripcion": "Cifras de un canal de videos: videos publicados, visualizaciones y suscriptores",
+   "claves": "canal de videos creador de contenido visualizaciones suscriptores videos publicados cifras channel stats",
+   "paleta": "neon",
+   "musica": "urbano",
+   "cifras": [
+    [
+     120,
+     "",
+     "",
+     "videos publicados"
+    ],
+    [
+     850,
+     "",
+     " mil",
+     "visualizaciones"
+    ],
+    [
+     15,
+     "",
+     " mil",
+     "suscriptores"
+    ]
+   ]
+  },
+  {
+   "id": "taller-de-costura-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro taller de costura en cifras",
+   "tema": "taller de costura",
+   "descripcion": "Cifras de un taller de confección: prendas al mes, equipo y entregas a tiempo",
+   "claves": "taller de costura confección prendas textil costureras entregas cifras estadísticas sewing workshop",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     2500,
+     "",
+     "",
+     "prendas al mes"
+    ],
+    [
+     14,
+     "",
+     "",
+     "costureras"
+    ],
+    [
+     98,
+     "",
+     " %",
+     "entregas a tiempo"
+    ]
+   ]
+  },
+  {
+   "id": "centro-de-llamadas-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro centro de llamadas en cifras",
+   "tema": "centro de llamadas",
+   "descripcion": "Cifras de un centro de atención telefónica: llamadas, tiempo de espera y casos resueltos",
+   "claves": "call center centro de llamadas atención al cliente tiempo de espera casos resueltos cifras stats",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     12000,
+     "",
+     "",
+     "llamadas atendidas"
+    ],
+    [
+     45,
+     "",
+     " s",
+     "tiempo de espera promedio"
+    ],
+    [
+     91,
+     "",
+     " %",
+     "casos resueltos"
+    ]
+   ]
+  },
+  {
+   "id": "bodega-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra bodega en cifras",
+   "tema": "bodega",
+   "descripcion": "Cifras de una bodega de barrio: clientes por día, productos y ticket promedio",
+   "claves": "bodega tienda de barrio clientes productos ticket promedio negocio cifras small shop stats",
+   "paleta": "limon",
+   "cifras": [
+    [
+     350,
+     "",
+     "",
+     "clientes por día"
+    ],
+    [
+     900,
+     "",
+     "",
+     "productos en tienda"
+    ],
+    [
+     12.5,
+     "S/ ",
+     "",
+     "ticket promedio"
+    ]
+   ]
+  },
+  {
+   "id": "app-movil-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra app en cifras",
+   "tema": "aplicación móvil",
+   "descripcion": "Cifras de una aplicación móvil: descargas, usuarios activos y calificación",
+   "claves": "app aplicación móvil descargas usuarios activos calificación tecnología startup cifras app stats",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "cifras": [
+    [
+     25000,
+     "",
+     "",
+     "descargas"
+    ],
+    [
+     6800,
+     "",
+     "",
+     "usuarios activos al mes"
+    ],
+    [
+     4.5,
+     "",
+     " de 5",
+     "calificación de usuarios"
+    ]
+   ]
+  },
+  {
+   "id": "hackathon-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "El hackathon en cifras",
+   "tema": "hackathon",
+   "descripcion": "Cifras de un hackathon o reto de innovación: participantes, equipos, horas y prototipos",
+   "claves": "hackathon reto innovación participantes equipos prototipos programación evento cifras hackathon stats",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     180,
+     "",
+     "",
+     "participantes"
+    ],
+    [
+     36,
+     "",
+     "",
+     "equipos"
+    ],
+    [
+     48,
+     "",
+     " h",
+     "de reto"
+    ],
+    [
+     24,
+     "",
+     "",
+     "prototipos presentados"
+    ]
+   ]
+  },
+  {
+   "id": "empresa-de-transporte-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestra empresa de transporte en cifras",
+   "tema": "empresa de transporte",
+   "descripcion": "Cifras de una empresa de transporte: unidades, viajes al mes y puntualidad",
+   "claves": "transporte empresa buses unidades viajes puntualidad flota logística cifras transport stats",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     45,
+     "",
+     "",
+     "unidades en ruta"
+    ],
+    [
+     1800,
+     "",
+     "",
+     "viajes al mes"
+    ],
+    [
+     92,
+     "",
+     " %",
+     "viajes puntuales"
+    ]
+   ]
+  },
+  {
+   "id": "nido-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro nido en cifras",
+   "tema": "nido de educación inicial",
+   "descripcion": "Cifras de un nido o centro de educación inicial: niños, aulas y atención personalizada",
+   "claves": "nido educación inicial jardín niños aulas preescolar cifras estadísticas kindergarten stats",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "cifras": [
+    [
+     120,
+     "",
+     "",
+     "niños"
+    ],
+    [
+     10,
+     "",
+     "",
+     "aulas"
+    ],
+    [
+     15,
+     "",
+     "",
+     "niños por aula como máximo"
+    ]
+   ]
+  },
+  {
+   "id": "feria-de-ciencias-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "La feria de ciencias en cifras",
+   "tema": "feria de ciencias",
+   "descripcion": "Cifras de una feria escolar de ciencias: proyectos, alumnos expositores y colegios invitados",
+   "claves": "feria de ciencias colegio proyectos alumnos expositores ciencia escolar cifras science fair stats",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     64,
+     "",
+     "",
+     "proyectos"
+    ],
+    [
+     300,
+     "",
+     "",
+     "alumnos expositores"
+    ],
+    [
+     15,
+     "",
+     "",
+     "colegios invitados"
+    ]
+   ]
+  },
+  {
+   "id": "comedor-popular-en-cifras",
+   "idea": "dat-estadisticas",
+   "titulo": "Nuestro comedor popular en cifras",
+   "tema": "comedor popular",
+   "descripcion": "Cifras de un comedor popular: raciones diarias, voluntarias y familias atendidas",
+   "claves": "comedor popular raciones olla común voluntarias familias ayuda social comunidad cifras community kitchen",
+   "paleta": "oro",
+   "cifras": [
+    [
+     450,
+     "",
+     "",
+     "raciones al día"
+    ],
+    [
+     25,
+     "",
+     "",
+     "voluntarias"
+    ],
+    [
+     160,
+     "",
+     "",
+     "familias atendidas"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-tienda-de-ropa",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la tienda de ropa",
+   "tema": "tienda de ropa",
+   "descripcion": "Reporte mensual de una tienda de ropa: ventas, pedidos y crecimiento frente al mes pasado",
+   "claves": "resultados del mes tienda de ropa ventas pedidos crecimiento reporte mensual moda monthly report",
+   "paleta": "dulce",
+   "cifras": [
+    [
+     48.5,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     320,
+     "",
+     "",
+     "pedidos"
+    ],
+    [
+     12,
+     "+",
+     " %",
+     "frente al mes pasado"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-mes-de-la-botica",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la botica",
+   "tema": "botica",
+   "descripcion": "Cierre mensual de una botica: ventas, recetas atendidas y clientes nuevos",
+   "claves": "resultados botica farmacia ventas del mes recetas clientes nuevos cierre de mes pharmacy report",
+   "paleta": "mar",
+   "cifras": [
+    [
+     62,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     1850,
+     "",
+     "",
+     "recetas atendidas"
+    ],
+    [
+     210,
+     "",
+     "",
+     "clientes nuevos"
+    ]
+   ]
+  },
+  {
+   "id": "cierre-de-mes-de-la-cafeteria",
+   "idea": "dat-resultados",
+   "titulo": "Cierre de mes de la cafetería",
+   "tema": "cafetería",
+   "descripcion": "Resultados mensuales de una cafetería: ventas, ticket promedio y crecimiento",
+   "claves": "cierre de mes cafetería ventas ticket promedio crecimiento café reporte mensual coffee shop report",
+   "paleta": "papel",
+   "cifras": [
+    [
+     28.4,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     14.5,
+     "S/ ",
+     "",
+     "ticket promedio"
+    ],
+    [
+     8,
+     "+",
+     " %",
+     "más que el mes pasado"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-restaurante",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del restaurante",
+   "tema": "restaurante",
+   "descripcion": "Reporte mensual de un restaurante: ventas, comensales y peso del delivery",
+   "claves": "resultados restaurante ventas comensales delivery reporte mensual cierre de mes restaurant report",
+   "paleta": "limon",
+   "cifras": [
+    [
+     96,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     4200,
+     "",
+     "",
+     "comensales"
+    ],
+    [
+     30,
+     "",
+     " %",
+     "ventas por delivery"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-bodega",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la bodega",
+   "tema": "bodega",
+   "descripcion": "Cierre mensual de una bodega de barrio: ventas, ticket promedio y crecimiento",
+   "claves": "resultados bodega tienda de barrio ventas ticket promedio crecimiento cierre de mes shop report",
+   "paleta": "limon",
+   "cifras": [
+    [
+     18.7,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     11.2,
+     "S/ ",
+     "",
+     "ticket promedio"
+    ],
+    [
+     5,
+     "+",
+     " %",
+     "crecimiento"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-ferreteria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la ferretería",
+   "tema": "ferretería",
+   "descripcion": "Reporte mensual de una ferretería: ventas, pedidos de obra y crecimiento",
+   "claves": "resultados ferretería ventas pedidos de obra construcción crecimiento reporte mensual hardware store",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     75,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     140,
+     "",
+     "",
+     "pedidos de obra"
+    ],
+    [
+     9,
+     "+",
+     " %",
+     "frente al mes pasado"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-panaderia",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la panadería",
+   "tema": "panadería",
+   "descripcion": "Cierre mensual de una panadería: panes vendidos, ventas y pedidos para eventos",
+   "claves": "resultados panadería panes vendidos ventas pedidos eventos reporte mensual bakery report",
+   "paleta": "papel",
+   "cifras": [
+    [
+     135000,
+     "",
+     "",
+     "panes vendidos"
+    ],
+    [
+     41,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     18,
+     "",
+     "",
+     "pedidos para eventos"
+    ]
+   ]
+  },
+  {
+   "id": "campana-escolar-de-la-libreria",
+   "idea": "dat-resultados",
+   "titulo": "Campaña escolar de la librería: resultados",
+   "tema": "campaña escolar",
+   "descripcion": "Resultados de la campaña escolar de una librería: ventas, listas de útiles y crecimiento",
+   "claves": "campaña escolar librería útiles escolares ventas listas de útiles regreso a clases resultados back to school",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     120,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     3600,
+     "",
+     "",
+     "listas de útiles atendidas"
+    ],
+    [
+     22,
+     "+",
+     " %",
+     "frente a la campaña anterior"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-taller-mecanico",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del taller mecánico",
+   "tema": "taller mecánico",
+   "descripcion": "Reporte mensual de un taller mecánico: servicios, facturación y entregas en fecha",
+   "claves": "resultados taller mecánico servicios facturación entregas autos reporte mensual car shop report",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     152,
+     "",
+     "",
+     "servicios realizados"
+    ],
+    [
+     54,
+     "S/ ",
+     " mil",
+     "facturados"
+    ],
+    [
+     96,
+     "",
+     " %",
+     "entregas en fecha"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-salon-de-belleza",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del salón de belleza",
+   "tema": "salón de belleza",
+   "descripcion": "Cierre mensual de un salón de belleza: citas, ventas y clientes que vuelven",
+   "claves": "resultados salón de belleza peluquería citas ventas clientes frecuentes reporte mensual beauty salon",
+   "paleta": "dulce",
+   "cifras": [
+    [
+     640,
+     "",
+     "",
+     "citas atendidas"
+    ],
+    [
+     32,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     92,
+     "",
+     " %",
+     "clientes que vuelven"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-agencia-de-viajes",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la agencia de viajes",
+   "tema": "agencia de viajes",
+   "descripcion": "Reporte mensual de una agencia de viajes: paquetes, pasajeros y ventas",
+   "claves": "resultados agencia de viajes paquetes turísticos pasajeros ventas turismo reporte mensual travel agency",
+   "paleta": "mar",
+   "cifras": [
+    [
+     85,
+     "",
+     "",
+     "paquetes vendidos"
+    ],
+    [
+     310,
+     "",
+     "",
+     "pasajeros"
+    ],
+    [
+     210,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-inmobiliaria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la inmobiliaria",
+   "tema": "inmobiliaria",
+   "descripcion": "Cierre mensual de un proyecto inmobiliario: departamentos vendidos, visitas y ventas",
+   "claves": "resultados inmobiliaria departamentos vendidos visitas proyecto ventas reporte mensual real estate",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     14,
+     "",
+     "",
+     "departamentos vendidos"
+    ],
+    [
+     260,
+     "",
+     "",
+     "visitas al piloto"
+    ],
+    [
+     4.2,
+     "S/ ",
+     " millones",
+     "en ventas cerradas"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-centro-de-atencion",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del centro de atención",
+   "tema": "centro de atención",
+   "descripcion": "Reporte mensual de un centro de atención al cliente: llamadas, resolución y satisfacción",
+   "claves": "resultados centro de atención call center llamadas resolución satisfacción reporte mensual support report",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     15400,
+     "",
+     "",
+     "llamadas atendidas"
+    ],
+    [
+     88,
+     "",
+     " %",
+     "resueltas en la primera"
+    ],
+    [
+     4.4,
+     "",
+     " de 5",
+     "satisfacción"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-equipo-comercial",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del equipo comercial",
+   "tema": "equipo comercial",
+   "descripcion": "Reporte mensual de un equipo de ventas: cotizaciones, cierres y tasa de cierre",
+   "claves": "resultados equipo comercial ventas cotizaciones cierres tasa de cierre metas reporte mensual sales report",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "cifras": [
+    [
+     120,
+     "",
+     "",
+     "cotizaciones enviadas"
+    ],
+    [
+     38,
+     "",
+     "",
+     "ventas cerradas"
+    ],
+    [
+     32,
+     "",
+     " %",
+     "tasa de cierre"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-tienda-online",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la tienda online",
+   "tema": "tienda online",
+   "descripcion": "Cierre mensual de una tienda en línea: visitas, pedidos y tasa de conversión",
+   "claves": "resultados tienda online ecommerce visitas pedidos conversión ventas por internet reporte mensual",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     18500,
+     "",
+     "",
+     "visitas a la tienda"
+    ],
+    [
+     445,
+     "",
+     "",
+     "pedidos"
+    ],
+    [
+     2.4,
+     "",
+     " %",
+     "conversión"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-matricula-de-la-academia",
+   "idea": "dat-resultados",
+   "titulo": "Resultados de matrícula de la academia",
+   "tema": "matrícula de la academia",
+   "descripcion": "Reporte de matrícula de una academia: inscritos, asistencia y valoración de alumnos",
+   "claves": "resultados matrícula academia inscritos asistencia valoración alumnos cursos reporte enrollment report",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     260,
+     "",
+     "",
+     "matrículas"
+    ],
+    [
+     94,
+     "",
+     " %",
+     "asistencia"
+    ],
+    [
+     4.8,
+     "",
+     " de 5",
+     "valoración de alumnos"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-gimnasio",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del gimnasio",
+   "tema": "gimnasio",
+   "descripcion": "Cierre mensual de un gimnasio: socios nuevos, renovaciones y asistencias a clases",
+   "claves": "resultados gimnasio socios nuevos renovaciones asistencias clases fitness reporte mensual gym report",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     85,
+     "",
+     "",
+     "socios nuevos"
+    ],
+    [
+     88,
+     "",
+     " %",
+     "renovaron su plan"
+    ],
+    [
+     1600,
+     "",
+     "",
+     "asistencias a clases"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-bimestre-del-colegio",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del bimestre del colegio",
+   "tema": "bimestre escolar",
+   "descripcion": "Reporte académico del bimestre: promedio general, asistencia y aprobados",
+   "claves": "resultados bimestre colegio notas promedio asistencia aprobados reporte académico libreta school report",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     15.6,
+     "",
+     "",
+     "promedio general sobre 20"
+    ],
+    [
+     95,
+     "",
+     " %",
+     "asistencia"
+    ],
+    [
+     87,
+     "",
+     " %",
+     "aprobados en matemática"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-mes-en-redes-sociales",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes en redes sociales",
+   "tema": "redes sociales",
+   "descripcion": "Reporte mensual de redes sociales: alcance, interacciones y seguidores nuevos",
+   "claves": "resultados redes sociales alcance interacciones seguidores nuevos métricas marketing digital social media report",
+   "paleta": "neon",
+   "musica": "urbano",
+   "cifras": [
+    [
+     125,
+     "",
+     " mil",
+     "personas alcanzadas"
+    ],
+    [
+     8400,
+     "",
+     "",
+     "interacciones"
+    ],
+    [
+     620,
+     "",
+     "",
+     "seguidores nuevos"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-sprint-de-software",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del sprint del equipo de software",
+   "tema": "sprint de software",
+   "descripcion": "Cierre de un sprint de desarrollo: tareas cerradas, errores corregidos y pruebas aprobadas",
+   "claves": "sprint software desarrollo tareas errores bugs pruebas equipo ágil scrum resultados sprint review",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "cifras": [
+    [
+     42,
+     "",
+     "",
+     "tareas cerradas"
+    ],
+    [
+     15,
+     "",
+     "",
+     "errores corregidos"
+    ],
+    [
+     98,
+     "",
+     " %",
+     "pruebas aprobadas"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-almacen",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del almacén",
+   "tema": "almacén",
+   "descripcion": "Reporte mensual de un almacén: despachos, entregas a tiempo y devoluciones",
+   "claves": "resultados almacén logística despachos entregas a tiempo devoluciones reporte mensual warehouse report",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     3200,
+     "",
+     "",
+     "despachos"
+    ],
+    [
+     97,
+     "",
+     " %",
+     "entregas a tiempo"
+    ],
+    [
+     0.8,
+     "",
+     " %",
+     "devoluciones"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-produccion-del-mes",
+   "idea": "dat-resultados",
+   "titulo": "Resultados de producción del mes",
+   "tema": "producción de planta",
+   "descripcion": "Reporte mensual de una planta de producción: unidades, merma y productividad",
+   "claves": "resultados producción planta fábrica unidades merma productividad reporte mensual manufacturing report",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     58000,
+     "",
+     "",
+     "unidades producidas"
+    ],
+    [
+     1.5,
+     "",
+     " %",
+     "merma"
+    ],
+    [
+     6,
+     "+",
+     " %",
+     "productividad"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-hostal",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes del hostal",
+   "tema": "hostal",
+   "descripcion": "Cierre mensual de un hostal: ocupación, noches vendidas e ingresos",
+   "claves": "resultados hostal hotel ocupación noches vendidas ingresos turismo reporte mensual hotel report",
+   "paleta": "mar",
+   "cifras": [
+    [
+     82,
+     "",
+     " %",
+     "ocupación"
+    ],
+    [
+     540,
+     "",
+     "",
+     "noches vendidas"
+    ],
+    [
+     38,
+     "S/ ",
+     " mil",
+     "en ingresos"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-veterinaria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la veterinaria",
+   "tema": "veterinaria",
+   "descripcion": "Reporte mensual de una veterinaria: consultas, baños y cortes, y ventas",
+   "claves": "resultados veterinaria consultas baños cortes mascotas ventas reporte mensual vet report",
+   "paleta": "dulce",
+   "cifras": [
+    [
+     410,
+     "",
+     "",
+     "consultas"
+    ],
+    [
+     260,
+     "",
+     "",
+     "baños y cortes"
+    ],
+    [
+     29,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-lavanderia",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la lavandería",
+   "tema": "lavandería",
+   "descripcion": "Cierre mensual de una lavandería: kilos lavados, clientes y entregas a tiempo",
+   "claves": "resultados lavandería ropa lavada kilos clientes entregas reporte mensual laundry report",
+   "paleta": "mar",
+   "cifras": [
+    [
+     1900,
+     "",
+     " kg",
+     "de ropa lavada"
+    ],
+    [
+     420,
+     "",
+     "",
+     "clientes"
+    ],
+    [
+     98,
+     "",
+     " %",
+     "entregas a tiempo"
+    ]
+   ]
+  },
+  {
+   "id": "campana-del-dia-de-la-madre",
+   "idea": "dat-resultados",
+   "titulo": "Campaña del Día de la Madre: resultados",
+   "tema": "campaña del Día de la Madre",
+   "descripcion": "Resultados de la campaña del Día de la Madre de una florería o tienda de regalos",
+   "claves": "día de la madre campaña florería regalos arreglos florales ventas resultados mothers day campaign",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "cifras": [
+    [
+     1250,
+     "",
+     "",
+     "arreglos entregados"
+    ],
+    [
+     85,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     18,
+     "+",
+     " %",
+     "frente a la campaña pasada"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-jugueria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la juguería",
+   "tema": "juguería",
+   "descripcion": "Cierre mensual de una juguería: jugos vendidos, ventas y sabores en carta",
+   "claves": "resultados juguería jugos ventas sabores frutas negocio reporte mensual juice bar report",
+   "paleta": "limon",
+   "cifras": [
+    [
+     7800,
+     "",
+     "",
+     "jugos vendidos"
+    ],
+    [
+     39,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     15,
+     "",
+     "",
+     "sabores en carta"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-polleria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la pollería",
+   "tema": "pollería",
+   "descripcion": "Reporte mensual de una pollería: pollos vendidos, ventas y pedidos por delivery",
+   "claves": "resultados pollería pollo a la brasa ventas delivery reporte mensual restaurante chicken shop report",
+   "paleta": "limon",
+   "cifras": [
+    [
+     5200,
+     "",
+     "",
+     "pollos vendidos"
+    ],
+    [
+     186,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     45,
+     "",
+     " %",
+     "pedidos por delivery"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-verano-de-la-heladeria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del verano de la heladería",
+   "tema": "heladería en verano",
+   "descripcion": "Resultados de la temporada de verano de una heladería: helados, ventas y crecimiento",
+   "claves": "resultados verano heladería helados ventas temporada crecimiento reporte ice cream shop summer",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     21000,
+     "",
+     "",
+     "helados vendidos"
+    ],
+    [
+     63,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     25,
+     "+",
+     " %",
+     "frente al verano pasado"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-cevicheria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la cevichería",
+   "tema": "cevichería",
+   "descripcion": "Cierre mensual de una cevichería: platos servidos, ventas y calificación",
+   "claves": "resultados cevichería ceviche platos ventas calificación restaurante marino reporte mensual",
+   "paleta": "mar",
+   "cifras": [
+    [
+     3900,
+     "",
+     "",
+     "platos servidos"
+    ],
+    [
+     118,
+     "S/ ",
+     " mil",
+     "en ventas"
+    ],
+    [
+     4.8,
+     "",
+     " de 5",
+     "calificación"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-imprenta",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del mes de la imprenta",
+   "tema": "imprenta",
+   "descripcion": "Reporte mensual de una imprenta: pedidos, hojas impresas y entregas a tiempo",
+   "claves": "resultados imprenta pedidos hojas impresas entregas gráfica reporte mensual print shop report",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     260,
+     "",
+     "",
+     "pedidos"
+    ],
+    [
+     1.2,
+     "",
+     " millones",
+     "de hojas impresas"
+    ],
+    [
+     96,
+     "",
+     " %",
+     "entregados a tiempo"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-trimestre",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del trimestre de la empresa",
+   "tema": "resultados trimestrales",
+   "descripcion": "Reporte trimestral de una empresa: ventas, margen de utilidad y clientes corporativos nuevos",
+   "claves": "resultados trimestre empresa ventas margen utilidad clientes corporativos reporte quarterly report",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "cifras": [
+    [
+     1.4,
+     "S/ ",
+     " millones",
+     "en ventas"
+    ],
+    [
+     18,
+     "",
+     " %",
+     "margen de utilidad"
+    ],
+    [
+     3,
+     "",
+     "",
+     "clientes corporativos nuevos"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-de-la-colecta-solidaria",
+   "idea": "dat-resultados",
+   "titulo": "Resultados de la colecta solidaria",
+   "tema": "colecta solidaria",
+   "descripcion": "Resultados de una colecta o campaña de donaciones: monto recaudado, donantes y meta",
+   "claves": "colecta solidaria donaciones recaudación donantes meta campaña benéfica resultados fundraising",
+   "paleta": "oro",
+   "musica": "coral",
+   "cifras": [
+    [
+     26,
+     "S/ ",
+     " mil",
+     "recaudados"
+    ],
+    [
+     540,
+     "",
+     "",
+     "donantes"
+    ],
+    [
+     104,
+     "",
+     " %",
+     "de la meta"
+    ]
+   ]
+  },
+  {
+   "id": "resultados-del-taller-de-capacitacion",
+   "idea": "dat-resultados",
+   "titulo": "Resultados del taller de capacitación",
+   "tema": "taller de capacitación",
+   "descripcion": "Resultados de un taller o curso corto: inscritos, egresados y recomendación",
+   "claves": "resultados taller capacitación curso inscritos egresados recomendación formación training report",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     45,
+     "",
+     "",
+     "inscritos"
+    ],
+    [
+     41,
+     "",
+     "",
+     "terminaron el taller"
+    ],
+    [
+     96,
+     "",
+     " %",
+     "lo recomendaría"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-satisfaccion-botica",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de satisfacción de la botica",
+   "tema": "satisfacción en la botica",
+   "descripcion": "Resultados de una encuesta de satisfacción a clientes de una botica",
+   "claves": "encuesta satisfacción clientes botica farmacia opinión resultados porcentaje customer survey",
+   "paleta": "mar",
+   "cifras": [
+    [
+     72,
+     "",
+     " %",
+     "muy satisfecho"
+    ],
+    [
+     23,
+     "",
+     " %",
+     "satisfecho"
+    ],
+    [
+     5,
+     "",
+     " %",
+     "insatisfecho"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-que-llevas-en-tu-lonchera",
+   "idea": "dat-encuesta",
+   "titulo": "¿Qué llevas en tu lonchera?",
+   "tema": "lonchera escolar",
+   "descripcion": "Encuesta a alumnos sobre lo que llevan en su lonchera al colegio",
+   "claves": "encuesta lonchera colegio alumnos fruta sándwich galletas alimentación escolar survey lunch box",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "cifras": [
+    [
+     45,
+     "",
+     " %",
+     "fruta"
+    ],
+    [
+     35,
+     "",
+     " %",
+     "sándwich"
+    ],
+    [
+     20,
+     "",
+     " %",
+     "galletas"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-bebida-favorita-cafeteria",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: tu bebida favorita en la cafetería",
+   "tema": "bebida favorita",
+   "descripcion": "Resultados de una encuesta a clientes sobre su bebida preferida en la cafetería",
+   "claves": "encuesta cafetería bebida favorita café pasado capuchino infusión clientes opinión coffee survey",
+   "paleta": "papel",
+   "cifras": [
+    [
+     48,
+     "",
+     " %",
+     "café pasado"
+    ],
+    [
+     32,
+     "",
+     " %",
+     "capuchino"
+    ],
+    [
+     20,
+     "",
+     " %",
+     "infusión"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-como-prefieres-pagar",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿cómo prefieres pagar?",
+   "tema": "medios de pago",
+   "descripcion": "Encuesta a clientes sobre su medio de pago preferido",
+   "claves": "encuesta medios de pago billetera digital tarjeta efectivo clientes pagos qr payment survey",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     54,
+     "",
+     " %",
+     "billetera digital"
+    ],
+    [
+     28,
+     "",
+     " %",
+     "tarjeta"
+    ],
+    [
+     18,
+     "",
+     " %",
+     "efectivo"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-remoto-hibrido-presencial",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿remoto, híbrido o presencial?",
+   "tema": "modalidad de trabajo",
+   "descripcion": "Encuesta a trabajadores sobre la modalidad de trabajo que prefieren",
+   "claves": "encuesta modalidad de trabajo remoto híbrido presencial teletrabajo colaboradores work survey",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     58,
+     "",
+     " %",
+     "híbrido"
+    ],
+    [
+     27,
+     "",
+     " %",
+     "remoto"
+    ],
+    [
+     15,
+     "",
+     " %",
+     "presencial"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-plato-favorito-del-equipo",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: el plato favorito del equipo",
+   "tema": "plato favorito",
+   "descripcion": "Encuesta divertida sobre el plato peruano favorito de un equipo de trabajo",
+   "claves": "encuesta plato favorito comida peruana lomo saltado ají de gallina arroz con pollo equipo food survey",
+   "paleta": "limon",
+   "musica": "alegre",
+   "cifras": [
+    [
+     38,
+     "",
+     " %",
+     "lomo saltado"
+    ],
+    [
+     34,
+     "",
+     " %",
+     "ají de gallina"
+    ],
+    [
+     28,
+     "",
+     " %",
+     "arroz con pollo"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-cuantas-horas-duermes",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿cuántas horas duermes?",
+   "tema": "horas de sueño",
+   "descripcion": "Resultados de una encuesta sobre cuántas horas duermen las personas cada noche",
+   "claves": "encuesta sueño horas de sueño dormir descanso salud bienestar hábitos sleep survey",
+   "paleta": "noche",
+   "musica": "calma",
+   "cifras": [
+    [
+     41,
+     "",
+     " %",
+     "menos de 6 horas"
+    ],
+    [
+     44,
+     "",
+     " %",
+     "de 6 a 7 horas"
+    ],
+    [
+     15,
+     "",
+     " %",
+     "8 horas o más"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-como-llegas-al-trabajo",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿cómo llegas al trabajo?",
+   "tema": "transporte al trabajo",
+   "descripcion": "Encuesta sobre el medio de transporte que usan los colaboradores para llegar al trabajo",
+   "claves": "encuesta transporte movilidad bus a pie auto bicicleta trabajo colaboradores commute survey",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     52,
+     "",
+     " %",
+     "transporte público"
+    ],
+    [
+     21,
+     "",
+     " %",
+     "a pie"
+    ],
+    [
+     18,
+     "",
+     " %",
+     "auto"
+    ],
+    [
+     9,
+     "",
+     " %",
+     "bicicleta"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-de-clima-laboral",
+   "idea": "dat-encuesta",
+   "titulo": "Resultados de la encuesta de clima laboral",
+   "tema": "clima laboral",
+   "descripcion": "Resultados de una encuesta interna de clima laboral en una empresa",
+   "claves": "encuesta clima laboral colaboradores satisfacción empresa recursos humanos capacitación work climate survey",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     78,
+     "",
+     " %",
+     "se siente valorado"
+    ],
+    [
+     85,
+     "",
+     " %",
+     "recomendaría la empresa"
+    ],
+    [
+     64,
+     "",
+     " %",
+     "pide más capacitación"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-vecinal-que-necesita-el-barrio",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta vecinal: ¿qué necesita el barrio?",
+   "tema": "necesidades del barrio",
+   "descripcion": "Resultados de una encuesta entre vecinos sobre mejoras para el barrio",
+   "claves": "encuesta vecinal barrio vecinos iluminación áreas verdes parque ferias comunidad neighborhood survey",
+   "paleta": "selva",
+   "cifras": [
+    [
+     74,
+     "",
+     " %",
+     "más iluminación"
+    ],
+    [
+     68,
+     "",
+     " %",
+     "más áreas verdes"
+    ],
+    [
+     55,
+     "",
+     " %",
+     "ferias en el parque"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-donde-compras-tus-medicinas",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿dónde compras tus medicinas?",
+   "tema": "compra de medicinas",
+   "descripcion": "Encuesta sobre dónde prefieren comprar sus medicinas las familias",
+   "claves": "encuesta medicinas botica farmacia compras salud internet cadena barrio pharmacy survey",
+   "paleta": "mar",
+   "cifras": [
+    [
+     61,
+     "",
+     " %",
+     "botica del barrio"
+    ],
+    [
+     27,
+     "",
+     " %",
+     "cadena de farmacias"
+    ],
+    [
+     12,
+     "",
+     " %",
+     "por internet"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-como-nos-conociste",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿cómo nos conociste?",
+   "tema": "cómo nos conocieron",
+   "descripcion": "Encuesta a clientes de un negocio sobre cómo se enteraron de él",
+   "claves": "encuesta cómo nos conociste redes sociales recomendación local clientes marketing negocio survey",
+   "paleta": "neon",
+   "cifras": [
+    [
+     46,
+     "",
+     " %",
+     "redes sociales"
+    ],
+    [
+     31,
+     "",
+     " %",
+     "recomendación"
+    ],
+    [
+     23,
+     "",
+     " %",
+     "pasando por el local"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-clases-virtuales",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta a alumnos sobre clases virtuales",
+   "tema": "clases virtuales",
+   "descripcion": "Opinión de los alumnos sobre las clases virtuales frente a las presenciales",
+   "claves": "encuesta clases virtuales presenciales alumnos educación a distancia conexión online classes survey",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     66,
+     "",
+     " %",
+     "prefiere presencial"
+    ],
+    [
+     34,
+     "",
+     " %",
+     "prefiere virtual"
+    ],
+    [
+     82,
+     "",
+     " %",
+     "tuvo buena conexión"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-de-satisfaccion-del-evento",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de satisfacción del evento",
+   "tema": "satisfacción del evento",
+   "descripcion": "Resultados de la encuesta a asistentes al terminar un evento",
+   "claves": "encuesta evento asistentes satisfacción calificación recomendación conferencia feria event survey",
+   "paleta": "oro",
+   "cifras": [
+    [
+     4.7,
+     "",
+     " de 5",
+     "calificación general"
+    ],
+    [
+     91,
+     "",
+     " %",
+     "volvería"
+    ],
+    [
+     88,
+     "",
+     " %",
+     "lo recomendaría"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-de-recomendacion-de-clientes",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de recomendación de clientes",
+   "tema": "recomendación de clientes",
+   "descripcion": "Resultados de una encuesta de recomendación: promotores, neutrales y detractores",
+   "claves": "encuesta recomendación nps promotores detractores clientes lealtad satisfacción net promoter score",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     64,
+     "",
+     " %",
+     "promotores"
+    ],
+    [
+     26,
+     "",
+     " %",
+     "neutrales"
+    ],
+    [
+     10,
+     "",
+     " %",
+     "detractores"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-en-que-horario-prefieres-estudiar",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿en qué horario prefieres estudiar?",
+   "tema": "horario de estudio",
+   "descripcion": "Encuesta a alumnos sobre el horario que prefieren para estudiar o llevar cursos",
+   "claves": "encuesta horario estudio clases mañana tarde noche alumnos cursos preferencia schedule survey",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     52,
+     "",
+     " %",
+     "noche"
+    ],
+    [
+     30,
+     "",
+     " %",
+     "mañana"
+    ],
+    [
+     18,
+     "",
+     " %",
+     "tarde"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-que-mascota-tienes",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿qué mascota tienes en casa?",
+   "tema": "mascotas en casa",
+   "descripcion": "Encuesta sobre las mascotas que tienen las familias en casa",
+   "claves": "encuesta mascotas perro gato familias hogar animales de compañía pets survey",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "cifras": [
+    [
+     58,
+     "",
+     " %",
+     "perro"
+    ],
+    [
+     30,
+     "",
+     " %",
+     "gato"
+    ],
+    [
+     12,
+     "",
+     " %",
+     "otras"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-uso-de-ia-en-el-trabajo",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: uso de IA en el trabajo",
+   "tema": "uso de IA",
+   "descripcion": "Encuesta sobre cuántas personas usan inteligencia artificial en su trabajo y para qué",
+   "claves": "encuesta inteligencia artificial ia trabajo uso redactar herramientas tecnología ai survey",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "cifras": [
+    [
+     63,
+     "",
+     " %",
+     "ya usa IA en su trabajo"
+    ],
+    [
+     48,
+     "",
+     " %",
+     "la usa para redactar"
+    ],
+    [
+     29,
+     "",
+     " %",
+     "aún no la ha probado"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-de-habitos-de-lectura",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de hábitos de lectura",
+   "tema": "hábitos de lectura",
+   "descripcion": "Resultados de una encuesta sobre cuántos libros leyeron las personas en el último año",
+   "claves": "encuesta lectura libros hábitos de lectura leer lectores biblioteca reading survey",
+   "paleta": "papel",
+   "cifras": [
+    [
+     41,
+     "",
+     " %",
+     "no leyó ningún libro"
+    ],
+    [
+     37,
+     "",
+     " %",
+     "leyó de 1 a 3 libros"
+    ],
+    [
+     22,
+     "",
+     " %",
+     "leyó 4 o más"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-que-desayunas",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿qué desayunas?",
+   "tema": "desayuno",
+   "descripcion": "Encuesta sobre lo que desayunan las personas antes de salir de casa",
+   "claves": "encuesta desayuno pan avena quinua fruta alimentación hábitos mañana breakfast survey",
+   "paleta": "limon",
+   "cifras": [
+    [
+     46,
+     "",
+     " %",
+     "pan"
+    ],
+    [
+     29,
+     "",
+     " %",
+     "avena o quinua"
+    ],
+    [
+     25,
+     "",
+     " %",
+     "fruta"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-actividades-comunidad-de-fe",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de actividades de la comunidad de fe",
+   "tema": "actividades de la comunidad",
+   "descripcion": "Encuesta a los miembros de una comunidad de fe sobre las actividades que prefieren",
+   "claves": "encuesta iglesia comunidad de fe actividades familias talleres conciertos aire libre church survey",
+   "paleta": "oro",
+   "musica": "coral",
+   "cifras": [
+    [
+     44,
+     "",
+     " %",
+     "actividades al aire libre"
+    ],
+    [
+     33,
+     "",
+     " %",
+     "talleres familiares"
+    ],
+    [
+     23,
+     "",
+     " %",
+     "conciertos de música"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-de-cierre-del-curso",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de cierre del curso",
+   "tema": "evaluación del curso",
+   "descripcion": "Resultados de la encuesta a alumnos al terminar un curso o taller",
+   "claves": "encuesta curso taller alumnos utilidad recomendación aplicación evaluación capacitación course survey",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     94,
+     "",
+     " %",
+     "le fue útil"
+    ],
+    [
+     89,
+     "",
+     " %",
+     "lo recomendaría"
+    ],
+    [
+     76,
+     "",
+     " %",
+     "ya lo aplica en su trabajo"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-de-satisfaccion-del-delivery",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de satisfacción del delivery",
+   "tema": "satisfacción del delivery",
+   "descripcion": "Resultados de una encuesta a clientes sobre sus pedidos a domicilio",
+   "claves": "encuesta delivery pedidos a domicilio puntualidad estado del pedido calificación clientes survey",
+   "paleta": "neon",
+   "cifras": [
+    [
+     87,
+     "",
+     " %",
+     "llegó a tiempo"
+    ],
+    [
+     92,
+     "",
+     " %",
+     "llegó en buen estado"
+    ],
+    [
+     4.6,
+     "",
+     " de 5",
+     "calificación"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-que-postre-nuevo-quieres",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿qué postre nuevo quieres?",
+   "tema": "postre nuevo",
+   "descripcion": "Encuesta a clientes de una cafetería o pastelería para elegir el próximo postre",
+   "claves": "encuesta postre nuevo pastelería cafetería torta de lúcuma alfajores queque clientes dessert survey",
+   "paleta": "dulce",
+   "cifras": [
+    [
+     55,
+     "",
+     " %",
+     "torta de lúcuma"
+    ],
+    [
+     30,
+     "",
+     " %",
+     "alfajores"
+    ],
+    [
+     15,
+     "",
+     " %",
+     "queque de plátano"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-a-donde-te-vas-de-vacaciones",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿a dónde te vas de vacaciones?",
+   "tema": "destino de vacaciones",
+   "descripcion": "Encuesta sobre el destino preferido para vacaciones dentro del Perú",
+   "claves": "encuesta vacaciones viaje playa sierra selva turismo perú destino preferido travel survey",
+   "paleta": "mar",
+   "musica": "alegre",
+   "cifras": [
+    [
+     48,
+     "",
+     " %",
+     "playa"
+    ],
+    [
+     32,
+     "",
+     " %",
+     "sierra"
+    ],
+    [
+     20,
+     "",
+     " %",
+     "selva"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-con-que-musica-estudias",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿con qué música estudias?",
+   "tema": "música para estudiar",
+   "descripcion": "Encuesta a estudiantes sobre si estudian con música y de qué tipo",
+   "claves": "encuesta música para estudiar instrumental silencio concentración estudiantes study music survey",
+   "paleta": "pastel",
+   "musica": "calma",
+   "cifras": [
+    [
+     45,
+     "",
+     " %",
+     "instrumental"
+    ],
+    [
+     35,
+     "",
+     " %",
+     "en silencio"
+    ],
+    [
+     20,
+     "",
+     " %",
+     "con letra"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-ahorras-cada-mes",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿ahorras cada mes?",
+   "tema": "ahorro mensual",
+   "descripcion": "Encuesta sobre el hábito de ahorro mensual de las familias",
+   "claves": "encuesta ahorro ahorrar dinero familias finanzas personales hábito savings survey",
+   "paleta": "oro",
+   "cifras": [
+    [
+     39,
+     "",
+     " %",
+     "sí, cada mes"
+    ],
+    [
+     34,
+     "",
+     " %",
+     "a veces"
+    ],
+    [
+     27,
+     "",
+     " %",
+     "no ahorra"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-a-padres-talleres",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta a padres: talleres para sus hijos",
+   "tema": "talleres para hijos",
+   "descripcion": "Encuesta a padres de familia sobre los talleres que quieren para sus hijos",
+   "claves": "encuesta padres de familia talleres hijos deporte arte robótica colegio extracurricular parents survey",
+   "paleta": "pastel",
+   "cifras": [
+    [
+     47,
+     "",
+     " %",
+     "deporte"
+    ],
+    [
+     31,
+     "",
+     " %",
+     "arte"
+    ],
+    [
+     22,
+     "",
+     " %",
+     "robótica"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-pagarias-mas-por-lo-ecologico",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿pagarías más por un producto ecológico?",
+   "tema": "productos ecológicos",
+   "descripcion": "Encuesta a consumidores sobre si pagarían más por productos ecológicos",
+   "claves": "encuesta productos ecológicos sostenibles consumidores precio medio ambiente compra verde eco survey",
+   "paleta": "selva",
+   "cifras": [
+    [
+     58,
+     "",
+     " %",
+     "sí"
+    ],
+    [
+     30,
+     "",
+     " %",
+     "depende del precio"
+    ],
+    [
+     12,
+     "",
+     " %",
+     "no"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-cuanto-usas-el-celular",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿cuánto tiempo usas el celular?",
+   "tema": "uso del celular",
+   "descripcion": "Encuesta sobre cuántas horas al día pasan las personas frente al celular",
+   "claves": "encuesta celular tiempo de pantalla horas uso redes bienestar digital screen time survey",
+   "paleta": "tecno",
+   "cifras": [
+    [
+     33,
+     "",
+     " %",
+     "menos de 3 horas"
+    ],
+    [
+     42,
+     "",
+     " %",
+     "de 3 a 5 horas"
+    ],
+    [
+     25,
+     "",
+     " %",
+     "más de 5 horas"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-deporte-favorito-del-colegio",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: el deporte favorito del colegio",
+   "tema": "deporte favorito",
+   "descripcion": "Encuesta a alumnos sobre su deporte favorito para las olimpiadas escolares",
+   "claves": "encuesta deporte favorito colegio fútbol vóley básquet alumnos olimpiadas escolares sports survey",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     50,
+     "",
+     " %",
+     "fútbol"
+    ],
+    [
+     28,
+     "",
+     " %",
+     "vóley"
+    ],
+    [
+     22,
+     "",
+     " %",
+     "básquet"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-de-atencion-en-tienda",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta de atención en tienda",
+   "tema": "atención en tienda",
+   "descripcion": "Resultados de una encuesta a clientes sobre la atención en una tienda física",
+   "claves": "encuesta atención al cliente tienda amabilidad tiempo de espera clientes servicio store survey",
+   "paleta": "sobrio",
+   "cifras": [
+    [
+     4.5,
+     "",
+     " de 5",
+     "amabilidad del personal"
+    ],
+    [
+     82,
+     "",
+     " %",
+     "encontró lo que buscaba"
+    ],
+    [
+     9,
+     "",
+     " %",
+     "esperó más de 10 minutos"
+    ]
+   ]
+  },
+  {
+   "id": "encuesta-donde-almuerzas",
+   "idea": "dat-encuesta",
+   "titulo": "Encuesta: ¿dónde almuerzas?",
+   "tema": "almuerzo diario",
+   "descripcion": "Encuesta a trabajadores sobre dónde almuerzan en un día de trabajo",
+   "claves": "encuesta almuerzo menú cocina en casa delivery trabajadores comida diaria lunch survey",
+   "paleta": "limon",
+   "cifras": [
+    [
+     62,
+     "",
+     " %",
+     "cocina en casa"
+    ],
+    [
+     25,
+     "",
+     " %",
+     "compra un menú"
+    ],
+    [
+     13,
+     "",
+     " %",
+     "pide delivery"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-seguidores-de-la-pagina",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los seguidores de nuestra página",
+   "tema": "seguidores de la página",
+   "descripcion": "Evolución de los seguidores de la página de un negocio desde que se abrió",
+   "claves": "crecimiento seguidores redes sociales página negocio evolución comunidad followers growth",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     250,
+     "",
+     "",
+     "al abrir la página"
+    ],
+    [
+     3200,
+     "",
+     "",
+     "a los seis meses"
+    ],
+    [
+     12500,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-clientes-de-la-botica",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los clientes de la botica",
+   "tema": "clientes de la botica",
+   "descripcion": "Evolución de los clientes de una botica de barrio año tras año",
+   "claves": "crecimiento clientes botica farmacia evolución años negocio progreso pharmacy growth",
+   "paleta": "mar",
+   "musica": "epico",
+   "cifras": [
+    [
+     400,
+     "",
+     "",
+     "clientes el primer año"
+    ],
+    [
+     1100,
+     "",
+     "",
+     "el segundo año"
+    ],
+    [
+     2600,
+     "",
+     "",
+     "este año"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-alumnos-de-la-academia",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los alumnos de la academia",
+   "tema": "alumnos de la academia",
+   "descripcion": "Evolución de los alumnos de una academia desde su primer grupo",
+   "claves": "crecimiento alumnos academia cursos estudiantes evolución progreso educación enrollment growth",
+   "paleta": "tecno",
+   "musica": "epico",
+   "cifras": [
+    [
+     35,
+     "",
+     "",
+     "alumnos en el primer grupo"
+    ],
+    [
+     180,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     960,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-ventas-de-la-cafeteria",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron las ventas de la cafetería",
+   "tema": "ventas de la cafetería",
+   "descripcion": "Evolución de las ventas mensuales de una cafetería desde su apertura",
+   "claves": "crecimiento ventas cafetería evolución mensual negocio progreso café sales growth",
+   "paleta": "papel",
+   "musica": "epico",
+   "cifras": [
+    [
+     8,
+     "S/ ",
+     " mil",
+     "ventas del primer mes"
+    ],
+    [
+     19,
+     "S/ ",
+     " mil",
+     "al cumplir un año"
+    ],
+    [
+     34,
+     "S/ ",
+     " mil",
+     "ventas del último mes"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-suscriptores-del-canal",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los suscriptores del canal",
+   "tema": "suscriptores del canal",
+   "descripcion": "Evolución de los suscriptores de un canal de videos desde el primer video",
+   "claves": "crecimiento suscriptores canal de videos creador de contenido evolución audiencia subscribers growth",
+   "paleta": "neon",
+   "musica": "urbano",
+   "cifras": [
+    [
+     100,
+     "",
+     "",
+     "suscriptores al inicio"
+    ],
+    [
+     5000,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     48000,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-pedidos-online",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron nuestros pedidos online",
+   "tema": "pedidos online",
+   "descripcion": "Evolución de los pedidos por internet de un negocio mes a mes",
+   "claves": "crecimiento pedidos online ventas por internet ecommerce evolución tienda virtual orders growth",
+   "paleta": "tecno",
+   "musica": "epico",
+   "cifras": [
+    [
+     40,
+     "",
+     "",
+     "pedidos el primer mes"
+    ],
+    [
+     380,
+     "",
+     "",
+     "a los seis meses"
+    ],
+    [
+     1450,
+     "",
+     "",
+     "el último mes"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-arboles-plantados",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los árboles plantados",
+   "tema": "árboles plantados",
+   "descripcion": "Evolución de una campaña de reforestación año tras año",
+   "claves": "crecimiento árboles plantados reforestación campaña ambiental evolución voluntarios tree planting growth",
+   "paleta": "selva",
+   "musica": "epico",
+   "cifras": [
+    [
+     500,
+     "",
+     "",
+     "árboles el primer año"
+    ],
+    [
+     2200,
+     "",
+     "",
+     "el segundo año"
+    ],
+    [
+     7800,
+     "",
+     "",
+     "en total hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-de-mi-ahorro",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció mi ahorro",
+   "tema": "ahorro personal",
+   "descripcion": "Evolución de un ahorro personal constante a lo largo de un año",
+   "claves": "crecimiento ahorro personal dinero meta finanzas evolución progreso soles savings growth",
+   "paleta": "oro",
+   "musica": "epico",
+   "cifras": [
+    [
+     500,
+     "S/ ",
+     "",
+     "al empezar"
+    ],
+    [
+     2400,
+     "S/ ",
+     "",
+     "a los seis meses"
+    ],
+    [
+     6000,
+     "S/ ",
+     "",
+     "al cumplir un año"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-kilometros-corriendo",
+   "idea": "dat-crecimiento",
+   "titulo": "Así avancé corriendo",
+   "tema": "progreso corriendo",
+   "descripcion": "Evolución de la distancia corrida desde la primera semana hasta una media maratón",
+   "claves": "crecimiento correr running kilómetros progreso entrenamiento media maratón evolución running progress",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     3,
+     "",
+     " km",
+     "la primera semana"
+    ],
+    [
+     10,
+     "",
+     " km",
+     "al tercer mes"
+    ],
+    [
+     21,
+     "",
+     " km",
+     "mi primera media maratón"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-habito-de-lectura",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció mi hábito de lectura",
+   "tema": "hábito de lectura",
+   "descripcion": "Evolución de los libros leídos por año al formar el hábito de lectura",
+   "claves": "crecimiento lectura libros leídos hábito progreso evolución lector reading growth",
+   "paleta": "papel",
+   "musica": "calma",
+   "cifras": [
+    [
+     2,
+     "",
+     "",
+     "libros el primer año"
+    ],
+    [
+     8,
+     "",
+     "",
+     "el segundo año"
+    ],
+    [
+     15,
+     "",
+     "",
+     "este año"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-usuarios-de-la-app",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los usuarios de la app",
+   "tema": "usuarios de la app",
+   "descripcion": "Evolución de los usuarios de una aplicación desde su lanzamiento",
+   "claves": "crecimiento usuarios app aplicación lanzamiento startup evolución tecnología user growth",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "cifras": [
+    [
+     1200,
+     "",
+     "",
+     "usuarios al lanzar"
+    ],
+    [
+     9500,
+     "",
+     "",
+     "a los seis meses"
+    ],
+    [
+     42000,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-socios-del-gimnasio",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los socios del gimnasio",
+   "tema": "socios del gimnasio",
+   "descripcion": "Evolución de los socios de un gimnasio desde su apertura",
+   "claves": "crecimiento socios gimnasio fitness evolución apertura progreso gym members growth",
+   "paleta": "neon",
+   "musica": "epico",
+   "cifras": [
+    [
+     90,
+     "",
+     "",
+     "socios al abrir"
+    ],
+    [
+     340,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     780,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-del-catalogo",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció nuestro catálogo",
+   "tema": "catálogo de productos",
+   "descripcion": "Evolución de la cantidad de productos en el catálogo de una tienda",
+   "claves": "crecimiento catálogo productos tienda evolución variedad negocio progreso catalog growth",
+   "paleta": "limon",
+   "musica": "epico",
+   "cifras": [
+    [
+     25,
+     "",
+     "",
+     "productos al empezar"
+    ],
+    [
+     120,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     450,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-de-un-local-a-cinco",
+   "idea": "dat-crecimiento",
+   "titulo": "De un local a cinco",
+   "tema": "locales del negocio",
+   "descripcion": "Evolución de un negocio que pasó de un solo local a cinco sedes",
+   "claves": "crecimiento locales sedes sucursales negocio expansión evolución franquicia branches growth",
+   "paleta": "oro",
+   "musica": "epico",
+   "cifras": [
+    [
+     1,
+     "",
+     "",
+     "local al empezar"
+    ],
+    [
+     3,
+     "",
+     "",
+     "locales al tercer año"
+    ],
+    [
+     5,
+     "",
+     "",
+     "locales hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-lectores-del-blog",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los lectores del blog",
+   "tema": "lectores del blog",
+   "descripcion": "Evolución de los lectores mensuales de un blog o boletín",
+   "claves": "crecimiento lectores blog boletín audiencia evolución contenido visitas readers growth",
+   "paleta": "papel",
+   "musica": "epico",
+   "cifras": [
+    [
+     300,
+     "",
+     "",
+     "lectores al mes al inicio"
+    ],
+    [
+     4500,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     18000,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-cafe-organico",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció nuestro café orgánico",
+   "tema": "café orgánico",
+   "descripcion": "Evolución de las hectáreas de café orgánico de una cooperativa",
+   "claves": "crecimiento café orgánico hectáreas cooperativa agricultores evolución selva coffee growth",
+   "paleta": "selva",
+   "musica": "andino",
+   "cifras": [
+    [
+     40,
+     "",
+     "",
+     "hectáreas al inicio"
+    ],
+    [
+     150,
+     "",
+     "",
+     "a los tres años"
+    ],
+    [
+     380,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-club-de-lectura",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció nuestro club de lectura",
+   "tema": "club de lectura",
+   "descripcion": "Evolución de los miembros de un club de lectura desde su primera reunión",
+   "claves": "crecimiento club de lectura miembros libros comunidad evolución book club growth",
+   "paleta": "papel",
+   "musica": "calma",
+   "cifras": [
+    [
+     8,
+     "",
+     "",
+     "miembros al inicio"
+    ],
+    [
+     35,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     120,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-voluntarios",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron nuestros voluntarios",
+   "tema": "voluntarios",
+   "descripcion": "Evolución del número de voluntarios de una organización social",
+   "claves": "crecimiento voluntarios voluntariado organización social comunidad evolución volunteers growth",
+   "paleta": "dulce",
+   "musica": "epico",
+   "cifras": [
+    [
+     12,
+     "",
+     "",
+     "voluntarios al inicio"
+    ],
+    [
+     85,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     320,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-de-mis-notas",
+   "idea": "dat-crecimiento",
+   "titulo": "Así subieron mis notas",
+   "tema": "notas del colegio",
+   "descripcion": "Evolución del promedio de un alumno bimestre a bimestre (escala de 0 a 20)",
+   "claves": "crecimiento notas promedio colegio alumno bimestre mejora progreso escolar grades improvement",
+   "paleta": "pastel",
+   "musica": "epico",
+   "cifras": [
+    [
+     11,
+     "",
+     "",
+     "promedio del primer bimestre"
+    ],
+    [
+     14,
+     "",
+     "",
+     "segundo bimestre"
+    ],
+    [
+     17,
+     "",
+     "",
+     "último bimestre"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-visitas-a-la-web",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron las visitas a nuestra web",
+   "tema": "visitas a la web",
+   "descripcion": "Evolución de las visitas mensuales a la página web de un negocio",
+   "claves": "crecimiento visitas web página tráfico evolución marketing digital posicionamiento traffic growth",
+   "paleta": "tecno",
+   "musica": "epico",
+   "cifras": [
+    [
+     900,
+     "",
+     "",
+     "visitas al mes al inicio"
+    ],
+    [
+     12000,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     56000,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-exportaciones-cooperativa",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron las exportaciones de la cooperativa",
+   "tema": "exportaciones",
+   "descripcion": "Evolución de los contenedores exportados por una cooperativa de productores",
+   "claves": "crecimiento exportaciones cooperativa productores contenedores agroexportación evolución export growth",
+   "paleta": "oro",
+   "musica": "epico",
+   "cifras": [
+    [
+     2,
+     "",
+     "",
+     "contenedores el primer año"
+    ],
+    [
+     9,
+     "",
+     "",
+     "el segundo año"
+    ],
+    [
+     24,
+     "",
+     "",
+     "este año"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-emprendimiento-de-postres",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció mi emprendimiento de postres",
+   "tema": "emprendimiento de postres",
+   "descripcion": "Evolución de las tortas vendidas al mes por un emprendimiento casero",
+   "claves": "crecimiento emprendimiento postres tortas pastelería casera ventas evolución bakery business growth",
+   "paleta": "dulce",
+   "musica": "epico",
+   "cifras": [
+    [
+     30,
+     "",
+     "",
+     "tortas al mes al empezar"
+    ],
+    [
+     140,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     420,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-menos-tiempo-de-espera",
+   "idea": "dat-crecimiento",
+   "titulo": "Así bajamos el tiempo de espera",
+   "tema": "tiempo de espera",
+   "descripcion": "Evolución del tiempo de espera de los clientes tras mejorar la atención",
+   "claves": "mejora tiempo de espera atención clientes reducción progreso eficiencia servicio wait time improvement",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "cifras": [
+    [
+     25,
+     "",
+     " min",
+     "de espera al inicio"
+    ],
+    [
+     12,
+     "",
+     " min",
+     "a los seis meses"
+    ],
+    [
+     5,
+     "",
+     " min",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-reciclaje-del-colegio",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció el reciclaje del colegio",
+   "tema": "reciclaje escolar",
+   "descripcion": "Evolución de los kilos reciclados en un colegio año tras año",
+   "claves": "crecimiento reciclaje colegio kilos medio ambiente alumnos campaña evolución recycling growth",
+   "paleta": "selva",
+   "musica": "epico",
+   "cifras": [
+    [
+     150,
+     "",
+     " kg",
+     "reciclados el primer año"
+    ],
+    [
+     900,
+     "",
+     " kg",
+     "el segundo año"
+    ],
+    [
+     2600,
+     "",
+     " kg",
+     "este año"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-clientes-frecuentes",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron nuestros clientes frecuentes",
+   "tema": "clientes frecuentes",
+   "descripcion": "Evolución del porcentaje de clientes que vuelven a comprar",
+   "claves": "crecimiento clientes frecuentes fidelización recompra lealtad evolución negocio loyalty growth",
+   "paleta": "limon",
+   "musica": "epico",
+   "cifras": [
+    [
+     15,
+     "",
+     " %",
+     "clientes frecuentes al inicio"
+    ],
+    [
+     32,
+     "",
+     " %",
+     "al primer año"
+    ],
+    [
+     54,
+     "",
+     " %",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-de-nuestro-equipo",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció nuestro equipo",
+   "tema": "equipo de trabajo",
+   "descripcion": "Evolución del número de personas que trabajan en una pequeña empresa",
+   "claves": "crecimiento equipo colaboradores empleados pyme empresa evolución contratación team growth",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "cifras": [
+    [
+     2,
+     "",
+     "",
+     "personas al fundar"
+    ],
+    [
+     9,
+     "",
+     "",
+     "al tercer año"
+    ],
+    [
+     26,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-ayuda-del-comedor",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció la ayuda del comedor",
+   "tema": "comedor solidario",
+   "descripcion": "Evolución de las raciones diarias que entrega un comedor solidario",
+   "claves": "crecimiento comedor solidario raciones olla común ayuda social comunidad evolución community kitchen",
+   "paleta": "oro",
+   "musica": "coral",
+   "cifras": [
+    [
+     80,
+     "",
+     "",
+     "raciones diarias al inicio"
+    ],
+    [
+     220,
+     "",
+     "",
+     "al primer año"
+    ],
+    [
+     450,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-pacientes-del-consultorio",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los pacientes del consultorio",
+   "tema": "pacientes del consultorio",
+   "descripcion": "Evolución de los pacientes atendidos por un consultorio año tras año",
+   "claves": "crecimiento pacientes consultorio clínica salud evolución atención años progreso patients growth",
+   "paleta": "mar",
+   "musica": "epico",
+   "cifras": [
+    [
+     120,
+     "",
+     "",
+     "pacientes el primer año"
+    ],
+    [
+     480,
+     "",
+     "",
+     "el segundo año"
+    ],
+    [
+     1100,
+     "",
+     "",
+     "este año"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-ingresos-del-emprendimiento",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron los ingresos de mi emprendimiento",
+   "tema": "ingresos del emprendimiento",
+   "descripcion": "Evolución de los ingresos mensuales de un emprendimiento desde su inicio",
+   "claves": "crecimiento ingresos emprendimiento negocio ventas soles evolución progreso revenue growth",
+   "paleta": "oro",
+   "musica": "epico",
+   "cifras": [
+    [
+     1.2,
+     "S/ ",
+     " mil",
+     "ingresos del primer mes"
+    ],
+    [
+     6.5,
+     "S/ ",
+     " mil",
+     "a los seis meses"
+    ],
+    [
+     15,
+     "S/ ",
+     " mil",
+     "el último mes"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-lectura-en-el-colegio",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció la lectura en el colegio",
+   "tema": "plan lector",
+   "descripcion": "Evolución del porcentaje de alumnos que leen al menos un libro al mes",
+   "claves": "crecimiento lectura colegio plan lector alumnos libros porcentaje evolución reading growth school",
+   "paleta": "pastel",
+   "musica": "epico",
+   "cifras": [
+    [
+     20,
+     "",
+     " %",
+     "leían un libro al mes"
+    ],
+    [
+     45,
+     "",
+     " %",
+     "tras el plan lector"
+    ],
+    [
+     70,
+     "",
+     " %",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-ventas-por-internet",
+   "idea": "dat-crecimiento",
+   "titulo": "Así crecieron nuestras ventas por internet",
+   "tema": "ventas por internet",
+   "descripcion": "Evolución del peso de las ventas por internet dentro del total del negocio",
+   "claves": "crecimiento ventas por internet ecommerce canal digital porcentaje evolución online sales growth",
+   "paleta": "tecno",
+   "musica": "epico",
+   "cifras": [
+    [
+     5,
+     "",
+     " %",
+     "de las ventas al inicio"
+    ],
+    [
+     18,
+     "",
+     " %",
+     "al primer año"
+    ],
+    [
+     35,
+     "",
+     " %",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-comunidad-en-linea",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció nuestra comunidad en línea",
+   "tema": "comunidad en línea",
+   "descripcion": "Evolución de los miembros de una comunidad o grupo en línea",
+   "claves": "crecimiento comunidad en línea grupo miembros comunidad digital evolución online community growth",
+   "paleta": "neon",
+   "musica": "urbano",
+   "cifras": [
+    [
+     50,
+     "",
+     "",
+     "miembros al inicio"
+    ],
+    [
+     800,
+     "",
+     "",
+     "a los seis meses"
+    ],
+    [
+     3500,
+     "",
+     "",
+     "hoy"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-produccion-de-miel",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció nuestra producción de miel",
+   "tema": "producción de miel",
+   "descripcion": "Evolución de los kilos de miel cosechados por un apicultor o asociación",
+   "claves": "crecimiento producción de miel apicultura abejas cosecha kilos evolución honey production growth",
+   "paleta": "limon",
+   "musica": "andino",
+   "cifras": [
+    [
+     40,
+     "",
+     " kg",
+     "primera cosecha"
+    ],
+    [
+     180,
+     "",
+     " kg",
+     "segundo año"
+    ],
+    [
+     520,
+     "",
+     " kg",
+     "última cosecha"
+    ]
+   ]
+  },
+  {
+   "id": "crecimiento-feria-de-emprendedores",
+   "idea": "dat-crecimiento",
+   "titulo": "Así creció nuestra feria de emprendedores",
+   "tema": "feria de emprendedores",
+   "descripcion": "Evolución de los puestos de una feria de emprendedores edición tras edición",
+   "claves": "crecimiento feria de emprendedores puestos expositores evolución ediciones negocios fair growth",
+   "paleta": "dulce",
+   "musica": "epico",
+   "cifras": [
+    [
+     20,
+     "",
+     "",
+     "puestos en la primera feria"
+    ],
+    [
+     45,
+     "",
+     "",
+     "en la segunda"
+    ],
+    [
+     90,
+     "",
+     "",
+     "en la última"
+    ]
+   ]
+  }
+ ]
+}

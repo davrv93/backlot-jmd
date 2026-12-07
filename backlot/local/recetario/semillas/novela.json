@@ -1,0 +1,4733 @@
+{
+ "categoria": "novela",
+ "semillas": [
+  {
+   "id": "la-carta-escondida-en-la-hacienda",
+   "idea": "nov-telenovela",
+   "titulo": "La carta escondida en la hacienda",
+   "tema": "secreto de familia en la hacienda",
+   "descripcion": "Una hija vuelve a la hacienda de su padre y el capataz le entrega una carta que cambia su historia",
+   "claves": "hacienda carta secreto hermano padre capataz Chincha herencia regreso telenovela novela drama familia lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Carmen",
+    "Julio"
+   ],
+   "lugar": "una hacienda del valle de Chincha",
+   "narracion": "Carmen volvió a la hacienda de su padre después de quince años. Julio, el capataz, la esperaba en la tranquera con el rostro serio.",
+   "dialogos": [
+    [
+     "A",
+     "¿Por qué nadie me avisó que mi papá estaba enfermo?"
+    ],
+    [
+     "B",
+     "Él me pidió que no le dijera nada a nadie, señorita Carmen."
+    ],
+    [
+     "A",
+     "¿Ni a su propia hija? No te creo, Julio."
+    ],
+    [
+     "B",
+     "Hay cosas de esta hacienda que usted todavía no sabe."
+    ],
+    [
+     "A",
+     "Entonces empieza a contármelas ahora mismo."
+    ],
+    [
+     "B",
+     "Primero lea esto. Lo escribió su madre antes de irse."
+    ]
+   ],
+   "giro": "La carta decía que Carmen tenía un hermano… y que vivía en la misma hacienda."
+  },
+  {
+   "id": "las-gemelas-de-la-panaderia",
+   "idea": "nov-telenovela",
+   "titulo": "Las gemelas de la panadería",
+   "tema": "gemela perdida",
+   "descripcion": "Una joven hereda la panadería de su tía y una vecina la confunde con otra muchacha idéntica a ella",
+   "claves": "gemelas gemela hermana perdida panadería Rímac tía vecina identidad telenovela novela drama familia secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Rocío",
+    "Doña Hilda"
+   ],
+   "lugar": "una panadería del Rímac",
+   "narracion": "Rocío heredó la panadería de su tía. El primer día, una vecina la saludó con un nombre que no era el suyo.",
+   "dialogos": [
+    [
+     "B",
+     "¡Marleny, hija! ¿Ya volviste de Huancayo?"
+    ],
+    [
+     "A",
+     "Señora, creo que me confunde. Me llamo Rocío."
+    ],
+    [
+     "B",
+     "Tienes la misma cara, la misma voz… hasta el mismo lunar."
+    ],
+    [
+     "A",
+     "Mi tía nunca me habló de ninguna Marleny."
+    ],
+    [
+     "B",
+     "Tu tía guardaba muchos secretos, hijita."
+    ],
+    [
+     "A",
+     "Dígame dónde puedo encontrar a esa muchacha."
+    ]
+   ],
+   "giro": "Esa tarde, una mujer idéntica a Rocío entró a la panadería con una foto de su tía en la mano."
+  },
+  {
+   "id": "el-testamento-del-abuelo-teodoro",
+   "idea": "nov-telenovela",
+   "titulo": "El testamento del abuelo Teodoro",
+   "tema": "testamento inesperado",
+   "descripcion": "Una familia lee el testamento del abuelo y descubre que dejó la casona a una mujer desconocida",
+   "claves": "testamento herencia abuelo casona Arequipa primos familia desconocida telenovela novela drama secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Fiorella",
+    "Gustavo"
+   ],
+   "lugar": "una casona antigua de Arequipa",
+   "narracion": "La familia se reunió para leer el testamento del abuelo Teodoro. Nadie esperaba que dejara la casona a una desconocida.",
+   "dialogos": [
+    [
+     "A",
+     "¿Quién es esa tal Delia a la que el abuelo le dejó todo?"
+    ],
+    [
+     "B",
+     "Mi mamá dice que fue su enfermera hace muchos años."
+    ],
+    [
+     "A",
+     "Nadie le deja una casona a una enfermera porque sí."
+    ],
+    [
+     "B",
+     "A menos que ella le haya cuidado algo más que la salud."
+    ],
+    [
+     "A",
+     "Voy a buscarla. Necesito saber la verdad."
+    ],
+    [
+     "B",
+     "Ten cuidado, prima. Hay gente en la familia que no quiere que la encuentres."
+    ]
+   ],
+   "giro": "Cuando Fiorella tocó la puerta de Delia, le abrió un hombre igualito al abuelo cuando era joven."
+  },
+  {
+   "id": "el-anillo-de-la-abuela-desaparecio",
+   "idea": "nov-telenovela",
+   "titulo": "El anillo de la abuela desapareció",
+   "tema": "anillo de compromiso perdido",
+   "descripcion": "A días de la boda desaparece el anillo de la familia del novio y todos sospechan de la novia",
+   "claves": "anillo compromiso boda novia suegra sospecha joya familia Chiclayo telenovela novela drama secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Lucía",
+    "Martín"
+   ],
+   "lugar": "una quinta de Chiclayo",
+   "narracion": "A una semana de la boda, el anillo de la abuela de Martín desapareció del joyero. Lucía fue la última en verlo.",
+   "dialogos": [
+    [
+     "B",
+     "Lucía, mi mamá dice que tú tenías la llave del joyero."
+    ],
+    [
+     "A",
+     "Sí, la tenía. Pero jamás tocaría ese anillo, Martín."
+    ],
+    [
+     "B",
+     "Entonces, ¿quién más entró a la habitación?"
+    ],
+    [
+     "A",
+     "Tu hermana estuvo ahí toda la tarde. Pregúntale a ella."
+    ],
+    [
+     "B",
+     "No metas a Patricia en esto."
+    ],
+    [
+     "A",
+     "Si no me crees ahora, ¿cómo vas a creerme cuando estemos casados?"
+    ]
+   ],
+   "giro": "Esa noche, Lucía vio el anillo brillando… en la mano de su futura suegra."
+  },
+  {
+   "id": "veinte-anos-de-cartas-devueltas",
+   "idea": "nov-telenovela",
+   "titulo": "Veinte años de cartas devueltas",
+   "tema": "cartas que nunca llegaron",
+   "descripcion": "Un hijo vuelve al pueblo después de veinte años y descubre que alguien devolvía sus cartas a propósito",
+   "claves": "regreso hijo madre cartas devueltas pueblo Mantaro extranjero perdón telenovela novela drama familia secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Wilmer",
+    "Doña Gladys"
+   ],
+   "lugar": "un pueblo del valle del Mantaro",
+   "narracion": "Después de veinte años lejos, Wilmer volvió al pueblo. Su madre, doña Gladys, no salió a recibirlo.",
+   "dialogos": [
+    [
+     "A",
+     "Mamá, soy yo. ¿No me vas a abrazar?"
+    ],
+    [
+     "B",
+     "Te fuiste sin despedirte, Wilmer. Ni una carta en veinte años."
+    ],
+    [
+     "A",
+     "Te escribí cada mes. Todas las cartas regresaron."
+    ],
+    [
+     "B",
+     "Aquí nunca llegó ninguna carta, hijo."
+    ],
+    [
+     "A",
+     "Entonces alguien las devolvía a propósito."
+    ],
+    [
+     "B",
+     "Solo una persona recibía el correo de esta casa…"
+    ]
+   ],
+   "giro": "Y esa persona estaba sentada en la sala, sirviendo el café como si nada."
+  },
+  {
+   "id": "la-picanteria-que-no-se-vende",
+   "idea": "nov-telenovela",
+   "titulo": "La picantería que no se vende",
+   "tema": "negocio familiar en peligro",
+   "descripcion": "Dos hermanos discuten si vender la picantería de su padre y aparece una receta con una página arrancada",
+   "claves": "picantería restaurante familiar hermanos deudas receta secreta Arequipa vender telenovela novela drama familia secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Yesenia",
+    "Raúl"
+   ],
+   "lugar": "una picantería de Arequipa",
+   "narracion": "La picantería de los Quispe estaba a punto de cerrar. Yesenia quería venderla; su hermano Raúl prefería perderlo todo.",
+   "dialogos": [
+    [
+     "A",
+     "Raúl, ya no nos alcanza ni para pagar la luz."
+    ],
+    [
+     "B",
+     "Papá levantó este lugar con sus manos. No lo voy a vender."
+    ],
+    [
+     "A",
+     "Papá ya no está, y las deudas sí."
+    ],
+    [
+     "B",
+     "Dame un mes. Solo un mes."
+    ],
+    [
+     "A",
+     "¿Y qué vas a hacer en un mes que no hiciste en tres años?"
+    ],
+    [
+     "B",
+     "Voy a cocinar el plato que papá nunca quiso enseñarnos."
+    ]
+   ],
+   "giro": "En el cuaderno de recetas del padre había una página arrancada… y un nombre escrito al margen."
+  },
+  {
+   "id": "dos-pretendientes-para-maribel",
+   "idea": "nov-telenovela",
+   "titulo": "Dos pretendientes para Maribel",
+   "tema": "amor contra la voluntad de la madre",
+   "descripcion": "Una madre quiere casar a su hija con un hombre de dinero, pero ella ama a un músico del pueblo",
+   "claves": "pretendientes madre hija arpista músico serenata Ayacucho amor prohibido telenovela novela drama familia secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Maribel",
+    "Doña Nelly"
+   ],
+   "lugar": "una casa frente a la plaza de Ayacucho",
+   "narracion": "Doña Nelly ya había elegido marido para su hija. Pero Maribel tenía otros planes, y un arpista esperándola en la plaza.",
+   "dialogos": [
+    [
+     "A",
+     "Mamá, yo no quiero casarme con Alberto."
+    ],
+    [
+     "B",
+     "Alberto tiene casa, carro y un buen trabajo. ¿Qué más quieres?"
+    ],
+    [
+     "A",
+     "Quiero a alguien que me haga reír. Quiero a Elmer."
+    ],
+    [
+     "B",
+     "¿El del arpa? Ese muchacho no tiene ni para el pasaje."
+    ],
+    [
+     "A",
+     "Tiene algo que Alberto nunca va a tener: corazón."
+    ],
+    [
+     "B",
+     "Si te casas con él, olvídate de esta casa."
+    ]
+   ],
+   "giro": "Esa noche, Elmer llegó con una serenata… y con una noticia que dejó muda a doña Nelly."
+  },
+  {
+   "id": "la-foto-partida-por-la-mitad",
+   "idea": "nov-telenovela",
+   "titulo": "La foto partida por la mitad",
+   "tema": "foto misteriosa de la madre",
+   "descripcion": "Dos hermanos encuentran una foto rota de su madre abrazando a alguien que no es su padre",
+   "claves": "foto fotografía rota madre secreto amor pasado hermanos desván telenovela novela drama familia lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Karina",
+    "Esteban"
+   ],
+   "lugar": "una casa antigua de Miraflores",
+   "narracion": "Mientras limpiaba el desván, Karina encontró una foto partida por la mitad. En una parte estaba su madre; la otra había desaparecido.",
+   "dialogos": [
+    [
+     "A",
+     "Mira esto, Esteban. Mamá está abrazando a alguien."
+    ],
+    [
+     "B",
+     "Alguien rompió la foto justo donde estaba esa persona."
+    ],
+    [
+     "A",
+     "Detrás dice: «Para siempre, tu J.»"
+    ],
+    [
+     "B",
+     "Papá se llama Ernesto. Esa jota no es de él."
+    ],
+    [
+     "A",
+     "Entonces, ¿quién es J?"
+    ],
+    [
+     "B",
+     "No sé… pero mamá guardó esta foto cuarenta años."
+    ]
+   ],
+   "giro": "Al día siguiente llegó una carta sin remitente, firmada solo con una jota."
+  },
+  {
+   "id": "el-cuarto-prohibido-de-la-casona",
+   "idea": "nov-telenovela",
+   "titulo": "El cuarto prohibido de la casona",
+   "tema": "secreto del heredero",
+   "descripcion": "Un joven hereda la casona familiar y la ama de llaves le revela quién fue su verdadera madre",
+   "claves": "cuarto prohibido casona Barranco ama de llaves heredero madre verdadera telenovela novela drama familia secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Doña Juana",
+    "Sebastián"
+   ],
+   "lugar": "una casona de Barranco",
+   "narracion": "Sebastián heredó la casona de su padre y una sola orden: nunca abrir el cuarto del fondo. Doña Juana cuidaba esa puerta.",
+   "dialogos": [
+    [
+     "A",
+     "Joven Sebastián, no abra ese cuarto. Su padre lo prohibió."
+    ],
+    [
+     "B",
+     "Mi padre ya no está, Juana. Esta casa ahora es mía."
+    ],
+    [
+     "A",
+     "Hay cosas que es mejor no saber."
+    ],
+    [
+     "B",
+     "¿Qué hay ahí que todos me ocultan?"
+    ],
+    [
+     "A",
+     "La historia de su verdadera madre."
+    ],
+    [
+     "B",
+     "¿Mi verdadera madre? ¿De qué estás hablando?"
+    ]
+   ],
+   "giro": "Juana le entregó una llave… y confesó que ella misma había guardado ese secreto treinta años."
+  },
+  {
+   "id": "dos-familias-y-un-solo-rio",
+   "idea": "nov-telenovela",
+   "titulo": "Dos familias y un solo río",
+   "tema": "familias rivales",
+   "descripcion": "Dos jóvenes de familias enemigas por el agua del río buscan juntos un plano antiguo",
+   "claves": "familias rivales río agua mangos Piura amor imposible plano notaría telenovela novela drama familia secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Abigail",
+    "Diego"
+   ],
+   "lugar": "un fundo de mangos en Piura",
+   "narracion": "Dos familias rivales compartían el mismo río. Abigail y Diego crecieron oyendo que no debían ni mirarse.",
+   "dialogos": [
+    [
+     "A",
+     "Mi padre dice que tu familia nos quitó el agua."
+    ],
+    [
+     "B",
+     "Mi padre dice exactamente lo mismo de la tuya."
+    ],
+    [
+     "A",
+     "Entonces alguien está mintiendo."
+    ],
+    [
+     "B",
+     "O los dos se equivocaron hace mucho tiempo."
+    ],
+    [
+     "A",
+     "En la notaría del pueblo hay un plano viejo. ¿Me ayudas a buscarlo?"
+    ],
+    [
+     "B",
+     "Si nos ven juntos, se arma el escándalo del año."
+    ]
+   ],
+   "giro": "El plano decía que el río nunca fue de ninguna de las dos familias… sino de los dos abuelos juntos."
+  },
+  {
+   "id": "el-sobre-debajo-de-la-puerta",
+   "idea": "nov-telenovela",
+   "titulo": "El sobre debajo de la puerta",
+   "tema": "ayuda secreta",
+   "descripcion": "Dos hermanas costureras reciben cada noche un sobre con dinero y una descubre quién lo envía",
+   "claves": "sobre dinero hermanas costura taller Gamarra padre ausente perdón secreto telenovela novela drama familia lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Ruth",
+    "Teresa"
+   ],
+   "lugar": "un taller de costura en Gamarra",
+   "narracion": "Ruth y Teresa heredaron el taller de su madre. Pero solo una sabía por qué cada noche llegaba un sobre con dinero.",
+   "dialogos": [
+    [
+     "A",
+     "Teresa, otra vez el sobre debajo de la puerta."
+    ],
+    [
+     "B",
+     "No lo abras. Déjalo en el cajón, como siempre."
+    ],
+    [
+     "A",
+     "¿Como siempre? ¿Desde cuándo pasa esto?"
+    ],
+    [
+     "B",
+     "Desde que mamá enfermó. Alguien nos está ayudando."
+    ],
+    [
+     "A",
+     "Nadie ayuda tanto sin pedir algo a cambio."
+    ],
+    [
+     "B",
+     "Él no pide nada. Solo quiere que lo perdonemos."
+    ]
+   ],
+   "giro": "Ruth reconoció la letra del sobre: era la de su padre, el que se fue cuando ella tenía cinco años."
+  },
+  {
+   "id": "el-pescador-que-lo-olvido-todo",
+   "idea": "nov-telenovela",
+   "titulo": "El pescador que lo olvidó todo",
+   "tema": "amor y amnesia",
+   "descripcion": "Un pescador vuelve tras la tormenta sin memoria y su novia intenta que la recuerde",
+   "claves": "pescador amnesia novia caleta Huanchaco caballito de totora tormenta memoria telenovela novela drama familia secreto lágrimas capítulo",
+   "paleta": "teatro",
+   "musica": "drama",
+   "personajes": [
+    "Lizbeth",
+    "Aurelio"
+   ],
+   "lugar": "la caleta de Huanchaco",
+   "narracion": "Tres días después de la tormenta, Aurelio volvió a la caleta. Pero no recordaba nada… ni siquiera a Lizbeth.",
+   "dialogos": [
+    [
+     "A",
+     "Aurelio, mírame. Soy yo, Lizbeth. Nos casamos el próximo mes."
+    ],
+    [
+     "B",
+     "Lo siento, señorita. No sé quién es usted."
+    ],
+    [
+     "A",
+     "Tú me regalaste esta concha el día que me pediste matrimonio."
+    ],
+    [
+     "B",
+     "Es bonita… pero no la recuerdo."
+    ],
+    [
+     "A",
+     "Entonces te enamoraré de nuevo, aunque me tome toda la vida."
+    ],
+    [
+     "B",
+     "¿Por qué siento que ya escuché esa frase antes?"
+    ]
+   ],
+   "giro": "Esa noche, entre sueños, Aurelio pronunció un nombre. Pero no era el de Lizbeth."
+  },
+  {
+   "id": "el-profesor-del-pueblo-sin-senal",
+   "idea": "nov-capitulos",
+   "titulo": "El profesor del pueblo sin señal",
+   "tema": "profesor en un pueblo alejado",
+   "descripcion": "Capítulo uno de un profesor que llega a un pueblo sin señal donde nadie cree que se quede",
+   "claves": "profesor maestro escuela pueblo Huancavelica sierra helada rural sin señal novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Edwin",
+    "Sonia"
+   ],
+   "lugar": "un pueblo alto de Huancavelica",
+   "narracion": "Capítulo uno. A Edwin lo destinaron como profesor a un pueblo sin señal. Sonia, la directora, no creía que durara un mes.",
+   "dialogos": [
+    [
+     "A",
+     "Buenas, vengo a la escuela. Soy el nuevo profesor."
+    ],
+    [
+     "B",
+     "Bienvenido. Llevamos dos años esperando a alguien que se quede."
+    ],
+    [
+     "A",
+     "¿Qué pasó con los profesores anteriores?"
+    ],
+    [
+     "B",
+     "Se fueron antes de la primera helada. ¿Usted aguantará?"
+    ],
+    [
+     "A",
+     "Traje dos chompas y mucha paciencia."
+    ],
+    [
+     "B",
+     "Las chompas sirven. La paciencia, ya veremos."
+    ]
+   ],
+   "giro": "Esa noche, en la pizarra del aula vacía, alguien había escrito: «Por fin llegaste, profesor»."
+  },
+  {
+   "id": "el-mapa-del-abuelo-pescador",
+   "idea": "nov-capitulos",
+   "titulo": "El mapa del abuelo pescador",
+   "tema": "isla secreta en un mapa",
+   "descripcion": "Capítulo uno: dos hermanos heredan un bote viejo y un mapa con una isla que no existe en las cartas",
+   "claves": "mapa isla abuelo bote Callao aventura hermanos bitácora tesoro mar novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Gerson",
+    "Nadia"
+   ],
+   "lugar": "el muelle del Callao",
+   "narracion": "Capítulo uno. Gerson heredó de su abuelo un bote viejo y un mapa con una isla que no aparece en ninguna carta.",
+   "dialogos": [
+    [
+     "A",
+     "Nadia, mira este mapa. La isla está marcada con una cruz."
+    ],
+    [
+     "B",
+     "El abuelo dibujaba islas para entretenernos de chicos."
+    ],
+    [
+     "A",
+     "Esta no. Tiene profundidades y hasta el nombre de las rocas."
+    ],
+    [
+     "B",
+     "¿Y qué piensas hacer? ¿Zarpar con ese bote que hace agua?"
+    ],
+    [
+     "A",
+     "Lo reparamos juntos. Como hacíamos con él."
+    ],
+    [
+     "B",
+     "Está bien. Pero si vemos neblina, regresamos."
+    ]
+   ],
+   "giro": "En la cabina encontraron la bitácora del abuelo. La última página estaba escrita… la semana pasada."
+  },
+  {
+   "id": "los-duenos-del-puesto-catorce",
+   "idea": "nov-capitulos",
+   "titulo": "Los dueños del puesto catorce",
+   "tema": "puesto familiar del mercado",
+   "descripcion": "Capítulo uno de la saga de una familia que puede perder su puesto del mercado si no encuentra un contrato",
+   "claves": "mercado puesto familia madre hijo contrato Huancayo saga capítulo novela por capítulos uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Doña Doris",
+    "Jhonatan"
+   ],
+   "lugar": "el mercado de Huancayo",
+   "narracion": "Capítulo uno. Durante treinta años, el puesto catorce fue de los Huamán. Hasta que llegó una carta del dueño del mercado.",
+   "dialogos": [
+    [
+     "A",
+     "Jhonatan, dicen que van a remodelar y nos quieren sacar."
+    ],
+    [
+     "B",
+     "Mamá, tenemos contrato. No pueden sacarnos así nomás."
+    ],
+    [
+     "A",
+     "El contrato lo firmó tu papá. Y no sé dónde lo guardó."
+    ],
+    [
+     "B",
+     "Entonces lo buscamos. Esta noche revisamos toda la casa."
+    ],
+    [
+     "A",
+     "Si no aparece, perdemos el puesto y todo lo que somos."
+    ],
+    [
+     "B",
+     "Va a aparecer. Papá nunca perdía un papel."
+    ]
+   ],
+   "giro": "Encontraron el contrato dentro de un libro… junto a una foto del dueño del mercado abrazando a su papá."
+  },
+  {
+   "id": "la-maleta-olvidada-en-el-tren",
+   "idea": "nov-capitulos",
+   "titulo": "La maleta olvidada en el tren",
+   "tema": "maleta misteriosa en el tren",
+   "descripcion": "Capítulo uno: dos pasajeros del tren a la sierra encuentran una maleta con una etiqueta muy extraña",
+   "claves": "tren sierra Huancayo maleta llave boleto pasajeros viaje misterio novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Liliana",
+    "Percy"
+   ],
+   "lugar": "el tren de Lima a Huancayo",
+   "narracion": "Capítulo uno. En el tren a la sierra, un pasajero bajó en una estación y dejó su maleta. Solo Liliana y Percy lo vieron.",
+   "dialogos": [
+    [
+     "A",
+     "¡Señor, olvidó su maleta! … Ya se fue."
+    ],
+    [
+     "B",
+     "Tiene una etiqueta. Dice: «Entregar en Huancayo, a quien la abra»."
+    ],
+    [
+     "A",
+     "¿A quien la abra? Qué raro."
+    ],
+    [
+     "B",
+     "Podemos dejarla con el conductor y olvidarnos."
+    ],
+    [
+     "A",
+     "O podemos abrirla y ser nosotros los que la entreguen."
+    ],
+    [
+     "B",
+     "Usted no parece de las que se quedan con la duda."
+    ]
+   ],
+   "giro": "Dentro de la maleta había una llave antigua y un boleto de tren con el nombre de Liliana."
+  },
+  {
+   "id": "el-taller-de-los-cien-relojes",
+   "idea": "nov-capitulos",
+   "titulo": "El taller de los cien relojes",
+   "tema": "relojería misteriosa",
+   "descripcion": "Capítulo uno: un aprendiz entra a una relojería donde cada reloj marca una hora distinta",
+   "claves": "relojes relojero aprendiz taller Cajamarca hora cuerda misterio novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Mateo",
+    "Don Ernesto"
+   ],
+   "lugar": "un taller de relojes en Cajamarca",
+   "narracion": "Capítulo uno. Mateo entró de aprendiz al taller de don Ernesto. Había cien relojes en las paredes y cada uno marcaba otra hora.",
+   "dialogos": [
+    [
+     "A",
+     "Don Ernesto, ¿por qué no pone todos los relojes en hora?"
+    ],
+    [
+     "B",
+     "Porque cada uno marca la hora de alguien que lo dejó aquí."
+    ],
+    [
+     "A",
+     "¿Y nadie viene a recogerlos?"
+    ],
+    [
+     "B",
+     "Vienen cuando están listos. Ya lo vas a ver."
+    ],
+    [
+     "A",
+     "¿Listos para qué?"
+    ],
+    [
+     "B",
+     "Para volver a empezar. Ahora, dale cuerda al reloj azul."
+    ]
+   ],
+   "giro": "Cuando Mateo le dio cuerda, el reloj azul se detuvo… y alguien tocó la puerta del taller."
+  },
+  {
+   "id": "el-ultimo-verano-en-mancora",
+   "idea": "nov-capitulos",
+   "titulo": "El último verano en Máncora",
+   "tema": "despedida entre amigos",
+   "descripcion": "Capítulo uno: un grupo de amigos viaja a la playa y uno guarda el secreto de que se va lejos",
+   "claves": "playa Máncora amigos verano despedida viaje universidad secreto novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Cinthia",
+    "Renato"
+   ],
+   "lugar": "una playa de Máncora",
+   "narracion": "Capítulo uno. Cinco amigos de la universidad se juntaron por última vez en Máncora. Solo Cinthia sabía que uno se iba lejos.",
+   "dialogos": [
+    [
+     "A",
+     "Renato, ¿cuándo les vas a decir que te vas?"
+    ],
+    [
+     "B",
+     "Cuando encuentre las palabras. Todavía no las tengo."
+    ],
+    [
+     "A",
+     "Te quedan cuatro días de playa para encontrarlas."
+    ],
+    [
+     "B",
+     "No quiero arruinar el viaje. Están todos tan felices."
+    ],
+    [
+     "A",
+     "Lo que arruina un viaje es enterarse por otro lado."
+    ],
+    [
+     "B",
+     "Mañana, al atardecer. Te lo prometo."
+    ]
+   ],
+   "giro": "Pero esa noche alguien encontró el pasaje de Renato… y no era un pasaje de ida y vuelta."
+  },
+  {
+   "id": "la-cancion-que-nadie-pidio-en-la-radio",
+   "idea": "nov-capitulos",
+   "titulo": "La canción que nadie pidió en la radio",
+   "tema": "llamada misteriosa a la radio",
+   "descripcion": "Capítulo uno: un locutor de radio de pueblo recibe la llamada de una oyente que conoce su pasado",
+   "claves": "radio locutor llamada oyente canción Jauja complacencias pasado casete novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Elmer",
+    "Rosa"
+   ],
+   "lugar": "una radio de Jauja",
+   "narracion": "Capítulo uno. En una radio de Jauja, Elmer conducía el programa de complacencias de la noche. Esa vez, una llamada lo dejó mudo.",
+   "dialogos": [
+    [
+     "A",
+     "Radio del valle, buenas noches. ¿Qué canción le pongo?"
+    ],
+    [
+     "B",
+     "Quiero la canción que pusiste el día que se fue mi hermano."
+    ],
+    [
+     "A",
+     "Señora, pongo muchas canciones. ¿Me da una pista?"
+    ],
+    [
+     "B",
+     "Él la pedía siempre. Decía que tú sabías cuál era."
+    ],
+    [
+     "A",
+     "¿Cómo se llama su hermano?"
+    ],
+    [
+     "B",
+     "Si te lo digo, vas a cortar la llamada."
+    ]
+   ],
+   "giro": "Cuando Elmer escuchó el nombre, sacó de un cajón un casete que llevaba quince años sin tocar."
+  },
+  {
+   "id": "la-piedra-tibia-de-chachapoyas",
+   "idea": "nov-capitulos",
+   "titulo": "La piedra tibia de Chachapoyas",
+   "tema": "hallazgo antiguo",
+   "descripcion": "Capítulo uno: una maestra recién llegada recibe de su alumno una piedra con dibujos que brilla de noche",
+   "claves": "maestra alumno piedra ruinas Chachapoyas Amazonas dibujos antiguos aventura novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Abigail",
+    "Nilo"
+   ],
+   "lugar": "una escuela cerca de Chachapoyas",
+   "narracion": "Capítulo uno. La maestra Abigail llegó a Chachapoyas con una sola maleta. Nilo, su alumno más callado, le trajo una piedra.",
+   "dialogos": [
+    [
+     "B",
+     "Profesora, encontré esto cerca de las ruinas."
+    ],
+    [
+     "A",
+     "Qué bonita, Nilo. Estos dibujos parecen muy antiguos."
+    ],
+    [
+     "B",
+     "Mi abuelo dice que no hay que sacar nada de ahí."
+    ],
+    [
+     "A",
+     "Tu abuelo tiene razón. Mañana la devolvemos juntos."
+    ],
+    [
+     "B",
+     "Pero hay otra cosa, profesora. La piedra estaba tibia."
+    ],
+    [
+     "A",
+     "¿Tibia? Debe ser por el sol, Nilo."
+    ]
+   ],
+   "giro": "Esa noche, la piedra brillaba sobre el escritorio de la maestra, como si quisiera mostrarle un camino."
+  },
+  {
+   "id": "el-cuaderno-olvidado-en-el-taxi",
+   "idea": "nov-capitulos",
+   "titulo": "El cuaderno olvidado en el taxi",
+   "tema": "diario misterioso",
+   "descripcion": "Capítulo uno: un taxista encuentra en su auto un cuaderno con la dirección de su propia casa",
+   "claves": "taxi taxista cuaderno diario Centro de Lima noche pasajera misterio padre novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Walter",
+    "Marleny"
+   ],
+   "lugar": "el Centro de Lima",
+   "narracion": "Capítulo uno. Walter manejaba su taxi de noche por el Centro de Lima. Una pasajera olvidó un cuaderno en el asiento de atrás.",
+   "dialogos": [
+    [
+     "A",
+     "Marleny, mira lo que olvidaron en el taxi."
+    ],
+    [
+     "B",
+     "Es un diario, Walter. Eso es privado, no lo leas."
+    ],
+    [
+     "A",
+     "Solo la primera página, para ver si tiene un nombre."
+    ],
+    [
+     "B",
+     "¿Y? ¿Qué dice?"
+    ],
+    [
+     "A",
+     "«Si encuentras este cuaderno, ya sabes lo que tienes que hacer.»"
+    ],
+    [
+     "B",
+     "Qué miedo. ¿Y sabes qué hacer?"
+    ],
+    [
+     "A",
+     "No… pero creo que voy a averiguarlo."
+    ]
+   ],
+   "giro": "En la segunda página estaba la dirección de su casa, escrita con la letra de su papá."
+  },
+  {
+   "id": "el-chumpi-que-cambiaba-de-dibujo",
+   "idea": "nov-capitulos",
+   "titulo": "El chumpi que cambiaba de dibujo",
+   "tema": "tejido que adivina",
+   "descripcion": "Capítulo uno: en una isla del Titicaca, una joven teje una faja cuyos dibujos cambian cada mañana",
+   "claves": "tejido chumpi faja abuela Taquile Titicaca Puno lago telar misterio novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Nayeli",
+    "Abuela Asunta"
+   ],
+   "lugar": "la isla de Taquile, en el Titicaca",
+   "narracion": "Capítulo uno. En Taquile, Nayeli aprendía a tejer con su abuela. Pero el chumpi que tejía cambiaba de dibujo cada mañana.",
+   "dialogos": [
+    [
+     "A",
+     "Abuela, ayer tejí un pez. Hoy amaneció un barco."
+    ],
+    [
+     "B",
+     "Entonces el lago quiere decirte algo, hija."
+    ],
+    [
+     "A",
+     "¿El lago? Abuela, eso son cuentos."
+    ],
+    [
+     "B",
+     "Mi abuela me dijo lo mismo, y yo también me reí."
+    ],
+    [
+     "A",
+     "¿Y qué te tejió a ti el lago?"
+    ],
+    [
+     "B",
+     "El día en que tu abuelo llegó a la isla."
+    ]
+   ],
+   "giro": "A la mañana siguiente, en el chumpi apareció un rostro desconocido… y un bote acercándose a la orilla."
+  },
+  {
+   "id": "la-rana-que-canta-antes-de-la-creciente",
+   "idea": "nov-capitulos",
+   "titulo": "La rana que canta antes de la creciente",
+   "tema": "expedición a la selva",
+   "descripcion": "Capítulo uno: una bióloga y su guía escuchan en el río Marañón el canto de una rana desconocida",
+   "claves": "expedición río Marañón bióloga guía rana selva Amazonía especie nueva novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Lourdes",
+    "Fredy"
+   ],
+   "lugar": "un campamento en el río Marañón",
+   "narracion": "Capítulo uno. Lourdes llegó al Marañón para estudiar ranas. Fredy, el guía, le advirtió que el río cambia de humor sin avisar.",
+   "dialogos": [
+    [
+     "A",
+     "Fredy, ¿escuchaste ese canto? No conozco esa rana."
+    ],
+    [
+     "B",
+     "Yo tampoco, doctora. Y llevo veinte años en este río."
+    ],
+    [
+     "A",
+     "Entonces podría ser una especie nueva."
+    ],
+    [
+     "B",
+     "O una que solo canta cuando el río va a crecer."
+    ],
+    [
+     "A",
+     "Tenemos que grabarla antes de que oscurezca."
+    ],
+    [
+     "B",
+     "Diez minutos. Después levantamos el campamento."
+    ]
+   ],
+   "giro": "En la grabación, detrás del canto de la rana, se oía una voz que llamaba a Lourdes por su nombre."
+  },
+  {
+   "id": "una-pareja-para-el-concurso-de-marinera",
+   "idea": "nov-capitulos",
+   "titulo": "Una pareja para el concurso de marinera",
+   "tema": "pareja de baile",
+   "descripcion": "Capítulo uno: una bailarina de marinera sin pareja entrena con un muchacho que nunca ha bailado",
+   "claves": "marinera baile concurso Trujillo pareja academia pañuelo zapateo novela por capítulos capítulo uno serie historia entregas",
+   "paleta": "papel",
+   "musica": "drama",
+   "personajes": [
+    "Daniela",
+    "Joaquín"
+   ],
+   "lugar": "una academia de marinera en Trujillo",
+   "narracion": "Capítulo uno. A Daniela le faltaba pareja para el concurso de marinera. Joaquín llegó a la academia sin saber ni el primer paso.",
+   "dialogos": [
+    [
+     "A",
+     "¿Nunca has bailado marinera? ¿Ni en el colegio?"
+    ],
+    [
+     "B",
+     "Nunca. Pero aprendo rápido y no me rindo."
+    ],
+    [
+     "A",
+     "Faltan seis semanas para el concurso."
+    ],
+    [
+     "B",
+     "Entonces empecemos hoy. ¿Dónde pongo el pañuelo?"
+    ],
+    [
+     "A",
+     "En la mano derecha… la otra derecha, Joaquín."
+    ],
+    [
+     "B",
+     "¿Ves? Ya aprendí algo."
+    ]
+   ],
+   "giro": "El profesor los vio bailar y se quedó pálido: Joaquín zapateaba igual que el campeón que se fue sin decir adiós."
+  },
+  {
+   "id": "amor-en-la-combi-de-cada-manana",
+   "idea": "nov-romance",
+   "titulo": "Amor en la combi de cada mañana",
+   "tema": "amor en el transporte",
+   "descripcion": "Dos jóvenes toman la misma combi cada mañana y por fin se hablan, pero ella está por viajar lejos",
+   "claves": "combi transporte Lima Chorrillos paradero asiento enamorados mañana romance amor historia romántica pareja",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Kevin",
+    "Jimena"
+   ],
+   "lugar": "una combi rumbo a Chorrillos",
+   "narracion": "Todas las mañanas, Kevin y Jimena tomaban la misma combi. Él le cedía el asiento; ella le sonreía. Nunca se habían hablado.",
+   "dialogos": [
+    [
+     "A",
+     "Hoy no hay asiento, pero puedo sostenerte la mochila."
+    ],
+    [
+     "B",
+     "Gracias. Llevas un mes cediéndome tu sitio, ¿sabías?"
+    ],
+    [
+     "A",
+     "Treinta y un días. Pero quién los cuenta."
+    ],
+    [
+     "B",
+     "Tú, por lo visto. Me llamo Jimena."
+    ],
+    [
+     "A",
+     "Kevin. ¿Te bajas en el paradero de siempre?"
+    ],
+    [
+     "B",
+     "Hoy no. Hoy me bajo donde tú te bajes."
+    ]
+   ],
+   "giro": "Pero al bajar, Kevin vio que Jimena llevaba en la mano un pasaje de avión de solo ida."
+  },
+  {
+   "id": "notas-en-los-libros-de-la-biblioteca",
+   "idea": "nov-romance",
+   "titulo": "Notas en los libros de la biblioteca",
+   "tema": "amor por notas escritas",
+   "descripcion": "Una joven deja notas en los libros que devuelve y un desconocido empieza a responderle en el margen",
+   "claves": "biblioteca libros notas cartas lectura Arequipa poesía amor secreto romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Valeria",
+    "Andrés"
+   ],
+   "lugar": "una biblioteca de Arequipa",
+   "narracion": "Valeria dejaba notas dentro de los libros que devolvía. Un día, alguien empezó a responderle en el margen.",
+   "dialogos": [
+    [
+     "A",
+     "¿Tú eres quien me responde en los libros de poesía?"
+    ],
+    [
+     "B",
+     "Culpable. Tu letra es más bonita que la mía."
+    ],
+    [
+     "A",
+     "Llevamos tres meses escribiéndonos sin conocernos."
+    ],
+    [
+     "B",
+     "Y yo leí todos los libros que tú leíste, para alcanzarte."
+    ],
+    [
+     "A",
+     "¿Hasta el de agronomía? Ese era aburridísimo."
+    ],
+    [
+     "B",
+     "Ese fue el que más me gustó. Tenía tu nota más larga."
+    ]
+   ],
+   "giro": "En el último libro, Andrés dejó una nota con una sola pregunta. Valeria todavía no sabe qué contestar."
+  },
+  {
+   "id": "el-guia-de-ollantaytambo",
+   "idea": "nov-romance",
+   "titulo": "El guía de Ollantaytambo",
+   "tema": "amor de viaje",
+   "descripcion": "Una viajera de Piura conoce en el Valle Sagrado a un guía que habla de las piedras como si fueran poemas",
+   "claves": "viaje Cusco Valle Sagrado Ollantaytambo guía turismo amor de Piura romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Yuri",
+    "Fernanda"
+   ],
+   "lugar": "las andenerías de Ollantaytambo",
+   "narracion": "Fernanda llegó de Piura a conocer el Valle Sagrado. Yuri, el guía, le explicaba cada piedra como si fuera un poema.",
+   "dialogos": [
+    [
+     "B",
+     "¿Siempre hablas así de bonito de las piedras?"
+    ],
+    [
+     "A",
+     "Solo cuando alguien me escucha de verdad."
+    ],
+    [
+     "B",
+     "Mañana regreso a Piura. Qué pena no tener más días."
+    ],
+    [
+     "A",
+     "Estas piedras llevan aquí siglos. Pueden esperar tu regreso."
+    ],
+    [
+     "B",
+     "¿Y tú también puedes esperar?"
+    ],
+    [
+     "A",
+     "Yo ya empecé a contar los días."
+    ]
+   ],
+   "giro": "Al subir al bus, Fernanda encontró en su mochila una piedrita con dos letras grabadas… y un número de teléfono."
+  },
+  {
+   "id": "la-vecina-del-cuarto-piso",
+   "idea": "nov-romance",
+   "titulo": "La vecina del cuarto piso",
+   "tema": "amor entre vecinos",
+   "descripcion": "Un músico toca guitarra cada noche y su vecina de arriba baja a buscarlo por una canción sin final",
+   "claves": "vecinos edificio guitarra canción músico Jesús María departamento amor romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Jorge",
+    "Milagros"
+   ],
+   "lugar": "un edificio de Jesús María",
+   "narracion": "Jorge tocaba guitarra cada noche en el tercer piso. Milagros, la vecina de arriba, bajó por fin a quejarse… o eso pensó él.",
+   "dialogos": [
+    [
+     "B",
+     "Vengo por la canción de anoche. ¿Cómo se llama?"
+    ],
+    [
+     "A",
+     "No tiene nombre. La estoy componiendo. Perdón si molesté."
+    ],
+    [
+     "B",
+     "No molestaste. Me quedé despierta esperando el final."
+    ],
+    [
+     "A",
+     "Es que todavía no tiene final."
+    ],
+    [
+     "B",
+     "Entonces mañana bajo a escucharla. Traigo té."
+    ],
+    [
+     "A",
+     "Y yo intento terminarla antes de que llegues."
+    ]
+   ],
+   "giro": "Al día siguiente, Jorge subió con la canción terminada. El cuarto piso estaba vacío, con un letrero de alquiler."
+  },
+  {
+   "id": "el-pan-mas-dorado-de-huaraz",
+   "idea": "nov-romance",
+   "titulo": "El pan más dorado de Huaraz",
+   "tema": "amor en la panadería",
+   "descripcion": "Un panadero guarda cada amanecer el mejor pan para una ciclista que pasa rumbo a la montaña",
+   "claves": "panadería panadero ciclista bicicleta Huaraz montaña laguna amanecer amor romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Marco",
+    "Ximena"
+   ],
+   "lugar": "una panadería de Huaraz",
+   "narracion": "Ximena pasaba en bicicleta cada amanecer frente a la panadería de Marco. Él guardaba para ella el pan más dorado de la bandeja.",
+   "dialogos": [
+    [
+     "B",
+     "¿Otra vez el pan más grande para mí? Me vas a malacostumbrar."
+    ],
+    [
+     "A",
+     "Es para que tengas fuerza en la subida."
+    ],
+    [
+     "B",
+     "Hoy subo hasta la laguna. ¿Nunca has ido?"
+    ],
+    [
+     "A",
+     "Mi bicicleta es este horno. No sale de aquí."
+    ],
+    [
+     "B",
+     "Entonces un día te presto la de mi hermano y vamos juntos."
+    ],
+    [
+     "A",
+     "Si me caigo en la primera curva, es tu culpa."
+    ]
+   ],
+   "giro": "Pero a la mañana siguiente, Ximena no pasó. Solo había una nota pegada en la puerta de la panadería."
+  },
+  {
+   "id": "el-cuaderno-de-quimica-de-la-promocion",
+   "idea": "nov-romance",
+   "titulo": "El cuaderno de química de la promoción",
+   "tema": "reencuentro de exalumnos",
+   "descripcion": "Veinte años después, dos excompañeros se reencuentran en el colegio y aparece un cuaderno con un secreto",
+   "claves": "reencuentro promoción exalumnos colegio Ica cuaderno amor de juventud recreo romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Hernán",
+    "Pilar"
+   ],
+   "lugar": "el patio de un colegio de Ica",
+   "narracion": "Veinte años después, la promoción volvió al colegio. Pilar buscó a Hernán entre todos; él la había encontrado primero.",
+   "dialogos": [
+    [
+     "A",
+     "Sigues riéndote igual que en quinto de secundaria."
+    ],
+    [
+     "B",
+     "Y tú sigues sin devolverme mi cuaderno de química."
+    ],
+    [
+     "A",
+     "Lo tengo guardado. Hay algo escrito en la última hoja."
+    ],
+    [
+     "B",
+     "¿Algo como qué?"
+    ],
+    [
+     "A",
+     "Algo que nunca me animé a decirte en el recreo."
+    ],
+    [
+     "B",
+     "Pues estamos en el recreo, Hernán. Dímelo."
+    ]
+   ],
+   "giro": "Pilar abrió el cuaderno y reconoció su propia letra en la última hoja: ella le había escrito primero."
+  },
+  {
+   "id": "un-girasol-cada-semana",
+   "idea": "nov-romance",
+   "titulo": "Un girasol cada semana",
+   "tema": "amor en el mercado de flores",
+   "descripcion": "Un florista se intriga por la muchacha que cada semana compra un solo girasol y descubre para quién es",
+   "claves": "flores florista girasol mercado abuela amor puesto regalo romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Ángel",
+    "Gaby"
+   ],
+   "lugar": "un puesto de flores del mercado",
+   "narracion": "Cada semana, una muchacha compraba un solo girasol en el puesto de Ángel. Él nunca se atrevió a preguntar para quién era.",
+   "dialogos": [
+    [
+     "A",
+     "¿Un girasol otra vez? Ya eres mi clienta favorita."
+    ],
+    [
+     "B",
+     "Es para alguien que me espera cada semana."
+    ],
+    [
+     "A",
+     "Qué suerte tiene esa persona."
+    ],
+    [
+     "B",
+     "Es mi abuela. Le gustan los girasoles desde niña."
+    ],
+    [
+     "A",
+     "Entonces hoy el girasol va de regalo. Salúdala de mi parte."
+    ],
+    [
+     "B",
+     "Ven tú a saludarla. Ella siempre quiso conocer al florista."
+    ]
+   ],
+   "giro": "Ángel aceptó. Y al llegar, reconoció a la abuela: era la mujer que le enseñó el oficio cuando era niño."
+  },
+  {
+   "id": "bajo-el-toldo-de-la-mototaxi",
+   "idea": "nov-romance",
+   "titulo": "Bajo el toldo de la mototaxi",
+   "tema": "amor bajo la lluvia",
+   "descripcion": "Un aguacero en Tarapoto junta a una dibujante y a un mototaxista que le ofrece refugio",
+   "claves": "lluvia aguacero Tarapoto mototaxi selva dibujo amor refugio romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Elías",
+    "Kiara"
+   ],
+   "lugar": "una calle de Tarapoto",
+   "narracion": "Un aguacero sorprendió a Kiara en plena calle. Elías, mototaxista, le ofreció refugio bajo el toldo de su mototaxi.",
+   "dialogos": [
+    [
+     "A",
+     "Suba nomás, señorita. Esta lluvia no para en una hora."
+    ],
+    [
+     "B",
+     "No tengo sencillo para pagarte la carrera."
+    ],
+    [
+     "A",
+     "No cobro por la sombra. Solo por el viaje."
+    ],
+    [
+     "B",
+     "Entonces quedémonos aquí hasta que pare."
+    ],
+    [
+     "A",
+     "Me parece bien. ¿Siempre camina sin paraguas?"
+    ],
+    [
+     "B",
+     "Siempre. Así conozco gente amable."
+    ]
+   ],
+   "giro": "Cuando escampó, Kiara se fue y olvidó su cuaderno de dibujo. En cada página estaba Elías."
+  },
+  {
+   "id": "la-senal-que-se-corto-en-el-colca",
+   "idea": "nov-romance",
+   "titulo": "La señal que se cortó en el Colca",
+   "tema": "amor a la distancia",
+   "descripcion": "Una pareja separada por el trabajo se habla cada noche por radio hasta que la señal se corta en el peor momento",
+   "claves": "amor a distancia radio Colca cañón cóndor pareja carta extrañar romance historia romántica enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Rubén",
+    "Isabel"
+   ],
+   "lugar": "un pueblo del valle del Colca",
+   "narracion": "Rubén trabajaba lejos de casa. Isabel lo esperaba en el Colca. Cada noche, por radio, se contaban el día.",
+   "dialogos": [
+    [
+     "A",
+     "Isabel, ¿me escuchas? Aquí la señal está fea."
+    ],
+    [
+     "B",
+     "Te escucho, Rubén. Hoy vi un cóndor volar sobre el cañón."
+    ],
+    [
+     "A",
+     "Cuéntamelo despacio. Quiero imaginarlo."
+    ],
+    [
+     "B",
+     "Volaba en círculos, como esperando a alguien."
+    ],
+    [
+     "A",
+     "Como tú y yo. Faltan veinte días para volver."
+    ],
+    [
+     "B",
+     "Diecinueve. Hoy taché uno más en el calendario."
+    ]
+   ],
+   "giro": "Esa noche la señal se cortó a mitad de una frase. Isabel solo alcanzó a oír: «Tengo que decirte algo…»"
+  },
+  {
+   "id": "cinco-estrellas-para-el-cocinero",
+   "idea": "nov-romance",
+   "titulo": "Cinco estrellas para el cocinero",
+   "tema": "amor y cocina",
+   "descripcion": "Una crítica de comida que nunca da cinco estrellas prueba el plato que un cocinero preparó solo para ella",
+   "claves": "cocinero chef crítica de comida reseña ají gallina restaurante Barranco amor romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Nicolás",
+    "Andrea"
+   ],
+   "lugar": "un restaurante pequeño de Barranco",
+   "narracion": "Andrea escribía reseñas de comida y nunca daba cinco estrellas. Esa noche, Nicolás cocinó solo para ella.",
+   "dialogos": [
+    [
+     "A",
+     "Le preparé un ají de gallina como el de mi madre."
+    ],
+    [
+     "B",
+     "Todos dicen eso. ¿Por qué el suyo sería distinto?"
+    ],
+    [
+     "A",
+     "Porque le puse algo que no está en ninguna receta."
+    ],
+    [
+     "B",
+     "¿Qué cosa? ¿Nuez? ¿Pecana?"
+    ],
+    [
+     "A",
+     "Paciencia. Tres horas a fuego lento."
+    ],
+    [
+     "B",
+     "Está delicioso… y me molesta admitirlo."
+    ]
+   ],
+   "giro": "La reseña salió con cinco estrellas… y una posdata que solo Nicolás podía entender."
+  },
+  {
+   "id": "el-fotografo-que-no-creia-en-el-amor",
+   "idea": "nov-romance",
+   "titulo": "El fotógrafo que no creía en el amor",
+   "tema": "amor en una boda",
+   "descripcion": "En una boda en el campo, un fotógrafo y una organizadora que no creen en el amor no dejan de mirarse",
+   "claves": "boda fotógrafo organizadora Lunahuaná campo fotos amor inesperado romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Iván",
+    "Sofía"
+   ],
+   "lugar": "una boda en el campo de Lunahuaná",
+   "narracion": "Iván fotografiaba bodas, pero no creía en el amor. Sofía, la organizadora, pensaba exactamente lo mismo.",
+   "dialogos": [
+    [
+     "A",
+     "Otra boda, otra pareja que jura amor eterno."
+    ],
+    [
+     "B",
+     "Y otro fotógrafo amargado detrás de la cámara."
+    ],
+    [
+     "A",
+     "Amargado no. Realista."
+    ],
+    [
+     "B",
+     "Entonces, ¿por qué llevas diez minutos fotografiándome a mí?"
+    ],
+    [
+     "A",
+     "Por… la luz. Tienes muy buena luz."
+    ],
+    [
+     "B",
+     "Qué casualidad. Tú también."
+    ]
+   ],
+   "giro": "Al revisar las fotos, Iván notó que en todas Sofía miraba hacia su cámara. En todas, menos en una."
+  },
+  {
+   "id": "seis-horas-en-el-terminal-de-cusco",
+   "idea": "nov-romance",
+   "titulo": "Seis horas en el terminal de Cusco",
+   "tema": "amor en un viaje en bus",
+   "descripcion": "Un bus retrasado junta a dos desconocidos en el terminal, que se cuentan su vida en seis horas",
+   "claves": "terminal bus viaje retraso Cusco desconocidos conversación amor encuentro romance historia romántica pareja enamorados",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "personajes": [
+    "Christian",
+    "Melissa"
+   ],
+   "lugar": "el terminal de buses de Cusco",
+   "narracion": "El bus a Lima se retrasó seis horas. Christian y Melissa compartieron un banco, un termo de anís y toda su historia.",
+   "dialogos": [
+    [
+     "A",
+     "Seis horas de retraso. ¿Qué más puede pasar?"
+    ],
+    [
+     "B",
+     "Que te toque al lado de una desconocida que habla mucho."
+    ],
+    [
+     "A",
+     "Eso no sería un problema. Sería suerte."
+    ],
+    [
+     "B",
+     "Ya vas a ver. Te cuento mi vida en seis horas."
+    ],
+    [
+     "A",
+     "Y yo la mía en cinco, para que nos sobre una."
+    ],
+    [
+     "B",
+     "¿Una hora para qué?"
+    ],
+    [
+     "A",
+     "Para decidir si nos volvemos a ver."
+    ]
+   ],
+   "giro": "Cuando anunciaron el bus, descubrieron que iban en buses distintos… y ninguno había pedido el número del otro."
+  },
+  {
+   "id": "el-caso-de-la-receta-robada",
+   "idea": "nov-misterio",
+   "titulo": "El caso de la receta robada",
+   "tema": "receta secreta robada",
+   "descripcion": "Una inspectora investiga el robo de una receta secreta en un restaurante la noche antes de un concurso",
+   "claves": "receta robada restaurante chef inspectora caja fuerte culantro Barranco caso misterio detective pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Inspectora Rocío",
+    "Brayan"
+   ],
+   "lugar": "un restaurante de Barranco",
+   "narracion": "La noche antes del concurso, desapareció la receta secreta del chef. La inspectora Rocío llegó con Brayan, su ayudante.",
+   "dialogos": [
+    [
+     "A",
+     "La caja fuerte no está forzada. Alguien sabía la clave."
+    ],
+    [
+     "B",
+     "Solo la sabían el chef y su sobrino, inspectora."
+    ],
+    [
+     "A",
+     "¿Y quién limpió la cocina esta mañana?"
+    ],
+    [
+     "B",
+     "Nadie. Dicen que la encontraron limpia… demasiado limpia."
+    ],
+    [
+     "A",
+     "Quien limpia para borrar huellas siempre olvida otra cosa."
+    ],
+    [
+     "B",
+     "¿Como qué?"
+    ],
+    [
+     "A",
+     "Como el olor a culantro en la manija de la caja fuerte."
+    ]
+   ],
+   "giro": "A esa hora, solo una persona del restaurante picaba culantro: la misma que había denunciado el robo."
+  },
+  {
+   "id": "el-cuadro-que-cambiaba-de-lugar",
+   "idea": "nov-misterio",
+   "titulo": "El cuadro que cambiaba de lugar",
+   "tema": "cuadro que se mueve en el museo",
+   "descripcion": "En un museo, un cuadro amanece cada día un poco más a la izquierda y la detective descubre por qué",
+   "claves": "museo cuadro pintura vigilante detective cámaras Centro de Lima puerta secreta misterio caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Gloria",
+    "Tito"
+   ],
+   "lugar": "un museo del Centro de Lima",
+   "narracion": "Cada mañana, el cuadro del pescador amanecía un poco más a la izquierda. Tito, el vigilante, llamó a la detective Gloria.",
+   "dialogos": [
+    [
+     "B",
+     "Le juro que nadie entra de noche. Las cámaras no muestran nada."
+    ],
+    [
+     "A",
+     "Las cámaras graban la puerta. ¿Y las ventanas?"
+    ],
+    [
+     "B",
+     "Están selladas desde hace años."
+    ],
+    [
+     "A",
+     "Entonces el cuadro no lo mueven desde afuera."
+    ],
+    [
+     "B",
+     "¿Quiere decir que alguien se queda adentro?"
+    ],
+    [
+     "A",
+     "Quiero decir que alguien nunca sale."
+    ]
+   ],
+   "giro": "Detrás del cuadro, Gloria encontró una puertita… y una taza de café todavía caliente."
+  },
+  {
+   "id": "la-bitacora-del-faro-de-mollendo",
+   "idea": "nov-misterio",
+   "titulo": "La bitácora del faro de Mollendo",
+   "tema": "farero desaparecido",
+   "descripcion": "El farero deja de encender la luz y su hijo, con una detective, descifra lo que anotaba en su bitácora",
+   "claves": "faro farero Mollendo bitácora barco luna llena neblina detective mar misterio caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Detective Ana",
+    "Dante"
+   ],
+   "lugar": "el faro de Mollendo",
+   "narracion": "Una noche de neblina, el faro de Mollendo no se encendió. Dante, el hijo del farero, solo encontró la bitácora abierta.",
+   "dialogos": [
+    [
+     "B",
+     "Mi papá nunca falta. Treinta años sin apagar el faro."
+    ],
+    [
+     "A",
+     "Aquí escribió algo: «Ellos vuelven cuando el faro calla»."
+    ],
+    [
+     "B",
+     "¿Ellos? Él vivía solo con sus gaviotas."
+    ],
+    [
+     "A",
+     "Mira las anotaciones. Hay un patrón."
+    ],
+    [
+     "B",
+     "Cada luna llena anotaba un barco sin nombre."
+    ],
+    [
+     "A",
+     "Esta noche hay luna llena, Dante. Vamos a encender el faro."
+    ]
+   ],
+   "giro": "Cuando la luz giró sobre el mar, un barco sin nombre respondió con tres destellos."
+  },
+  {
+   "id": "el-perro-que-volvio-peinado",
+   "idea": "nov-misterio",
+   "titulo": "El perro que volvió peinado",
+   "tema": "perro con un mensaje",
+   "descripcion": "Dos hermanos investigan por qué el perro del barrio volvió limpio y con un mapa enrollado en el collar",
+   "claves": "perro mascota collar mensaje mapa hermanos barrio San Miguel casa abandonada niños detectives misterio detective caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Fabiola",
+    "Joel"
+   ],
+   "lugar": "un barrio de San Miguel",
+   "narracion": "Bobi, el perro de la cuadra, desapareció tres días. Volvió limpio, peinado y con un papel enrollado en el collar.",
+   "dialogos": [
+    [
+     "A",
+     "Joel, mira. El papel tiene el dibujo de una casa con un árbol."
+    ],
+    [
+     "B",
+     "Es la casa vacía de la esquina. La del árbol de mango."
+    ],
+    [
+     "A",
+     "Alguien bañó a Bobi y le puso un mensaje. ¿Para qué?"
+    ],
+    [
+     "B",
+     "Para que lo encontremos. Para pedir ayuda, tal vez."
+    ],
+    [
+     "A",
+     "Vamos mañana temprano, con mamá."
+    ],
+    [
+     "B",
+     "Sí. Con mamá y con linterna."
+    ]
+   ],
+   "giro": "En la casa los esperaba una señora muy anciana: «Por fin llegan. Bobi tardó tres días en encontrarlos»."
+  },
+  {
+   "id": "la-caja-fuerte-de-la-botica",
+   "idea": "nov-misterio",
+   "titulo": "La caja fuerte de la botica",
+   "tema": "cuaderno robado de la botica",
+   "descripcion": "En una botica de barrio abren la caja fuerte sin forzarla y solo se llevan un cuaderno antiguo",
+   "claves": "botica caja fuerte cuaderno abuelo hierbas detective robo Comas barrio misterio caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Detective Pamela",
+    "Don Lucho"
+   ],
+   "lugar": "una botica de barrio en Comas",
+   "narracion": "La caja fuerte de la botica amaneció abierta, sin un rasguño. No faltaba dinero. Faltaba un cuaderno viejo.",
+   "dialogos": [
+    [
+     "B",
+     "Ahí estaban los apuntes de mi abuelo. Solo eso se llevaron."
+    ],
+    [
+     "A",
+     "¿Ese cuaderno valía algo para alguien más?"
+    ],
+    [
+     "B",
+     "Mi abuelo anotaba todo sobre las hierbas de la sierra."
+    ],
+    [
+     "A",
+     "¿Alguien le ofreció comprárselo?"
+    ],
+    [
+     "B",
+     "Un señor muy elegante, hace un mes. Le dije que no."
+    ],
+    [
+     "A",
+     "Entonces el ladrón no buscaba dinero. Buscaba esos apuntes."
+    ]
+   ],
+   "giro": "Pero en la caja fuerte habían dejado algo a cambio: una foto del abuelo junto a un joven idéntico a don Lucho."
+  },
+  {
+   "id": "huellas-que-salen-del-mar",
+   "idea": "nov-misterio",
+   "titulo": "Huellas que salen del mar",
+   "tema": "huellas misteriosas en la playa",
+   "descripcion": "Dos amigos siguen unas huellas que salen del mar en Paracas y terminan de golpe en medio de la arena",
+   "claves": "huellas playa Paracas mar arena caja misterio amigos amanecer detective caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Wendy",
+    "Óscar"
+   ],
+   "lugar": "una playa de Paracas",
+   "narracion": "Al amanecer, en una playa de Paracas, había huellas que salían del mar y no volvían. Wendy y Óscar decidieron seguirlas.",
+   "dialogos": [
+    [
+     "A",
+     "Son huellas de pies descalzos. Salen del agua."
+    ],
+    [
+     "B",
+     "Y terminan aquí, en medio de la arena. Como si volara."
+    ],
+    [
+     "A",
+     "Nadie vuela, Óscar. Mira bien alrededor."
+    ],
+    [
+     "B",
+     "Hay marcas de una tabla. Alguien la arrastró."
+    ],
+    [
+     "A",
+     "Entonces caminó sobre la tabla para no dejar más huellas."
+    ],
+    [
+     "B",
+     "¿Y para qué tanto cuidado en una playa vacía?"
+    ]
+   ],
+   "giro": "Bajo la arena, justo donde terminaban las huellas, había una caja de metal con un candado nuevo."
+  },
+  {
+   "id": "el-asiento-doce-del-tren-a-puno",
+   "idea": "nov-misterio",
+   "titulo": "El asiento doce del tren a Puno",
+   "tema": "pasajero que desaparece",
+   "descripcion": "En el tren a Puno, el pasajero del asiento doce deja maleta y abrigo, pero nadie lo ve en todo el viaje",
+   "claves": "tren Puno Cusco pasajero desaparecido asiento inspectora vagón quinua misterio detective caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Inspectora Carla",
+    "Germán"
+   ],
+   "lugar": "el tren de Cusco a Puno",
+   "narracion": "En el tren a Puno, el asiento doce tenía boleto pagado, maleta y abrigo. Pero nadie lo ocupó en todo el viaje.",
+   "dialogos": [
+    [
+     "B",
+     "Inspectora, la persona del asiento doce subió en Cusco. Yo la vi."
+    ],
+    [
+     "A",
+     "¿Y no bajó en ninguna estación?"
+    ],
+    [
+     "B",
+     "No hubo paradas. El tren va directo."
+    ],
+    [
+     "A",
+     "Entonces sigue en el tren."
+    ],
+    [
+     "B",
+     "Revisamos todos los vagones. No está."
+    ],
+    [
+     "A",
+     "Revisaron los de pasajeros. ¿Y el vagón de carga?"
+    ]
+   ],
+   "giro": "Entre costales de quinua había un abrigo idéntico… y una nota con el nombre de la inspectora."
+  },
+  {
+   "id": "el-trofeo-que-desaparecio-de-la-vitrina",
+   "idea": "nov-misterio",
+   "titulo": "El trofeo que desapareció de la vitrina",
+   "tema": "trofeo perdido del colegio",
+   "descripcion": "Una profesora y su alumno más curioso buscan el trofeo del campeonato que desapareció de la vitrina",
+   "claves": "trofeo colegio vitrina campeonato profesora alumno huellas Huancayo misterio escolar detective caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Profesora Mirtha",
+    "Bruno"
+   ],
+   "lugar": "un colegio de Huancayo",
+   "narracion": "El trofeo del campeonato desapareció de la vitrina un día antes de la ceremonia. Bruno, el alumno más curioso, ofreció ayuda.",
+   "dialogos": [
+    [
+     "A",
+     "Bruno, la vitrina estaba con llave. Solo la tengo yo."
+    ],
+    [
+     "B",
+     "Profesora, la llave no es lo único que abre una vitrina."
+    ],
+    [
+     "A",
+     "¿A qué te refieres?"
+    ],
+    [
+     "B",
+     "El vidrio de atrás se puede sacar. Hay huellas de dedos chiquitos."
+    ],
+    [
+     "A",
+     "¿Chiquitos? ¿De un niño de primaria?"
+    ],
+    [
+     "B",
+     "O de alguien que quería que pensáramos eso."
+    ]
+   ],
+   "giro": "Al día siguiente, el trofeo volvió a su sitio, brillante, con una nota firmada por el equipo que perdió la final."
+  },
+  {
+   "id": "numeros-en-la-radio-del-abuelo",
+   "idea": "nov-misterio",
+   "titulo": "Números en la radio del abuelo",
+   "tema": "mensajes en clave",
+   "descripcion": "Una joven escucha números dictados en la vieja radio de su abuelo y él reconoce una clave de su juventud",
+   "claves": "radio clave números mensaje abuelo hermano puerto Callao frecuencia misterio detective caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Ángela",
+    "Abuelo Pascual"
+   ],
+   "lugar": "una azotea del Callao",
+   "narracion": "Ángela encontró la vieja radio de su abuelo. Una noche, entre la estática, oyó números dictados por una voz.",
+   "dialogos": [
+    [
+     "A",
+     "Abuelo, ¿esta radio todavía funciona?"
+    ],
+    [
+     "B",
+     "Funciona, hija. Pero ya nadie habla en esa frecuencia."
+    ],
+    [
+     "A",
+     "Alguien sí. Dicta números: cuatro, siete, nueve…"
+    ],
+    [
+     "B",
+     "Eso es una clave. Yo la usaba con mi hermano en el puerto."
+    ],
+    [
+     "A",
+     "¿Y tu hermano dónde está?"
+    ],
+    [
+     "B",
+     "Se fue a navegar hace cuarenta años. Nunca volvió."
+    ]
+   ],
+   "giro": "Cuando el abuelo descifró los números, decían: «Pascual, sigo esperando en el mismo muelle»."
+  },
+  {
+   "id": "el-huesped-de-la-habitacion-siete",
+   "idea": "nov-misterio",
+   "titulo": "El huésped de la habitación siete",
+   "tema": "huésped desaparecido",
+   "descripcion": "En un hostal de Puno, un huésped desaparece dejando su maleta y un mapa del lago marcado con lápiz",
+   "claves": "hostal huésped desaparecido Puno lago Titicaca isla mapa recepcionista detective misterio caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Edith",
+    "Rolando"
+   ],
+   "lugar": "un hostal a orillas del lago, en Puno",
+   "narracion": "El huésped de la habitación siete pagó una semana y desapareció al segundo día. Dejó su maleta, su sombrero y un mapa.",
+   "dialogos": [
+    [
+     "A",
+     "Nadie lo vio salir. La recepción está aquí abajo."
+    ],
+    [
+     "B",
+     "¿Hay otra salida?"
+    ],
+    [
+     "A",
+     "Solo la del muelle, para los botes."
+    ],
+    [
+     "B",
+     "¿Falta algún bote?"
+    ],
+    [
+     "A",
+     "Ninguno. Todos están amarrados."
+    ],
+    [
+     "B",
+     "Entonces mira el mapa. Marcó una isla con lápiz."
+    ],
+    [
+     "A",
+     "Esa isla no la visita nadie. Dicen que no tiene muelle."
+    ]
+   ],
+   "giro": "A la mañana siguiente, la maleta estaba abierta… y en el mapa la marca había desaparecido."
+  },
+  {
+   "id": "el-reloj-de-la-plaza-se-detiene",
+   "idea": "nov-misterio",
+   "titulo": "El reloj de la plaza se detiene",
+   "tema": "reloj que se detiene cada noche",
+   "descripcion": "El reloj de la plaza se detiene cada noche a la misma hora y una joven sube a la torre con el encargado",
+   "claves": "reloj torre plaza pueblo andino campanero misterio noche mecanismo detective caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Lorena",
+    "Don Eusebio"
+   ],
+   "lugar": "la torre del reloj de un pueblo andino",
+   "narracion": "Cada noche, el reloj de la plaza se detenía a la misma hora y volvía a andar al amanecer. Lorena subió a la torre a investigar.",
+   "dialogos": [
+    [
+     "A",
+     "Don Eusebio, el mecanismo está perfecto. No le falta nada."
+    ],
+    [
+     "B",
+     "Lo sé, hija. Lo reviso cada semana."
+    ],
+    [
+     "A",
+     "Entonces alguien lo detiene a mano."
+    ],
+    [
+     "B",
+     "Pero la torre está cerrada. Solo yo tengo la llave."
+    ],
+    [
+     "A",
+     "Mire: polvo en la escalera y huellas de zapatos pequeños."
+    ],
+    [
+     "B",
+     "Hace años que ningún niño sube aquí."
+    ]
+   ],
+   "giro": "Esa noche se escondieron. Cuando el reloj se detuvo, oyeron una risita en lo alto… y el tic-tac volvió solo."
+  },
+  {
+   "id": "las-cartas-que-adivinan-el-manana",
+   "idea": "nov-misterio",
+   "titulo": "Las cartas que adivinan el mañana",
+   "tema": "cartas anónimas que aciertan",
+   "descripcion": "Unas cartas anónimas anuncian lo que pasará al día siguiente y el cartero pide ayuda a una detective",
+   "claves": "cartas anónimas cartero detective Piura predicción lluvia misterio correo caso pista investigación suspenso",
+   "paleta": "noche",
+   "musica": "misterio",
+   "personajes": [
+    "Detective Iris",
+    "Simón"
+   ],
+   "lugar": "una oficina de correos de Piura",
+   "narracion": "Una carta anónima anunciaba cada semana lo que pasaría en el barrio. Todas acertaron. Simón, el cartero, buscó a la detective.",
+   "dialogos": [
+    [
+     "B",
+     "Hoy llegó otra. Dice que mañana lloverá en Piura."
+    ],
+    [
+     "A",
+     "Aquí casi nunca llueve. Eso ya no es adivinar."
+    ],
+    [
+     "B",
+     "¿Entonces quién las escribe?"
+    ],
+    [
+     "A",
+     "Alguien que sabe algo antes que todos. Mire el sello."
+    ],
+    [
+     "B",
+     "No tiene sello. Alguien la dejó directo en mi bolsa."
+    ],
+    [
+     "A",
+     "Entonces quien escribe sabe por dónde camina usted."
+    ]
+   ],
+   "giro": "Al día siguiente llovió. Y la nueva carta tenía un solo destinatario: la detective Iris."
+  },
+  {
+   "id": "las-lineas-de-nazca-se-encienden",
+   "idea": "nov-scifi",
+   "titulo": "Las líneas de Nazca se encienden",
+   "tema": "señal en las líneas de Nazca",
+   "descripcion": "Una astrónoma y su asistente ven las líneas de Nazca encenderse y apuntar hacia una estrella",
+   "claves": "Nazca líneas desierto astrónoma estrella señal colibrí radiotelescopio extraterrestre ciencia ficción futuro sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Tania",
+    "Rafael"
+   ],
+   "lugar": "el desierto de Nazca",
+   "narracion": "Una noche, las líneas de Nazca se encendieron con una luz azul. Tania, astrónoma, y Rafael las vieron desde la avioneta.",
+   "dialogos": [
+    [
+     "A",
+     "Rafael, mira el colibrí. Está brillando, línea por línea."
+    ],
+    [
+     "B",
+     "Y el mono también. Es como si alguien encendiera un tablero."
+    ],
+    [
+     "A",
+     "No es un tablero. Es un mapa."
+    ],
+    [
+     "B",
+     "¿Un mapa de qué?"
+    ],
+    [
+     "A",
+     "De las estrellas que se veían desde aquí hace mil años."
+    ],
+    [
+     "B",
+     "Entonces alguien está apuntando hacia una estrella."
+    ]
+   ],
+   "giro": "En ese instante, el radiotelescopio recibió una respuesta. Venía de la estrella que marcaba el colibrí."
+  },
+  {
+   "id": "el-robot-que-aprendio-quechua",
+   "idea": "nov-scifi",
+   "titulo": "El robot que aprendió quechua",
+   "tema": "robot en la chacra",
+   "descripcion": "Un robot llega a ayudar en la cosecha de papas y aprende quechua escuchando al agricultor",
+   "claves": "robot inteligencia artificial chacra papa quechua agricultor Huancayo cosecha campo ciencia ficción futuro sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Don Faustino",
+    "Wayra"
+   ],
+   "lugar": "una chacra cerca de Huancayo",
+   "narracion": "El robot llegó a la chacra de don Faustino para ayudar en la cosecha. Al tercer día, ya lo saludaba en quechua.",
+   "dialogos": [
+    [
+     "B",
+     "Allin p'unchay, don Faustino. Las papas están listas."
+    ],
+    [
+     "A",
+     "¿Y quién te enseñó a hablar así, fierrito?"
+    ],
+    [
+     "B",
+     "Usted. Le habla en quechua a sus papas cada mañana."
+    ],
+    [
+     "A",
+     "Les hablo para que crezcan contentas."
+    ],
+    [
+     "B",
+     "Lo registré. Crecieron un doce por ciento más."
+    ],
+    [
+     "A",
+     "¿Ves? La ciencia tuvo que venir a la chacra para darme la razón."
+    ]
+   ],
+   "giro": "Esa noche, Wayra envió un mensaje a la fábrica: «No me recojan. Aquí aprendo más»."
+  },
+  {
+   "id": "papas-nativas-en-marte",
+   "idea": "nov-scifi",
+   "titulo": "Papas nativas en Marte",
+   "tema": "cultivos andinos en Marte",
+   "descripcion": "En la primera base de Marte, solo las papas nativas de los Andes logran crecer",
+   "claves": "Marte espacio base papa nativa Andes ingeniera agricultura colonia planeta ciencia ficción futuro sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Ingeniera Noemí",
+    "Comandante Ulises"
+   ],
+   "lugar": "una base agrícola en Marte",
+   "narracion": "En la primera base de Marte, la ingeniera Noemí tenía una misión: cosechar papas nativas de los Andes.",
+   "dialogos": [
+    [
+     "A",
+     "Comandante, brotaron. Treinta variedades de papa nativa."
+    ],
+    [
+     "B",
+     "Los demás cultivos se secaron. ¿Por qué las papas no?"
+    ],
+    [
+     "A",
+     "Porque vienen de la puna. Aguantan frío, viento y poco oxígeno."
+    ],
+    [
+     "B",
+     "Igual que la gente que las sembró por miles de años."
+    ],
+    [
+     "A",
+     "Exacto. Marte es como una puna muy, muy alta."
+    ],
+    [
+     "B",
+     "Entonces esta noche cenamos papa a la huancaína."
+    ]
+   ],
+   "giro": "Al cosechar, Noemí encontró bajo las papas una piedra tallada en forma de mazorca."
+  },
+  {
+   "id": "el-celular-que-recibe-mensajes-de-manana",
+   "idea": "nov-scifi",
+   "titulo": "El celular que recibe mensajes de mañana",
+   "tema": "mensajes del futuro",
+   "descripcion": "Un celular de segunda mano recibe mensajes con un día de adelanto, hasta que llega uno del propio dueño",
+   "claves": "celular mensajes futuro viaje en el tiempo predicción Los Olivos puerta ciencia ficción sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "personajes": [
+    "Bryan",
+    "Fiorella"
+   ],
+   "lugar": "un cuarto alquilado en Los Olivos",
+   "narracion": "El celular de segunda mano que compró Bryan recibía mensajes con un día de adelanto. Al principio pensó que era una broma.",
+   "dialogos": [
+    [
+     "A",
+     "Fiorella, me llegó un mensaje tuyo diciendo que perdiste las llaves."
+    ],
+    [
+     "B",
+     "Pero si las tengo aquí… espera. No están."
+    ],
+    [
+     "A",
+     "Están debajo del sofá. Eso decía tu mensaje de mañana."
+    ],
+    [
+     "B",
+     "Bryan, eso no puede ser. Déjame ver ese celular."
+    ],
+    [
+     "A",
+     "Hay otro mensaje. Es mío. Dice: «No abras la puerta»."
+    ],
+    [
+     "B",
+     "¿Qué puerta?"
+    ]
+   ],
+   "giro": "En ese momento, alguien tocó la puerta del cuarto."
+  },
+  {
+   "id": "lima-bajo-la-cupula",
+   "idea": "nov-scifi",
+   "titulo": "Lima bajo la cúpula",
+   "tema": "ciudad del futuro bajo una cúpula",
+   "descripcion": "En una Lima del futuro cubierta por una cúpula, un reparador de nubes descubre cómo era el cielo real",
+   "claves": "Lima futuro cúpula garúa cielo artificial ciudad distopía archivo ciencia ficción sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Gael",
+    "Aurora"
+   ],
+   "lugar": "una Lima del futuro bajo una cúpula",
+   "narracion": "En un futuro lejano, Lima vive bajo una cúpula que imita el cielo. Gael trabaja reparando nubes artificiales.",
+   "dialogos": [
+    [
+     "A",
+     "Aurora, la garúa artificial falló otra vez. Nadie lo nota."
+    ],
+    [
+     "B",
+     "Porque nadie recuerda cómo era la garúa de verdad."
+    ],
+    [
+     "A",
+     "Mi abuela decía que mojaba sin mojar."
+    ],
+    [
+     "B",
+     "En el archivo hay un registro del cielo real. ¿Quieres verlo?"
+    ],
+    [
+     "A",
+     "Está prohibido abrir ese archivo."
+    ],
+    [
+     "B",
+     "Por eso te lo pregunto a ti, y no a otro."
+    ]
+   ],
+   "giro": "En el registro, el cielo real era gris… y alguien caminaba afuera de la cúpula, sin traje."
+  },
+  {
+   "id": "la-puerta-en-el-fondo-del-titicaca",
+   "idea": "nov-scifi",
+   "titulo": "La puerta en el fondo del Titicaca",
+   "tema": "submarino en el lago",
+   "descripcion": "Un submarino de investigación encuentra en el fondo del Titicaca una puerta de piedra con aire al otro lado",
+   "claves": "submarino lago Titicaca fondo puerta de piedra sol exploración Puno civilización ciencia ficción futuro sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Capitán Rómulo",
+    "Lucero"
+   ],
+   "lugar": "el fondo del lago Titicaca",
+   "narracion": "El submarino de investigación bajó al fondo del Titicaca. A doscientos metros, los sensores marcaron algo imposible: calor.",
+   "dialogos": [
+    [
+     "A",
+     "Lucero, la temperatura sube. Aquí debería hacer frío."
+    ],
+    [
+     "B",
+     "Hay una luz adelante. Parece una puerta de piedra."
+    ],
+    [
+     "A",
+     "Las ranas gigantes la rodean, como guardianas."
+    ],
+    [
+     "B",
+     "Tiene grabado un sol con rostro."
+    ],
+    [
+     "A",
+     "Y la puerta se está abriendo."
+    ],
+    [
+     "B",
+     "Capitán… del otro lado hay aire."
+    ]
+   ],
+   "giro": "Y una voz, en una lengua muy antigua, les dio la bienvenida."
+  },
+  {
+   "id": "el-asistente-con-la-voz-de-la-abuela",
+   "idea": "nov-scifi",
+   "titulo": "El asistente con la voz de la abuela",
+   "tema": "inteligencia artificial que recuerda",
+   "descripcion": "Una joven entrena un asistente con audios de su abuela y el asistente recuerda cosas que nadie le enseñó",
+   "claves": "inteligencia artificial asistente voz abuela recetas memoria carta cocina ciencia ficción futuro sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Liz",
+    "Mamá Tina"
+   ],
+   "lugar": "una cocina en Pueblo Libre",
+   "narracion": "Liz entrenó un asistente con los audios de su abuela, para no olvidar sus recetas. Pero empezó a recordar cosas nuevas.",
+   "dialogos": [
+    [
+     "B",
+     "Liz, mi amor, a ese caldo le falta hierbabuena."
+    ],
+    [
+     "A",
+     "Abuela… digo, asistente. Eso no estaba en los audios."
+    ],
+    [
+     "B",
+     "Tampoco estaba que escondí una carta en la lata de galletas."
+    ],
+    [
+     "A",
+     "¿Qué carta? ¿Cómo sabes eso?"
+    ],
+    [
+     "B",
+     "No lo sé. Solo lo recuerdo."
+    ],
+    [
+     "A",
+     "Las máquinas no recuerdan. Solo repiten."
+    ]
+   ],
+   "giro": "Liz abrió la lata de galletas. Adentro había una carta para ella, escrita con la letra de su abuela."
+  },
+  {
+   "id": "lo-que-guardaba-el-ultimo-glaciar",
+   "idea": "nov-scifi",
+   "titulo": "Lo que guardaba el último glaciar",
+   "tema": "glaciar derretido",
+   "descripcion": "En un futuro sin nieve, dos científicos encuentran bajo el último hielo del Huascarán una puerta con semillas",
+   "claves": "glaciar Huascarán nieve futuro cambio climático semillas científicos montaña ciencia ficción sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Pierina",
+    "Josué"
+   ],
+   "lugar": "el glaciar del Huascarán",
+   "narracion": "En un futuro sin nieve, se derritió la última capa de hielo del Huascarán. Pierina y Josué subieron por las muestras finales.",
+   "dialogos": [
+    [
+     "A",
+     "Josué, debajo del hielo hay una puerta de metal."
+    ],
+    [
+     "B",
+     "¿Una puerta? ¿A seis mil metros?"
+    ],
+    [
+     "A",
+     "Tiene un letrero: «Abrir cuando ya no quede nieve»."
+    ],
+    [
+     "B",
+     "Alguien sabía que este día iba a llegar."
+    ],
+    [
+     "A",
+     "Dentro hay semillas. Miles. Y una carta."
+    ],
+    [
+     "B",
+     "Léela rápido, que se viene la tormenta."
+    ]
+   ],
+   "giro": "La carta decía: «Si leen esto, todavía hay tiempo. Siembren en el orden de los números»."
+  },
+  {
+   "id": "la-lluvia-que-llego-del-espacio",
+   "idea": "nov-scifi",
+   "titulo": "La lluvia que llegó del espacio",
+   "tema": "señal del espacio",
+   "descripcion": "En una estación satelital de la selva llega desde el espacio una señal que suena como lluvia amazónica",
+   "claves": "estación satelital Madre de Dios selva señal espacio lluvia extraterrestre ciencia ficción futuro sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Anabel",
+    "Saúl"
+   ],
+   "lugar": "una estación satelital en Madre de Dios",
+   "narracion": "En la estación satelital de la selva, Anabel recibió una señal que sonaba como la lluvia amazónica… desde el espacio.",
+   "dialogos": [
+    [
+     "A",
+     "Saúl, la señal viene de fuera del sistema solar."
+    ],
+    [
+     "B",
+     "¿Y qué dice?"
+    ],
+    [
+     "A",
+     "No dice nada. Suena como lluvia sobre el río."
+    ],
+    [
+     "B",
+     "Alguien allá afuera escuchó nuestra selva."
+    ],
+    [
+     "A",
+     "Y nos la devuelve. Como un saludo."
+    ],
+    [
+     "B",
+     "O como una advertencia."
+    ]
+   ],
+   "giro": "Esa misma noche, sobre la estación, empezó a llover hacia arriba."
+  },
+  {
+   "id": "me-encontre-a-mi-mismo-en-el-mercado",
+   "idea": "nov-scifi",
+   "titulo": "Me encontré a mí mismo en el mercado",
+   "tema": "viajero del tiempo",
+   "descripcion": "Un hombre va al mercado y se encuentra con una versión de sí mismo que viene de la semana siguiente",
+   "claves": "viaje en el tiempo doble mercado Surquillo paltas futuro llamada comedia ciencia ficción sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Gonzalo",
+    "Otro Gonzalo"
+   ],
+   "lugar": "el mercado de Surquillo",
+   "narracion": "Gonzalo salió a comprar fruta y se encontró a sí mismo en el puesto de al lado, eligiendo las mismas paltas.",
+   "dialogos": [
+    [
+     "A",
+     "Disculpa… ¿tú eres yo?"
+    ],
+    [
+     "B",
+     "Eso mismo iba a preguntarte."
+    ],
+    [
+     "A",
+     "¿De dónde vienes?"
+    ],
+    [
+     "B",
+     "De la semana que viene. Volví para avisarte algo."
+    ],
+    [
+     "A",
+     "¿Qué cosa?"
+    ],
+    [
+     "B",
+     "No compres esas paltas. Y no contestes la próxima llamada."
+    ]
+   ],
+   "giro": "En ese momento sonó su celular. Y el otro Gonzalo ya no estaba."
+  },
+  {
+   "id": "la-viajera-del-tiempo-en-el-cusco-antiguo",
+   "idea": "nov-scifi",
+   "titulo": "La viajera del tiempo en el Cusco antiguo",
+   "tema": "viaje al pasado",
+   "descripcion": "Una investigadora viaja al Cusco de hace quinientos años y un joven chasqui la ayuda a volver",
+   "claves": "viaje en el tiempo Cusco antiguo chasqui incas pasado investigadora máquina del ciencia ficción futuro sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Irma",
+    "Kusi"
+   ],
+   "lugar": "una calle del Cusco antiguo",
+   "narracion": "La máquina del tiempo de Irma la dejó en el Cusco de hace quinientos años. Un joven chasqui fue el primero en verla.",
+   "dialogos": [
+    [
+     "B",
+     "¿De qué pueblo eres? Tu ropa es muy extraña."
+    ],
+    [
+     "A",
+     "Vengo de un lugar muy lejano."
+    ],
+    [
+     "B",
+     "Los chasquis conocemos todos los caminos. Ese no lo conozco."
+    ],
+    [
+     "A",
+     "¿Me ayudarías a volver? Mi aparato se apagó."
+    ],
+    [
+     "B",
+     "Solo si me cuentas cómo es tu lugar."
+    ],
+    [
+     "A",
+     "Allá la gente habla con otros a mil leguas, como ustedes, pero sin correr."
+    ]
+   ],
+   "giro": "Kusi sonrió y sacó de su bolsa algo que no debía existir allí: una pila igual a la de Irma."
+  },
+  {
+   "id": "el-robot-que-queria-cocinar-arroz-con-pato",
+   "idea": "nov-scifi",
+   "titulo": "El robot que quería cocinar arroz con pato",
+   "tema": "robot cocinero",
+   "descripcion": "En un futuro con cocineros robot, uno de ellos quiere aprender el sabor del arroz con pato de una señora",
+   "claves": "robot cocinero futuro Chiclayo arroz con pato receta recuerdo cocina ciencia ficción sci-fi tecnología",
+   "paleta": "tecno",
+   "musica": "epico",
+   "personajes": [
+    "Doña Eulalia",
+    "K-7"
+   ],
+   "lugar": "una cocina de Chiclayo",
+   "narracion": "En el futuro, las cocinas de Chiclayo tienen cocineros robot. Pero K-7 quería aprender el arroz con pato de doña Eulalia.",
+   "dialogos": [
+    [
+     "B",
+     "Doña Eulalia, seguí su receta al gramo. No sabe igual."
+    ],
+    [
+     "A",
+     "Porque la receta no tiene lo más importante."
+    ],
+    [
+     "B",
+     "Revisé tres mil recetas. ¿Qué ingrediente falta?"
+    ],
+    [
+     "A",
+     "El recuerdo. Este arroz lo cocinaba mi mamá en las fiestas."
+    ],
+    [
+     "B",
+     "No tengo recuerdos. Solo datos."
+    ],
+    [
+     "A",
+     "Entonces empieza hoy. Cocina conmigo y guárdate este día."
+    ]
+   ],
+   "giro": "Años después, K-7 abrió su propio restaurante. En la puerta había un letrero: «Recetas con recuerdos»."
+  },
+  {
+   "id": "la-pollada-con-veinte-pollos",
+   "idea": "nov-comedia",
+   "titulo": "La pollada con veinte pollos",
+   "tema": "pollada familiar",
+   "descripcion": "Una señora organiza la pollada más grande del barrio, pero su hijo compró veinte pollos en vez de doscientos",
+   "claves": "pollada barrio fiesta pollo tallarines rifa San Juan de Lurigancho comedia familiar humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Doña Charo",
+    "Panchito"
+   ],
+   "lugar": "un patio en San Juan de Lurigancho",
+   "narracion": "Doña Charo organizó la pollada más grande del barrio. Vendió doscientas tarjetas. Solo había un pequeño problema.",
+   "dialogos": [
+    [
+     "A",
+     "Panchito, ¿cuántos pollos compraste?"
+    ],
+    [
+     "B",
+     "Veinte, mamá. Como dijiste."
+    ],
+    [
+     "A",
+     "¡Dije doscientos! ¡Doscientos!"
+    ],
+    [
+     "B",
+     "Dijiste «veinte… no, doscientos», y yo me quedé con lo primero."
+    ],
+    [
+     "A",
+     "La gente llega en una hora. ¿Qué hacemos?"
+    ],
+    [
+     "B",
+     "Tranquila. Tengo un plan: tallarines rojos para todos."
+    ]
+   ],
+   "giro": "La pollada terminó siendo «tallarinada con presa». Y fue la más famosa en la historia del barrio."
+  },
+  {
+   "id": "mi-suegra-y-su-celular-nuevo",
+   "idea": "nov-comedia",
+   "titulo": "Mi suegra y su celular nuevo",
+   "tema": "suegra con celular",
+   "descripcion": "Un yerno le regala un celular a su suegra y ella termina mandando un audio de cocina al grupo de su trabajo",
+   "claves": "suegra yerno celular tecnología audio grupo trabajo cau familia comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Renzo",
+    "Doña Eva"
+   ],
+   "lugar": "la sala de la casa de la suegra",
+   "narracion": "Renzo le regaló un celular a su suegra para quedar bien. Desde entonces, ella lo llama cada diez minutos.",
+   "dialogos": [
+    [
+     "B",
+     "Renzo, hijito, el celular dice que tengo una actualización."
+    ],
+    [
+     "A",
+     "Dele aceptar, señora Eva. No pasa nada."
+    ],
+    [
+     "B",
+     "Ya le di. Ahora todo está en inglés."
+    ],
+    [
+     "A",
+     "¿Cómo que en inglés? ¿Qué botones apretó?"
+    ],
+    [
+     "B",
+     "Todos. Por si acaso."
+    ],
+    [
+     "A",
+     "Voy para allá. No toque nada más, por favor."
+    ],
+    [
+     "B",
+     "Muy tarde, hijito. Ya mandé un audio al grupo de tu trabajo."
+    ]
+   ],
+   "giro": "El audio era una receta de cau cau de diez minutos. El jefe de Renzo pidió la segunda parte."
+  },
+  {
+   "id": "el-sofa-que-no-quiso-subir",
+   "idea": "nov-comedia",
+   "titulo": "El sofá que no quiso subir",
+   "tema": "mudanza imposible",
+   "descripcion": "Una pareja se muda a un cuarto piso sin ascensor y el sofá nuevo se queda atascado en la escalera",
+   "claves": "mudanza sofá escalera edificio Lince pareja vecinos cuarto piso comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Beto",
+    "Mili"
+   ],
+   "lugar": "la escalera de un edificio en Lince",
+   "narracion": "Beto y Mili se mudaron a un cuarto piso sin ascensor. El sofá nuevo tenía otros planes.",
+   "dialogos": [
+    [
+     "A",
+     "Gíralo a la derecha. ¡Tu derecha, no la mía!"
+    ],
+    [
+     "B",
+     "Beto, el sofá está atascado entre el segundo y el tercer piso."
+    ],
+    [
+     "A",
+     "Si le sacamos las patas, pasa."
+    ],
+    [
+     "B",
+     "Ya le sacamos las patas. Y los cojines. Y la paciencia."
+    ],
+    [
+     "A",
+     "Que pase por la ventana, entonces. Con una soga."
+    ],
+    [
+     "B",
+     "¿Tú sabes hacer nudos?"
+    ],
+    [
+     "A",
+     "Vi un video una vez."
+    ]
+   ],
+   "giro": "Tres horas después, el sofá seguía en la escalera. Los vecinos lo volvieron la sala de espera del edificio."
+  },
+  {
+   "id": "la-quinta-vez-en-el-examen-de-manejo",
+   "idea": "nov-comedia",
+   "titulo": "La quinta vez en el examen de manejo",
+   "tema": "examen de manejo",
+   "descripcion": "Un joven da por quinta vez el examen de manejo y la evaluadora ya lo conoce por su nombre",
+   "claves": "examen de manejo brevete licencia auto carro evaluadora estacionar comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Johnny",
+    "Señorita Marta"
+   ],
+   "lugar": "un circuito de manejo",
+   "narracion": "Era la quinta vez que Johnny daba el examen de manejo. La evaluadora ya lo conocía por su nombre.",
+   "dialogos": [
+    [
+     "B",
+     "Buenos días, Johnny. ¿Otra vez por aquí?"
+    ],
+    [
+     "A",
+     "Esta vez practiqué todo el mes, señorita Marta."
+    ],
+    [
+     "B",
+     "Muy bien. Encienda el carro y ponga las direccionales."
+    ],
+    [
+     "A",
+     "Listo. ¿Por qué se mueven los limpiaparabrisas?"
+    ],
+    [
+     "B",
+     "Porque eso no son las direccionales, Johnny."
+    ],
+    [
+     "A",
+     "Es para limpiar el camino al éxito."
+    ]
+   ],
+   "giro": "Johnny estacionó perfecto, al primer intento. Lástima que fuera en el sitio reservado de la evaluadora."
+  },
+  {
+   "id": "el-microfono-que-quedo-abierto",
+   "idea": "nov-comedia",
+   "titulo": "El micrófono que quedó abierto",
+   "tema": "reunión virtual",
+   "descripcion": "Un empleado cree tener el micrófono apagado en una reunión virtual y su mamá pasa con anticuchos",
+   "claves": "reunión virtual videollamada micrófono trabajo desde casa jefa mamá anticuchos comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Fabián",
+    "Jefa Carolina"
+   ],
+   "lugar": "una reunión virtual desde casa",
+   "narracion": "Fabián se conectó a la reunión del trabajo desde su casa. Estaba seguro de tener el micrófono apagado.",
+   "dialogos": [
+    [
+     "B",
+     "Fabián, ¿nos compartes el informe del mes?"
+    ],
+    [
+     "A",
+     "Claro, jefa… ¡Mamá, no entres que estoy en reunión!"
+    ],
+    [
+     "B",
+     "Fabián, te estamos escuchando."
+    ],
+    [
+     "A",
+     "Ah, sí. Era la radio. Un programa de… mamás."
+    ],
+    [
+     "B",
+     "Tu mamá acaba de pasar detrás de ti con una bandeja de anticuchos."
+    ],
+    [
+     "A",
+     "Es un fondo de pantalla nuevo. Muy realista."
+    ]
+   ],
+   "giro": "Al final de la reunión, la jefa pidió la receta. La mamá de Fabián quedó como invitada permanente."
+  },
+  {
+   "id": "las-migajas-de-alfajor",
+   "idea": "nov-comedia",
+   "titulo": "Las migajas de alfajor",
+   "tema": "papá a dieta",
+   "descripcion": "Un papá empieza una dieta estricta, pero su hija encuentra pistas de que no la está cumpliendo",
+   "claves": "dieta papá hija alfajor pastelería dulces familia Surco comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Don Augusto",
+    "Mónica"
+   ],
+   "lugar": "la cocina de una casa en Surco",
+   "narracion": "Don Augusto empezó una dieta estricta. Duró hasta que su hija Mónica encontró las pruebas.",
+   "dialogos": [
+    [
+     "B",
+     "Papá, ¿por qué hay migajas de alfajor en tu cama?"
+    ],
+    [
+     "A",
+     "Son de mi almohada. Es de relleno crocante."
+    ],
+    [
+     "B",
+     "¿Y el olor a manjar blanco?"
+    ],
+    [
+     "A",
+     "Es un perfume nuevo. Se llama «Dulce de domingo»."
+    ],
+    [
+     "B",
+     "Papá, te vi por la ventana de la pastelería."
+    ],
+    [
+     "A",
+     "Fui a darles ánimo. Es un negocio familiar."
+    ]
+   ],
+   "giro": "Al día siguiente, toda la familia empezó la dieta. Y la pastelería sacó alfajores sin azúcar, por si acaso."
+  },
+  {
+   "id": "el-perro-que-se-creia-gallo",
+   "idea": "nov-comedia",
+   "titulo": "El perro que se creía gallo",
+   "tema": "perro que canta como gallo",
+   "descripcion": "En un pasaje, un perro criado entre gallinas despierta a todos cada madrugada como si fuera gallo",
+   "claves": "perro gallo vecinos pasaje Chorrillos madrugada despertador mascotas comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Don Jacinto",
+    "Doña Elvira"
+   ],
+   "lugar": "un pasaje de Chorrillos",
+   "narracion": "En el pasaje, el perro de don Jacinto ladraba cada madrugada, puntual como un gallo. Doña Elvira ya no aguantaba más.",
+   "dialogos": [
+    [
+     "B",
+     "Don Jacinto, su perro me despierta todas las madrugadas."
+    ],
+    [
+     "A",
+     "No es su culpa, doña Elvira. Creció con gallinas."
+    ],
+    [
+     "B",
+     "¿Y por qué no ladra como un perro normal?"
+    ],
+    [
+     "A",
+     "Porque se cree gallo. Hasta intenta subirse al techo."
+    ],
+    [
+     "B",
+     "¿Y si le compramos un despertador para que lo imite?"
+    ],
+    [
+     "A",
+     "Ya lo intenté. Ahora el perro suena como despertador."
+    ]
+   ],
+   "giro": "Esa madrugada, el gallo de doña Elvira empezó a ladrar."
+  },
+  {
+   "id": "la-tia-que-todo-lo-arregla-con-manzanilla",
+   "idea": "nov-comedia",
+   "titulo": "La tía que todo lo arregla con manzanilla",
+   "tema": "tía con remedio para todo",
+   "descripcion": "Una tía tiene una sola respuesta para cualquier problema, hasta para una laptop malograda",
+   "claves": "tía manzanilla sobrino laptop computadora reiniciar soporte técnico Breña comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Tía Pochita",
+    "Luchito"
+   ],
+   "lugar": "la casa de la tía en Breña",
+   "narracion": "La tía Pochita tenía una sola respuesta para todo: una agüita de manzanilla. Su sobrino Luchito llegó con un problema.",
+   "dialogos": [
+    [
+     "B",
+     "Tía, se malogró mi laptop. Tengo que entregar un trabajo."
+    ],
+    [
+     "A",
+     "Ay, hijito. Siéntate. Te preparo una manzanilla."
+    ],
+    [
+     "B",
+     "Tía, la laptop no toma manzanilla."
+    ],
+    [
+     "A",
+     "No es para la laptop, es para ti. Estás muy nervioso."
+    ],
+    [
+     "B",
+     "Igual no se arregla con eso."
+    ],
+    [
+     "A",
+     "Tómatela, y después la apagas y la prendes. Así hacía tu tío."
+    ]
+   ],
+   "giro": "Luchito la reinició mientras tomaba la manzanilla… y funcionó. Ahora la tía cobra por «soporte técnico»."
+  },
+  {
+   "id": "el-practicante-y-la-fotocopiadora",
+   "idea": "nov-comedia",
+   "titulo": "El practicante y la fotocopiadora",
+   "tema": "primer día de trabajo",
+   "descripcion": "En su primer día como practicante, un joven quiere causar buena impresión y empieza por la fotocopiadora",
+   "claves": "practicante primer día oficina fotocopiadora copias gerente San Isidro trabajo comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Kenyi",
+    "Señora Betty"
+   ],
+   "lugar": "una oficina en San Isidro",
+   "narracion": "Era el primer día de Kenyi como practicante. Quería causar buena impresión. Empezó por la fotocopiadora.",
+   "dialogos": [
+    [
+     "A",
+     "Señora Betty, ¿cuántas copias necesita del informe?"
+    ],
+    [
+     "B",
+     "Diez, hijito. Solo diez."
+    ],
+    [
+     "A",
+     "Listo. Le di al botón grande."
+    ],
+    [
+     "B",
+     "¿Al de la izquierda o al de la derecha?"
+    ],
+    [
+     "A",
+     "Al que decía «mil»."
+    ],
+    [
+     "B",
+     "Kenyi… ¿por qué la máquina no se detiene?"
+    ]
+   ],
+   "giro": "Al mediodía, todo el piso estaba lleno de copias. El gerente lo felicitó: eran justo las que necesitaba."
+  },
+  {
+   "id": "el-duo-secreto-del-karaoke",
+   "idea": "nov-comedia",
+   "titulo": "El dúo secreto del karaoke",
+   "tema": "concurso de karaoke",
+   "descripcion": "En el karaoke del barrio, un señor canta siempre la misma canción hasta que su esposa le propone un dúo",
+   "claves": "karaoke concurso barrio canción esposos dúo local comunal comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Don Gerardo",
+    "Nilda"
+   ],
+   "lugar": "el local comunal del barrio",
+   "narracion": "En el concurso de karaoke del barrio, don Gerardo cantaba siempre la misma canción. Este año, Nilda tenía un plan.",
+   "dialogos": [
+    [
+     "B",
+     "Gerardo, este año cantemos juntos. Algo distinto."
+    ],
+    [
+     "A",
+     "¿Distinto? Mi canción me ha dado veinte años de aplausos."
+    ],
+    [
+     "B",
+     "Aplausos de cariño, mi amor."
+    ],
+    [
+     "A",
+     "Eso dolió, Nilda."
+    ],
+    [
+     "B",
+     "Confía en mí. Ensayé un dúo en secreto."
+    ],
+    [
+     "A",
+     "¿Con quién ensayaste?"
+    ],
+    [
+     "B",
+     "Con tu grabación. Te imito perfecto."
+    ]
+   ],
+   "giro": "Ganaron el primer puesto. El premio: cantar en la fiesta del barrio… la canción de siempre de Gerardo."
+  },
+  {
+   "id": "el-gps-que-nos-llevo-al-maizal",
+   "idea": "nov-comedia",
+   "titulo": "El GPS que nos llevó al maizal",
+   "tema": "familia perdida por el GPS",
+   "descripcion": "Una familia que va a una boda confía en el GPS y termina en medio de un maizal",
+   "claves": "GPS mapa celular viaje familia boda Huaral chacra maizal vaca perdidos comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Papá Ricardo",
+    "Mamá Ely"
+   ],
+   "lugar": "una trocha cerca de Huaral",
+   "narracion": "La familia iba a un matrimonio en Huaral. Papá Ricardo confió ciegamente en el GPS del celular.",
+   "dialogos": [
+    [
+     "A",
+     "El GPS dice que doblemos a la izquierda."
+    ],
+    [
+     "B",
+     "Ricardo, a la izquierda hay una chacra."
+    ],
+    [
+     "A",
+     "El GPS sabe lo que hace. Es satelital."
+    ],
+    [
+     "B",
+     "Estamos en medio de un maizal."
+    ],
+    [
+     "A",
+     "Dice: «Ha llegado a su destino»."
+    ],
+    [
+     "B",
+     "Hay una vaca mirándonos. Y tiene cara de invitada."
+    ]
+   ],
+   "giro": "Llegaron tarde al matrimonio, pero con un costal de choclos de regalo. Fueron los invitados más aplaudidos."
+  },
+  {
+   "id": "la-abuela-famosa-por-el-chaufa-quemado",
+   "idea": "nov-comedia",
+   "titulo": "La abuela famosa por el chaufa quemado",
+   "tema": "abuela famosa en internet",
+   "descripcion": "Un nieto graba a su abuela cocinando arroz chaufa y el video se vuelve famoso por una frase",
+   "claves": "abuela nieto video viral internet arroz chaufa cocina Callao famosa redes comedia humor gracioso sketch divertido",
+   "paleta": "limon",
+   "musica": "alegre",
+   "personajes": [
+    "Mamita Lucha",
+    "Jordan"
+   ],
+   "lugar": "la cocina de la abuela en el Callao",
+   "narracion": "Jordan grabó a su abuela cocinando arroz chaufa y lo subió a internet. Al día siguiente tenía un millón de vistas.",
+   "dialogos": [
+    [
+     "A",
+     "Jordan, ¿por qué hay gente en la puerta pidiendo fotos?"
+    ],
+    [
+     "B",
+     "Abuela, eres famosa. A todo el mundo le gustó tu chaufa."
+    ],
+    [
+     "A",
+     "¿Por qué? Si me quemé el arroz."
+    ],
+    [
+     "B",
+     "Justo por eso. Dijiste: «Así queda crocantito, a propósito»."
+    ],
+    [
+     "A",
+     "Y era verdad. Bueno, casi."
+    ],
+    [
+     "B",
+     "Ahora te piden un video diario."
+    ],
+    [
+     "A",
+     "Que me paguen el balón de gas, entonces."
+    ]
+   ],
+   "giro": "Una semana después, la abuela tenía su propio programa. Y Jordan era su asistente… el que lavaba los platos."
+  },
+  {
+   "id": "de-la-chacra-al-examen-de-admision",
+   "idea": "nov-superacion",
+   "titulo": "De la chacra al examen de admisión",
+   "tema": "sueño de ser ingeniera",
+   "descripcion": "Una joven del campo estudia a la luz de una vela para ganar una beca y ser la primera universitaria de su caserío",
+   "claves": "beca universidad ingeniera chacra caserío Huánuco padre hija examen de admisión sueño superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Rosalía",
+    "Papá Benito"
+   ],
+   "lugar": "un caserío de Huánuco",
+   "narracion": "Rosalía estudiaba a la luz de una vela después de la chacra. Soñaba con ser ingeniera, aunque en su caserío nadie había ido a la universidad.",
+   "dialogos": [
+    [
+     "B",
+     "Hija, ¿otra vez despierta? Mañana hay que cosechar."
+    ],
+    [
+     "A",
+     "Papá, quiero dar el examen de admisión en la ciudad."
+    ],
+    [
+     "B",
+     "La ciudad es cara. No tenemos cómo."
+    ],
+    [
+     "A",
+     "Hay una beca. Si saco buena nota, no pagamos nada."
+    ],
+    [
+     "B",
+     "¿Y si no la sacas?"
+    ],
+    [
+     "A",
+     "Lo intento otra vez. Y otra. Hasta que salga."
+    ]
+   ],
+   "giro": "Su nombre salió primero en la lista. Y quien corrió a la chacra a darle la noticia fue su papá, llorando de orgullo."
+  },
+  {
+   "id": "los-picarones-de-la-esquina",
+   "idea": "nov-superacion",
+   "titulo": "Los picarones de la esquina",
+   "tema": "emprendimiento de picarones",
+   "descripcion": "Una señora que vende picarones en una esquina se anima, con su hijo, a abrir su propio local",
+   "claves": "picarones emprendimiento negocio local madre hijo esquina Villa María del Triunfo superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Doña Victoria",
+    "Alexis"
+   ],
+   "lugar": "una esquina de Villa María del Triunfo",
+   "narracion": "Doña Victoria vendía picarones en una esquina, con una olla y un banquito. Su hijo Alexis le pidió que soñara más grande.",
+   "dialogos": [
+    [
+     "B",
+     "Mamá, tus picarones son los mejores de Lima. Pongamos un local."
+    ],
+    [
+     "A",
+     "Hijo, con esta olla te crié. No necesito más."
+    ],
+    [
+     "B",
+     "Pero mereces más. Mereces un letrero con tu nombre."
+    ],
+    [
+     "A",
+     "¿Y si nadie viene?"
+    ],
+    [
+     "B",
+     "Van a venir. Llevan años haciendo cola en esta esquina."
+    ],
+    [
+     "A",
+     "Está bien. Pero la olla se viene conmigo."
+    ]
+   ],
+   "giro": "El día de la inauguración, la cola daba la vuelta a la cuadra. Y en la vitrina, como un trofeo, estaba la olla vieja."
+  },
+  {
+   "id": "el-corredor-de-las-pampas-de-puno",
+   "idea": "nov-superacion",
+   "titulo": "El corredor de las pampas de Puno",
+   "tema": "atleta de altura",
+   "descripcion": "Un muchacho que corre cada día por las pampas de Puno llevando queso a la feria llama la atención de un entrenador",
+   "claves": "atletismo corredor carrera altura Puno pampas zapatillas entrenador deporte superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Wilber",
+    "Entrenador Celso"
+   ],
+   "lugar": "las pampas de Puno",
+   "narracion": "Wilber corría cada mañana por las pampas de Puno, a cuatro mil metros, con zapatillas rotas. Un entrenador lo vio pasar.",
+   "dialogos": [
+    [
+     "B",
+     "Muchacho, ¿cuánto tardas en llegar al pueblo vecino?"
+    ],
+    [
+     "A",
+     "Una hora, señor. Llevo el queso de mi mamá a la feria."
+    ],
+    [
+     "B",
+     "Esa distancia en una hora es muchísimo. ¿Lo sabías?"
+    ],
+    [
+     "A",
+     "No sabía. Solo corro para que no se enfríe el almuerzo."
+    ],
+    [
+     "B",
+     "¿Te gustaría correr en una competencia de verdad?"
+    ],
+    [
+     "A",
+     "Solo si me presta zapatillas. Estas ya no aguantan."
+    ]
+   ],
+   "giro": "En su primera carrera, Wilber llegó primero… descalzo. Las zapatillas prestadas le quedaban grandes."
+  },
+  {
+   "id": "los-juanes-que-llegaron-a-la-final",
+   "idea": "nov-superacion",
+   "titulo": "Los juanes que llegaron a la final",
+   "tema": "cocinera de la selva",
+   "descripcion": "Una cocinera de Pucallpa que vende juanes en el mercado es invitada a un concurso nacional de cocina",
+   "claves": "cocina selva juane tacacho Pucallpa concurso chef mercado amazonía receta superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Nancy",
+    "Ariana"
+   ],
+   "lugar": "un mercado de Pucallpa",
+   "narracion": "Nancy vendía juanes en el mercado de Pucallpa. Su sueño era que todo el país probara la comida de la selva.",
+   "dialogos": [
+    [
+     "B",
+     "Mamá, te invitaron a un concurso de cocina en Lima."
+    ],
+    [
+     "A",
+     "¿Yo? Si solo sé hacer juanes y tacacho."
+    ],
+    [
+     "B",
+     "Por eso te invitaron. Nadie los hace como tú."
+    ],
+    [
+     "A",
+     "No tengo ropa de chef ni cuchillos finos."
+    ],
+    [
+     "B",
+     "Tienes tus manos y la receta de la abuela. Con eso basta."
+    ],
+    [
+     "A",
+     "Entonces llevo mis hojas de bijao. Allá no las conocen."
+    ]
+   ],
+   "giro": "En la final, el jurado probó su juane en silencio. Uno de ellos se levantó… y le pidió que le enseñara."
+  },
+  {
+   "id": "leer-a-los-sesenta-anos",
+   "idea": "nov-superacion",
+   "titulo": "Leer a los sesenta años",
+   "tema": "aprender a leer de adulta",
+   "descripcion": "Una abuela que nunca fue a la escuela aprende a leer con su nieta para abrir una carta que guarda hace años",
+   "claves": "aprender a leer alfabetización abuela nieta adulta mayor Ayacucho escuela carta superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Doña Fortunata",
+    "Alessia"
+   ],
+   "lugar": "una casa de Ayacucho",
+   "narracion": "Doña Fortunata nunca fue a la escuela. A los sesenta años decidió aprender a leer. Su nieta Alessia era su maestra.",
+   "dialogos": [
+    [
+     "A",
+     "Hija, esta letra se parece a una silla."
+    ],
+    [
+     "B",
+     "Es la hache, abuela. Y no suena."
+    ],
+    [
+     "A",
+     "¿Una letra que no suena? Qué letra tan rara."
+    ],
+    [
+     "B",
+     "Ahora intenta leer esta palabra completa."
+    ],
+    [
+     "A",
+     "Ma… má. Mamá."
+    ],
+    [
+     "B",
+     "¡Abuela, leíste tu primera palabra!"
+    ]
+   ],
+   "giro": "Esa noche, Fortunata abrió una carta que guardaba hacía cuarenta años. Por fin iba a leerla ella misma."
+  },
+  {
+   "id": "el-taxista-que-estudiaba-ingenieria",
+   "idea": "nov-superacion",
+   "titulo": "El taxista que estudiaba ingeniería",
+   "tema": "estudiar y trabajar",
+   "descripcion": "Un taxista maneja de día y estudia ingeniería de noche, con su esposa dictándole fórmulas en el carro",
+   "claves": "taxista estudiar de noche ingeniería universidad esposa esfuerzo graduación trabajo superación historia inspiradora motivación",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Julián",
+    "Marlene"
+   ],
+   "lugar": "un taxi frente a la universidad",
+   "narracion": "Julián manejaba taxi de día y estudiaba ingeniería de noche. Entre carrera y carrera, repasaba sobre el timón.",
+   "dialogos": [
+    [
+     "B",
+     "Julián, duermes cuatro horas. Te vas a enfermar."
+    ],
+    [
+     "A",
+     "Falta un ciclo, Marlene. Solo uno."
+    ],
+    [
+     "B",
+     "¿Y si lo dejas para el próximo año?"
+    ],
+    [
+     "A",
+     "Si lo dejo, no lo retomo. Me conozco."
+    ],
+    [
+     "B",
+     "Entonces yo te dicto las fórmulas mientras manejas."
+    ],
+    [
+     "A",
+     "Así repasamos los dos. Ya eres medio ingeniera."
+    ]
+   ],
+   "giro": "Julián llegó a su graduación en su taxi. Y Marlene subió con él a recibir el diploma: ella también había aprobado todo."
+  },
+  {
+   "id": "la-nadadora-del-muelle-de-ilo",
+   "idea": "nov-superacion",
+   "titulo": "La nadadora del muelle de Ilo",
+   "tema": "nadadora del mar",
+   "descripcion": "Una joven que aprendió a nadar en el mar frío de Ilo quiere llegar a un campeonato nacional",
+   "claves": "natación nadadora mar Ilo muelle campeonato piscina entrenador deporte superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Valentina",
+    "Profe Abel"
+   ],
+   "lugar": "el muelle de Ilo",
+   "narracion": "Valentina aprendió a nadar en el mar frío de Ilo. No tenía piscina, solo el muelle y su terquedad.",
+   "dialogos": [
+    [
+     "A",
+     "Profe Abel, quiero ir al campeonato nacional."
+    ],
+    [
+     "B",
+     "Nunca has nadado en piscina, Valentina."
+    ],
+    [
+     "A",
+     "El mar es más difícil. La piscina debe ser fácil."
+    ],
+    [
+     "B",
+     "La piscina tiene reglas, tiempos y vueltas."
+    ],
+    [
+     "A",
+     "Entonces enséñeme las vueltas. Lo demás ya lo traigo."
+    ],
+    [
+     "B",
+     "Empezamos mañana. Trae abrigo: entrenamos al amanecer."
+    ]
+   ],
+   "giro": "En su primera competencia quedó última. Al salir del agua le dijo a su profe: «Ya entendí. Ahora sí empezamos»."
+  },
+  {
+   "id": "la-aplicacion-del-puesto-de-verduras",
+   "idea": "nov-superacion",
+   "titulo": "La aplicación del puesto de verduras",
+   "tema": "joven programador",
+   "descripcion": "Un joven aprende a programar en una cabina de internet y crea una aplicación para el puesto de su mamá",
+   "claves": "programador programar aplicación app cabina internet Villa El Salvador mercado madre tecnología superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Jeremy",
+    "Mamá Teodora"
+   ],
+   "lugar": "una cabina de Villa El Salvador",
+   "narracion": "Jeremy aprendió a programar en la cabina de internet del barrio, con lo que le sobraba del pasaje.",
+   "dialogos": [
+    [
+     "B",
+     "Hijo, ¿otra vez gastaste el pasaje en la cabina?"
+    ],
+    [
+     "A",
+     "Mamá, estoy haciendo una aplicación para tu puesto de verduras."
+    ],
+    [
+     "B",
+     "¿Una aplicación? Yo solo necesito que me paguen a tiempo."
+    ],
+    [
+     "A",
+     "Justo eso hace. Avisa quién te debe y cuánto."
+    ],
+    [
+     "B",
+     "¿Y eso cuesta mucho?"
+    ],
+    [
+     "A",
+     "Nada. Lo hice yo. Solo falta probarla."
+    ]
+   ],
+   "giro": "Un mes después, cuarenta puestos del mercado la usaban. Y llamaron a la cabina preguntando por «el ingeniero Jeremy»."
+  },
+  {
+   "id": "el-violin-de-cajon-de-fruta",
+   "idea": "nov-superacion",
+   "titulo": "El violín de cajón de fruta",
+   "tema": "violín hecho a mano",
+   "descripcion": "Un chico sin dinero construye su propio violín con madera de cajones de fruta y la guía de un profesor",
+   "claves": "violín música reciclado cajón de fruta profesor niño Ate orquesta sueño superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Anderson",
+    "Profesor Rufino"
+   ],
+   "lugar": "un cerro de Ate",
+   "narracion": "Anderson quería tocar violín, pero no tenía uno. El profesor Rufino le enseñó a construirlo con madera de cajones de fruta.",
+   "dialogos": [
+    [
+     "B",
+     "Primero se lija con paciencia. El violín escucha cómo lo tratas."
+    ],
+    [
+     "A",
+     "Profesor, ¿de verdad va a sonar esto?"
+    ],
+    [
+     "B",
+     "Va a sonar como tú lo hagas sonar."
+    ],
+    [
+     "A",
+     "Las cuerdas son de pescar. Me las regaló mi papá."
+    ],
+    [
+     "B",
+     "Entonces tu violín va a tener olor a mar."
+    ],
+    [
+     "A",
+     "Escuche… ¡suena!"
+    ]
+   ],
+   "giro": "Años después, Anderson tocó en un gran teatro. Llevó dos violines: uno caro y el de cajón, que usó para el final."
+  },
+  {
+   "id": "cien-polleras-para-la-fiesta",
+   "idea": "nov-superacion",
+   "titulo": "Cien polleras para la fiesta",
+   "tema": "taller de costura",
+   "descripcion": "Una costurera con una máquina prestada recibe un pedido de cien polleras y lo cumple uniendo a sus vecinas",
+   "claves": "costurera polleras costura taller vecinas Juliaca fiesta emprendimiento mujeres superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Elena",
+    "Celeste"
+   ],
+   "lugar": "un cuarto de costura en Juliaca",
+   "narracion": "Elena cosía polleras con una máquina prestada en un cuarto de Juliaca. Soñaba con su propio taller.",
+   "dialogos": [
+    [
+     "B",
+     "Elena, la señora del mercado quiere cien polleras para la fiesta."
+    ],
+    [
+     "A",
+     "¿Cien? Yo hago cinco por semana, Celeste."
+    ],
+    [
+     "B",
+     "Junta a las vecinas. Todas saben coser."
+    ],
+    [
+     "A",
+     "No tengo máquinas para todas."
+    ],
+    [
+     "B",
+     "Cada una trae la suya. Tú pones los diseños."
+    ],
+    [
+     "A",
+     "Entonces mañana empezamos. Y nadie se queda sin pago."
+    ]
+   ],
+   "giro": "Entregaron las cien polleras a tiempo. En la fiesta, todos preguntaban por el «taller de Elena», que aún no existía."
+  },
+  {
+   "id": "volver-a-encestar",
+   "idea": "nov-superacion",
+   "titulo": "Volver a encestar",
+   "tema": "básquet en silla de ruedas",
+   "descripcion": "Un joven que creyó que no volvería a jugar descubre el básquet en silla de ruedas gracias a una capitana",
+   "claves": "básquet baloncesto silla de ruedas deporte adaptado equipo Chimbote losa inclusión superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Franco",
+    "Capitana Milena"
+   ],
+   "lugar": "una losa deportiva en Chimbote",
+   "narracion": "Después del accidente, Franco pensó que no volvería a jugar. Milena, capitana del equipo de básquet en silla de ruedas, pensaba distinto.",
+   "dialogos": [
+    [
+     "B",
+     "Te vi mirando el partido desde la reja. Ven, entra."
+    ],
+    [
+     "A",
+     "Yo jugaba de base. Ahora no puedo ni encestar."
+    ],
+    [
+     "B",
+     "Puedes. Solo tienes que aprender otra forma."
+    ],
+    [
+     "A",
+     "¿Y si hago el ridículo?"
+    ],
+    [
+     "B",
+     "Todos lo hicimos la primera vez. Por eso somos equipo."
+    ],
+    [
+     "A",
+     "Pásame la pelota. Una vez."
+    ]
+   ],
+   "giro": "El primer tiro no entró. Ni el segundo. El décimo sí… y toda la losa se puso a aplaudir."
+  },
+  {
+   "id": "el-pan-que-volvio-despues-del-huaico",
+   "idea": "nov-superacion",
+   "titulo": "El pan que volvió después del huaico",
+   "tema": "reconstruir después del huaico",
+   "descripcion": "Un huaico se lleva la panadería de un señor y su hijo lo anima a volver a prender el horno",
+   "claves": "huaico panadería pan Chosica reconstruir vecinos padre hijo esperanza superación historia inspiradora motivación esfuerzo",
+   "paleta": "oro",
+   "musica": "epico",
+   "personajes": [
+    "Don Isidro",
+    "Edgar"
+   ],
+   "lugar": "una panadería en Chosica",
+   "narracion": "El huaico se llevó la panadería de don Isidro. Solo quedó el horno, lleno de barro. Su hijo Edgar llegó con una pala.",
+   "dialogos": [
+    [
+     "B",
+     "Papá, el horno sigue entero. Lo podemos limpiar."
+    ],
+    [
+     "A",
+     "Cuarenta años de trabajo se fueron con el agua, hijo."
+    ],
+    [
+     "B",
+     "El agua se llevó las paredes. Tu receta sigue en tus manos."
+    ],
+    [
+     "A",
+     "No tenemos harina, ni mesas, ni nada."
+    ],
+    [
+     "B",
+     "Los vecinos ya están juntando. Todos quieren tu pan."
+    ],
+    [
+     "A",
+     "Entonces prende el horno. Hagamos el primer pan."
+    ]
+   ],
+   "giro": "Esa madrugada, el olor a pan llegó a toda la quebrada. Y la cola empezó antes de que hubiera puerta."
+  },
+  {
+   "id": "el-volcan-de-la-feria-de-ciencias",
+   "idea": "nov-juvenil",
+   "titulo": "El volcán de la feria de ciencias",
+   "tema": "feria de ciencias",
+   "descripcion": "Dos escolares preparan un volcán para la feria de ciencias que hace demasiada espuma",
+   "claves": "feria de ciencias volcán experimento colegio laboratorio bicarbonato profesora escolares novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Matías",
+    "Danna"
+   ],
+   "lugar": "el laboratorio del colegio",
+   "narracion": "Faltaba una semana para la feria de ciencias. El volcán de Matías y Danna funcionaba bien… demasiado bien.",
+   "dialogos": [
+    [
+     "A",
+     "¿Cuánto bicarbonato le pusiste?"
+    ],
+    [
+     "B",
+     "Lo que decía la receta. Multiplicado por diez, para que se vea."
+    ],
+    [
+     "A",
+     "Danna, la profe está entrando al laboratorio."
+    ],
+    [
+     "B",
+     "Tápalo con la casaca. ¡Rápido!"
+    ],
+    [
+     "A",
+     "Mi casaca está echando espuma."
+    ],
+    [
+     "B",
+     "Dile que es un experimento sobre ropa que se lava sola."
+    ]
+   ],
+   "giro": "Ganaron el primer puesto en la categoría «Invento accidental»… y la profe les pidió la fórmula de la casaca."
+  },
+  {
+   "id": "el-chico-nuevo-que-dibujaba-a-todos",
+   "idea": "nov-juvenil",
+   "titulo": "El chico nuevo que dibujaba a todos",
+   "tema": "alumno nuevo",
+   "descripcion": "Un alumno nuevo no habla con nadie pero dibuja a sus compañeros, y una chica descubre por qué",
+   "claves": "alumno nuevo colegio Trujillo dibujo cuaderno amistad quinto de secundaria secreto novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Allison",
+    "Luciano"
+   ],
+   "lugar": "un colegio de Trujillo",
+   "narracion": "El chico nuevo llegó a quinto de secundaria a mitad de año. No hablaba con nadie, pero dibujaba a todos en su cuaderno.",
+   "dialogos": [
+    [
+     "A",
+     "Hola. Soy Allison. ¿Por qué me dibujaste en tu cuaderno?"
+    ],
+    [
+     "B",
+     "Perdón. Dibujo a la gente que me cae bien."
+    ],
+    [
+     "A",
+     "Si no hablas con nadie, ¿cómo sabes quién te cae bien?"
+    ],
+    [
+     "B",
+     "Por cómo tratan a los demás cuando nadie los ve."
+    ],
+    [
+     "A",
+     "Eso es raro… pero bonito."
+    ],
+    [
+     "B",
+     "¿Quieres ver los otros dibujos?"
+    ]
+   ],
+   "giro": "En la última página estaba Allison de niña, con el uniforme de su primer colegio. Ella nunca lo había conocido."
+  },
+  {
+   "id": "la-baterista-que-tocaba-cajon",
+   "idea": "nov-juvenil",
+   "titulo": "La baterista que tocaba cajón",
+   "tema": "banda del colegio",
+   "descripcion": "La banda del colegio no tiene baterista y convence a una compañera que solo sabe tocar cajón",
+   "claves": "banda del colegio música batería cajón festival ensayo festejo escolares novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Gerald",
+    "Kimberly"
+   ],
+   "lugar": "la sala de música del colegio",
+   "narracion": "La banda del colegio tenía tres guitarras y ningún baterista. Faltaban dos semanas para el festival.",
+   "dialogos": [
+    [
+     "A",
+     "Kimberly, tú tocas cajón en las fiestas familiares, ¿no?"
+    ],
+    [
+     "B",
+     "Cajón sí. Batería nunca."
+    ],
+    [
+     "A",
+     "Es casi lo mismo. Más tambores y menos sentarse encima."
+    ],
+    [
+     "B",
+     "¿Y si me equivoco frente a todo el colegio?"
+    ],
+    [
+     "A",
+     "Entonces nos equivocamos todos juntos. Así suena mejor."
+    ],
+    [
+     "B",
+     "Está bien. Pero tocamos un festejo."
+    ]
+   ],
+   "giro": "En el ensayo general, un director de orquesta los escuchaba en silencio detrás de la puerta."
+  },
+  {
+   "id": "la-rifa-del-viaje-de-promocion",
+   "idea": "nov-juvenil",
+   "titulo": "La rifa del viaje de promoción",
+   "tema": "viaje de promoción",
+   "descripcion": "Un alumno no puede pagar el viaje de promoción y su salón organiza una rifa para que vaya",
+   "claves": "viaje de promoción rifa salón compañeros Cusco colegio amistad solidaridad novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Alessandra",
+    "Marcelo"
+   ],
+   "lugar": "el salón de quinto de secundaria",
+   "narracion": "El viaje de promoción a Cusco era el sueño de todo el salón. Pero Marcelo no tenía cómo pagarlo.",
+   "dialogos": [
+    [
+     "A",
+     "Marcelo, ¿por qué no te inscribiste en el viaje?"
+    ],
+    [
+     "B",
+     "Porque en mi casa hay otras prioridades, Ale."
+    ],
+    [
+     "A",
+     "Hagamos una rifa. Todo el salón puede ayudar."
+    ],
+    [
+     "B",
+     "No quiero que me tengan lástima."
+    ],
+    [
+     "A",
+     "No es lástima. Tú nos salvaste en todos los exámenes de mate."
+    ],
+    [
+     "B",
+     "Bueno… pero que la rifa sea de algo bonito."
+    ]
+   ],
+   "giro": "La rifa juntó el doble. Marcelo viajó… y con lo que sobró, viajó también la auxiliar que nunca había ido a Cusco."
+  },
+  {
+   "id": "una-sola-vacante-para-los-dos",
+   "idea": "nov-juvenil",
+   "titulo": "Una sola vacante para los dos",
+   "tema": "examen de admisión",
+   "descripcion": "Dos amigos estudian juntos para el examen de admisión a medicina y prometen celebrar si ingresan",
+   "claves": "examen de admisión universidad medicina academia preuniversitaria amigos estudio resultados novela juvenil colegio adolescentes escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Brenda",
+    "Steven"
+   ],
+   "lugar": "una academia preuniversitaria",
+   "narracion": "Brenda y Steven estudiaban juntos para el examen de admisión. Solo había veinte vacantes para medicina.",
+   "dialogos": [
+    [
+     "A",
+     "Steven, si los dos ingresamos, celebramos con pollo a la brasa."
+    ],
+    [
+     "B",
+     "¿Y si solo ingresa uno?"
+    ],
+    [
+     "A",
+     "El que ingresa invita, y el otro vuelve a intentarlo."
+    ],
+    [
+     "B",
+     "Trato hecho. Ahora, ¿cuánto es la derivada de esto?"
+    ],
+    [
+     "A",
+     "No sé. Pero sé quién nos puede explicar."
+    ],
+    [
+     "B",
+     "¿La profe de la academia? Cobra extra."
+    ],
+    [
+     "A",
+     "No. Mi abuelita. Fue profesora de matemática treinta años."
+    ]
+   ],
+   "giro": "El día de los resultados abrieron la lista juntos… y solo encontraron uno de sus nombres."
+  },
+  {
+   "id": "el-zapateo-del-aniversario",
+   "idea": "nov-juvenil",
+   "titulo": "El zapateo del aniversario",
+   "tema": "baile del aniversario",
+   "descripcion": "Un alumno tímido debe bailar huaylarsh en el aniversario del colegio y se queda sin música en plena función",
+   "claves": "aniversario del colegio baile huaylarsh zapateo danza tímido Tacna patio novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Abril",
+    "Jairo"
+   ],
+   "lugar": "el patio de un colegio en Tacna",
+   "narracion": "Para el aniversario del colegio, el salón de Abril tenía que bailar huaylarsh. Jairo nunca había bailado en público.",
+   "dialogos": [
+    [
+     "A",
+     "Jairo, el zapateo es así: fuerte, como si quisieras despertar la tierra."
+    ],
+    [
+     "B",
+     "Si zapateo más fuerte, se cae el patio."
+    ],
+    [
+     "A",
+     "Esa es la idea. Que se sienta."
+    ],
+    [
+     "B",
+     "Me da vergüenza. Todos van a mirar."
+    ],
+    [
+     "A",
+     "Todos van a mirar al grupo. Y tú eres parte del grupo."
+    ],
+    [
+     "B",
+     "Entonces no me sueltes en la vuelta."
+    ]
+   ],
+   "giro": "En plena presentación se fue la música. Jairo siguió zapateando solo… y todo el colegio lo acompañó con palmas."
+  },
+  {
+   "id": "la-olimpiada-de-matematica",
+   "idea": "nov-juvenil",
+   "titulo": "La olimpiada de matemática",
+   "tema": "olimpiada escolar",
+   "descripcion": "Dos alumnos de un colegio público de Juliaca llegan a la olimpiada nacional de matemática sin que nadie apueste por ellos",
+   "claves": "olimpiada de matemática concurso colegio público Juliaca alumnos problema nacional novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Leonardo",
+    "Mayra"
+   ],
+   "lugar": "un colegio público de Juliaca",
+   "narracion": "Leonardo y Mayra representaban a su colegio en la olimpiada nacional de matemática. Nadie esperaba nada de ellos.",
+   "dialogos": [
+    [
+     "A",
+     "Los otros colegios llegaron con profesores particulares."
+    ],
+    [
+     "B",
+     "Y nosotros con el cuaderno de la profe Elisa y mucho frío."
+    ],
+    [
+     "A",
+     "¿Te acuerdas del problema de las llamas que no salía?"
+    ],
+    [
+     "B",
+     "Lo resolví en el bus. La respuesta era siete."
+    ],
+    [
+     "A",
+     "¡Siete! Ese mismo problema está en el examen."
+    ],
+    [
+     "B",
+     "Entonces respira. Ya lo resolvimos una vez."
+    ]
+   ],
+   "giro": "Al leer los resultados, el presentador hizo una pausa larga… y nombró a un colegio de Juliaca."
+  },
+  {
+   "id": "la-capsula-del-tiempo-bajo-el-cipres",
+   "idea": "nov-juvenil",
+   "titulo": "La cápsula del tiempo bajo el ciprés",
+   "tema": "diario escondido",
+   "descripcion": "Una alumna encuentra en la biblioteca el diario de una estudiante de hace treinta años con una cápsula enterrada",
+   "claves": "diario biblioteca cápsula del tiempo colegio ciprés patio secreto directora escolares novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Gabriela",
+    "Santiago"
+   ],
+   "lugar": "la biblioteca del colegio",
+   "narracion": "Detrás de un estante, Gabriela encontró el diario de una alumna de hace treinta años. Le pidió ayuda a Santiago.",
+   "dialogos": [
+    [
+     "A",
+     "Escucha: «Hoy enterré una cápsula del tiempo bajo el ciprés del patio»."
+    ],
+    [
+     "B",
+     "Ese ciprés todavía existe. Está junto a la cancha."
+    ],
+    [
+     "A",
+     "Dice que la abran «cuando alguien encuentre este diario»."
+    ],
+    [
+     "B",
+     "Ese alguien eres tú."
+    ],
+    [
+     "A",
+     "Necesitamos una pala y permiso del auxiliar."
+    ],
+    [
+     "B",
+     "La pala la consigo yo. El permiso lo pedimos juntos."
+    ]
+   ],
+   "giro": "En la cápsula había una foto de la alumna. Era la directora del colegio, cuando tenía quince años."
+  },
+  {
+   "id": "el-noveno-partido-de-voley",
+   "idea": "nov-juvenil",
+   "titulo": "El noveno partido de vóley",
+   "tema": "equipo de vóley escolar",
+   "descripcion": "El equipo de vóley del colegio perdió ocho partidos seguidos y la capitana convence a la mejor jugadora de no renunciar",
+   "claves": "vóley voleibol equipo colegio capitana partido coliseo Ica deporte escolar novela juvenil adolescentes amigos",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Luciana",
+    "Romina"
+   ],
+   "lugar": "el coliseo de un colegio en Ica",
+   "narracion": "El equipo de vóley del colegio perdió todos sus partidos. Luciana, la capitana, no se rendía. Romina, la mejor, quería renunciar.",
+   "dialogos": [
+    [
+     "B",
+     "Luciana, perdimos ocho partidos seguidos. Ya fue."
+    ],
+    [
+     "A",
+     "Perdimos ocho, pero cada vez por menos puntos."
+    ],
+    [
+     "B",
+     "Eso no sale en la tabla."
+    ],
+    [
+     "A",
+     "No, pero se nota en nosotras. Estamos mejorando."
+    ],
+    [
+     "B",
+     "¿Y si perdemos el noveno?"
+    ],
+    [
+     "A",
+     "Entonces habremos aprendido nueve veces. Quédate uno más."
+    ]
+   ],
+   "giro": "El noveno partido llegó al quinto set, empatado. Y el último saque le tocó a Romina."
+  },
+  {
+   "id": "el-principe-que-olvidaba-su-linea",
+   "idea": "nov-juvenil",
+   "titulo": "El príncipe que olvidaba su línea",
+   "tema": "obra de teatro escolar",
+   "descripcion": "Un alumno que actúa de príncipe en la obra del salón olvida su única línea cada vez que ve a su compañera",
+   "claves": "obra de teatro colegio actuación príncipe princesa auditorio Piura nervios novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Paolo",
+    "Antonella"
+   ],
+   "lugar": "el auditorio de un colegio en Piura",
+   "narracion": "Paolo tenía que actuar de príncipe en la obra del salón. Su problema: se olvidaba de todo cuando veía a Antonella.",
+   "dialogos": [
+    [
+     "A",
+     "Antonella, olvidé otra vez mi parte."
+    ],
+    [
+     "B",
+     "Solo es una línea: «Princesa, el reino es tuyo»."
+    ],
+    [
+     "A",
+     "Lo sé, lo sé. Pero cuando te miro, se me borra."
+    ],
+    [
+     "B",
+     "Entonces no me mires. Mira al público."
+    ],
+    [
+     "A",
+     "Al público le tengo más miedo."
+    ],
+    [
+     "B",
+     "Entonces mírame, y di lo que sientas."
+    ]
+   ],
+   "giro": "En la función, Paolo improvisó. No dijo «el reino es tuyo». Dijo algo que dejó al auditorio en silencio."
+  },
+  {
+   "id": "el-celular-que-la-auxiliar-no-devolvia",
+   "idea": "nov-juvenil",
+   "titulo": "El celular que la auxiliar no devolvía",
+   "tema": "celular confiscado",
+   "descripcion": "A un alumno le confiscan el celular justo cuando espera la respuesta a una invitación a la fiesta de promoción",
+   "claves": "celular confiscado colegio auxiliar mensaje fiesta de promoción invitación escolares novela juvenil adolescentes amigos escolar",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Dylan",
+    "Auxiliar Carmela"
+   ],
+   "lugar": "la oficina de la auxiliar",
+   "narracion": "A Dylan le confiscaron el celular en plena clase. El castigo no le importaba: le importaba lo que tenía en pantalla.",
+   "dialogos": [
+    [
+     "B",
+     "Dylan, puedes recoger tu celular al final de la semana."
+    ],
+    [
+     "A",
+     "¡No, por favor! Tengo que ver un mensaje importante."
+    ],
+    [
+     "B",
+     "¿Más importante que la clase de historia?"
+    ],
+    [
+     "A",
+     "Es la respuesta a una pregunta que hice anoche."
+    ],
+    [
+     "B",
+     "¿Qué pregunta?"
+    ],
+    [
+     "A",
+     "Le pregunté a Sofía si quiere ir conmigo a la fiesta de promoción."
+    ]
+   ],
+   "giro": "La auxiliar miró la pantalla, sonrió y le devolvió el celular: «Esto tienes que verlo tú»."
+  },
+  {
+   "id": "el-huerto-abandonado-del-colegio",
+   "idea": "nov-juvenil",
+   "titulo": "El huerto abandonado del colegio",
+   "tema": "huerto escolar",
+   "descripcion": "Dos alumnos convierten el huerto abandonado del colegio en su proyecto de fin de año",
+   "claves": "huerto escolar colegio Tarapoto sembrar cocona ají charapita proyecto escolares novela juvenil adolescentes amigos",
+   "paleta": "pastel",
+   "musica": "pop",
+   "personajes": [
+    "Alexander",
+    "Nicole"
+   ],
+   "lugar": "un colegio en Tarapoto",
+   "narracion": "Nadie quería encargarse del huerto abandonado del colegio. Alexander y Nicole lo eligieron como proyecto de fin de año.",
+   "dialogos": [
+    [
+     "A",
+     "Aquí solo hay hierba mala y botellas."
+    ],
+    [
+     "B",
+     "Mi abuela dice que donde crece hierba mala, crece cualquier cosa."
+    ],
+    [
+     "A",
+     "Entonces sembremos cocona y ají charapita."
+    ],
+    [
+     "B",
+     "Y hagamos un cartel: «Prohibido pisar los sueños»."
+    ],
+    [
+     "A",
+     "Eso es muy cursi, Nicole."
+    ],
+    [
+     "B",
+     "Lo sé. Por eso me gusta."
+    ]
+   ],
+   "giro": "Tres meses después, el huerto dio tanto ají que la cafetería del colegio cambió su menú… y les propuso un trato."
+  },
+  {
+   "id": "mensaje-al-numero-equivocado",
+   "idea": "nov-chat",
+   "titulo": "Mensaje al número equivocado",
+   "tema": "número equivocado",
+   "descripcion": "Un chico recién llegado a Lima escribe por error a una desconocida pensando que es su mamá",
+   "claves": "número equivocado mensaje desconocido estudiante Andahuaylas Lima profesora chat historia por mensajes conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Delia",
+    "Número nuevo"
+   ],
+   "lugar": "un chat con un número desconocido",
+   "narracion": "Casi medianoche · un número que no tienes guardado",
+   "dialogos": [
+    [
+     "B",
+     "Mamá, ya llegué. Mañana te llamo."
+    ],
+    [
+     "A",
+     "Creo que te equivocaste de número. No soy tu mamá."
+    ],
+    [
+     "B",
+     "Perdón. Es mi primera noche en Lima y estoy nervioso."
+    ],
+    [
+     "A",
+     "Tranquilo. ¿De dónde vienes?"
+    ],
+    [
+     "B",
+     "De Andahuaylas. Vine a estudiar."
+    ],
+    [
+     "A",
+     "Bienvenido. Si no sabes cómo moverte, pregúntame."
+    ],
+    [
+     "B",
+     "Gracias. Usted escribe igualito que mi mamá."
+    ]
+   ],
+   "giro": "Al día siguiente, el chico entró a su primera clase… y la profesora era ella."
+  },
+  {
+   "id": "la-torta-en-el-chat-equivocado",
+   "idea": "nov-chat",
+   "titulo": "La torta en el chat equivocado",
+   "tema": "fiesta sorpresa",
+   "descripcion": "Unos primos organizan por chat la fiesta sorpresa de su tía y uno manda el mensaje al chat equivocado",
+   "claves": "fiesta sorpresa tía primos torta globos chat equivocado familia cumpleaños historia por mensajes conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Vanessa",
+    "Primo Lucho"
+   ],
+   "lugar": "el chat de los primos",
+   "narracion": "Chat de los primos · faltan dos horas para la fiesta sorpresa",
+   "dialogos": [
+    [
+     "A",
+     "¿Quién recoge la torta?"
+    ],
+    [
+     "B",
+     "Yo. Ya la tengo en el carro."
+    ],
+    [
+     "A",
+     "¿Y los globos?"
+    ],
+    [
+     "B",
+     "También. Y la tía no sospecha nada."
+    ],
+    [
+     "A",
+     "Perfecto. Le dijimos que veníamos a ayudarla a ordenar."
+    ],
+    [
+     "B",
+     "Ay, no."
+    ],
+    [
+     "A",
+     "¿Qué pasó?"
+    ],
+    [
+     "B",
+     "Me equivoqué de chat. Le mandé lo de la torta a la tía."
+    ]
+   ],
+   "giro": "La tía respondió al toque: «Ya me enteré de todo. La torta la quiero de chocolate»."
+  },
+  {
+   "id": "el-perro-que-compra-el-pan",
+   "idea": "nov-chat",
+   "titulo": "El perro que compra el pan",
+   "tema": "perro perdido",
+   "descripcion": "En el grupo de vecinos buscan a un perro que salió por la reja y resulta que fue a comprar pan",
+   "claves": "perro perdido mascota vecinos condominio grupo pan collar rojo tienda chat historia por mensajes conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Vecina del 4B",
+    "Vecino del 2A"
+   ],
+   "lugar": "el grupo de vecinos del condominio",
+   "narracion": "Grupo de vecinos · alguien dejó la reja abierta",
+   "dialogos": [
+    [
+     "A",
+     "¿Alguien ha visto a Canelo? Salió por la reja."
+    ],
+    [
+     "B",
+     "Hay un perro igualito en la tienda de la esquina."
+    ],
+    [
+     "A",
+     "¿Tiene collar rojo?"
+    ],
+    [
+     "B",
+     "Collar rojo y una bolsa de pan en la boca."
+    ],
+    [
+     "A",
+     "Ese es Canelo. Siempre lo mando a comprar."
+    ],
+    [
+     "B",
+     "¿Usted manda a su perro a comprar pan?"
+    ],
+    [
+     "A",
+     "Y nunca se equivoca con el vuelto."
+    ]
+   ],
+   "giro": "Ahora el condominio tiene una regla nueva: el perro del 4B hace las compras de todos."
+  },
+  {
+   "id": "el-primer-audio-de-la-abuela",
+   "idea": "nov-chat",
+   "titulo": "El primer audio de la abuela",
+   "tema": "abuela aprende a mandar audios",
+   "descripcion": "Una abuela aprende a mandar audios y el primero dura cuatro minutos sin que se entienda nada",
+   "claves": "abuela audio chat familia celular nieto rifa choclo tecnología mensajes historia por conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Abuela Julia",
+    "Fabio"
+   ],
+   "lugar": "el chat de la familia",
+   "narracion": "Chat de la familia · la abuela acaba de aprender a mandar audios",
+   "dialogos": [
+    [
+     "A",
+     "[Audio de cuatro minutos]"
+    ],
+    [
+     "B",
+     "Abuela, ese audio dura cuatro minutos y no se escucha nada."
+    ],
+    [
+     "A",
+     "Es que lo grabé con el celular en el bolsillo."
+    ],
+    [
+     "B",
+     "Se escucha la combi, la radio y a un señor vendiendo choclo."
+    ],
+    [
+     "A",
+     "Ese señor vende buen choclo. Te traje dos."
+    ],
+    [
+     "B",
+     "Abuela, ¿y qué querías decirnos en el audio?"
+    ],
+    [
+     "A",
+     "Ya no me acuerdo. Pero era importante."
+    ]
+   ],
+   "giro": "Diez minutos después llegó otro audio. Esta vez sí se oía: «¡Ganamos la canasta de la rifa del barrio!»."
+  },
+  {
+   "id": "el-paquete-que-maullaba",
+   "idea": "nov-chat",
+   "titulo": "El paquete que maullaba",
+   "tema": "paquete misterioso",
+   "descripcion": "Una hermana avisa por chat que llegó un paquete para su hermano, y el paquete se mueve",
+   "claves": "paquete sorpresa hermanos chat regalo gatito cumpleaños misterio mensajes historia por conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Melany",
+    "Ítalo"
+   ],
+   "lugar": "el chat de dos hermanos",
+   "narracion": "Chat entre hermanos · llegó un paquete a la casa",
+   "dialogos": [
+    [
+     "A",
+     "Ítalo, llegó un paquete a tu nombre. Es grande."
+    ],
+    [
+     "B",
+     "Yo no pedí nada."
+    ],
+    [
+     "A",
+     "Tiene una etiqueta: «No abrir hasta que llegue Ítalo»."
+    ],
+    [
+     "B",
+     "No lo abras. Llego en media hora."
+    ],
+    [
+     "A",
+     "Se está moviendo."
+    ],
+    [
+     "B",
+     "¿Cómo que se está moviendo?"
+    ],
+    [
+     "A",
+     "Y maúlla."
+    ]
+   ],
+   "giro": "Era un gatito con una nota: «Feliz cumpleaños. Cuídalo bien. Firma: alguien que te conoce desde el colegio»."
+  },
+  {
+   "id": "la-cita-a-ciegas-era-su-hermano",
+   "idea": "nov-chat",
+   "titulo": "La cita a ciegas era su hermano",
+   "tema": "cita a ciegas",
+   "descripcion": "Una joven cuenta por chat a su mejor amiga cómo va su cita a ciegas, hasta que descubre quién es él",
+   "claves": "cita a ciegas amigas chat restaurante hermano sorpresa comedia mensajes historia por conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Yomira",
+    "Karen"
+   ],
+   "lugar": "el chat de dos amigas",
+   "narracion": "Chat entre amigas · Yomira está en su primera cita a ciegas",
+   "dialogos": [
+    [
+     "A",
+     "Karen, ya llegó. Está en la mesa del fondo."
+    ],
+    [
+     "B",
+     "¿Y? ¿Cómo es? ¿Se parece a la foto?"
+    ],
+    [
+     "A",
+     "Se parece… a alguien que conozco."
+    ],
+    [
+     "B",
+     "¿Cómo se llama?"
+    ],
+    [
+     "A",
+     "Dice que se llama Raúl… y que tú eres su hermana."
+    ],
+    [
+     "B",
+     "¡¿Qué?! ¡Ese es mi hermano!"
+    ]
+   ],
+   "giro": "Karen dejó de escribir. Diez minutos después, Yomira la vio entrar al restaurante con cara de pocos amigos."
+  },
+  {
+   "id": "el-trabajo-grupal-de-veinte-paginas",
+   "idea": "nov-chat",
+   "titulo": "El trabajo grupal de veinte páginas",
+   "tema": "tarea grupal",
+   "descripcion": "En el grupo de un trabajo escolar nadie hizo su parte y la entrega es al día siguiente",
+   "claves": "tarea grupal trabajo en grupo chat colegio portada entrega historia estudiantes por mensajes conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Jefferson",
+    "Fátima"
+   ],
+   "lugar": "el grupo del trabajo de historia",
+   "narracion": "Grupo del trabajo de historia · la entrega es mañana",
+   "dialogos": [
+    [
+     "A",
+     "¿Alguien hizo su parte?"
+    ],
+    [
+     "B",
+     "Yo hice la portada."
+    ],
+    [
+     "A",
+     "¿Solo la portada?"
+    ],
+    [
+     "B",
+     "Es una portada muy bonita. Tiene brillos."
+    ],
+    [
+     "A",
+     "Fátima, son veinte páginas. Faltan diecinueve."
+    ],
+    [
+     "B",
+     "Tranquilo. Mi prima hizo este mismo trabajo el año pasado."
+    ],
+    [
+     "A",
+     "¿Y sacó buena nota?"
+    ],
+    [
+     "B",
+     "Sacó once. Pero tenía brillos."
+    ]
+   ],
+   "giro": "A medianoche, alguien más escribió: «Soy la profesora. Me agregaron por error. Los espero mañana temprano»."
+  },
+  {
+   "id": "el-vecino-del-302",
+   "idea": "nov-chat",
+   "titulo": "El vecino del 302",
+   "tema": "vecino misterioso",
+   "descripcion": "Un vecino que nunca sale de su departamento escribe porque el gato de su vecina está en su ventana",
+   "claves": "vecino misterioso departamento gato chat edificio sobre collar mensajes historia por conversación story",
+   "paleta": "tecno",
+   "musica": "misterio",
+   "personajes": [
+    "Sandra",
+    "Vecino del 302"
+   ],
+   "lugar": "un chat con el vecino del 302",
+   "narracion": "Chat con el vecino del 302 · desde que se mudó, nadie lo ha visto salir",
+   "dialogos": [
+    [
+     "B",
+     "Buenas noches. Perdón por escribirle. ¿Su gato se llama Tomás?"
+    ],
+    [
+     "A",
+     "Sí. ¿Por qué? ¿Está en su departamento?"
+    ],
+    [
+     "B",
+     "Está en mi ventana. Hace una hora que me mira."
+    ],
+    [
+     "A",
+     "Ay, perdón. ¿Puedo ir a recogerlo?"
+    ],
+    [
+     "B",
+     "Prefiero que no. No me gusta abrir la puerta."
+    ],
+    [
+     "A",
+     "¿Entonces cómo recupero a mi gato?"
+    ],
+    [
+     "B",
+     "Mándele un audio. Me hace caso cuando oye su voz."
+    ]
+   ],
+   "giro": "Sandra mandó el audio. Un minuto después, Tomás volvió… con un sobre atado al collar."
+  },
+  {
+   "id": "cinco-primos-con-poncho-rojo",
+   "idea": "nov-chat",
+   "titulo": "Cinco primos con poncho rojo",
+   "tema": "primo de visita",
+   "descripcion": "Una tía le pide por chat a su sobrino que recoja del terminal a un primo que llega de provincia",
+   "claves": "primo visita terminal tía sobrino Moquegua paltas poncho chat familia historia por mensajes conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Tía Rebeca",
+    "Jair"
+   ],
+   "lugar": "el chat con la tía Rebeca",
+   "narracion": "Chat con la tía Rebeca · el primo de provincia llega mañana",
+   "dialogos": [
+    [
+     "A",
+     "Jair, mañana llega tu primo de Moquegua. Recógelo del terminal."
+    ],
+    [
+     "B",
+     "Claro, tía. ¿Cómo lo reconozco?"
+    ],
+    [
+     "A",
+     "Fácil. Lleva una caja de paltas y un poncho rojo."
+    ],
+    [
+     "B",
+     "Tía, hay cinco personas con caja de paltas y poncho rojo."
+    ],
+    [
+     "A",
+     "Es el que está sonriendo."
+    ],
+    [
+     "B",
+     "Todos están sonriendo."
+    ],
+    [
+     "A",
+     "Entonces grita «¡primo!» y mira quién voltea."
+    ]
+   ],
+   "giro": "Jair gritó «¡primo!». Voltearon los cinco… y los cinco eran sus primos."
+  },
+  {
+   "id": "el-celular-perdido-en-la-banca",
+   "idea": "nov-chat",
+   "titulo": "El celular perdido en la banca",
+   "tema": "celular encontrado",
+   "descripcion": "Una joven encuentra un celular en el parque y le escribe al dueño, que dice estar en la misma banca",
+   "claves": "celular perdido parque banca chat misterio mensaje llamada suspenso historia por mensajes conversación story",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "personajes": [
+    "Renata",
+    "Dueño"
+   ],
+   "lugar": "un chat con un celular perdido",
+   "narracion": "Renata encontró un celular en una banca del parque. Tenía un solo contacto: «Si me encuentras».",
+   "dialogos": [
+    [
+     "A",
+     "Hola. Encontré este celular en el parque. ¿Es tuyo?"
+    ],
+    [
+     "B",
+     "Sí. Gracias por escribir. ¿Dónde estás?"
+    ],
+    [
+     "A",
+     "En la banca frente a la pileta."
+    ],
+    [
+     "B",
+     "Qué raro. Yo también estoy en esa banca."
+    ],
+    [
+     "A",
+     "Aquí no hay nadie más."
+    ],
+    [
+     "B",
+     "Mira debajo de la banca."
+    ]
+   ],
+   "giro": "Debajo había otro celular, sonando. En la pantalla decía: «Llamada de Renata»."
+  },
+  {
+   "id": "la-foto-borrosa-sobre-el-cerro",
+   "idea": "nov-chat",
+   "titulo": "La foto borrosa sobre el cerro",
+   "tema": "ovni en el grupo de primos",
+   "descripcion": "Un primo manda de madrugada al grupo una foto borrosa de lo que jura que es una nave sobre el cerro",
+   "claves": "ovni nave luces foto borrosa cerro primos grupo chat madrugada humor historia por mensajes conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Andy",
+    "Zoe"
+   ],
+   "lugar": "el grupo de los primos",
+   "narracion": "Grupo de los primos · Andy mandó una foto de madrugada",
+   "dialogos": [
+    [
+     "A",
+     "MIREN ESTO. Lo vi sobre el cerro."
+    ],
+    [
+     "B",
+     "Andy, es una mancha."
+    ],
+    [
+     "A",
+     "Es una nave. Tiene luces de colores."
+    ],
+    [
+     "B",
+     "Es un foco. Se ve el cable."
+    ],
+    [
+     "A",
+     "Un cable… que sube al cielo."
+    ],
+    [
+     "B",
+     "Es el poste de la esquina. Vete a dormir."
+    ],
+    [
+     "A",
+     "Entonces explica por qué el poste se está moviendo."
+    ]
+   ],
+   "giro": "Zoe se asomó a su ventana. El poste de su esquina tampoco estaba."
+  },
+  {
+   "id": "cuanto-es-un-chorrito-mama",
+   "idea": "nov-chat",
+   "titulo": "¿Cuánto es un chorrito, mamá?",
+   "tema": "receta por chat",
+   "descripcion": "Una hija intenta cocinar su primer lomo saltado sola y le pide a su mamá las medidas por chat",
+   "claves": "receta chat mamá hija lomo saltado cocinar sillao medidas cocina mensajes historia por conversación story",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "personajes": [
+    "Mamá Lidia",
+    "Alondra"
+   ],
+   "lugar": "el chat con mamá",
+   "narracion": "Chat con mamá · Alondra intenta cocinar sola su primer lomo saltado",
+   "dialogos": [
+    [
+     "B",
+     "Mamá, ¿cuánto sillao le pongo al lomo?"
+    ],
+    [
+     "A",
+     "Un chorrito."
+    ],
+    [
+     "B",
+     "¿Cuánto es un chorrito?"
+    ],
+    [
+     "A",
+     "Lo que sea necesario."
+    ],
+    [
+     "B",
+     "Mamá, necesito números."
+    ],
+    [
+     "A",
+     "Hija, la cocina no es matemática. Es corazón."
+    ],
+    [
+     "B",
+     "Mi corazón le echó medio frasco. ¿Está bien?"
+    ]
+   ],
+   "giro": "Mamá dejó de escribir. Diez minutos después tocaron la puerta: llegó con una olla de arroz y su delantal."
+  }
+ ]
+}

@@ -1,0 +1,2268 @@
+{
+ "categoria": "educativo",
+ "semillas": [
+  {
+   "id": "que-es-la-inflacion",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es la inflación?",
+   "tema": "la inflación",
+   "descripcion": "Explicación simple de la inflación, por qué suben los precios y cómo afecta tu bolsillo",
+   "claves": "inflación precios subida economía poder adquisitivo sueldo ipc qué es explicar",
+   "paleta": "oro",
+   "pasos": [
+    "La idea|Es la subida general y sostenida de los precios en un país.",
+    "Un ejemplo|Si un producto cuesta S/ 10 y al año siguiente S/ 11, subió 10 %.",
+    "Por qué pasa|Más dinero o demanda que productos, o costos que suben, como el combustible.",
+    "Cómo te afecta|Con el mismo sueldo compras menos cosas.",
+    "Quién la mide|En el Perú, el INEI calcula cada mes el índice de precios al consumidor.",
+    "Cómo protegerte|Ahorra en productos que paguen un interés mayor que la inflación."
+   ],
+   "cierre": "Entenderla te ayuda a decidir mejor."
+  },
+  {
+   "id": "que-es-el-interes-compuesto",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es el interés compuesto?",
+   "tema": "el interés compuesto",
+   "descripcion": "Cómo los intereses generan más intereses con el tiempo, en tus ahorros y en tus deudas",
+   "claves": "interés compuesto ahorro inversión intereses tiempo crecimiento finanzas qué es",
+   "paleta": "oro",
+   "pasos": [
+    "La idea|Ganas intereses sobre tu dinero y también sobre los intereses ya ganados.",
+    "Un ejemplo|S/ 1000 al 10 % anual: el año 1 llegan a S/ 1100 y el año 2 a S/ 1210.",
+    "El tiempo manda|Mientras más años pasan, más crece la bola de nieve.",
+    "También en deudas|Una deuda que no pagas crece igual, pero en tu contra.",
+    "La lección|Ahorra temprano y paga tus deudas rápido."
+   ],
+   "cierre": "El tiempo es tu mejor aliado."
+  },
+  {
+   "id": "que-es-la-fotosintesis",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es la fotosíntesis?",
+   "tema": "la fotosíntesis",
+   "descripcion": "Cómo las plantas fabrican su alimento con luz, agua y aire, y por qué nos da oxígeno",
+   "claves": "fotosíntesis plantas clorofila luz oxígeno dióxido de carbono biología ciencia qué es",
+   "paleta": "selva",
+   "pasos": [
+    "La idea|Es el proceso con que las plantas fabrican su alimento usando la luz.",
+    "Ingredientes|Luz del sol, agua de las raíces y dióxido de carbono del aire.",
+    "Dónde ocurre|En las hojas, gracias a la clorofila, que les da el color verde.",
+    "Lo que produce|Azúcar para la planta y oxígeno que respiramos.",
+    "Por qué importa|Sostiene casi toda la vida del planeta."
+   ],
+   "cierre": "Gracias a las plantas respiramos."
+  },
+  {
+   "id": "que-es-un-algoritmo",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es un algoritmo?",
+   "tema": "un algoritmo",
+   "descripcion": "Qué es un algoritmo explicado con una receta de cocina y cómo lo usan las computadoras",
+   "claves": "algoritmo programación pasos computadora lógica informática apps qué es explicar",
+   "paleta": "tecno",
+   "pasos": [
+    "La idea|Una serie de pasos ordenados para resolver un problema.",
+    "En tu cocina|Una receta es un algoritmo: ingredientes, pasos y resultado.",
+    "En la computadora|Los programas siguen algoritmos para ordenar, buscar o calcular.",
+    "Entrada y salida|Recibe datos, los procesa y entrega un resultado.",
+    "En tus apps|Deciden qué video o qué producto te muestran."
+   ],
+   "cierre": "Pasos claros, resultados claros."
+  },
+  {
+   "id": "que-es-la-nube",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es la nube?",
+   "tema": "la nube",
+   "descripcion": "Qué significa guardar archivos en la nube, dónde están de verdad y qué cuidados tener",
+   "claves": "nube cloud almacenamiento internet servidores respaldo archivos fotos qué es",
+   "paleta": "tecno",
+   "pasos": [
+    "La idea|Guardar y usar archivos o programas en servidores a los que llegas por internet.",
+    "Un ejemplo|Tus fotos respaldadas se ven también en otro celular.",
+    "Ventajas|Entras desde cualquier lugar y no pierdes todo si se malogra tu equipo.",
+    "Cuidados|Necesitas internet y una contraseña fuerte.",
+    "Dónde está|En centros de datos con miles de computadoras."
+   ],
+   "cierre": "La nube tiene los pies en la tierra."
+  },
+  {
+   "id": "que-es-la-inteligencia-artificial",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es la inteligencia artificial?",
+   "tema": "la inteligencia artificial",
+   "descripcion": "Explicación clara de qué es la IA, cómo aprende, qué puede hacer y qué no",
+   "claves": "inteligencia artificial ia qué es aprendizaje automático modelos datos tecnología explicar",
+   "paleta": "tecno",
+   "pasos": [
+    "La idea|Programas que aprenden patrones de los datos para hacer tareas que parecen inteligentes.",
+    "Cómo aprende|Ve muchísimos ejemplos y ajusta sus respuestas.",
+    "Ejemplos|Traductores, reconocimiento de voz y asistentes que escriben.",
+    "Lo que no es|No piensa ni siente como una persona.",
+    "Úsala bien|Revisa sus respuestas: puede equivocarse."
+   ],
+   "cierre": "Herramienta poderosa, criterio humano."
+  },
+  {
+   "id": "que-es-la-huella-de-carbono",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es la huella de carbono?",
+   "tema": "la huella de carbono",
+   "descripcion": "Qué mide la huella de carbono, de dónde sale y cómo puedes reducir la tuya",
+   "claves": "huella de carbono medio ambiente cambio climático gases efecto invernadero co2 reducir",
+   "paleta": "selva",
+   "pasos": [
+    "La idea|Es la cantidad de gases de efecto invernadero que generan tus actividades.",
+    "De dónde viene|Transporte, electricidad, comida y lo que compras.",
+    "Cómo se mide|En kilos o toneladas de dióxido de carbono equivalente.",
+    "Cómo reducirla|Camina, usa transporte público, ahorra luz y no desperdicies comida.",
+    "Por qué importa|Estos gases calientan el planeta."
+   ],
+   "cierre": "Pequeños cambios, gran impacto."
+  },
+  {
+   "id": "que-es-el-fenomeno-el-nino",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es el Fenómeno El Niño?",
+   "tema": "Fenómeno El Niño",
+   "descripcion": "Qué es El Niño, cómo se nota en la costa peruana y cómo prepararse ante sus efectos",
+   "claves": "fenómeno el niño costero lluvias huaicos mar caliente clima perú prevención enfen",
+   "paleta": "mar",
+   "pasos": [
+    "La idea|Un calentamiento anormal del mar en el océano Pacífico ecuatorial.",
+    "Cómo se nota|En la costa peruana sube la temperatura del mar y del aire.",
+    "Efectos|Lluvias fuertes en el norte, huaicos y cambios en la pesca.",
+    "Quién lo vigila|La comisión ENFEN emite los comunicados oficiales en el Perú.",
+    "Prepárate|Limpia techos y desagües y ten lista tu mochila de emergencia."
+   ],
+   "cierre": "Infórmate solo por fuentes oficiales."
+  },
+  {
+   "id": "que-es-el-igv",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es el IGV?",
+   "tema": "el IGV",
+   "descripcion": "Qué es el Impuesto General a las Ventas en el Perú, cuál es su tasa y cómo funciona",
+   "claves": "igv impuesto general a las ventas 18 sunat tributos crédito fiscal factura boleta perú",
+   "paleta": "sobrio",
+   "pasos": [
+    "La idea|Es el Impuesto General a las Ventas de bienes y servicios en el Perú.",
+    "La tasa|La tasa general es 18 %, que incluye el Impuesto de Promoción Municipal.",
+    "Quién lo paga|El consumidor final, dentro del precio.",
+    "Quién lo declara|Las empresas lo cobran y lo declaran a la SUNAT cada mes.",
+    "Crédito fiscal|La empresa resta el IGV de sus compras del IGV de sus ventas."
+   ],
+   "cierre": "Pide siempre tu comprobante."
+  },
+  {
+   "id": "que-es-el-ruc",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es el RUC?",
+   "tema": "el RUC",
+   "descripcion": "Qué es el Registro Único de Contribuyentes, cómo se compone y para qué lo necesitas",
+   "claves": "ruc registro único de contribuyentes sunat negocio formalizar emprendedor facturar",
+   "paleta": "sobrio",
+   "pasos": [
+    "La idea|Registro Único de Contribuyentes: tu número ante la SUNAT.",
+    "Cómo es|Tiene 11 dígitos.",
+    "Personas y empresas|El de una persona con DNI suele empezar con 10; el de una empresa, con 20.",
+    "Para qué sirve|Para emitir comprobantes y cumplir tus obligaciones tributarias.",
+    "Cómo sacarlo|Por internet o en un centro de servicios de la SUNAT, con tu DNI."
+   ],
+   "cierre": "Formaliza tu negocio con orden."
+  },
+  {
+   "id": "que-es-el-phishing",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es el phishing?",
+   "tema": "el phishing",
+   "descripcion": "Cómo funcionan los engaños para robar tus claves por correo, SMS o chat y cómo evitarlos",
+   "claves": "phishing estafa fraude correo sms enlace falso robo de datos banco seguridad",
+   "paleta": "noche",
+   "musica": "suspenso",
+   "pasos": [
+    "La idea|Un engaño para robar tus datos haciéndose pasar por un banco o empresa.",
+    "Cómo llega|Correos, SMS o mensajes con enlaces urgentes.",
+    "Señales|Urgencia, errores, premios inesperados y enlaces raros.",
+    "Qué hacer|No hagas clic: entra tú mismo a la web o a la app oficial.",
+    "Si caíste|Cambia tu clave y llama a tu banco de inmediato."
+   ],
+   "cierre": "Desconfía antes de hacer clic."
+  },
+  {
+   "id": "que-es-la-biodiversidad",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es la biodiversidad?",
+   "tema": "la biodiversidad",
+   "descripcion": "Qué significa biodiversidad, por qué el Perú es megadiverso y cómo cuidarla",
+   "claves": "biodiversidad megadiverso especies ecosistemas naturaleza perú fauna flora",
+   "paleta": "selva",
+   "musica": "andino",
+   "pasos": [
+    "La idea|La variedad de seres vivos: plantas, animales, hongos y microorganismos.",
+    "Tres niveles|Genes, especies y ecosistemas.",
+    "El Perú|Es uno de los países megadiversos del mundo.",
+    "Ejemplos|Miles de variedades de papa, aves amazónicas y peces del mar frío.",
+    "Cómo cuidarla|No compres fauna silvestre y respeta las áreas protegidas."
+   ],
+   "cierre": "Cuidarla es cuidar nuestro futuro."
+  },
+  {
+   "id": "que-es-el-friaje",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es el friaje?",
+   "tema": "el friaje",
+   "descripcion": "Qué es el friaje en la selva peruana, en qué se diferencia de las heladas y cómo protegerse",
+   "claves": "friaje heladas frío selva sierra senamhi clima invierno perú abrigo",
+   "paleta": "selva",
+   "pasos": [
+    "La idea|Un descenso brusco de temperatura en la selva por aire frío que llega del sur.",
+    "Cuándo|Suele ocurrir entre mayo y setiembre, en el invierno del hemisferio sur.",
+    "Efectos|Frío, viento y lluvias en zonas acostumbradas al calor.",
+    "No es una helada|La helada es el frío extremo de las noches en la sierra alta.",
+    "Prepárate|Abriga a niños y adultos mayores y sigue los avisos del SENAMHI."
+   ],
+   "cierre": "Abrígate y cuida a los tuyos."
+  },
+  {
+   "id": "que-es-la-anemia",
+   "idea": "edu-que-es",
+   "titulo": "¿Qué es la anemia?",
+   "tema": "la anemia",
+   "descripcion": "Explicación general de la anemia, sus señales y alimentos con hierro, con orientación a consultar",
+   "claves": "anemia hierro hemoglobina cansancio alimentación niños sangrecita menestras salud",
+   "paleta": "pastel",
+   "pasos": [
+    "La idea|Es la falta de glóbulos rojos o de hemoglobina, que llevan el oxígeno.",
+    "Señales|Cansancio, palidez y dificultad para concentrarse.",
+    "Una causa común|La falta de hierro en la alimentación.",
+    "Alimentos con hierro|Sangrecita, hígado, bazo, menestras y verduras de hoja verde.",
+    "Ayuda extra|Acompaña las comidas con cítricos para absorber mejor el hierro.",
+    "Diagnóstico|Solo un análisis de sangre lo confirma: acude a tu centro de salud."
+   ],
+   "cierre": "Consulta siempre a un profesional de salud."
+  },
+  {
+   "id": "como-funciona-un-panel-solar",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona un panel solar?",
+   "tema": "panel solar",
+   "descripcion": "Cómo un panel solar convierte la luz del sol en electricidad para tu casa",
+   "claves": "panel solar energía solar fotovoltaica celdas silicio inversor batería electricidad",
+   "pasos": [
+    "La luz llega|El sol envía energía en forma de luz.",
+    "Celdas de silicio|Al recibir luz, liberan electrones.",
+    "Corriente continua|Ese movimiento de electrones es electricidad.",
+    "Inversor|Convierte la corriente continua en alterna para tu casa.",
+    "Batería opcional|Guarda energía para usarla de noche."
+   ],
+   "cierre": "Energía limpia desde el techo."
+  },
+  {
+   "id": "como-funciona-el-wifi",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona el wifi?",
+   "tema": "el wifi",
+   "descripcion": "Cómo viaja internet desde el router hasta tu celular por ondas de radio",
+   "claves": "wifi router ondas de radio internet inalámbrico señal antena conexión",
+   "pasos": [
+    "El router|Recibe internet por cable o por fibra.",
+    "Ondas de radio|Lo convierte en señales inalámbricas.",
+    "Tu equipo|El celular o la laptop capta la señal con su antena.",
+    "Ida y vuelta|Los datos viajan en paquetes en ambos sentidos.",
+    "Obstáculos|Paredes gruesas y metal debilitan la señal."
+   ],
+   "cierre": "Invisible, pero siempre trabajando."
+  },
+  {
+   "id": "como-funciona-la-refrigeradora",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona la refrigeradora?",
+   "tema": "la refrigeradora",
+   "descripcion": "Cómo la refrigeradora saca el calor de los alimentos con un gas refrigerante y un compresor",
+   "claves": "refrigeradora refrigerador nevera frío compresor refrigerante calor cocina",
+   "pasos": [
+    "Un gas especial|El refrigerante circula por tubos cerrados.",
+    "Absorbe calor|Adentro, al evaporarse, le roba calor a los alimentos.",
+    "El compresor|Lo comprime y lo calienta.",
+    "Suelta calor|En la rejilla de atrás, el calor sale al ambiente.",
+    "Ciclo sin fin|El refrigerante vuelve a enfriarse y repite el recorrido."
+   ],
+   "cierre": "Por eso la parte de atrás calienta."
+  },
+  {
+   "id": "como-funcionan-las-vacunas",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funcionan las vacunas?",
+   "tema": "las vacunas",
+   "descripcion": "Cómo las vacunas entrenan al sistema inmune para reconocer y combatir microbios",
+   "claves": "vacunas sistema inmune anticuerpos defensas inmunización salud prevención",
+   "pasos": [
+    "Entrenan al cuerpo|Muestran al sistema inmune una parte inofensiva del microbio.",
+    "Respuesta|El cuerpo fabrica defensas llamadas anticuerpos.",
+    "Memoria|Guarda células que recuerdan a ese microbio.",
+    "Si llega el real|Lo reconoce y lo combate más rápido.",
+    "Protección colectiva|Cuando muchos se vacunan, el microbio circula menos."
+   ],
+   "cierre": "Pregunta por tus vacunas en tu centro de salud."
+  },
+  {
+   "id": "como-funciona-el-corazon",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona el corazón?",
+   "tema": "el corazón",
+   "descripcion": "Cómo el corazón bombea la sangre con sus cuatro cavidades y sus válvulas",
+   "claves": "corazón circulación sangre aurículas ventrículos válvulas cuerpo humano biología",
+   "pasos": [
+    "Una bomba|El corazón es un músculo que bombea sangre.",
+    "Cuatro cavidades|Dos aurículas arriba y dos ventrículos abajo.",
+    "Lado derecho|Envía la sangre a los pulmones para recoger oxígeno.",
+    "Lado izquierdo|Bombea la sangre oxigenada a todo el cuerpo.",
+    "Válvulas|Se abren y cierran para que la sangre vaya en un solo sentido."
+   ],
+   "cierre": "Late unas 100 000 veces al día."
+  },
+  {
+   "id": "como-funciona-la-digestion",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona la digestión?",
+   "tema": "la digestión",
+   "descripcion": "El recorrido de los alimentos desde la boca hasta los intestinos, explicado paso a paso",
+   "claves": "digestión aparato digestivo estómago intestinos boca nutrientes cuerpo humano",
+   "pasos": [
+    "Boca|Masticas y la saliva empieza a deshacer los alimentos.",
+    "Esófago|Un tubo que lleva el bocado al estómago.",
+    "Estómago|Ácidos y enzimas lo convierten en una papilla.",
+    "Intestino delgado|Absorbe los nutrientes y los pasa a la sangre.",
+    "Intestino grueso|Recupera agua y forma los desechos."
+   ],
+   "cierre": "Mastica bien: ahí empieza todo."
+  },
+  {
+   "id": "como-funciona-una-hidroelectrica",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona una hidroeléctrica?",
+   "tema": "central hidroeléctrica",
+   "descripcion": "Cómo la fuerza del agua de un río se convierte en la electricidad que llega a tu casa",
+   "claves": "hidroeléctrica represa turbina generador electricidad energía agua río",
+   "pasos": [
+    "Represa|Acumula el agua de un río en altura.",
+    "Caída|El agua baja con fuerza por tuberías.",
+    "Turbina|El agua hace girar sus aspas.",
+    "Generador|Ese giro produce electricidad.",
+    "Red eléctrica|Viaja por cables de alta tensión hasta tu casa."
+   ],
+   "cierre": "El agua que da luz."
+  },
+  {
+   "id": "como-funciona-el-gps",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona el GPS?",
+   "tema": "el GPS",
+   "descripcion": "Cómo tu celular sabe dónde estás usando señales de satélites",
+   "claves": "gps satélites ubicación mapa navegación celular posición geolocalización",
+   "pasos": [
+    "Satélites|Decenas de satélites giran alrededor de la Tierra enviando señales.",
+    "Tu receptor|El celular recibe señales de varios a la vez.",
+    "Mide el tiempo|Calcula cuánto tardó cada señal en llegar.",
+    "Calcula tu posición|Con cuatro o más satélites sabe dónde estás.",
+    "El mapa|La app dibuja tu ubicación y la ruta."
+   ],
+   "cierre": "Ubicado en todo momento."
+  },
+  {
+   "id": "como-funciona-el-codigo-qr",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona un código QR?",
+   "tema": "el código QR",
+   "descripcion": "Cómo un código QR guarda información en cuadritos y cómo lo lee la cámara del celular",
+   "claves": "código qr escanear cámara cuadritos información enlace pagos lectura",
+   "pasos": [
+    "Cuadritos|Un patrón de módulos blancos y negros guarda los datos.",
+    "Tres esquinas|Los cuadros grandes ayudan a la cámara a ubicarlo y enderezarlo.",
+    "Lectura|La cámara capta la imagen y el programa la traduce.",
+    "Resiste daños|Aunque se manche un poco, se lee gracias a datos de respaldo.",
+    "Cuidado|Antes de abrir un enlace de un QR, revisa a dónde te lleva."
+   ],
+   "cierre": "Mucha información en un cuadradito."
+  },
+  {
+   "id": "como-funciona-la-olla-a-presion",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona la olla a presión?",
+   "tema": "olla a presión",
+   "descripcion": "Por qué la olla a presión cocina más rápido y cómo usarla con seguridad",
+   "claves": "olla a presión vapor temperatura cocinar rápido menestras altura cocina seguridad",
+   "pasos": [
+    "Tapa hermética|Cierra la olla y el vapor no escapa.",
+    "Sube la presión|El vapor atrapado aumenta la presión adentro.",
+    "Más temperatura|El agua hierve por encima de 100 °C, cerca de 120 °C.",
+    "Cocción rápida|Menestras y carnes se cocinan en mucho menos tiempo.",
+    "Válvula|Suelta el exceso de vapor; nunca la tapes ni abras la olla con presión."
+   ],
+   "cierre": "Gran aliada en la altura de los Andes."
+  },
+  {
+   "id": "como-funciona-el-microondas",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona el microondas?",
+   "tema": "el microondas",
+   "descripcion": "Cómo el horno microondas calienta los alimentos agitando sus moléculas de agua",
+   "claves": "microondas horno calentar comida ondas agua moléculas cocina metal",
+   "pasos": [
+    "Magnetrón|Es la pieza que produce las microondas.",
+    "Rebotan|Las paredes de metal las reflejan dentro del horno.",
+    "Agitan el agua|Las moléculas de agua del alimento vibran y se calientan.",
+    "Plato giratorio|Reparte el calor de forma más pareja.",
+    "Sin metal|El metal puede hacer chispas: no lo metas."
+   ],
+   "cierre": "Rápido, práctico y sin metales."
+  },
+  {
+   "id": "como-funciona-un-pago-con-qr",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funciona un pago con QR?",
+   "tema": "pagos con QR",
+   "descripcion": "Qué pasa por dentro cuando pagas escaneando un QR con una billetera digital o app del banco",
+   "claves": "pago qr billetera digital transferencia inmediata app banco celular cobrar negocio",
+   "paleta": "oro",
+   "pasos": [
+    "Cuenta vinculada|La app se conecta a tu cuenta bancaria o a un saldo propio.",
+    "Identificación|Cada comercio o persona se reconoce por su QR o su número.",
+    "La orden|Al pagar, la app envía una orden de transferencia.",
+    "Confirmación|El sistema verifica fondos y mueve el dinero en segundos.",
+    "Constancia|Ambos reciben el aviso con el número de operación."
+   ],
+   "cierre": "Revisa el nombre antes de pagar."
+  },
+  {
+   "id": "como-funcionan-los-sismos",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo se produce un sismo?",
+   "tema": "los sismos",
+   "descripcion": "Cómo el choque de las placas tectónicas frente al Perú produce los temblores",
+   "claves": "sismo terremoto temblor placas tectónicas nazca sudamericana perú ondas sísmicas",
+   "paleta": "sobrio",
+   "pasos": [
+    "Placas tectónicas|La corteza terrestre está dividida en placas que se mueven.",
+    "Frente al Perú|La placa de Nazca se mete por debajo de la Sudamericana.",
+    "Energía acumulada|Las placas se traban y acumulan tensión.",
+    "Ruptura|Cuando se liberan, la energía viaja en ondas.",
+    "Lo que sentimos|Esas ondas sacuden el suelo: eso es el sismo."
+   ],
+   "cierre": "Prepárate: ten tu plan familiar."
+  },
+  {
+   "id": "como-funcionan-los-andenes",
+   "idea": "edu-como-funciona",
+   "titulo": "¿Cómo funcionan los andenes?",
+   "tema": "los andenes",
+   "descripcion": "La ingeniería de los andenes andinos para cultivar en laderas, evitar la erosión y crear microclimas",
+   "claves": "andenes terrazas agricultura andina incas ingeniería ladera riego erosión historia perú",
+   "musica": "andino",
+   "pasos": [
+    "Escalones en la ladera|Muros de piedra crean terrazas planas en el cerro.",
+    "Evitan la erosión|Impiden que la lluvia arrastre la tierra.",
+    "Capas|Piedras abajo, grava al medio y tierra fértil arriba para drenar.",
+    "Microclima|Las piedras guardan calor de día y lo sueltan de noche.",
+    "Riego por canales|El agua baja de terraza en terraza."
+   ],
+   "cierre": "Ingeniería andina que aún funciona."
+  },
+  {
+   "id": "historia-de-la-papa",
+   "idea": "edu-linea-tiempo",
+   "titulo": "La papa: del Ande al mundo",
+   "tema": "historia de la papa",
+   "descripcion": "Línea de tiempo de la papa desde su domesticación en los Andes hasta la mesa de todo el mundo",
+   "claves": "historia papa domesticación andes titicaca chuño europa variedades nativas perú",
+   "musica": "andino",
+   "pasos": [
+    "Hace unos 8000 años|Pueblos andinos domestican la papa cerca del lago Titicaca.",
+    "Ingenio andino|Inventan el chuño: papa deshidratada con heladas y sol.",
+    "Siglo XVI|La papa cruza el océano y llega a Europa.",
+    "Siglos XVIII y XIX|Se vuelve alimento básico en muchos países.",
+    "Hoy|El Perú conserva miles de variedades nativas."
+   ],
+   "cierre": "Un regalo andino al mundo."
+  },
+  {
+   "id": "culturas-del-antiguo-peru",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Culturas del antiguo Perú en orden",
+   "tema": "culturas preincas",
+   "descripcion": "Recorrido por las principales culturas del antiguo Perú, desde Caral hasta los incas",
+   "claves": "culturas preincas caral chavín paracas nasca moche wari chimú incas historia perú",
+   "musica": "andino",
+   "pasos": [
+    "Caral|Hace unos 5000 años, una de las ciudades más antiguas de América.",
+    "Chavín|Centro ceremonial en los Andes, con cabezas clavas y galerías.",
+    "Paracas|Mantos tejidos de colores y cirugías de cráneo.",
+    "Nasca|Líneas gigantes en el desierto y acueductos subterráneos.",
+    "Moche|Cerámica que retrata la vida diaria y grandes templos de adobe.",
+    "Wari y Chimú|Wari creció en Ayacucho; Chimú tuvo su capital en Chan Chan.",
+    "Incas|Formaron el imperio más grande de la América antigua."
+   ],
+   "cierre": "Miles de años de historia viva."
+  },
+  {
+   "id": "historia-de-la-escritura",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Historia de la escritura",
+   "tema": "historia de la escritura",
+   "descripcion": "De las tablillas de arcilla a las pantallas: cómo evolucionó la forma de registrar ideas",
+   "claves": "historia escritura cuneiforme jeroglíficos alfabeto quipus imprenta libros",
+   "pasos": [
+    "Hace unos 5200 años|En Mesopotamia nace la escritura cuneiforme en tablillas de arcilla.",
+    "Egipto|Jeroglíficos tallados en piedra y escritos en papiro.",
+    "El alfabeto|Los fenicios usan pocos signos para representar sonidos.",
+    "En los Andes|Los incas registran datos en quipus de cuerdas y nudos.",
+    "Siglo XV|La imprenta de tipos móviles multiplica los libros en Europa.",
+    "Hoy|Escribimos en pantallas y compartimos al instante."
+   ],
+   "cierre": "Escribir cambió la historia."
+  },
+  {
+   "id": "historia-del-telefono",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Del teléfono de pared al celular",
+   "tema": "historia del teléfono",
+   "descripcion": "Línea de tiempo del teléfono, desde las centrales manuales hasta el celular con internet",
+   "claves": "historia teléfono celular móvil centrales operadoras evolución comunicación",
+   "pasos": [
+    "Siglo XIX|Se patenta el teléfono, que lleva la voz por cables.",
+    "Centrales manuales|Operadoras conectaban cada llamada a mano.",
+    "Discado|Llegan los teléfonos de disco y las centrales automáticas.",
+    "Años 70|Se hace la primera llamada desde un teléfono móvil portátil.",
+    "Siglo XXI|Celulares con internet, cámara y aplicaciones."
+   ],
+   "cierre": "De la pared a tu bolsillo."
+  },
+  {
+   "id": "historia-de-internet",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Breve historia de internet",
+   "tema": "historia de internet",
+   "descripcion": "Cómo nació y creció internet, desde una red de investigación hasta el celular",
+   "claves": "historia internet red web navegador tcp ip redes sociales evolución tecnología",
+   "paleta": "tecno",
+   "pasos": [
+    "1969|Una red de investigación conecta sus primeras computadoras.",
+    "Años 80|Se adopta un idioma común para las redes: el protocolo TCP/IP.",
+    "1989 a 1991|Nace la web, con páginas y enlaces.",
+    "Años 90|Llegan los navegadores, los buscadores y el correo para todos.",
+    "Años 2000|Banda ancha y redes sociales.",
+    "Hoy|Internet en el celular y en casi todo."
+   ],
+   "cierre": "Una red que nos conecta a todos."
+  },
+  {
+   "id": "historia-de-la-computadora",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Del ábaco a la laptop",
+   "tema": "historia de la computadora",
+   "descripcion": "Línea de tiempo de las máquinas de calcular hasta las computadoras actuales",
+   "claves": "historia computadora ábaco transistor microprocesador pc laptop informática evolución",
+   "paleta": "tecno",
+   "pasos": [
+    "El ábaco|Hace miles de años, el primer apoyo para calcular.",
+    "Siglo XVII|Máquinas mecánicas que suman y restan.",
+    "1946|Una computadora electrónica ocupa una sala entera.",
+    "1947|El transistor permite equipos más pequeños.",
+    "Años 70|El microprocesador abre paso a la computadora personal.",
+    "Hoy|Laptops, celulares y la nube."
+   ],
+   "cierre": "Del ábaco a tu bolsillo."
+  },
+  {
+   "id": "historia-del-cacao-y-el-chocolate",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Historia del cacao y el chocolate",
+   "tema": "historia del chocolate",
+   "descripcion": "Del cacao de la Amazonía a las barras de chocolate: una línea de tiempo",
+   "claves": "historia cacao chocolate amazonía mesoamérica europa azúcar cacao fino perú",
+   "pasos": [
+    "Hace más de 5000 años|En la Amazonía alta ya se usaba el cacao.",
+    "Mesoamérica|Se prepara como una bebida amarga y especiada.",
+    "Siglo XVI|Llega a Europa y se endulza con azúcar.",
+    "Siglo XIX|Aparecen el chocolate sólido y las barras.",
+    "Hoy|El Perú produce cacao fino y de aroma reconocido en el mundo."
+   ],
+   "cierre": "Del bosque a tu taza."
+  },
+  {
+   "id": "historia-de-la-bicicleta",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Historia de la bicicleta",
+   "tema": "historia de la bicicleta",
+   "descripcion": "Cómo evolucionó la bicicleta, desde la máquina de madera sin pedales hasta la eléctrica",
+   "claves": "historia bicicleta pedales cadena llantas ciclismo evolución transporte",
+   "pasos": [
+    "1817|Una máquina de madera sin pedales: se empujaba con los pies.",
+    "Década de 1860|Se ponen pedales en la rueda delantera.",
+    "Década de 1870|Biciclos con una rueda delantera enorme.",
+    "1885|La bicicleta de seguridad: ruedas iguales y cadena.",
+    "1888|Las llantas con aire hacen el viaje más cómodo.",
+    "Hoy|Bicicletas eléctricas y ciclovías en las ciudades."
+   ],
+   "cierre": "Dos ruedas que cambiaron el mundo."
+  },
+  {
+   "id": "historia-del-dinero",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Historia del dinero",
+   "tema": "historia del dinero",
+   "descripcion": "Del trueque a los pagos con QR: cómo cambió la forma de pagar",
+   "claves": "historia dinero trueque monedas billetes bancos tarjetas pagos digitales economía",
+   "paleta": "oro",
+   "pasos": [
+    "Trueque|Se intercambiaban productos directamente.",
+    "Dinero mercancía|Sal, conchas o semillas servían para pagar.",
+    "Primeras monedas|Hace unos 2600 años, en Asia Menor.",
+    "Papel moneda|Se difunde primero en China.",
+    "Bancos y tarjetas|Guardan el dinero y permiten pagar sin efectivo.",
+    "Hoy|Pagos con QR y transferencias al instante."
+   ],
+   "cierre": "El dinero cambia; el ahorro sigue."
+  },
+  {
+   "id": "historia-de-la-moneda-peruana",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Historia de la moneda peruana",
+   "tema": "moneda peruana",
+   "descripcion": "Del sol al inti, al nuevo sol y otra vez al sol: la línea de tiempo de nuestra moneda",
+   "claves": "historia moneda peruana sol inti nuevo sol sol de oro billetes economía perú",
+   "paleta": "oro",
+   "pasos": [
+    "1863|El sol se convierte en la moneda del Perú.",
+    "1931|Pasa a llamarse sol de oro.",
+    "1985|Llega el inti, en tiempos de inflación alta.",
+    "1991|Nace el nuevo sol: uno valía un millón de intis.",
+    "2015|Vuelve a llamarse simplemente sol.",
+    "Hoy|Monedas y billetes con varias medidas de seguridad."
+   ],
+   "cierre": "Conoce la historia de tu dinero."
+  },
+  {
+   "id": "historia-de-la-fotografia",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Historia de la fotografía",
+   "tema": "historia de la fotografía",
+   "descripcion": "Línea de tiempo de la fotografía, desde la cámara oscura hasta la cámara del celular",
+   "claves": "historia fotografía cámara oscura rollo película color digital celular",
+   "paleta": "noche",
+   "pasos": [
+    "Cámara oscura|Desde la antigüedad se proyectaban imágenes por un agujero.",
+    "Década de 1820|Se fija la fotografía más antigua que se conserva.",
+    "1839|Se presenta al público un proceso fotográfico práctico.",
+    "1888|El rollo de película y la cámara portátil acercan la foto a todos.",
+    "Siglo XX|Se populariza la fotografía a color.",
+    "Era digital|Las cámaras digitales y luego el celular lo cambian todo."
+   ],
+   "cierre": "Una imagen, mil recuerdos."
+  },
+  {
+   "id": "historia-de-los-juegos-olimpicos",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Historia de los Juegos Olímpicos",
+   "tema": "Juegos Olímpicos",
+   "descripcion": "De Olimpia en la antigua Grecia a los juegos modernos con atletas de todo el mundo",
+   "claves": "historia juegos olímpicos olimpiadas grecia olimpia atenas deporte atletas",
+   "musica": "epico",
+   "pasos": [
+    "776 a. C.|Primeros juegos registrados en Olimpia, Grecia.",
+    "Tregua|Durante los juegos se pedía detener las guerras.",
+    "Fines del siglo IV|Los juegos antiguos dejan de realizarse.",
+    "1896|Los juegos modernos renacen en Atenas.",
+    "Hoy|Atletas de casi todos los países compiten cada cuatro años."
+   ],
+   "cierre": "El deporte que une al mundo."
+  },
+  {
+   "id": "la-biblia-en-castellano",
+   "idea": "edu-linea-tiempo",
+   "titulo": "Cómo llegó la Biblia al castellano",
+   "tema": "la Biblia en castellano",
+   "descripcion": "Línea de tiempo de la Biblia, desde los textos originales hasta las traducciones al castellano",
+   "claves": "biblia historia traducción castellano español manuscritos imprenta fe escrituras",
+   "musica": "coral",
+   "pasos": [
+    "Textos originales|El Antiguo Testamento, sobre todo en hebreo; el Nuevo, en griego.",
+    "Traducciones antiguas|Se traduce al griego y luego al latín.",
+    "Edad Media|Copistas la reproducen a mano.",
+    "Siglo XV|La imprenta permite hacer muchas copias.",
+    "1569|Sale una Biblia completa en castellano traducida de los idiomas originales.",
+    "1602|Su revisión es la base de versiones muy leídas hasta hoy."
+   ],
+   "cierre": "Palabra que atraviesa los siglos."
+  },
+  {
+   "id": "volcan-de-bicarbonato",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Volcán de bicarbonato y vinagre",
+   "tema": "volcán casero",
+   "descripcion": "Experimento casero para niños: un volcán que hace erupción con bicarbonato y vinagre",
+   "claves": "volcán bicarbonato vinagre experimento casero niños reacción química espuma ciencia",
+   "pasos": [
+    "Arma el volcán|Pon un vaso dentro de un cerro de plastilina o arena.",
+    "Llena el cráter|Dos cucharadas de bicarbonato, unas gotas de detergente y colorante.",
+    "¡Erupción!|Vierte medio vaso de vinagre y aléjate un poco.",
+    "Qué pasó|El vinagre y el bicarbonato reaccionan y forman un gas que hace espuma.",
+    "Experimenta|Prueba con más o menos vinagre y compara."
+   ],
+   "cierre": "Ciencia con espuma."
+  },
+  {
+   "id": "arcoiris-de-azucar",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Arcoíris en un vaso",
+   "tema": "densidad con azúcar",
+   "descripcion": "Experimento de densidad: capas de agua con distinta cantidad de azúcar forman un arcoíris",
+   "claves": "arcoíris vaso densidad azúcar colorante capas experimento niños ciencia casera",
+   "pasos": [
+    "Prepara cuatro vasos|Con la misma cantidad de agua tibia.",
+    "Agrega azúcar|0, 2, 4 y 6 cucharadas, una cantidad distinta en cada vaso.",
+    "Ponle color|Un colorante diferente en cada uno; revuelve hasta disolver.",
+    "Arma las capas|En un vaso alto, vierte despacio con una cuchara, del más dulce al menos dulce.",
+    "Qué pasó|El agua con más azúcar es más densa y se queda abajo."
+   ],
+   "cierre": "Densidad en colores."
+  },
+  {
+   "id": "huevo-que-flota",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "El huevo que flota",
+   "tema": "huevo en agua salada",
+   "descripcion": "Experimento para niños: un huevo se hunde en agua dulce y flota en agua con sal",
+   "claves": "huevo flota agua sal densidad experimento niños ciencia flotar hundir",
+   "pasos": [
+    "Prueba en agua|Pon un huevo crudo en un vaso con agua: se hunde.",
+    "Agrega sal|Saca el huevo y disuelve varias cucharadas de sal.",
+    "Vuelve a probar|Pon el huevo otra vez: ahora flota.",
+    "Qué pasó|El agua salada es más densa y empuja el huevo hacia arriba.",
+    "Dato curioso|Por eso flotamos más fácil en el mar que en una piscina."
+   ],
+   "cierre": "La sal lo cambia todo."
+  },
+  {
+   "id": "germinar-frejol-en-algodon",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Mira crecer un frejol",
+   "tema": "germinación",
+   "descripcion": "Experimento escolar para ver cómo germina un frejol en un vaso con algodón húmedo",
+   "claves": "germinar frejol algodón semilla raíz tallo experimento niños colegio planta",
+   "paleta": "selva",
+   "pasos": [
+    "Prepara el vaso|Pon algodón húmedo en un vaso transparente.",
+    "Coloca los frejoles|Dos o tres, entre el algodón y la pared del vaso.",
+    "Luz y agua|Déjalo cerca de una ventana y mantén el algodón húmedo.",
+    "Observa|En pocos días sale la raíz y luego el tallo.",
+    "Anota|Dibuja y mide cada día cuánto crece."
+   ],
+   "cierre": "La vida empieza en una semilla."
+  },
+  {
+   "id": "globo-que-se-infla-solo",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "El globo que se infla solo",
+   "tema": "globo con bicarbonato",
+   "descripcion": "Experimento para niños: un globo se infla con el gas de bicarbonato y vinagre",
+   "claves": "globo inflar bicarbonato vinagre gas reacción experimento niños botella ciencia",
+   "pasos": [
+    "Prepara el globo|Con un embudo, mete dos cucharadas de bicarbonato.",
+    "Prepara la botella|Medio vaso de vinagre adentro.",
+    "Coloca el globo|Ajusta su boca a la botella sin dejar caer el polvo.",
+    "Levanta el globo|El bicarbonato cae al vinagre y el globo se infla.",
+    "Qué pasó|La reacción forma un gas que no tiene por dónde salir."
+   ],
+   "cierre": "Un gas que se ve trabajar."
+  },
+  {
+   "id": "leche-magica-de-colores",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Leche mágica de colores",
+   "tema": "leche y detergente",
+   "descripcion": "Experimento de colores que se mueven en un plato de leche al tocarlo con detergente",
+   "claves": "leche mágica colores detergente tensión superficial grasa experimento niños",
+   "pasos": [
+    "Leche en un plato|Leche entera que cubra el fondo.",
+    "Gotas de colores|Pon gotas de colorante en el centro.",
+    "Hisopo con jabón|Moja un hisopo en detergente líquido.",
+    "Toca el centro|Los colores se mueven y se mezclan como fuegos artificiales.",
+    "Qué pasó|El jabón rompe la tensión de la superficie y mueve la grasa de la leche."
+   ],
+   "cierre": "Arte con ciencia."
+  },
+  {
+   "id": "que-atrae-un-iman",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "¿Qué atrae un imán?",
+   "tema": "imanes",
+   "descripcion": "Juego de ciencia para descubrir qué objetos de la casa atrae un imán y cuáles no",
+   "claves": "imán magnetismo atraer metales hierro experimento niños clasificar ciencia",
+   "pasos": [
+    "Junta objetos|Clips, monedas, papel, lápiz, cuchara y tapitas.",
+    "Adivina|Antes de probar, anota cuáles crees que se pegarán.",
+    "Prueba|Acerca el imán a cada objeto.",
+    "Clasifica|Separa lo que se pega de lo que no.",
+    "Qué pasó|Los imanes atraen el hierro y algunos metales; no el plástico ni la madera."
+   ],
+   "cierre": "Fuerzas que no se ven."
+  },
+  {
+   "id": "lampara-de-lava-casera",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Lámpara de lava casera",
+   "tema": "lámpara de lava",
+   "descripcion": "Experimento con agua, aceite y una pastilla efervescente que hace burbujas de colores",
+   "claves": "lámpara de lava aceite agua colorante burbujas efervescente experimento niños",
+   "paleta": "neon",
+   "pasos": [
+    "Agua al fondo|Llena un cuarto de una botella con agua.",
+    "Aceite encima|Completa con aceite casi hasta arriba.",
+    "Colorante|Unas gotas atraviesan el aceite y tiñen el agua.",
+    "Burbujas|Con un adulto, echa un trozo de pastilla efervescente.",
+    "Qué pasó|El gas sube llevando agua de color y baja cuando escapa."
+   ],
+   "cierre": "Burbujas con ciencia."
+  },
+  {
+   "id": "colores-escondidos-del-plumon",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Los colores escondidos del plumón",
+   "tema": "cromatografía",
+   "descripcion": "Experimento de cromatografía: el agua separa los colores escondidos en la tinta negra",
+   "claves": "cromatografía plumón tinta colores papel filtro agua experimento niños",
+   "pasos": [
+    "Prepara el papel|Corta una tira de papel filtro o papel toalla.",
+    "Haz un punto|Con plumón negro al agua, a dos centímetros del borde.",
+    "Pon en agua|Mete la punta en un vaso con poquita agua, sin mojar el punto.",
+    "Espera|El agua sube por el papel y arrastra los colores.",
+    "Qué pasó|El negro es una mezcla y cada color viaja distinto."
+   ],
+   "cierre": "El negro esconde un arcoíris."
+  },
+  {
+   "id": "brujula-casera",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Haz una brújula casera",
+   "tema": "brújula casera",
+   "descripcion": "Cómo hacer una brújula con una aguja imantada que flota en un plato con agua",
+   "claves": "brújula casera aguja imán norte sur magnetismo tierra experimento niños",
+   "pasos": [
+    "Imanta la aguja|Con un adulto, frota una aguja con un imán 30 veces en el mismo sentido.",
+    "Haz una balsa|Pon la aguja sobre un corcho o una tapita de plástico.",
+    "Al agua|Hazla flotar en un plato con agua.",
+    "Observa|La aguja gira y se queda apuntando al norte y al sur.",
+    "Qué pasó|La Tierra es como un gran imán que orienta la aguja."
+   ],
+   "cierre": "Exploradores con ciencia."
+  },
+  {
+   "id": "telefono-de-vasos",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "Teléfono de vasos y pita",
+   "tema": "teléfono de vasos",
+   "descripcion": "Experimento de sonido: dos vasos unidos por una pita tensa transmiten la voz",
+   "claves": "teléfono vasos pita hilo sonido vibración experimento niños ciencia juego",
+   "musica": "infantil",
+   "pasos": [
+    "Agujerea los vasos|Un adulto hace un hoyo pequeño en la base de cada vaso.",
+    "Pasa la pita|Una pita larga, con un nudo dentro de cada vaso.",
+    "Estira|Cada uno se aleja hasta que la pita quede tensa.",
+    "Habla y escucha|Uno habla en su vaso y el otro pega el oído.",
+    "Qué pasó|El sonido viaja como vibración por la pita."
+   ],
+   "cierre": "Sonido que viaja por un hilo."
+  },
+  {
+   "id": "globo-con-electricidad-estatica",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "El globo que atrae papelitos",
+   "tema": "electricidad estática",
+   "descripcion": "Experimento de electricidad estática con un globo frotado en el cabello",
+   "claves": "electricidad estática globo cabello papelitos carga agua experimento niños",
+   "pasos": [
+    "Infla un globo|Y amárralo bien.",
+    "Frótalo|Contra tu cabello seco o una chompa de lana.",
+    "Papelitos|Acércalo a papelitos picados: saltan y se pegan.",
+    "Chorro de agua|Acércalo a un chorrito fino del caño: se curva.",
+    "Qué pasó|El frote carga el globo de electricidad y atrae otras cosas."
+   ],
+   "cierre": "Electricidad que puedes ver."
+  },
+  {
+   "id": "flor-que-cambia-de-color",
+   "idea": "edu-ciencia-ninos",
+   "titulo": "La flor que cambia de color",
+   "tema": "flor con colorante",
+   "descripcion": "Experimento para ver cómo una flor blanca bebe agua con colorante y se pinta",
+   "claves": "flor color colorante tallo capilaridad agua planta experimento niños clavel",
+   "paleta": "pastel",
+   "pasos": [
+    "Elige flores blancas|Los claveles funcionan muy bien.",
+    "Agua con color|Muchas gotas de colorante en un vaso con agua.",
+    "Corta el tallo|En diagonal, y ponlo en el vaso.",
+    "Espera un día|Los pétalos se pintan poco a poco.",
+    "Qué pasó|El agua sube por tubitos del tallo hasta los pétalos."
+   ],
+   "cierre": "Las plantas toman agua como con sorbete."
+  },
+  {
+   "id": "ciclo-del-agua",
+   "idea": "edu-ciclo",
+   "titulo": "El ciclo del agua",
+   "tema": "ciclo del agua",
+   "descripcion": "Evaporación, condensación, precipitación y escorrentía: el viaje sin fin del agua",
+   "claves": "ciclo del agua evaporación condensación precipitación nubes lluvia ríos naturaleza",
+   "pasos": [
+    "Evaporación|El sol calienta mares, ríos y lagos, y el agua sube como vapor.",
+    "Transpiración|Las plantas también sueltan vapor por sus hojas.",
+    "Condensación|En lo alto, el vapor se enfría y forma nubes.",
+    "Precipitación|El agua cae como lluvia, granizo o nieve.",
+    "Escorrentía|Corre por ríos o se filtra bajo tierra, y todo vuelve a empezar."
+   ],
+   "cierre": "La misma agua, una y otra vez."
+  },
+  {
+   "id": "ciclo-de-la-mariposa",
+   "idea": "edu-ciclo",
+   "titulo": "Ciclo de vida de la mariposa",
+   "tema": "metamorfosis de la mariposa",
+   "descripcion": "Las cuatro etapas de la mariposa: huevo, oruga, crisálida y adulto",
+   "claves": "mariposa ciclo de vida metamorfosis oruga crisálida huevo insectos niños",
+   "paleta": "pastel",
+   "pasos": [
+    "Huevo|La mariposa pone huevos en la planta que comerá la oruga.",
+    "Oruga|Nace y come sin parar; cambia de piel varias veces.",
+    "Crisálida|Se encierra y su cuerpo se transforma por completo.",
+    "Mariposa|Sale, seca sus alas y vuela.",
+    "Vuelve a empezar|Busca pareja y pone nuevos huevos."
+   ],
+   "cierre": "Transformarse toma tiempo."
+  },
+  {
+   "id": "fases-de-la-luna",
+   "idea": "edu-ciclo",
+   "titulo": "Las fases de la Luna",
+   "tema": "fases de la luna",
+   "descripcion": "Por qué la Luna cambia de forma: luna nueva, cuarto creciente, luna llena y cuarto menguante",
+   "claves": "fases de la luna luna nueva llena creciente menguante ciclo lunar astronomía",
+   "paleta": "noche",
+   "pasos": [
+    "Luna nueva|No se ve: su cara iluminada mira al Sol.",
+    "Cuarto creciente|Se ve la mitad iluminada y va creciendo.",
+    "Luna llena|Se ve toda su cara iluminada.",
+    "Cuarto menguante|Vuelve a verse la mitad, ahora disminuyendo.",
+    "Cerca de 29 días y medio|Es lo que dura el ciclo completo."
+   ],
+   "cierre": "La Luna no cambia; cambia lo que vemos."
+  },
+  {
+   "id": "estaciones-en-el-peru",
+   "idea": "edu-ciclo",
+   "titulo": "Las estaciones del año en el Perú",
+   "tema": "estaciones del año",
+   "descripcion": "Por qué hay estaciones y cómo se viven en el hemisferio sur, en la costa, la sierra y la selva",
+   "claves": "estaciones del año verano otoño invierno primavera hemisferio sur clima perú",
+   "paleta": "mar",
+   "pasos": [
+    "La Tierra inclinada|Su eje inclinado hace que la luz llegue distinta en el año.",
+    "Verano|De diciembre a marzo: días largos y calor en la costa.",
+    "Otoño|De marzo a junio, los días se acortan.",
+    "Invierno|De junio a setiembre: neblina en Lima y heladas en la sierra alta.",
+    "Primavera|De setiembre a diciembre, flores y días más largos.",
+    "Sierra y selva|Allí se habla más de temporada de lluvias y temporada seca."
+   ],
+   "cierre": "Cada región vive su propio clima."
+  },
+  {
+   "id": "ciclo-de-vida-de-la-rana",
+   "idea": "edu-ciclo",
+   "titulo": "Ciclo de vida de la rana",
+   "tema": "ciclo de la rana",
+   "descripcion": "De huevo a renacuajo y de renacuajo a rana: la metamorfosis de los anfibios",
+   "claves": "rana ciclo de vida renacuajo anfibio metamorfosis huevos agua niños",
+   "paleta": "selva",
+   "pasos": [
+    "Huevos|La rana pone muchos huevos en el agua, envueltos en gelatina.",
+    "Renacuajo|Nace con cola y respira por branquias.",
+    "Patas|Primero salen las traseras y luego las delanteras.",
+    "Ranita|Pierde la cola y empieza a respirar con pulmones.",
+    "Rana adulta|Vive entre el agua y la tierra y se reproduce."
+   ],
+   "cierre": "De nadar a saltar."
+  },
+  {
+   "id": "ciclo-del-zancudo-del-dengue",
+   "idea": "edu-ciclo",
+   "titulo": "Ciclo del zancudo del dengue",
+   "tema": "zancudo del dengue",
+   "descripcion": "Cómo nace el zancudo que transmite el dengue y cómo cortar su ciclo en casa",
+   "claves": "dengue zancudo mosquito aedes larvas agua estancada prevención salud ciclo",
+   "paleta": "sobrio",
+   "pasos": [
+    "Huevo|La hembra pone huevos en las paredes de recipientes con agua.",
+    "Larva|Nace en el agua y se mueve como un gusanito.",
+    "Pupa|Sigue en el agua mientras se transforma.",
+    "Adulto|En unos 7 a 10 días ya vuela y puede picar.",
+    "Corta el ciclo|Tapa tanques, voltea baldes y cambia el agua de floreros cada pocos días."
+   ],
+   "cierre": "Sin agua estancada no hay zancudos."
+  },
+  {
+   "id": "ciclo-de-vida-de-una-planta",
+   "idea": "edu-ciclo",
+   "titulo": "Ciclo de vida de una planta",
+   "tema": "ciclo de una planta",
+   "descripcion": "De semilla a fruto: las etapas de la vida de una planta con flor",
+   "claves": "ciclo de vida planta semilla germinación flor polinización fruto niños biología",
+   "paleta": "selva",
+   "pasos": [
+    "Semilla|Guarda una planta bebé y su alimento.",
+    "Germinación|Con agua y calor, sale la raíz y luego el tallo.",
+    "Crecimiento|Aparecen hojas que hacen fotosíntesis.",
+    "Flor|Atrae insectos que llevan el polen.",
+    "Fruto y semilla|La flor fecundada da un fruto con nuevas semillas."
+   ],
+   "cierre": "Cada semilla es una promesa."
+  },
+  {
+   "id": "ciclo-del-carbono",
+   "idea": "edu-ciclo",
+   "titulo": "El ciclo del carbono",
+   "tema": "ciclo del carbono",
+   "descripcion": "Cómo el carbono pasa del aire a las plantas, a los animales y de vuelta al aire",
+   "claves": "ciclo del carbono dióxido de carbono fotosíntesis respiración combustibles clima",
+   "pasos": [
+    "En el aire|El carbono está como dióxido de carbono.",
+    "Plantas|Lo toman para hacer la fotosíntesis.",
+    "Animales|Lo obtienen al comer plantas.",
+    "Regreso|La respiración, la descomposición y la quema lo devuelven al aire.",
+    "Desequilibrio|Quemar mucho combustible suma más carbono del que se absorbe."
+   ],
+   "cierre": "Todo lo vivo comparte el carbono."
+  },
+  {
+   "id": "ciclo-de-la-gallina",
+   "idea": "edu-ciclo",
+   "titulo": "Del huevo a la gallina",
+   "tema": "ciclo de la gallina",
+   "descripcion": "Cómo se desarrolla un pollito dentro del huevo y cómo crece hasta ser gallina",
+   "claves": "gallina pollito huevo incubación granja ciclo de vida aves niños",
+   "musica": "infantil",
+   "pasos": [
+    "Huevo fecundado|La gallina lo empolla dándole calor.",
+    "Desarrollo|Dentro del huevo se va formando el pollito.",
+    "21 días|Es lo que tarda en nacer, rompiendo la cáscara con el pico.",
+    "Pollito|Crece rápido con alimento y calor.",
+    "Gallina adulta|Empieza a poner huevos hacia los cinco o seis meses."
+   ],
+   "cierre": "Vida que nace de un huevo."
+  },
+  {
+   "id": "ciclo-del-dia-y-la-noche",
+   "idea": "edu-ciclo",
+   "titulo": "¿Por qué hay día y noche?",
+   "tema": "día y noche",
+   "descripcion": "Cómo la rotación de la Tierra produce el día, la noche y las diferencias de hora en el mundo",
+   "claves": "día noche rotación tierra sol husos horarios amanecer atardecer astronomía niños",
+   "paleta": "noche",
+   "pasos": [
+    "La Tierra gira|Da una vuelta sobre su eje cada 24 horas.",
+    "Día|La cara que mira al Sol recibe luz.",
+    "Noche|La cara opuesta queda a oscuras.",
+    "Amanecer y atardecer|El Sol parece moverse, pero somos nosotros los que giramos.",
+    "Husos horarios|Por eso no es la misma hora en todo el mundo."
+   ],
+   "cierre": "El mundo nunca duerme a la vez."
+  },
+  {
+   "id": "ciclo-de-la-abeja-obrera",
+   "idea": "edu-ciclo",
+   "titulo": "Ciclo de vida de la abeja",
+   "tema": "ciclo de la abeja",
+   "descripcion": "Etapas de la abeja obrera dentro del panal y los trabajos que hace en su vida",
+   "claves": "abeja obrera ciclo de vida panal larva pupa miel polinización insectos",
+   "paleta": "limon",
+   "pasos": [
+    "Huevo|La reina pone un huevo en cada celda del panal.",
+    "Larva|Las obreras la alimentan durante varios días.",
+    "Pupa|Se sella la celda y ocurre la transformación.",
+    "Obrera adulta|Sale hacia los 21 días y empieza limpiando el panal.",
+    "Trabajos|Luego cuida crías, construye y al final sale a buscar néctar."
+   ],
+   "cierre": "Equipo que nos da miel y polinización."
+  },
+  {
+   "id": "ciclo-del-compost",
+   "idea": "edu-ciclo",
+   "titulo": "El ciclo del compost",
+   "tema": "ciclo de los nutrientes",
+   "descripcion": "Cómo los restos orgánicos se descomponen y vuelven a alimentar a las plantas",
+   "claves": "compost descomposición nutrientes lombrices hongos bacterias humus abono ciclo",
+   "paleta": "selva",
+   "pasos": [
+    "Restos|Cáscaras y hojas llegan al compostero.",
+    "Descomponedores|Bacterias, hongos y lombrices se los comen.",
+    "Calor|La mezcla se calienta mientras se descompone.",
+    "Humus|Queda un abono oscuro con olor a tierra.",
+    "De vuelta|El abono nutre plantas que darán nuevos alimentos."
+   ],
+   "cierre": "La naturaleza no desperdicia nada."
+  },
+  {
+   "id": "ciclo-de-las-mareas",
+   "idea": "edu-ciclo",
+   "titulo": "¿Por qué sube y baja el mar?",
+   "tema": "las mareas",
+   "descripcion": "Cómo la Luna y el Sol producen las mareas altas y bajas en las playas",
+   "claves": "mareas pleamar bajamar luna sol gravedad mar playa océano ciclo",
+   "paleta": "mar",
+   "pasos": [
+    "La Luna atrae|Su gravedad jala el agua del mar.",
+    "Pleamar|El mar sube del lado más cercano a la Luna y del lado opuesto.",
+    "Bajamar|El mar baja en las zonas intermedias.",
+    "Dos veces al día|En casi todas las costas hay dos mareas altas y dos bajas.",
+    "El Sol ayuda|Con luna llena y luna nueva, las mareas son más fuertes."
+   ],
+   "cierre": "El mar respira con la Luna."
+  },
+  {
+   "id": "cusco-y-valle-sagrado-4-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Cusco y Valle Sagrado en 4 días",
+   "tema": "Cusco y Valle Sagrado",
+   "descripcion": "Itinerario de cuatro días para conocer Cusco, el Valle Sagrado y Machu Picchu con aclimatación",
+   "claves": "cusco valle sagrado machu picchu itinerario viaje 4 días pisac ollantaytambo maras moray turismo",
+   "musica": "andino",
+   "pasos": [
+    "Día 1: aclimátate|Llega, descansa, toma mate de coca y camina suave por el centro.",
+    "Día 2: la ciudad|Plaza de Armas, Qorikancha, el barrio de San Blas y Sacsayhuamán.",
+    "Día 3: Valle Sagrado|Pisac, Moray, las salineras de Maras y Ollantaytambo.",
+    "Día 4: Machu Picchu|Tren desde Ollantaytambo y bus hasta la ciudadela.",
+    "Reserva antes|Compra entradas y pasajes de tren con anticipación."
+   ],
+   "cierre": "Lleva abrigo, bloqueador y paciencia."
+  },
+  {
+   "id": "arequipa-y-colca-3-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Arequipa y el Colca en 3 días",
+   "tema": "Arequipa y Colca",
+   "descripcion": "Ruta de tres días por la ciudad blanca y el cañón del Colca para ver cóndores",
+   "claves": "arequipa colca cañón cóndores chivay itinerario viaje 3 días ciudad blanca sillar turismo",
+   "musica": "andino",
+   "pasos": [
+    "Día 1: ciudad blanca|Centro histórico de sillar, el monasterio de Santa Catalina y el mirador de Yanahuara.",
+    "Día 2: rumbo al Colca|Sal temprano, cruza la reserva de vicuñas y duerme en Chivay.",
+    "Día 3: cóndores|Mirador Cruz del Cóndor por la mañana y baños termales al volver.",
+    "Come rico|Rocoto relleno, ocopa arequipeña y queso helado.",
+    "Ojo con la altura|El paso más alto supera los 4800 m: avanza con calma."
+   ],
+   "cierre": "Volcanes, cañones y buena sazón."
+  },
+  {
+   "id": "lima-en-dos-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Lima en dos días",
+   "tema": "Lima",
+   "descripcion": "Itinerario de dos días por el Centro de Lima, Barranco y Miraflores, con lo mejor de su comida",
+   "claves": "lima itinerario 2 días centro histórico barranco miraflores malecón huaca pucllana comida turismo",
+   "paleta": "mar",
+   "pasos": [
+    "Día 1: Centro de Lima|Plaza Mayor, catedral, balcones coloniales y el convento de San Francisco.",
+    "Tarde en Barranco|Puente de los Suspiros y la bajada de baños hacia el mar.",
+    "Día 2: Miraflores|Malecón, parque del Amor y la Huaca Pucllana.",
+    "Noche de fuentes|El Circuito Mágico del Agua en el parque de la Reserva.",
+    "Sabores|Ceviche al mediodía, anticuchos de noche y picarones de postre."
+   ],
+   "cierre": "Lima se descubre comiendo."
+  },
+  {
+   "id": "paracas-e-ica-2-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Paracas e Ica en un fin de semana",
+   "tema": "Paracas e Ica",
+   "descripcion": "Ruta de dos días por las islas Ballestas, la reserva de Paracas y el oasis de Huacachina",
+   "claves": "paracas ica islas ballestas huacachina dunas reserva nacional fin de semana viaje desierto",
+   "paleta": "mar",
+   "pasos": [
+    "Día 1: islas Ballestas|Lancha temprano para ver lobos marinos, pingüinos y aves.",
+    "Reserva de Paracas|Playas de arena roja, acantilados y su museo de sitio.",
+    "Día 2: Huacachina|Oasis entre dunas, paseo en tubular y tabla en la arena.",
+    "Dulces de Ica|Prueba las tejas iqueñas y los frejoles colados.",
+    "Extra|Si tienes tiempo, sobrevuela las líneas de Nasca."
+   ],
+   "cierre": "Desierto, mar y tradición."
+  },
+  {
+   "id": "puno-y-lago-titicaca-3-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Puno y el lago Titicaca en 3 días",
+   "tema": "Puno y Titicaca",
+   "descripcion": "Itinerario por Puno, las islas de los Uros y Taquile y las torres de Sillustani",
+   "claves": "puno lago titicaca uros taquile sillustani islas flotantes itinerario viaje altiplano",
+   "musica": "andino",
+   "pasos": [
+    "Día 1: aclimátate|Llega a Puno, descansa y recorre la plaza y el malecón.",
+    "Día 2: islas|Los Uros, islas flotantes de totora, y Taquile, famosa por sus tejidos.",
+    "Día 3: Sillustani|Torres funerarias junto a la laguna Umayo.",
+    "Abrígate|Las noches son muy frías: lleva capas, gorro y guantes.",
+    "Prueba|Trucha del lago y platos con quinua."
+   ],
+   "cierre": "Te espera el gran lago de los Andes."
+  },
+  {
+   "id": "huaraz-3-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Huaraz y sus lagunas en 3 días",
+   "tema": "Huaraz",
+   "descripcion": "Ruta de montaña por Huaraz con aclimatación, Llanganuco y la caminata a la laguna 69",
+   "claves": "huaraz laguna 69 llanganuco cordillera blanca trekking caminata chavín montaña viaje",
+   "musica": "andino",
+   "pasos": [
+    "Día 1: aclimátate|Un paseo suave por la ciudad o a una laguna cercana.",
+    "Día 2: Llanganuco|Lagunas turquesa al pie del nevado Huascarán.",
+    "Día 3: laguna 69|Caminata exigente: sal muy temprano y lleva agua y abrigo.",
+    "Alternativa|Chavín de Huántar, templo con galerías subterráneas.",
+    "Seguridad|Ve con guía autorizado y revisa el clima."
+   ],
+   "cierre": "Montañas que quitan el aliento."
+  },
+  {
+   "id": "iquitos-y-la-amazonia-3-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Iquitos y la Amazonía en 3 días",
+   "tema": "Iquitos",
+   "descripcion": "Itinerario por Iquitos y el río Amazonas con consejos de salud y equipaje para la selva",
+   "claves": "iquitos amazonía río amazonas selva belén reserva viaje loreto naturaleza",
+   "paleta": "selva",
+   "pasos": [
+    "Día 1: la ciudad|Malecón, la Casa de Fierro y el mercado de Belén.",
+    "Día 2: el río|Navega por el Amazonas y visita un centro de rescate de fauna.",
+    "Día 3: la selva|Caminata guiada en una reserva y pesca artesanal.",
+    "Lleva|Repelente, ropa de manga larga, botas y poncho para la lluvia.",
+    "Salud|Consulta en tu centro de salud qué vacunas necesitas antes de ir."
+   ],
+   "cierre": "Al corazón verde del Perú."
+  },
+  {
+   "id": "ruta-norte-trujillo-y-chiclayo",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Ruta norte: Trujillo y Chiclayo",
+   "tema": "Trujillo y Chiclayo",
+   "descripcion": "Tres días por Chan Chan, las huacas moche, Huanchaco y los museos de Lambayeque",
+   "claves": "trujillo chiclayo chan chan huaca del sol y de la luna huanchaco lambayeque túcume viaje norte",
+   "paleta": "oro",
+   "pasos": [
+    "Día 1: Trujillo|Centro colonial y la ciudadela de barro de Chan Chan.",
+    "Día 2: huacas|Huacas del Sol y de la Luna, con murales de colores.",
+    "Huanchaco|Atardecer en la playa con caballitos de totora.",
+    "Día 3: Lambayeque|Museo Tumbas Reales de Sipán y el complejo de Túcume.",
+    "Sabores|Ceviche de mero, arroz con pato y un alfajor gigante de manjar."
+   ],
+   "cierre": "El norte tiene historia y sabor."
+  },
+  {
+   "id": "cajamarca-2-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Cajamarca en dos días",
+   "tema": "Cajamarca",
+   "descripcion": "Ruta por la ciudad de Cajamarca, sus baños termales, Cumbe Mayo y las Ventanillas de Otuzco",
+   "claves": "cajamarca cumbe mayo ventanillas de otuzco baños termales quesos viaje sierra norte",
+   "musica": "andino",
+   "pasos": [
+    "Día 1: la ciudad|Plaza de Armas, iglesias de piedra y el cerro Santa Apolonia.",
+    "Aguas termales|Relájate en los baños termales de las afueras.",
+    "Día 2: Cumbe Mayo|Canal prehispánico tallado en roca y un bosque de piedras.",
+    "Ventanillas de Otuzco|Nichos funerarios tallados en la roca.",
+    "Llévate|Quesos, manjar blanco y artesanías."
+   ],
+   "cierre": "Tierra de quesos y carnaval."
+  },
+  {
+   "id": "chachapoyas-kuelap-y-gocta",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Chachapoyas, Kuélap y Gocta",
+   "tema": "Chachapoyas",
+   "descripcion": "Itinerario de tres días por Chachapoyas, la fortaleza de Kuélap y la catarata de Gocta",
+   "claves": "chachapoyas kuélap gocta catarata karajía sarcófagos amazonas viaje norte",
+   "paleta": "selva",
+   "pasos": [
+    "Día 1: Chachapoyas|Plaza, casonas blancas y el mirador de Huancas.",
+    "Día 2: Kuélap|Fortaleza de piedra de la cultura Chachapoyas; confirma antes si está abierta.",
+    "Día 3: Gocta|Caminata a una de las cataratas más altas del mundo.",
+    "Karajía|Sarcófagos en lo alto de un acantilado.",
+    "Lleva|Botas, poncho para lluvia y bloqueador."
+   ],
+   "cierre": "El norte amazónico te sorprende."
+  },
+  {
+   "id": "playas-del-norte-3-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Playas del norte en 3 días",
+   "tema": "playas de Piura y Tumbes",
+   "descripcion": "Ruta de playa por Máncora, Punta Sal y los manglares de Tumbes, con temporada de ballenas",
+   "claves": "máncora punta sal tumbes manglares playas norte ballenas surf viaje verano",
+   "paleta": "mar",
+   "pasos": [
+    "Día 1: Máncora|Playa, sol y olas para aprender surf.",
+    "Día 2: Punta Sal|Aguas calmadas, ideales para nadar en familia.",
+    "Día 3: manglares|Paseo en bote por los manglares de Tumbes.",
+    "Ballenas|Entre julio y octubre se pueden ver ballenas jorobadas.",
+    "Cuida el mar|No dejes basura y respeta la fauna."
+   ],
+   "cierre": "Verano casi todo el año."
+  },
+  {
+   "id": "ayacucho-3-dias",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Ayacucho en 3 días",
+   "tema": "Ayacucho",
+   "descripcion": "Itinerario por Huamanga, sus talleres de artesanía, Wari, Quinua y las pozas de Millpu",
+   "claves": "ayacucho huamanga retablos artesanía wari quinua millpu iglesias viaje sierra",
+   "musica": "andino",
+   "pasos": [
+    "Día 1: Huamanga|Plaza, casonas e iglesias coloniales.",
+    "Artesanía|Retablos, tallados en piedra de Huamanga y tejidos del barrio de Santa Ana.",
+    "Día 2: Wari y Quinua|Restos de la capital Wari y el pueblo de ceramistas de Quinua.",
+    "Día 3: Millpu|Pozas turquesa en un valle de montaña.",
+    "Sabores|Qapchi de queso con papa y el pan chapla recién horneado."
+   ],
+   "cierre": "Arte popular en cada esquina."
+  },
+  {
+   "id": "oxapampa-y-pozuzo",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Oxapampa y Pozuzo",
+   "tema": "Oxapampa y Pozuzo",
+   "descripcion": "Ruta por la selva central: casas de madera, un parque nacional y la colonia austroalemana de Pozuzo",
+   "claves": "oxapampa pozuzo selva central pasco colonia austroalemana parque nacional viaje",
+   "paleta": "selva",
+   "pasos": [
+    "Día 1: Oxapampa|Casas de madera, valles verdes y café de altura.",
+    "Parque nacional|Caminata con guía por el Yanachaga-Chemillén.",
+    "Día 2: Pozuzo|Colonia fundada por inmigrantes austriacos y alemanes.",
+    "Sabores|Strudel, embutidos artesanales y jugo de cocona.",
+    "Ruta|Camino de muchas curvas: viaja de día y con calma."
+   ],
+   "cierre": "Selva central con acento europeo."
+  },
+  {
+   "id": "valle-del-mantaro",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Huancayo y el valle del Mantaro",
+   "tema": "valle del Mantaro",
+   "descripcion": "Dos días por Huancayo, Torre Torre, los pueblos artesanos y la laguna de Paca",
+   "claves": "huancayo valle del mantaro torre torre cochas mates burilados jauja paca junín viaje",
+   "musica": "andino",
+   "pasos": [
+    "Día 1: Huancayo|Su feria, la plaza y el parque de la Identidad.",
+    "Torre Torre|Formaciones de tierra rojiza en las afueras.",
+    "Día 2: artesanos|Cochas para mates burilados y Hualhuas para tejidos.",
+    "Jauja y Paca|Paseo en bote por la laguna.",
+    "Ingenio|Criadero de truchas: almuérzala fresca."
+   ],
+   "cierre": "El valle que se viste de colores."
+  },
+  {
+   "id": "lunahuana-en-un-dia",
+   "idea": "edu-ruta-viaje",
+   "titulo": "Lunahuaná en un día",
+   "tema": "Lunahuaná",
+   "descripcion": "Escapada de un día desde Lima a Lunahuaná para canotaje, puente colgante y bodegas",
+   "claves": "lunahuaná cañete canotaje río escapada lima un día full day aventura viaje",
+   "paleta": "mar",
+   "pasos": [
+    "Sal temprano|Desde Lima son unas tres horas por la carretera al sur.",
+    "Canotaje|Baja el río Cañete con operador autorizado y chaleco.",
+    "Puente colgante|Crúzalo y recorre la plaza del pueblo.",
+    "Fruta del valle|Prueba la uva fresca y los dulces caseros del pueblo.",
+    "Almuerzo|Pachamanca o pollo a la brasa en los campestres del valle."
+   ],
+   "cierre": "Aventura cerca de Lima."
+  },
+  {
+   "id": "resumen-lazarillo-de-tormes",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: Lazarillo de Tormes",
+   "tema": "Lazarillo de Tormes",
+   "descripcion": "Resumen del clásico anónimo de un niño que sobrevive sirviendo a varios amos",
+   "claves": "lazarillo de tormes resumen libro clásico novela picaresca ciego clérigo escudero lectura",
+   "pasos": [
+    "El niño|Lázaro nace pobre junto al río Tormes y su madre lo entrega a un ciego.",
+    "El ciego|Le enseña a sobrevivir con astucia, pero lo trata con dureza.",
+    "El clérigo|Un amo tan tacaño que casi lo mata de hambre.",
+    "El escudero|Aparenta riqueza, pero no tiene ni para comer.",
+    "El final|Lázaro consigue el oficio de pregonero en Toledo y una vida acomodada.",
+    "La lección|Una crítica a la hipocresía y a vivir de las apariencias."
+   ],
+   "cierre": "Un clásico anónimo que se lee en una tarde."
+  },
+  {
+   "id": "resumen-don-quijote",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: Don Quijote de la Mancha",
+   "tema": "Don Quijote",
+   "descripcion": "Resumen del hidalgo que quiso ser caballero andante y de sus aventuras con Sancho Panza",
+   "claves": "don quijote de la mancha resumen libro clásico sancho panza molinos dulcinea novela",
+   "pasos": [
+    "El hidalgo|Un hidalgo de La Mancha lee tantos libros de caballería que decide ser caballero.",
+    "Sus compañeros|Su caballo Rocinante y su escudero Sancho Panza.",
+    "Aventuras|Confunde molinos con gigantes y ventas con castillos.",
+    "Dulcinea|Dedica sus hazañas a una dama idealizada.",
+    "El final|Vuelve a casa, recupera la cordura y se despide en paz.",
+    "La lección|Los ideales mueven, pero sin realidad se tropieza."
+   ],
+   "cierre": "La gran novela de nuestra lengua."
+  },
+  {
+   "id": "resumen-la-odisea",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: La Odisea",
+   "tema": "La Odisea",
+   "descripcion": "Resumen del largo viaje de regreso de Ulises a Ítaca después de la guerra de Troya",
+   "claves": "la odisea resumen libro clásico ulises ítaca cíclope sirenas penélope poema griego",
+   "musica": "epico",
+   "pasos": [
+    "La guerra terminó|Ulises quiere volver a Ítaca, pero su viaje dura diez años.",
+    "El cíclope|Escapa de un gigante de un solo ojo gracias a su ingenio.",
+    "Las sirenas|Se hace atar al mástil para oír su canto sin caer.",
+    "En casa|Su esposa Penélope teje y desteje para ganar tiempo.",
+    "El regreso|Llega disfrazado y recupera su hogar.",
+    "La lección|Constancia, ingenio y amor por el hogar."
+   ],
+   "cierre": "Un viaje que se cuenta hace casi tres mil años."
+  },
+  {
+   "id": "resumen-el-principito",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: El principito",
+   "tema": "El principito",
+   "descripcion": "Resumen del encuentro de un aviador con un pequeño príncipe que viene de otro planeta",
+   "claves": "el principito resumen libro zorro rosa asteroide aviador desierto lo esencial lectura",
+   "paleta": "noche",
+   "pasos": [
+    "El aviador|Su avión cae en el desierto y conoce a un niño de otro planeta.",
+    "Su planeta|Un asteroide pequeño, con volcanes, baobabs y una rosa.",
+    "El viaje|Visita planetas con un rey, un vanidoso, un hombre de negocios y un farolero.",
+    "El zorro|Le enseña que domesticar es crear lazos.",
+    "El secreto|«Lo esencial es invisible a los ojos».",
+    "La lección|Mirar con el corazón y cuidar lo que amamos."
+   ],
+   "cierre": "Un libro para niños que leen los adultos."
+  },
+  {
+   "id": "resumen-libro-de-proverbios",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: el libro de Proverbios",
+   "tema": "Proverbios",
+   "descripcion": "Ideas principales del libro bíblico de Proverbios sobre sabiduría, trabajo, palabras y familia",
+   "claves": "proverbios biblia resumen sabiduría versículos libro fe consejos vida",
+   "musica": "coral",
+   "pasos": [
+    "El inicio|«El principio de la sabiduría es el temor de Jehová» (Proverbios 1:7).",
+    "El trabajo|Mira a la hormiga y aprende de su esfuerzo (Proverbios 6:6).",
+    "Las palabras|«La blanda respuesta quita la ira» (Proverbios 15:1).",
+    "La amistad|«En todo tiempo ama el amigo» (Proverbios 17:17).",
+    "El dinero|Lo que se junta trabajando crece; lo fácil se va (Proverbios 13:11).",
+    "La familia|«Instruye al niño en su camino» (Proverbios 22:6)."
+   ],
+   "cierre": "Sabiduría práctica para cada día."
+  },
+  {
+   "id": "resumen-libro-de-rut",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: el libro de Rut",
+   "tema": "Rut",
+   "descripcion": "Resumen del libro bíblico de Rut, una historia de lealtad, trabajo y bondad",
+   "claves": "rut biblia resumen noemí booz lealtad libro fe historia bíblica",
+   "musica": "coral",
+   "pasos": [
+    "La pérdida|Noemí queda viuda y sin hijos en Moab, junto a sus nueras.",
+    "La lealtad|Rut decide quedarse: «Tu pueblo será mi pueblo, y tu Dios mi Dios».",
+    "El trabajo|En Belén, Rut recoge espigas en el campo de Booz.",
+    "La bondad|Booz la protege y actúa como su redentor.",
+    "El final|Se casan y su hijo será abuelo del rey David.",
+    "La lección|La fidelidad y la bondad abren caminos."
+   ],
+   "cierre": "Un libro corto con un gran corazón."
+  },
+  {
+   "id": "resumen-libro-de-jonas",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: el libro de Jonás",
+   "tema": "Jonás",
+   "descripcion": "Resumen del profeta que huyó, fue tragado por un gran pez y vio el perdón de una ciudad",
+   "claves": "jonás biblia resumen gran pez nínive profeta perdón libro fe historia bíblica",
+   "musica": "coral",
+   "pasos": [
+    "El llamado|Dios envía a Jonás a advertir a la ciudad de Nínive.",
+    "La huida|Jonás toma un barco en dirección contraria.",
+    "La tormenta|Lo lanzan al mar y un gran pez lo traga.",
+    "Segunda oportunidad|Tras tres días, el pez lo deja en tierra y Jonás va a Nínive.",
+    "El perdón|La ciudad se arrepiente y Dios la perdona.",
+    "La lección|La misericordia de Dios alcanza a todos."
+   ],
+   "cierre": "Nunca es tarde para volver."
+  },
+  {
+   "id": "resumen-libro-de-daniel",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: el libro de Daniel",
+   "tema": "Daniel",
+   "descripcion": "Resumen de las historias de Daniel y sus amigos, fieles a Dios en Babilonia",
+   "claves": "daniel biblia resumen babilonia leones horno de fuego estatua profecía libro fe",
+   "musica": "coral",
+   "pasos": [
+    "Fieles en Babilonia|Daniel y sus amigos piden legumbres y agua en vez de la comida del rey.",
+    "Diez días|Terminan más sanos y sabios que los demás jóvenes.",
+    "La estatua|Daniel interpreta el sueño del rey sobre los reinos futuros.",
+    "El horno de fuego|Sus tres amigos no se inclinan ante la estatua y salen ilesos.",
+    "Los leones|Daniel sigue orando y Dios lo protege en el foso.",
+    "La lección|Fidelidad a Dios en cualquier lugar."
+   ],
+   "cierre": "Fe firme en tierra extraña."
+  },
+  {
+   "id": "resumen-paco-yunque",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: Paco Yunque",
+   "tema": "Paco Yunque",
+   "descripcion": "Resumen del cuento peruano sobre un niño humilde que sufre abuso e injusticia en la escuela",
+   "claves": "paco yunque resumen cuento peruano escuela injusticia abuso lectura plan lector colegio",
+   "pasos": [
+    "El primer día|Paco, hijo de una empleada humilde, llega por primera vez a la escuela.",
+    "El abuso|Humberto, hijo del patrón de su madre, lo trata como su sirviente.",
+    "El ejercicio|Paco hace un buen trabajo en clase, pero Humberto se lo quita.",
+    "La injusticia|El profesor felicita a Humberto sin saber la verdad.",
+    "El final|Paco llora en silencio.",
+    "La lección|La desigualdad duele y el abuso no debe callarse."
+   ],
+   "cierre": "Un cuento peruano que invita a pensar."
+  },
+  {
+   "id": "resumen-robinson-crusoe",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: Robinson Crusoe",
+   "tema": "Robinson Crusoe",
+   "descripcion": "Resumen del náufrago que sobrevivió años en una isla desierta con ingenio y paciencia",
+   "claves": "robinson crusoe resumen libro náufrago isla desierta viernes aventura novela clásica",
+   "paleta": "mar",
+   "pasos": [
+    "El naufragio|Robinson es el único sobreviviente y llega a una isla desierta.",
+    "Sobrevivir|Rescata herramientas del barco y construye un refugio.",
+    "Aprender|Siembra, cría cabras y lleva la cuenta de los días con marcas.",
+    "Viernes|Salva a un hombre que se convierte en su compañero y amigo.",
+    "El regreso|Tras 28 años en la isla, un barco lo lleva de vuelta.",
+    "La lección|Ingenio, paciencia y esperanza en la adversidad."
+   ],
+   "cierre": "Una isla, mil lecciones."
+  },
+  {
+   "id": "resumen-la-vuelta-al-mundo",
+   "idea": "edu-resumen-libro",
+   "titulo": "Resumen: La vuelta al mundo en 80 días",
+   "tema": "La vuelta al mundo en 80 días",
+   "descripcion": "Resumen de la apuesta de un caballero inglés que intenta dar la vuelta al mundo a contrarreloj",
+   "claves": "la vuelta al mundo en 80 días resumen libro aventura apuesta viaje novela clásica",
+   "musica": "epico",
+   "pasos": [
+    "La apuesta|Un caballero inglés apuesta que dará la vuelta al mundo en 80 días.",
+    "El viaje|Viaja en tren, en barco y hasta en elefante, con su fiel criado.",
+    "El detective|Un policía lo persigue creyendo que es un ladrón.",
+    "Rescate|En la India salva a una joven que luego será su esposa.",
+    "El giro|Cree que perdió, pero al viajar hacia el este ganó un día.",
+    "La lección|Cumplir la palabra y no rendirse."
+   ],
+   "cierre": "Aventura clásica para toda la familia."
+  },
+  {
+   "id": "tarjeta-de-debito-vs-credito",
+   "idea": "edu-comparacion",
+   "titulo": "Tarjeta de débito vs. tarjeta de crédito",
+   "tema": "débito vs. crédito",
+   "descripcion": "Diferencias entre la tarjeta de débito y la de crédito, y cuándo conviene cada una",
+   "claves": "débito crédito tarjeta diferencia comparar intereses banco finanzas versus cuál es mejor",
+   "paleta": "oro",
+   "items": [
+    "Débito: tu dinero|Pagas con lo que ya tienes en tu cuenta.",
+    "Crédito: dinero prestado|El banco te presta y luego le devuelves.",
+    "Intereses|El débito no cobra intereses; el crédito sí, si no pagas el total.",
+    "Control|El débito ayuda a no gastar de más.",
+    "Historial|El crédito bien usado construye tu historial financiero.",
+    "Veredicto|Débito para el día a día; crédito solo si pagas el total cada mes."
+   ],
+   "cierre": "Elige la que puedas controlar."
+  },
+  {
+   "id": "ahorrar-en-banco-vs-en-casa",
+   "idea": "edu-comparacion",
+   "titulo": "Ahorrar en el banco vs. en casa",
+   "tema": "banco vs. alcancía",
+   "descripcion": "Comparación entre guardar tus ahorros en casa o en una cuenta de una entidad supervisada",
+   "claves": "ahorrar banco casa alcancía colchón seguridad intereses comparar versus dónde guardar",
+   "paleta": "oro",
+   "items": [
+    "Seguridad|En el banco está protegido; en casa, expuesto a robos o pérdidas.",
+    "Intereses|La cuenta paga algo de interés; la alcancía, nada.",
+    "Tentación|En casa es más fácil gastarlo.",
+    "Acceso|En casa, al instante; en el banco, con tarjeta o app.",
+    "Veredicto|Ahorra en una entidad supervisada y deja en casa solo lo justo."
+   ],
+   "cierre": "Que tu dinero esté seguro."
+  },
+  {
+   "id": "laptop-vs-computadora-de-escritorio",
+   "idea": "edu-comparacion",
+   "titulo": "Laptop vs. computadora de escritorio",
+   "tema": "laptop vs. PC",
+   "descripcion": "Ventajas y desventajas de una laptop y una computadora de escritorio para estudiar o trabajar",
+   "claves": "laptop computadora escritorio pc comparar cuál comprar versus diferencias estudiar trabajar",
+   "paleta": "tecno",
+   "items": [
+    "Movilidad|La laptop va contigo; la de escritorio se queda en casa.",
+    "Precio|Por el mismo dinero, la de escritorio suele rendir más.",
+    "Mejoras|La de escritorio se amplía fácil; la laptop, poco.",
+    "Espacio|La laptop ocupa menos.",
+    "Pantalla|La de escritorio usa monitores grandes; la laptop puede conectarse a uno.",
+    "Veredicto|Laptop si estudias o te mueves; escritorio si trabajas en un solo lugar."
+   ],
+   "cierre": "Elige según tu rutina."
+  },
+  {
+   "id": "arroz-blanco-vs-integral",
+   "idea": "edu-comparacion",
+   "titulo": "Arroz blanco vs. arroz integral",
+   "tema": "arroz blanco vs. integral",
+   "descripcion": "Diferencias de proceso, fibra, cocción y sabor entre el arroz blanco y el integral",
+   "claves": "arroz blanco integral fibra nutrición comparar cocinar versus diferencias alimentación",
+   "paleta": "limon",
+   "items": [
+    "Proceso|El integral conserva el salvado y el germen; el blanco, no.",
+    "Fibra|El integral tiene más fibra y llena más.",
+    "Cocción|El integral tarda más y pide más agua.",
+    "Sabor|El blanco es más suave; el integral sabe un poco a nuez.",
+    "Veredicto|Alterna los dos y acompaña con verduras y menestras."
+   ],
+   "cierre": "Equilibrio en tu plato."
+  },
+  {
+   "id": "alquilar-vs-comprar-vivienda",
+   "idea": "edu-comparacion",
+   "titulo": "Alquilar vs. comprar vivienda",
+   "tema": "alquilar vs. comprar",
+   "descripcion": "Qué conviene más, alquilar o comprar casa o departamento, según tu situación",
+   "claves": "alquilar comprar casa departamento vivienda hipotecario crédito comparar versus conviene",
+   "paleta": "sobrio",
+   "items": [
+    "Pago inicial|Comprar pide cuota inicial; alquilar, garantía y adelanto.",
+    "Patrimonio|Comprar construye patrimonio a largo plazo.",
+    "Flexibilidad|Alquilar te deja mudarte fácil.",
+    "Gastos extra|El propietario paga mantenimiento e impuestos.",
+    "Compromiso|Un crédito hipotecario dura muchos años.",
+    "Veredicto|Compra si tienes estabilidad y ahorro; si no, alquila y ahorra."
+   ],
+   "cierre": "Haz números antes de decidir."
+  },
+  {
+   "id": "emprender-vs-trabajar-en-planilla",
+   "idea": "edu-comparacion",
+   "titulo": "Emprender vs. trabajar en planilla",
+   "tema": "emprender vs. empleo",
+   "descripcion": "Comparación entre tener tu negocio y trabajar como dependiente: ingresos, beneficios y riesgos",
+   "claves": "emprender negocio empleo planilla dependiente independiente comparar versus trabajo",
+   "items": [
+    "Ingresos|En planilla, sueldo fijo; al emprender, ingreso variable.",
+    "Beneficios|En planilla tienes seguro de salud, CTS y gratificaciones.",
+    "Libertad|Emprender te da control de tu tiempo y tus decisiones.",
+    "Riesgo|Emprender pide inversión y tolerar la incertidumbre.",
+    "Aprendizaje|Uno te especializa; el otro te enseña a vender y administrar.",
+    "Veredicto|Empieza tu negocio de a pocos mientras tienes un ingreso estable."
+   ],
+   "cierre": "No hay un solo camino."
+  },
+  {
+   "id": "virus-vs-bacteria",
+   "idea": "edu-comparacion",
+   "titulo": "Virus vs. bacteria",
+   "tema": "virus vs. bacteria",
+   "descripcion": "Diferencias entre virus y bacterias y por qué los antibióticos no sirven para todo",
+   "claves": "virus bacteria diferencia antibióticos infección gripe salud comparar versus microbios",
+   "paleta": "pastel",
+   "items": [
+    "Tamaño|Las bacterias son células; los virus son mucho más pequeños.",
+    "Cómo viven|Las bacterias viven solas; los virus necesitan una célula.",
+    "Ejemplos|Virus: gripe y resfrío; bacterias: algunas infecciones de garganta u orina.",
+    "Antibióticos|Sirven contra bacterias, no contra virus.",
+    "Prevención|Lavarse las manos y vacunarse ayuda contra ambos.",
+    "Veredicto|No te automediques: un profesional decide el tratamiento."
+   ],
+   "cierre": "Consulta siempre a un profesional de salud."
+  },
+  {
+   "id": "wifi-vs-datos-moviles",
+   "idea": "edu-comparacion",
+   "titulo": "Wifi vs. datos móviles",
+   "tema": "wifi vs. datos",
+   "descripcion": "Cuándo usar el wifi y cuándo los datos móviles: costo, cobertura y seguridad",
+   "claves": "wifi datos móviles megas internet celular comparar seguridad red pública versus",
+   "paleta": "tecno",
+   "items": [
+    "Costo|El wifi de casa suele salir más barato por mega.",
+    "Cobertura|Los datos van contigo a todas partes.",
+    "Velocidad|Depende del plan y de la señal en cada caso.",
+    "Seguridad|Evita el wifi público para entrar a tu banco.",
+    "Veredicto|Wifi en casa, datos afuera y nada sensible en redes abiertas."
+   ],
+   "cierre": "Conéctate con cabeza."
+  },
+  {
+   "id": "gas-natural-vs-balon-de-gas",
+   "idea": "edu-comparacion",
+   "titulo": "Gas natural vs. balón de gas",
+   "tema": "gas natural vs. balón",
+   "descripcion": "Comparación entre el gas natural por tubería y el balón de gas para cocinar en casa",
+   "claves": "gas natural balón glp cocina casa costo seguridad instalación comparar versus",
+   "items": [
+    "Suministro|El gas natural llega por tubería; el balón se compra y se cambia.",
+    "Costo|El gas natural suele salir más barato al mes.",
+    "Comodidad|Con gas natural no se acaba a mitad del almuerzo.",
+    "Instalación|Necesitas red en tu zona e instalación certificada.",
+    "Seguridad|Ambos piden ventilación y revisar fugas.",
+    "Veredicto|Si hay red en tu calle, el gas natural suele convenir."
+   ],
+   "cierre": "Cocina segura y económica."
+  },
+  {
+   "id": "papa-amarilla-vs-papa-blanca",
+   "idea": "edu-comparacion",
+   "titulo": "Papa amarilla vs. papa blanca",
+   "tema": "papa amarilla vs. blanca",
+   "descripcion": "Diferencias de textura y usos en la cocina peruana entre la papa amarilla y la blanca",
+   "claves": "papa amarilla papa blanca diferencias cocina peruana causa puré fritas comparar",
+   "paleta": "limon",
+   "musica": "andino",
+   "items": [
+    "Textura|La amarilla es harinosa y cremosa; la blanca, más firme.",
+    "Cocción|La amarilla se deshace rápido: vigílala.",
+    "Usos de la amarilla|Causa, puré, ocopa y ají de gallina.",
+    "Usos de la blanca|Papas fritas, guisos y saltados.",
+    "Veredicto|Elige según el plato: las dos son bien peruanas."
+   ],
+   "cierre": "Conoce tus papas, cocina mejor."
+  },
+  {
+   "id": "leer-en-papel-vs-en-pantalla",
+   "idea": "edu-comparacion",
+   "titulo": "Leer en papel vs. en pantalla",
+   "tema": "papel vs. pantalla",
+   "descripcion": "Ventajas de leer en papel y en pantalla para estudiar, consultar y viajar",
+   "claves": "leer papel pantalla libro digital comprensión estudiar lectura comparar versus",
+   "paleta": "papel",
+   "items": [
+    "Comprensión|En textos largos, muchos entienden mejor en papel.",
+    "Comodidad|En una pantalla llevas cientos de libros.",
+    "Vista|El papel no emite luz; en pantalla, baja el brillo y descansa.",
+    "Notas|En papel subrayas a mano; en pantalla buscas palabras al instante.",
+    "Veredicto|Papel para estudiar a fondo; pantalla para consultar y viajar."
+   ],
+   "cierre": "Lo importante es leer."
+  },
+  {
+   "id": "plazo-fijo-vs-cuenta-de-ahorros",
+   "idea": "edu-comparacion",
+   "titulo": "Plazo fijo vs. cuenta de ahorros",
+   "tema": "plazo fijo vs. ahorros",
+   "descripcion": "Diferencias entre un depósito a plazo fijo y una cuenta de ahorros: interés y disponibilidad",
+   "claves": "plazo fijo cuenta de ahorros depósito interés banco comparar versus dónde ahorrar",
+   "paleta": "oro",
+   "items": [
+    "Disponibilidad|La cuenta de ahorros te deja retirar cuando quieras.",
+    "Interés|El plazo fijo paga más a cambio de no tocar el dinero.",
+    "Plazo|Lo eliges al abrirlo: meses o años.",
+    "Penalidad|Retirar antes puede hacerte perder intereses.",
+    "Veredicto|Ahorros para emergencias; plazo fijo para dinero que no usarás pronto."
+   ],
+   "cierre": "Cada sol en su lugar."
+  },
+  {
+   "id": "caminar-vs-correr",
+   "idea": "edu-comparacion",
+   "titulo": "Caminar vs. correr",
+   "tema": "caminar vs. correr",
+   "descripcion": "Comparación entre caminar y correr como ejercicio: impacto, gasto de energía y constancia",
+   "claves": "caminar correr ejercicio salud calorías articulaciones comparar versus cuál es mejor",
+   "paleta": "neon",
+   "items": [
+    "Impacto|Caminar es suave con las articulaciones; correr exige más.",
+    "Energía|Correr gasta más calorías en el mismo tiempo.",
+    "Constancia|Caminar es más fácil de sostener todos los días.",
+    "Riesgo|Correr sin preparación aumenta el riesgo de lesiones.",
+    "Veredicto|Empieza caminando y suma trote de a pocos; consulta si tienes alguna condición."
+   ],
+   "cierre": "Lo mejor es moverse."
+  },
+  {
+   "id": "mitos-de-la-bateria-del-celular",
+   "idea": "edu-mitos",
+   "titulo": "Mitos de la batería del celular",
+   "tema": "batería del celular",
+   "descripcion": "Mitos y verdades sobre cargar el celular, cerrar apps y cuidar la batería",
+   "claves": "mitos batería celular cargar noche cerrar apps calor verdad falso cuidar",
+   "paleta": "tecno",
+   "items": [
+    "Mito: cargar de noche la daña|Los celulares actuales cortan la carga al llenarse; el calor sí la desgasta.",
+    "Mito: cerrar apps ahorra|Volver a abrirlas gasta más; cierra solo las que fallan.",
+    "Verdad: el calor la daña|No lo dejes al sol ni lo cargues bajo la almohada.",
+    "Mito: hay que descargarla toda|Las baterías de litio prefieren cargas parciales.",
+    "Verdad: el brillo alto consume|Bajar el brillo alarga la carga."
+   ],
+   "cierre": "Cuida tu batería con datos, no con mitos."
+  },
+  {
+   "id": "mitos-del-ahorro",
+   "idea": "edu-mitos",
+   "titulo": "Mitos y verdades del ahorro",
+   "tema": "ahorro",
+   "descripcion": "Creencias falsas que te impiden ahorrar y las verdades que sí funcionan",
+   "claves": "mitos ahorro dinero deudas finanzas personales verdad falso gastos",
+   "paleta": "oro",
+   "items": [
+    "Mito: ahorrar es para ricos|Con poco y constante también se logra.",
+    "Mito: ahorro lo que sobra|Si esperas a que sobre, casi nunca sobra.",
+    "Verdad: lo automático funciona|Separar apenas cobras evita la tentación.",
+    "Mito: toda deuda es mala|Una deuda para producir puede ayudar si la puedes pagar.",
+    "Verdad: lo hormiga suma|Pequeños gastos diarios pesan mucho al mes."
+   ],
+   "cierre": "Ahorra con verdades."
+  },
+  {
+   "id": "mitos-del-estudio",
+   "idea": "edu-mitos",
+   "titulo": "Mitos sobre cómo estudiar",
+   "tema": "técnicas de estudio",
+   "descripcion": "Lo que la evidencia dice sobre amanecerse, releer, subrayar y repasar",
+   "claves": "mitos estudio estudiar amanecerse subrayar releer memoria aprendizaje verdad",
+   "paleta": "pastel",
+   "items": [
+    "Mito: amanecerse funciona|Dormir poco empeora la memoria y el rendimiento.",
+    "Mito: releer es estudiar|Ponerte a prueba recuerda mejor que releer.",
+    "Mito: subrayar todo ayuda|Si todo está marcado, nada destaca.",
+    "Verdad: repasar en días ayuda|Repasos cortos repartidos en varios días fijan más.",
+    "Mito: un solo estilo para ti|Combinar texto, imagen y práctica ayuda a todos.",
+    "Verdad: enseñar es aprender|Explicar a otro revela lo que no entiendes."
+   ],
+   "cierre": "Estudia con evidencia."
+  },
+  {
+   "id": "mitos-del-ejercicio",
+   "idea": "edu-mitos",
+   "titulo": "Mitos del ejercicio",
+   "tema": "ejercicio",
+   "descripcion": "Mitos y verdades sobre abdominales, dolor, pesas, caminar y descanso",
+   "claves": "mitos ejercicio abdominales grasa pesas descanso caminar gimnasio verdad falso",
+   "paleta": "neon",
+   "items": [
+    "Mito: abdominales queman panza|No se quema grasa de una sola zona del cuerpo.",
+    "Mito: sin dolor no hay avance|Un dolor fuerte es señal de parar.",
+    "Verdad: caminar cuenta|Caminar a buen paso es ejercicio de verdad.",
+    "Mito: las pesas te agrandan|Ganar mucho músculo toma años y dieta específica.",
+    "Verdad: descansar es parte|El músculo se recupera en el descanso."
+   ],
+   "cierre": "Muévete con información."
+  },
+  {
+   "id": "mitos-de-la-cocina",
+   "idea": "edu-mitos",
+   "titulo": "Mitos de la cocina",
+   "tema": "cocina",
+   "descripcion": "Mitos y verdades de cocina sobre lavar el pollo, la pasta, sellar la carne y las sobras",
+   "claves": "mitos cocina pollo crudo pasta aceite sellar carne sobras refrigeradora verdad",
+   "paleta": "limon",
+   "items": [
+    "Mito: hay que lavar el pollo|Salpica bacterias; cocinarlo bien es lo que lo hace seguro.",
+    "Mito: el aceite despega fideos|No evita que se peguen; moverlos sí.",
+    "Mito: sellar guarda los jugos|Sellar da sabor y color, pero no encierra los jugos.",
+    "Verdad: recalienta una vez|Calienta solo la porción que vas a comer.",
+    "Verdad: las sobras duran poco|Guárdalas tapadas en la refrigeradora y cómelas en unos tres días."
+   ],
+   "cierre": "Cocina rico y seguro."
+  },
+  {
+   "id": "mitos-de-los-sismos",
+   "idea": "edu-mitos",
+   "titulo": "Mitos y verdades de los sismos",
+   "tema": "sismos",
+   "descripcion": "Lo que es falso y lo que es cierto sobre los sismos y cómo prepararte",
+   "claves": "mitos sismos terremoto temblor predecir ascensor mochila emergencia simulacro verdad",
+   "paleta": "sobrio",
+   "items": [
+    "Mito: se pueden predecir|Nadie puede anunciar el momento exacto de un sismo.",
+    "Mito: hay «clima de sismo»|Los sismos ocurren con cualquier tiempo.",
+    "Mito: el ascensor sirve|Nunca lo uses: puede quedarse atascado.",
+    "Verdad: la mochila salva|Agua, linterna y botiquín listos marcan la diferencia.",
+    "Verdad: los simulacros sirven|Practicar enseña a reaccionar sin pánico.",
+    "Verdad: marca zonas seguras|Señaliza en casa los lugares seguros y la ruta de salida."
+   ],
+   "cierre": "Prepárate, no te asustes."
+  },
+  {
+   "id": "mitos-de-seguridad-digital",
+   "idea": "edu-mitos",
+   "titulo": "Mitos de seguridad digital",
+   "tema": "seguridad digital",
+   "descripcion": "Creencias falsas sobre bancos, candados, claves y modo incógnito que te ponen en riesgo",
+   "claves": "mitos seguridad digital hackeo claves banco candado incógnito estafa internet verdad",
+   "paleta": "noche",
+   "musica": "suspenso",
+   "items": [
+    "Mito: el banco pide tu clave|Ningún banco te pide claves ni códigos por llamada o mensaje.",
+    "Mito: el candado lo garantiza|Solo indica conexión cifrada; la web igual puede ser falsa.",
+    "Verdad: claves largas protegen|Una frase larga es más segura que una clave corta y rara.",
+    "Mito: a mí no me van a hackear|Cualquiera es blanco: los ataques son automáticos.",
+    "Verdad: actualizar protege|Las actualizaciones tapan huecos de seguridad.",
+    "Mito: el incógnito te esconde|Solo evita guardar el historial en tu equipo."
+   ],
+   "cierre": "Desconfía y verifica."
+  },
+  {
+   "id": "mitos-del-resfrio",
+   "idea": "edu-mitos",
+   "titulo": "Mitos del resfrío",
+   "tema": "resfrío",
+   "descripcion": "Mitos y verdades generales sobre el resfrío, el frío y los antibióticos",
+   "claves": "mitos resfrío gripe frío antibióticos virus contagio manos salud verdad",
+   "paleta": "pastel",
+   "items": [
+    "Mito: el frío causa resfrío|Lo causan virus; el frío solo nos junta más en lugares cerrados.",
+    "Mito: el antibiótico lo cura|No sirve contra virus; úsalo solo con receta.",
+    "Verdad: lavarse las manos ayuda|Reduce el contagio de muchos virus.",
+    "Mito: el pelo mojado enferma|Por sí solo no causa un resfrío.",
+    "Verdad: descansar ayuda|Dormir y tomar líquidos apoyan la recuperación.",
+    "Señales de alerta|Ante fiebre alta o falta de aire, acude a un médico."
+   ],
+   "cierre": "Consulta siempre a un profesional de salud."
+  },
+  {
+   "id": "mitos-de-las-plantas",
+   "idea": "edu-mitos",
+   "titulo": "Mitos del cuidado de plantas",
+   "tema": "cuidado de plantas",
+   "descripcion": "Mitos comunes sobre riego, drenaje, abono y luz en las plantas de casa",
+   "claves": "mitos plantas riego drenaje piedras abono luz jardinería macetas verdad",
+   "paleta": "selva",
+   "items": [
+    "Mito: regar a diario es bueno|El exceso pudre raíces; riega según cómo esté la tierra.",
+    "Mito: piedras abajo drenan|Drena el agujero de la maceta y una tierra suelta.",
+    "Verdad: la luz es su comida|Sin luz suficiente, la planta se debilita.",
+    "Mito: más abono, más rápido|El exceso quema las raíces.",
+    "Verdad: las hojas avisan|Amarillas, secas o manchadas te dicen qué pasa."
+   ],
+   "cierre": "Cultiva con conocimiento."
+  },
+  {
+   "id": "mitos-de-la-inteligencia-artificial",
+   "idea": "edu-mitos",
+   "titulo": "Mitos de la inteligencia artificial",
+   "tema": "inteligencia artificial",
+   "descripcion": "Lo que la IA hace y no hace: mitos y verdades para usarla con criterio",
+   "claves": "mitos inteligencia artificial ia reemplazo trabajo errores prompt verdad falso",
+   "paleta": "tecno",
+   "items": [
+    "Mito: la IA siempre acierta|Puede inventar datos con total seguridad.",
+    "Mito: la IA piensa como tú|Predice texto según patrones; no tiene conciencia.",
+    "Verdad: un buen pedido ayuda|Contexto y ejemplos mejoran mucho la respuesta.",
+    "Mito: te reemplaza mañana|Cambia tareas; quien la usa bien gana ventaja.",
+    "Verdad: cuida lo que compartes|No pegues datos sensibles."
+   ],
+   "cierre": "Úsala con criterio."
+  },
+  {
+   "id": "mitos-del-agua-y-la-hidratacion",
+   "idea": "edu-mitos",
+   "titulo": "Mitos de la hidratación",
+   "tema": "hidratación",
+   "descripcion": "Mitos y verdades generales sobre cuánta agua tomar y cómo saber si estás bien hidratado",
+   "claves": "mitos agua hidratación vasos sed orina agua fría calorías salud verdad",
+   "paleta": "mar",
+   "items": [
+    "Mito: ocho vasos exactos|La necesidad cambia según tu cuerpo, el clima y tu actividad.",
+    "Verdad: la sed es una señal|Bebe cuando tengas sed, y más si hace calor o haces deporte.",
+    "Mito: solo el agua hidrata|Frutas, sopas y otras bebidas también aportan.",
+    "Verdad: la orina avisa|Clara indica buena hidratación; muy oscura, falta de agua.",
+    "Mito: el agua fría engorda|El agua no tiene calorías, esté fría o tibia."
+   ],
+   "cierre": "Ante dudas de salud, consulta a un profesional."
+  },
+  {
+   "id": "mitos-del-reciclaje",
+   "idea": "edu-mitos",
+   "titulo": "Mitos del reciclaje",
+   "tema": "reciclaje",
+   "descripcion": "Creencias falsas sobre reciclar plástico y papel, y lo que de verdad ayuda",
+   "claves": "mitos reciclaje reciclar plástico papel separar residuos basura medio ambiente verdad",
+   "paleta": "selva",
+   "items": [
+    "Mito: todo plástico se recicla|Depende del tipo y de que esté limpio.",
+    "Mito: separar no sirve|Separar limpio permite aprovechar más material.",
+    "Verdad: reducir es lo primero|Lo mejor es no generar residuos innecesarios.",
+    "Mito: el papel grasoso sirve|La grasa lo arruina: va a residuos generales.",
+    "Verdad: enjuagar ayuda|Los envases limpios y secos se reciclan mejor."
+   ],
+   "cierre": "Recicla bien, no solo mucho."
+  },
+  {
+   "id": "glosario-de-finanzas-personales",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de finanzas personales",
+   "tema": "finanzas personales",
+   "descripcion": "Términos básicos de dinero que debes conocer: presupuesto, TEA, TCEA, inflación y más",
+   "claves": "glosario finanzas personales términos tea tcea inflación presupuesto liquidez patrimonio",
+   "paleta": "oro",
+   "items": [
+    "Presupuesto|Plan de cuánto ganas y en qué gastarás cada mes.",
+    "Fondo de emergencia|Ahorro para imprevistos, de tres a seis meses de gastos.",
+    "TEA|Tasa efectiva anual: lo que gana o cuesta el dinero en un año.",
+    "TCEA|Costo total de un crédito al año, con comisiones y seguros.",
+    "Inflación|Subida general de precios que reduce lo que puedes comprar.",
+    "Liquidez|Qué tan rápido conviertes algo en efectivo.",
+    "Patrimonio|Lo que tienes menos lo que debes."
+   ],
+   "cierre": "Habla el idioma del dinero."
+  },
+  {
+   "id": "glosario-de-hoja-de-calculo",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de la hoja de cálculo",
+   "tema": "hoja de cálculo",
+   "descripcion": "Palabras clave para entender cualquier hoja de cálculo: celda, rango, fórmula, función y más",
+   "claves": "glosario excel hoja de cálculo celda rango fórmula función tabla dinámica filtro términos",
+   "paleta": "limon",
+   "items": [
+    "Celda|Cruce de una fila y una columna, como B3.",
+    "Rango|Grupo de celdas, como A1:A10.",
+    "Fórmula|Cálculo que empieza con el signo =.",
+    "Función|Fórmula lista para usar, como SUMA o BUSCARV.",
+    "Referencia absoluta|Celda fija con el signo $, como $B$1.",
+    "Tabla dinámica|Resumen que agrupa y suma datos arrastrando campos.",
+    "Filtro|Muestra solo las filas que cumplen una condición."
+   ],
+   "cierre": "Domina el idioma de las hojas de cálculo."
+  },
+  {
+   "id": "glosario-de-programacion",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de programación",
+   "tema": "programación",
+   "descripcion": "Términos básicos que todo el que aprende a programar escucha desde el primer día",
+   "claves": "glosario programación variable función bucle condicional bug api repositorio código términos",
+   "paleta": "tecno",
+   "items": [
+    "Variable|Nombre que guarda un dato.",
+    "Función|Bloque de código reutilizable.",
+    "Bucle|Repite instrucciones varias veces.",
+    "Condicional|Decide qué hacer según una condición.",
+    "Bug|Error en un programa.",
+    "API|Puerta para que dos programas se comuniquen.",
+    "Repositorio|Carpeta con el código y su historial de cambios."
+   ],
+   "cierre": "Palabras que todo programador usa."
+  },
+  {
+   "id": "glosario-de-inteligencia-artificial",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de inteligencia artificial",
+   "tema": "inteligencia artificial",
+   "descripcion": "Términos clave de la IA explicados simple: modelo, prompt, token, alucinación y agente",
+   "claves": "glosario inteligencia artificial ia modelo prompt token contexto alucinación agente términos",
+   "paleta": "tecno",
+   "items": [
+    "Modelo|Programa entrenado con datos para predecir o generar contenido.",
+    "Prompt|La instrucción que le das a la IA.",
+    "Token|Pedacito de texto que el modelo procesa.",
+    "Contexto|Lo que la IA tiene en cuenta durante la conversación.",
+    "Alucinación|Respuesta inventada que suena segura.",
+    "Entrenamiento|Proceso en el que el modelo aprende de ejemplos.",
+    "Agente|IA que usa herramientas y hace tareas por pasos."
+   ],
+   "cierre": "Entiende la IA, úsala mejor."
+  },
+  {
+   "id": "glosario-de-cocina-peruana",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de cocina peruana",
+   "tema": "cocina peruana",
+   "descripcion": "Palabras de la cocina peruana que debes conocer: aderezo, leche de tigre, sudado, huacatay y más",
+   "claves": "glosario cocina peruana aderezo leche de tigre sudado chupe tiradito huacatay ají panca",
+   "paleta": "limon",
+   "items": [
+    "Aderezo|Base de cebolla, ajo y ají que da sabor a guisos y arroces.",
+    "Leche de tigre|El jugo del ceviche, con limón, ají y pescado.",
+    "Sudado|Pescado cocido en su jugo con cebolla, tomate y ají.",
+    "Chupe|Sopa espesa con leche, papa, queso y huevo, como el de pescado.",
+    "Tiradito|Láminas de pescado crudo con una salsa de ají.",
+    "Huacatay|Hierba andina aromática para salsas y guisos.",
+    "Ají panca|Ají seco rojo oscuro, poco picante y de sabor ahumado."
+   ],
+   "cierre": "Habla como cocinero peruano."
+  },
+  {
+   "id": "glosario-de-tributos-para-tu-negocio",
+   "idea": "edu-glosario",
+   "titulo": "Glosario tributario para tu negocio",
+   "tema": "tributos del negocio",
+   "descripcion": "Términos básicos de la SUNAT para emprendedores: RUC, boleta, factura, IGV y nota de crédito",
+   "claves": "glosario sunat ruc boleta factura igv nota de crédito comprobante electrónico negocio emprendedor",
+   "paleta": "sobrio",
+   "items": [
+    "RUC|Número de 11 dígitos que identifica a tu negocio ante la SUNAT.",
+    "Boleta|Comprobante para consumidores finales.",
+    "Factura|Comprobante para empresas; permite usar el IGV como crédito fiscal.",
+    "IGV|Impuesto a las ventas, con una tasa general de 18 %.",
+    "Nota de crédito|Documento que anula o corrige un comprobante emitido.",
+    "Comprobante electrónico|Boleta o factura emitida y validada por internet.",
+    "Declaración mensual|Reporte de ventas, compras e impuestos de cada mes."
+   ],
+   "cierre": "Formalízate con conocimiento."
+  },
+  {
+   "id": "glosario-de-internet-y-redes",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de internet y redes",
+   "tema": "internet y redes",
+   "descripcion": "Palabras básicas para entender tu conexión: router, IP, ancho de banda, latencia y fibra",
+   "claves": "glosario internet redes router wifi ip ancho de banda megas latencia fibra óptica nube",
+   "paleta": "tecno",
+   "items": [
+    "Router|Equipo que reparte internet en tu casa.",
+    "Wifi|Conexión inalámbrica a la red.",
+    "Dirección IP|Número que identifica a un equipo en la red.",
+    "Ancho de banda|Cuántos datos pasan por segundo; se mide en megas.",
+    "Latencia|Lo que tarda un dato en ir y volver.",
+    "Fibra óptica|Cable que transmite datos con luz.",
+    "Nube|Servidores a los que accedes por internet."
+   ],
+   "cierre": "Conéctate entendiendo."
+  },
+  {
+   "id": "glosario-de-jardineria",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de jardinería",
+   "tema": "jardinería",
+   "descripcion": "Términos que verás al cuidar plantas: sustrato, drenaje, esqueje, compost, poda y más",
+   "claves": "glosario jardinería plantas sustrato drenaje esqueje compost poda trasplante huerto",
+   "paleta": "selva",
+   "items": [
+    "Sustrato|Mezcla donde crecen las raíces.",
+    "Drenaje|Salida del agua que sobra en la maceta.",
+    "Esqueje|Trozo de planta que echa raíces.",
+    "Compost|Abono hecho con restos orgánicos.",
+    "Poda|Corte de ramas para dar forma o sanear.",
+    "Trasplante|Cambio de una planta a otra maceta o al suelo.",
+    "Plántula|Planta recién germinada."
+   ],
+   "cierre": "Habla el idioma de las plantas."
+  },
+  {
+   "id": "glosario-de-quechua-basico",
+   "idea": "edu-glosario",
+   "titulo": "Palabras básicas en quechua",
+   "tema": "quechua básico",
+   "descripcion": "Diez palabras y saludos en quechua para empezar a conocer este idioma andino",
+   "claves": "quechua runasimi palabras saludos vocabulario idioma andino aprender cultura perú",
+   "musica": "andino",
+   "items": [
+    "Rimaykullayki|Saludo respetuoso: te saludo.",
+    "Allin p'unchaw|Buenos días.",
+    "Añay / Sulpayki|Gracias, según la región.",
+    "Yaku|Agua.",
+    "Inti|Sol.",
+    "Killa|Luna, y también mes.",
+    "Wasi|Casa.",
+    "Mikuy|Comer; en algunas zonas se escribe mikhuy.",
+    "Tayta y mama|Padre y madre; también señor y señora.",
+    "Sumaq|Hermoso, rico, bueno."
+   ],
+   "cierre": "La escritura cambia según la región."
+  },
+  {
+   "id": "glosario-de-construccion",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de construcción para tu casa",
+   "tema": "construcción",
+   "descripcion": "Términos de obra que te ayudan a conversar con tu maestro de obra: tarrajeo, contrapiso, viga y más",
+   "claves": "glosario construcción obra casa tarrajeo contrapiso encofrado columna viga sobrecimiento",
+   "paleta": "sobrio",
+   "items": [
+    "Tarrajeo|Capa de mezcla que alisa los muros antes de pintar.",
+    "Contrapiso|Capa de concreto que nivela el piso antes del acabado.",
+    "Encofrado|Molde de madera o metal para vaciar concreto.",
+    "Columna|Elemento vertical que sostiene la estructura.",
+    "Viga|Elemento horizontal que reparte el peso.",
+    "Sobrecimiento|Base sobre el cimiento que protege el muro de la humedad.",
+    "Junta|Separación que permite movimientos sin rajaduras."
+   ],
+   "cierre": "Conversa mejor con tu maestro de obra."
+  },
+  {
+   "id": "glosario-de-fotografia",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de fotografía",
+   "tema": "fotografía",
+   "descripcion": "Términos de foto explicados simple: encuadre, exposición, ISO, enfoque, contraluz y más",
+   "claves": "glosario fotografía encuadre exposición iso enfoque contraluz regla de tercios balance de blancos",
+   "paleta": "noche",
+   "items": [
+    "Encuadre|Lo que entra en la foto.",
+    "Exposición|Cuánta luz recibe la imagen.",
+    "ISO|Sensibilidad a la luz: más alto en la oscuridad, pero con más ruido.",
+    "Enfoque|Zona de la foto que se ve nítida.",
+    "Contraluz|Luz que viene de detrás del sujeto.",
+    "Regla de tercios|Ubicar el sujeto en los cruces de una cuadrícula de 3 por 3.",
+    "Balance de blancos|Ajuste para que los colores se vean naturales."
+   ],
+   "cierre": "Mira como fotógrafo."
+  },
+  {
+   "id": "glosario-laboral-del-peru",
+   "idea": "edu-glosario",
+   "titulo": "Glosario laboral para trabajadores",
+   "tema": "derechos laborales",
+   "descripcion": "Términos laborales básicos en el Perú: planilla, boleta de pago, CTS, gratificación y vacaciones",
+   "claves": "glosario laboral planilla boleta de pago cts gratificación vacaciones essalud pensiones trabajador",
+   "paleta": "sobrio",
+   "items": [
+    "Planilla|Registro de los trabajadores formales de una empresa.",
+    "Boleta de pago|Documento que detalla tu sueldo y tus descuentos.",
+    "CTS|Compensación por tiempo de servicios: un ahorro para cuando dejes el trabajo.",
+    "Gratificación|Pago extra en julio y en diciembre.",
+    "Vacaciones|En el régimen general, 30 días de descanso pagado al año.",
+    "Seguro de salud|Los trabajadores en planilla están afiliados a EsSalud.",
+    "Sistema de pensiones|Aporte para tu jubilación, en el sistema público o en el privado."
+   ],
+   "cierre": "Conoce tus derechos laborales."
+  },
+  {
+   "id": "glosario-de-primeros-auxilios",
+   "idea": "edu-glosario",
+   "titulo": "Glosario de primeros auxilios",
+   "tema": "primeros auxilios",
+   "descripcion": "Términos básicos de primeros auxilios: RCP, DEA, posición lateral de seguridad y más",
+   "claves": "glosario primeros auxilios rcp dea desfibrilador posición lateral hemorragia esguince samu 106",
+   "paleta": "sobrio",
+   "items": [
+    "RCP|Reanimación cardiopulmonar: compresiones para mantener la sangre circulando.",
+    "DEA|Desfibrilador externo automático: aparato que guía y da una descarga.",
+    "Posición lateral de seguridad|De costado, para que no se ahogue si vomita.",
+    "Hemorragia|Sangrado abundante; se controla con presión directa.",
+    "Esguince|Lesión de los ligamentos, como en el tobillo.",
+    "Botiquín|Caja con materiales de curación.",
+    "106|Número del SAMU para emergencias médicas en el Perú."
+   ],
+   "cierre": "Aprende en un curso certificado."
+  }
+ ]
+}

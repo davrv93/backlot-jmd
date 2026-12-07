@@ -1,0 +1,17 @@
+Muebles y plantas de las salas de cine de Backlot Local (luz-3d.js, cine-3d.js). Todos de Poly Haven, glTF con texturas 1k,
+licencia CC0 1.0 (dominio público: https://polyhaven.com/license). Cada uno se empacó en un solo .glb (malla + color,
+normal y oclusión/rugosidad/metal); lo que cambia frente al original se anota en su línea. «Reducido al N %» = menos
+triángulos (colapso de aristas con error cuádrico, sin mover los vértices que quedan), para el render por software.
+
+archivo            | página del recurso                                  | autor             | licencia | cambios
+sillon.glb         | https://polyhaven.com/a/ArmChair_01                 | Kirill Sannikov   | CC0      | ninguno
+sofa.glb           | https://polyhaven.com/a/Sofa_01                     | Kirill Sannikov   | CC0      | ninguno
+silla_escolar.glb  | https://polyhaven.com/a/SchoolChair_01              | Ethan Place       | CC0      | reducido al 30 % (5072 → 1520 triángulos)
+pupitre.glb        | https://polyhaven.com/a/SchoolDesk_01               | Ethan Place       | CC0      | reducido al 30 % (4162 → 1247 triángulos)
+planta.glb         | https://polyhaven.com/a/potted_plant_02             | Rico Cilliers     | CC0      | sin la malla de la tierra (54 mil triángulos: la tierra se pone por código); maceta reducida al 25 % y hojas al 60 % (15876 → 7710)
+suculenta.glb      | https://polyhaven.com/a/potted_plant_04             | James Ray Cock    | CC0      | texturas a 512 px; reducido al 30 % (8929 → 2677 triángulos)
+mesa_madera.glb    | https://polyhaven.com/a/wooden_table_02             | Serhii Khromov    | CC0      | ninguno
+mesa_auxiliar.glb  | https://polyhaven.com/a/side_table_01               | James Ray Cock    | CC0      | ninguno
+estante.glb        | https://polyhaven.com/a/wooden_display_shelves_01   | James Ray Cock    | CC0      | ninguno
+
+La escala (metros), el giro y la altura de asiento con que se usa cada uno están en MUEBLES de luz-3d.js.

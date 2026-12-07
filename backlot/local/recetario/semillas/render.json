@@ -1,0 +1,2634 @@
+{
+ "categoria": "render",
+ "semillas": [
+  {
+   "id": "taza-roja-de-ceramica",
+   "idea": "ren-producto",
+   "titulo": "Taza roja de cerámica",
+   "tema": "taza roja",
+   "descripcion": "Una taza roja de cerámica mate girando, para presentar tu línea de tazas o un regalo",
+   "claves": "taza tazón mug cup cerámica roja café desayuno regalo render 3d producto girando",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "objeto": "taza",
+   "aspecto": "taza roja de cerámica, acabado mate",
+   "rasgos": [
+    "Guarda el calor|Tu bebida caliente por más tiempo.",
+    "Asa cómoda|Se sostiene firme en la mano.",
+    "Apta para microondas|Úsala todos los días sin miedo."
+   ]
+  },
+  {
+   "id": "taza-blanca-para-cafe-de-altura",
+   "idea": "ren-producto",
+   "titulo": "Taza blanca para café de altura",
+   "tema": "taza blanca de café",
+   "descripcion": "Taza blanca con borde dorado girando con montañas detrás, ideal para una cafetería",
+   "claves": "taza café cafetería mug coffee cup café de altura blanca borde dorado sierra",
+   "paleta": "papel",
+   "musica": "calma",
+   "objeto": "taza",
+   "aspecto": "taza blanca con borde dorado en la montaña",
+   "rasgos": [
+    "Café de altura|Granos de la sierra en tu mesa.",
+    "Borde fino|Cada sorbo se siente mejor.",
+    "Diseño limpio|Combina con cualquier vajilla."
+   ]
+  },
+  {
+   "id": "taza-de-viaje-azul-de-acero",
+   "idea": "ren-producto",
+   "titulo": "Taza de viaje azul de acero",
+   "tema": "taza de viaje",
+   "descripcion": "Taza térmica azul de acero girando en la ciudad, para llevar tu bebida al trabajo",
+   "claves": "taza térmica termo vaso de viaje tumbler travel mug acero azul oficina llevar",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "objeto": "taza",
+   "aspecto": "taza azul de acero en la ciudad",
+   "rasgos": [
+    "Tapa hermética|No se derrama en la mochila.",
+    "Doble pared|Mantiene la temperatura por horas.",
+    "Lista para llevar|Entra en el portavasos del auto."
+   ]
+  },
+  {
+   "id": "celular-negro-de-pantalla-amplia",
+   "idea": "ren-producto",
+   "titulo": "Celular negro de pantalla amplia",
+   "tema": "celular negro",
+   "descripcion": "Smartphone negro de vidrio y aluminio girando para presentar pantalla, batería y cámara",
+   "claves": "celular smartphone teléfono móvil phone pantalla cámara batería negro tienda",
+   "paleta": "tecno",
+   "musica": "pop",
+   "objeto": "celular",
+   "aspecto": "celular negro de vidrio y aluminio, brillante",
+   "rasgos": [
+    "Pantalla amplia|Tus videos y fotos con más detalle.",
+    "Batería que dura|Te acompaña toda la jornada.",
+    "Cámara nítida|Fotos claras aun con poca luz."
+   ]
+  },
+  {
+   "id": "celular-celeste-para-estudiantes",
+   "idea": "ren-producto",
+   "titulo": "Celular celeste para estudiantes",
+   "tema": "celular celeste",
+   "descripcion": "Celular celeste de acabado mate pensado para clases virtuales, tareas y fotos",
+   "claves": "celular smartphone estudiante colegio universidad clases virtuales celeste phone",
+   "paleta": "pastel",
+   "musica": "pop",
+   "objeto": "celular",
+   "aspecto": "celular celeste de acabado mate",
+   "rasgos": [
+    "Ligero|Cabe en cualquier bolsillo.",
+    "Memoria amplia|Guarda tus apuntes y fotos.",
+    "Carga veloz|Listo en poco tiempo."
+   ]
+  },
+  {
+   "id": "laptop-plateada-para-la-oficina",
+   "idea": "ren-producto",
+   "titulo": "Laptop plateada para la oficina",
+   "tema": "laptop plateada",
+   "descripcion": "Laptop delgada de aluminio girando, para presentar equipos de trabajo",
+   "claves": "laptop computadora portátil notebook pc oficina trabajo aluminio plateada delgada",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "objeto": "laptop",
+   "aspecto": "laptop plateada de aluminio",
+   "rasgos": [
+    "Delgada y ligera|Llévala a todas tus reuniones.",
+    "Teclado cómodo|Escribe horas sin cansarte.",
+    "Arranque veloz|Lista en segundos."
+   ]
+  },
+  {
+   "id": "laptop-gris-para-estudiar-en-casa",
+   "idea": "ren-producto",
+   "titulo": "Laptop gris para estudiar en casa",
+   "tema": "laptop para estudiar",
+   "descripcion": "Laptop gris girando para una tienda de cómputo o una campaña escolar",
+   "claves": "laptop computadora portátil estudiar colegio universidad clases tareas notebook gris",
+   "paleta": "pastel",
+   "musica": "calma",
+   "objeto": "laptop",
+   "aspecto": "laptop gris de acabado mate",
+   "rasgos": [
+    "Para tus clases|Cámara y micrófono integrados.",
+    "Batería de largo aliento|Estudia sin buscar enchufe.",
+    "Garantía|Soporte técnico local."
+   ]
+  },
+  {
+   "id": "laptop-negra-para-videojuegos",
+   "idea": "ren-producto",
+   "titulo": "Laptop negra para videojuegos",
+   "tema": "laptop gamer",
+   "descripcion": "Laptop negra con bordes rojos girando de noche, estilo gamer",
+   "claves": "laptop gamer videojuegos gaming computadora portátil potente negra roja juegos",
+   "paleta": "neon",
+   "musica": "urbano",
+   "objeto": "laptop",
+   "aspecto": "laptop negra con bordes rojos, de noche",
+   "rasgos": [
+    "Gráficos fluidos|Juega sin trabas.",
+    "Teclado iluminado|Se ve aun a oscuras.",
+    "Buena ventilación|Se mantiene fresca."
+   ]
+  },
+  {
+   "id": "auto-amarillo-en-la-ciudad-de-noche",
+   "idea": "ren-producto",
+   "titulo": "Auto amarillo en la ciudad de noche",
+   "tema": "auto amarillo",
+   "descripcion": "Auto compacto amarillo girando entre edificios iluminados de noche",
+   "claves": "auto carro coche car compacto amarillo ciudad noche concesionario vehículo",
+   "paleta": "noche",
+   "musica": "urbano",
+   "objeto": "auto",
+   "aspecto": "auto amarillo en la ciudad de noche",
+   "rasgos": [
+    "Rinde más|Gasta poco combustible.",
+    "Fácil de estacionar|Compacto para el tráfico.",
+    "Cabina cómoda|Espacio para cinco."
+   ]
+  },
+  {
+   "id": "camioneta-roja-en-la-sierra",
+   "idea": "ren-producto",
+   "titulo": "Camioneta roja en la sierra",
+   "tema": "camioneta roja",
+   "descripcion": "Camioneta roja metálica girando con cerros andinos detrás, para trochas y carga",
+   "claves": "camioneta pickup 4x4 auto carro roja sierra montaña trocha truck carga",
+   "paleta": "selva",
+   "musica": "epico",
+   "objeto": "auto",
+   "aspecto": "camioneta roja metálica en la montaña",
+   "rasgos": [
+    "Doble tracción|Sube trochas y cuestas.",
+    "Tolva amplia|Carga lo que necesites.",
+    "Hecha para durar|Suspensión reforzada."
+   ]
+  },
+  {
+   "id": "auto-electrico-azul",
+   "idea": "ren-producto",
+   "titulo": "Auto eléctrico azul",
+   "tema": "auto eléctrico",
+   "descripcion": "Auto eléctrico azul cromado girando en una avenida, para presentar movilidad limpia",
+   "claves": "auto eléctrico carro coche electric car azul movilidad limpia batería enchufe",
+   "paleta": "tecno",
+   "musica": "pop",
+   "objeto": "auto",
+   "aspecto": "auto azul cromado en la avenida",
+   "rasgos": [
+    "Cero combustible|Lo cargas en casa.",
+    "Silencioso|Manejo suave y sin ruido.",
+    "Menos mantenimiento|Menos piezas que cambiar."
+   ]
+  },
+  {
+   "id": "auto-clasico-rojo-de-coleccion",
+   "idea": "ren-producto",
+   "titulo": "Auto clásico rojo de colección",
+   "tema": "auto clásico",
+   "descripcion": "Auto antiguo rojo y brillante girando como pieza de colección",
+   "claves": "auto clásico antiguo carro de colección vintage classic car rojo restaurado",
+   "paleta": "oro",
+   "musica": "epico",
+   "objeto": "auto",
+   "aspecto": "auto rojo brillante, clásico",
+   "rasgos": [
+    "Pieza única|Restaurado con detalle.",
+    "Cromados originales|Brillan como el primer día.",
+    "Para exhibir|Una joya sobre ruedas."
+   ]
+  },
+  {
+   "id": "avion-blanco-sobre-la-costa",
+   "idea": "ren-producto",
+   "titulo": "Avión blanco sobre la costa",
+   "tema": "avión blanco",
+   "descripcion": "Avión comercial blanco con detalles azules girando sobre la costa, para una agencia de viajes",
+   "claves": "avión aerolínea vuelo viaje airplane plane costa blanco agencia de viajes pasajes",
+   "paleta": "mar",
+   "musica": "alegre",
+   "objeto": "avion",
+   "aspecto": "avión blanco con detalles azules sobre la costa",
+   "rasgos": [
+    "Viaja cómodo|Asientos amplios.",
+    "Destinos del Perú|Costa, sierra y selva.",
+    "Equipaje incluido|Lleva lo que necesitas."
+   ]
+  },
+  {
+   "id": "avion-de-carga-gris-en-el-desierto",
+   "idea": "ren-producto",
+   "titulo": "Avión de carga gris en el desierto",
+   "tema": "avión de carga",
+   "descripcion": "Avión de carga gris de aluminio girando sobre dunas, para una empresa de envíos",
+   "claves": "avión de carga carguero envíos logística cargo plane aircraft gris desierto",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "objeto": "avion",
+   "aspecto": "avión gris de aluminio en el desierto",
+   "rasgos": [
+    "Gran capacidad|Lleva carga pesada.",
+    "Envíos seguros|Tu mercadería protegida.",
+    "A todo el país|Llega a donde lo necesites."
+   ]
+  },
+  {
+   "id": "dron-negro-para-fotos-aereas",
+   "idea": "ren-producto",
+   "titulo": "Dron negro para fotos aéreas",
+   "tema": "dron negro",
+   "descripcion": "Dron negro de acabado mate girando sobre el campo, para fotos y videos desde el aire",
+   "claves": "dron drone cuadricóptero fotos aéreas video desde el aire negro cámara campo",
+   "paleta": "selva",
+   "musica": "epico",
+   "objeto": "dron",
+   "aspecto": "dron negro mate en el campo",
+   "rasgos": [
+    "Cámara estable|Tomas suaves aunque haya viento.",
+    "Regreso automático|Vuelve solo si baja la batería.",
+    "Plegable|Cabe en tu mochila."
+   ]
+  },
+  {
+   "id": "dron-agricola-blanco",
+   "idea": "ren-producto",
+   "titulo": "Dron agrícola blanco",
+   "tema": "dron agrícola",
+   "descripcion": "Dron blanco sobrevolando una chacra para revisar cultivos",
+   "claves": "dron drone agrícola chacra cultivo agricultura campo blanco fumigar mapear",
+   "paleta": "limon",
+   "musica": "alegre",
+   "objeto": "dron",
+   "aspecto": "dron blanco sobre la chacra",
+   "rasgos": [
+    "Mira tu cultivo|Detecta zonas secas desde arriba.",
+    "Ahorra tiempo|Recorre la parcela en minutos.",
+    "Fácil de usar|Se maneja desde el celular."
+   ]
+  },
+  {
+   "id": "reloj-plateado-de-pulsera",
+   "idea": "ren-producto",
+   "titulo": "Reloj plateado de pulsera",
+   "tema": "reloj plateado",
+   "descripcion": "Reloj de pulsera plateado de acero girando para una relojería",
+   "claves": "reloj de pulsera watch relojería acero plateado accesorio regalo",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "objeto": "reloj",
+   "aspecto": "reloj plateado de acero",
+   "rasgos": [
+    "Acero resistente|Hecho para el día a día.",
+    "Correa ajustable|Se adapta a tu muñeca.",
+    "Esfera clara|Lees la hora de un vistazo."
+   ]
+  },
+  {
+   "id": "reloj-de-pared-de-madera",
+   "idea": "ren-producto",
+   "titulo": "Reloj de pared de madera",
+   "tema": "reloj de pared",
+   "descripcion": "Reloj de pared de madera de estilo clásico girando, para decorar la sala",
+   "claves": "reloj de pared clock madera decoración sala clásico hogar",
+   "paleta": "papel",
+   "musica": "calma",
+   "objeto": "reloj",
+   "aspecto": "reloj de madera, estilo clásico",
+   "rasgos": [
+    "Tic tac suave|No interrumpe tu descanso.",
+    "Madera natural|Combina con tu sala.",
+    "Números grandes|Se lee desde lejos."
+   ]
+  },
+  {
+   "id": "guitarra-criolla-de-madera",
+   "idea": "ren-producto",
+   "titulo": "Guitarra criolla de madera",
+   "tema": "guitarra criolla",
+   "descripcion": "Guitarra acústica de madera girando, para una tienda de instrumentos",
+   "claves": "guitarra criolla acústica guitar madera instrumento música vals tienda",
+   "paleta": "papel",
+   "musica": "andino",
+   "objeto": "guitarra",
+   "aspecto": "guitarra marrón de madera",
+   "rasgos": [
+    "Sonido cálido|Para valses y música criolla.",
+    "Cuerdas de nailon|Suaves con tus dedos.",
+    "Funda incluida|Llévala a todas partes."
+   ]
+  },
+  {
+   "id": "guitarra-electrica-roja-en-el-escenario",
+   "idea": "ren-producto",
+   "titulo": "Guitarra eléctrica roja en el escenario",
+   "tema": "guitarra eléctrica",
+   "descripcion": "Guitarra eléctrica roja y brillante girando bajo luces de noche",
+   "claves": "guitarra eléctrica electric guitar rock escenario concierto roja instrumento",
+   "paleta": "neon",
+   "musica": "urbano",
+   "objeto": "guitarra",
+   "aspecto": "guitarra roja brillante de noche",
+   "rasgos": [
+    "Sonido potente|Llena cualquier escenario.",
+    "Mástil cómodo|Recorre los trastes sin esfuerzo.",
+    "Acabado brillante|Se luce bajo las luces."
+   ]
+  },
+  {
+   "id": "robot-educativo-blanco",
+   "idea": "ren-producto",
+   "titulo": "Robot educativo blanco",
+   "tema": "robot educativo",
+   "descripcion": "Robot blanco con detalles celestes para aprender programación jugando",
+   "claves": "robot educativo robótica programación niños stem bloques juguete blanco",
+   "paleta": "tecno",
+   "musica": "infantil",
+   "objeto": "robot",
+   "aspecto": "robot blanco con detalles celestes",
+   "rasgos": [
+    "Aprende jugando|Programa sus movimientos con bloques.",
+    "Sensores|Esquiva obstáculos solo.",
+    "Recargable|Batería para varias clases."
+   ]
+  },
+  {
+   "id": "robot-de-limpieza-para-el-hogar",
+   "idea": "ren-producto",
+   "titulo": "Robot de limpieza para el hogar",
+   "tema": "robot de limpieza",
+   "descripcion": "Robot aspiradora gris girando, para presentar limpieza automática en casa",
+   "claves": "robot aspiradora limpieza hogar automático robot vacuum casa piso gris",
+   "paleta": "pastel",
+   "musica": "calma",
+   "objeto": "robot",
+   "aspecto": "robot gris de acabado mate",
+   "rasgos": [
+    "Limpia solo|Recorre cada rincón.",
+    "Evita caídas|Detecta escalones.",
+    "Vuelve a su base|Se carga sin ayuda."
+   ]
+  },
+  {
+   "id": "foco-led-de-bajo-consumo",
+   "idea": "ren-producto",
+   "titulo": "Foco LED de bajo consumo",
+   "tema": "foco LED",
+   "descripcion": "Foco LED blanco de vidrio encendido de noche, para una ferretería o tienda eléctrica",
+   "claves": "foco led bombilla bulb ahorro de energía luz lámpara ferretería vidrio",
+   "paleta": "noche",
+   "musica": "calma",
+   "objeto": "foco",
+   "aspecto": "foco blanco de vidrio de noche",
+   "rasgos": [
+    "Ahorra energía|Gasta mucho menos que un foco común.",
+    "Luz cálida o fría|Elige el tono de cada ambiente.",
+    "Larga vida|Te olvidas de cambiarlo."
+   ]
+  },
+  {
+   "id": "lampara-de-escritorio-amarilla",
+   "idea": "ren-producto",
+   "titulo": "Lámpara de escritorio amarilla",
+   "tema": "lámpara de escritorio",
+   "descripcion": "Lámpara amarilla de metal con brazo flexible girando sobre fondo claro",
+   "claves": "lámpara de escritorio lamp foco estudio lectura amarilla metal brazo flexible",
+   "paleta": "limon",
+   "musica": "calma",
+   "objeto": "foco",
+   "aspecto": "lámpara amarilla de metal",
+   "rasgos": [
+    "Brazo flexible|Lleva la luz donde la necesitas.",
+    "Luz pareja|Lee y escribe con comodidad.",
+    "Base firme|No se voltea."
+   ]
+  },
+  {
+   "id": "silla-ergonomica-para-trabajar",
+   "idea": "ren-producto",
+   "titulo": "Silla ergonómica para trabajar",
+   "tema": "silla ergonómica",
+   "descripcion": "Silla negra de malla y aluminio girando, para oficinas y trabajo en casa",
+   "claves": "silla ergonómica oficina escritorio chair asiento malla negra home office",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "objeto": "silla",
+   "aspecto": "silla negra de malla y aluminio",
+   "rasgos": [
+    "Respaldo ajustable|Acompaña tu postura.",
+    "Altura regulable|Se adapta a tu escritorio.",
+    "Ruedas suaves|Muévete sin esfuerzo."
+   ]
+  },
+  {
+   "id": "silla-de-madera-para-el-comedor",
+   "idea": "ren-producto",
+   "titulo": "Silla de madera para el comedor",
+   "tema": "silla de comedor",
+   "descripcion": "Silla de madera maciza de estilo rústico girando, para una carpintería",
+   "claves": "silla de madera comedor carpintería mueble rústico chair hecha a mano",
+   "paleta": "papel",
+   "musica": "andino",
+   "objeto": "silla",
+   "aspecto": "silla de madera rústica, acabado mate",
+   "rasgos": [
+    "Madera maciza|Firme por muchos años.",
+    "Diseño rústico|Calidez para tu comedor.",
+    "Hecha a mano|Por carpinteros del barrio."
+   ]
+  },
+  {
+   "id": "pelota-de-futbol-blanca",
+   "idea": "ren-producto",
+   "titulo": "Pelota de fútbol blanca",
+   "tema": "pelota de fútbol",
+   "descripcion": "Pelota de fútbol blanca con detalles negros girando sobre el pasto",
+   "claves": "pelota balón fútbol fulbito ball soccer deporte cancha blanca",
+   "paleta": "selva",
+   "musica": "epico",
+   "objeto": "pelota",
+   "aspecto": "pelota blanca con detalles negros en el pasto",
+   "rasgos": [
+    "Costura reforzada|Aguanta partidos en losa.",
+    "Bote parejo|Controlas mejor cada pase.",
+    "Talla oficial|Para torneos del barrio."
+   ]
+  },
+  {
+   "id": "pelota-de-voley-en-la-playa",
+   "idea": "ren-producto",
+   "titulo": "Pelota de vóley en la playa",
+   "tema": "pelota de vóley",
+   "descripcion": "Pelota de vóley amarilla y azul girando en la arena de la playa",
+   "claves": "pelota balón vóley voleibol volleyball playa arena deporte verano",
+   "paleta": "mar",
+   "musica": "alegre",
+   "objeto": "pelota",
+   "aspecto": "pelota amarilla con detalles azules en la playa",
+   "rasgos": [
+    "Toque suave|Cómoda para tus brazos.",
+    "Liviana|Ideal para la arena.",
+    "Colores vivos|Se ve desde lejos."
+   ]
+  },
+  {
+   "id": "libro-de-recetas-peruanas",
+   "idea": "ren-producto",
+   "titulo": "Libro de recetas peruanas",
+   "tema": "libro de recetas",
+   "descripcion": "Libro rojo de tapa dura girando, para presentar un recetario de cocina peruana",
+   "claves": "libro recetario recetas cocina peruana book cookbook tapa dura regalo",
+   "paleta": "papel",
+   "musica": "alegre",
+   "objeto": "libro",
+   "aspecto": "libro rojo de tapa dura",
+   "rasgos": [
+    "Recetas de casa|Platos de costa, sierra y selva.",
+    "Paso a paso|Con fotos de cada preparación.",
+    "Para regalar|Tapa dura y papel grueso."
+   ]
+  },
+  {
+   "id": "cuaderno-ecologico-reciclado",
+   "idea": "ren-producto",
+   "titulo": "Cuaderno ecológico reciclado",
+   "tema": "cuaderno ecológico",
+   "descripcion": "Cuaderno verde de cartón reciclado girando, para útiles escolares",
+   "claves": "cuaderno ecológico reciclado útiles escolares notebook libreta verde colegio",
+   "paleta": "selva",
+   "musica": "calma",
+   "objeto": "libro",
+   "aspecto": "cuaderno verde de cartón reciclado",
+   "rasgos": [
+    "Papel reciclado|Cuidas el planeta al escribir.",
+    "Tapa resistente|Aguanta todo el año escolar.",
+    "Hojas cuadriculadas|Ideal para matemática."
+   ]
+  },
+  {
+   "id": "hamburguesa-doble-con-queso",
+   "idea": "ren-producto",
+   "titulo": "Hamburguesa doble con queso",
+   "tema": "hamburguesa doble",
+   "descripcion": "Hamburguesa doble con pan dorado girando en la ciudad de noche",
+   "claves": "hamburguesa burger doble queso comida rápida sanguchería carrito noche",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "objeto": "hamburguesa",
+   "aspecto": "hamburguesa con pan dorado en la ciudad de noche",
+   "rasgos": [
+    "Carne a la parrilla|Jugosa y bien sazonada.",
+    "Pan artesanal|Horneado cada mañana.",
+    "Papas incluidas|Crocantes y al momento."
+   ]
+  },
+  {
+   "id": "sandwich-de-pollo",
+   "idea": "ren-producto",
+   "titulo": "Sándwich de pollo",
+   "tema": "pan con pollo",
+   "descripcion": "Pan con pollo deshilachado, lechuga y salsa criolla girando, para una sanguchería",
+   "claves": "sándwich sánguche pan con pollo deshilachado lechuga salsa criolla desayuno sandwich",
+   "paleta": "limon",
+   "musica": "alegre",
+   "objeto": "hamburguesa",
+   "aspecto": "pan francés dorado",
+   "rasgos": [
+    "Pollo deshilachado|Jugoso y bien sazonado.",
+    "Pan del día|Crocante por fuera.",
+    "Salsa criolla|Cebolla, limón y ají."
+   ]
+  },
+  {
+   "id": "helado-de-fresa-en-la-playa",
+   "idea": "ren-producto",
+   "titulo": "Helado de fresa en la playa",
+   "tema": "helado de fresa",
+   "descripcion": "Cono de helado de fresa girando en la playa, para una heladería",
+   "claves": "helado cono fresa heladería ice cream verano playa postre rosado",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "objeto": "helado",
+   "aspecto": "cono rosado de fresa en la playa",
+   "rasgos": [
+    "Fruta de verdad|Hecho con fresas frescas.",
+    "Cremoso|Se derrite despacio.",
+    "Cono crocante|Horneado en casa."
+   ]
+  },
+  {
+   "id": "helado-de-lucuma",
+   "idea": "ren-producto",
+   "titulo": "Helado de lúcuma",
+   "tema": "helado de lúcuma",
+   "descripcion": "Cono de helado de lúcuma girando en la ciudad, sabor peruano",
+   "claves": "helado lúcuma cono heladería ice cream sabor peruano postre fruta",
+   "paleta": "dulce",
+   "musica": "pop",
+   "objeto": "helado",
+   "aspecto": "cono naranja de lúcuma en la ciudad",
+   "rasgos": [
+    "Sabor peruano|Lúcuma de verdad.",
+    "Hecho a mano|En pequeñas tandas.",
+    "Sin colorantes|Color natural de la fruta."
+   ]
+  },
+  {
+   "id": "arbol-de-navidad-con-nieve",
+   "idea": "ren-producto",
+   "titulo": "Árbol de Navidad con nieve",
+   "tema": "árbol de Navidad",
+   "descripcion": "Árbol de Navidad verde con nieve girando, para una tienda de adornos",
+   "claves": "árbol de navidad pino navideño christmas tree adornos nieve fiestas decoración",
+   "paleta": "selva",
+   "musica": "coral",
+   "objeto": "arbol",
+   "aspecto": "árbol verde con nieve",
+   "rasgos": [
+    "Armado fácil|Lo tienes listo en minutos.",
+    "Ramas tupidas|Luce lleno por todos lados.",
+    "Reutilizable|Te dura muchas navidades."
+   ]
+  },
+  {
+   "id": "arbol-de-limon-en-maceta",
+   "idea": "ren-producto",
+   "titulo": "Árbol de limón en maceta",
+   "tema": "limonero en maceta",
+   "descripcion": "Pequeño árbol de limón en maceta de piedra girando, para un vivero",
+   "claves": "árbol limonero maceta vivero planta frutal huerto en casa balcón tree",
+   "paleta": "limon",
+   "musica": "calma",
+   "objeto": "arbol",
+   "aspecto": "árbol verde en maceta de piedra, pequeño",
+   "rasgos": [
+    "Limones en casa|Cosecha sin salir de tu patio.",
+    "Tamaño compacto|Entra en un balcón.",
+    "Fácil de cuidar|Sol y riego moderado."
+   ]
+  },
+  {
+   "id": "ramo-de-girasoles",
+   "idea": "ren-producto",
+   "titulo": "Ramo de girasoles",
+   "tema": "girasoles",
+   "descripcion": "Ramo de girasoles amarillos girando en el campo, para una florería",
+   "claves": "girasoles flores ramo florería arreglo floral sunflower regalo amarillo",
+   "paleta": "limon",
+   "musica": "alegre",
+   "objeto": "flor",
+   "aspecto": "girasoles amarillos en el campo",
+   "rasgos": [
+    "Recién cortados|Frescos del vivero.",
+    "Arreglo a mano|Cada ramo es único.",
+    "Entrega a domicilio|Sorprende sin moverte."
+   ]
+  },
+  {
+   "id": "rosa-roja-para-regalar",
+   "idea": "ren-producto",
+   "titulo": "Rosa roja para regalar",
+   "tema": "rosa roja",
+   "descripcion": "Una rosa roja de tallo largo girando, para una florería o un detalle especial",
+   "claves": "rosa roja flor regalo florería aniversario amor rose detalle tallo largo",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "objeto": "flor",
+   "aspecto": "rosa roja de tallo largo",
+   "rasgos": [
+    "Tallo largo|Elegante en cualquier florero.",
+    "Pétalos firmes|Fresca por varios días.",
+    "Con tarjeta|Escribe tu mensaje."
+   ]
+  },
+  {
+   "id": "corazon-de-chocolate-para-regalar",
+   "idea": "ren-producto",
+   "titulo": "Corazón de chocolate para regalar",
+   "tema": "corazón de chocolate",
+   "descripcion": "Corazón de chocolate con detalles dorados girando, para una chocolatería",
+   "claves": "corazón chocolate bombones chocolatería regalo aniversario heart cacao peruano",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "objeto": "corazon",
+   "aspecto": "corazón de chocolate con detalles dorados",
+   "rasgos": [
+    "Cacao peruano|Del bosque amazónico.",
+    "Relleno cremoso|Manjar blanco por dentro.",
+    "Caja de regalo|Lista para entregar."
+   ]
+  },
+  {
+   "id": "estrella-dorada-de-navidad",
+   "idea": "ren-producto",
+   "titulo": "Estrella dorada de Navidad",
+   "tema": "estrella navideña",
+   "descripcion": "Estrella dorada y brillante girando de noche, adorno para la punta del árbol",
+   "claves": "estrella navideña adorno navidad star dorada punta del árbol decoración",
+   "paleta": "oro",
+   "musica": "coral",
+   "objeto": "estrella",
+   "aspecto": "estrella dorada brillante de noche",
+   "rasgos": [
+    "Brilla de noche|Luces cálidas integradas.",
+    "Fácil de colocar|Se ajusta a la punta.",
+    "Duradera|Úsala cada fiesta."
+   ]
+  },
+  {
+   "id": "lata-de-pintura-blanca",
+   "idea": "ren-producto",
+   "titulo": "Lata de pintura blanca",
+   "tema": "pintura blanca",
+   "descripcion": "Lata de pintura blanca de metal girando, para una ferretería",
+   "claves": "lata pintura látex ferretería pintar casa paint can blanca pared",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "objeto": "lata",
+   "aspecto": "lata blanca de metal",
+   "rasgos": [
+    "Rinde más|Cubre bien en dos manos.",
+    "Secado veloz|Pintas y sigues.",
+    "Lavable|Limpia manchas con un paño."
+   ]
+  },
+  {
+   "id": "lancha-de-paseo-en-la-bahia",
+   "idea": "ren-producto",
+   "titulo": "Lancha de paseo en la bahía",
+   "tema": "lancha de paseo",
+   "descripcion": "Lancha blanca con detalles azules girando en el mar, para paseos turísticos",
+   "claves": "lancha bote barco paseo bahía turismo boat tour mar islas",
+   "paleta": "mar",
+   "musica": "alegre",
+   "objeto": "barco",
+   "aspecto": "lancha blanca con detalles azules en el mar",
+   "rasgos": [
+    "Paseo en familia|Recorre la bahía con calma.",
+    "Chalecos para todos|Viaja seguro.",
+    "Guía a bordo|Conoce la fauna marina."
+   ]
+  },
+  {
+   "id": "cohete-de-juguete-para-armar",
+   "idea": "ren-producto",
+   "titulo": "Cohete de juguete para armar",
+   "tema": "cohete de juguete",
+   "descripcion": "Cohete rojo de juguete girando, para una juguetería",
+   "claves": "cohete juguete armar juguetería niños rocket toy espacio regalo",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "objeto": "cohete",
+   "aspecto": "cohete rojo de plástico, pequeño",
+   "rasgos": [
+    "Arma y juega|Piezas grandes y seguras.",
+    "Aprende jugando|Descubre cómo vuela un cohete.",
+    "Para regalar|Viene en estuche de colores."
+   ]
+  },
+  {
+   "id": "caja-de-te-de-hierbas-andinas",
+   "idea": "ren-producto",
+   "titulo": "Caja de té de hierbas andinas",
+   "tema": "té de hierbas",
+   "descripcion": "Caja verde de infusiones andinas con detalles dorados girando",
+   "claves": "caja té infusiones hierbas andinas muña cedrón manzanilla empaque tea box",
+   "paleta": "selva",
+   "musica": "calma",
+   "objeto": "caja",
+   "aspecto": "caja verde de cartón con detalles dorados",
+   "rasgos": [
+    "Hierbas de la sierra|Muña, cedrón y manzanilla.",
+    "Bolsitas individuales|Prepara una taza al toque.",
+    "Para regalar|Empaque elegante."
+   ]
+  },
+  {
+   "id": "botella-de-agua-de-manantial",
+   "idea": "ren-botella",
+   "titulo": "Botella de agua de manantial",
+   "tema": "agua de manantial",
+   "descripcion": "Botella azul de vidrio con agua de manantial girando frente a la sierra",
+   "claves": "botella agua manantial mineral vidrio bottle water azul sierra",
+   "paleta": "mar",
+   "musica": "calma",
+   "objeto": "botella",
+   "aspecto": "botella azul de vidrio en la montaña",
+   "rasgos": [
+    "Agua de la sierra|Embotellada en origen.",
+    "Vidrio retornable|Menos plástico en casa.",
+    "Sabor limpio|Fresca en cada sorbo."
+   ]
+  },
+  {
+   "id": "perfume-floral-en-frasco-rosado",
+   "idea": "ren-botella",
+   "titulo": "Perfume floral en frasco rosado",
+   "tema": "perfume floral",
+   "descripcion": "Frasco rosado de vidrio con tapa dorada girando, para presentar un perfume",
+   "claves": "perfume fragancia frasco floral mujer rosado vidrio perfume bottle regalo",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "objeto": "botella",
+   "aspecto": "frasco rosado de vidrio con tapa dorada",
+   "rasgos": [
+    "Aroma floral|Suave y duradero.",
+    "Frasco de vidrio|Elegante en tu tocador.",
+    "Ideal para regalar|Viene en estuche."
+   ]
+  },
+  {
+   "id": "perfume-de-caballero-en-frasco-negro",
+   "idea": "ren-botella",
+   "titulo": "Perfume de caballero en frasco negro",
+   "tema": "perfume de caballero",
+   "descripcion": "Frasco negro de vidrio con tapa plateada girando de noche",
+   "claves": "perfume caballero hombre colonia fragancia frasco negro elegante cologne",
+   "paleta": "oro",
+   "musica": "misterio",
+   "objeto": "botella",
+   "aspecto": "frasco negro de vidrio con tapa plateada, de noche",
+   "rasgos": [
+    "Notas amaderadas|Presencia sin exagerar.",
+    "Larga duración|Te acompaña todo el día.",
+    "Atomizador fino|Una aplicación basta."
+   ]
+  },
+  {
+   "id": "botella-de-jugo-de-naranja",
+   "idea": "ren-botella",
+   "titulo": "Botella de jugo de naranja",
+   "tema": "jugo de naranja",
+   "descripcion": "Botella transparente con jugo de naranja girando en el campo",
+   "claves": "botella jugo naranja natural bebida juguería orange juice fruta envase",
+   "paleta": "limon",
+   "musica": "alegre",
+   "objeto": "botella",
+   "aspecto": "botella transparente con etiqueta naranja en el campo",
+   "rasgos": [
+    "Recién exprimido|Naranjas del valle.",
+    "Sin azúcar añadida|Solo fruta.",
+    "Bien frío|Directo de la refrigeradora."
+   ]
+  },
+  {
+   "id": "botella-de-chicha-morada",
+   "idea": "ren-botella",
+   "titulo": "Botella de chicha morada",
+   "tema": "chicha morada",
+   "descripcion": "Botella morada de vidrio con chicha morada girando frente a la sierra",
+   "claves": "chicha morada botella bebida maíz morado refresco peruano envase",
+   "paleta": "pastel",
+   "musica": "andino",
+   "objeto": "botella",
+   "aspecto": "botella morada de vidrio en la sierra",
+   "rasgos": [
+    "Maíz morado|Hervido con piña y canela.",
+    "Receta de casa|Sabor de siempre.",
+    "Sin colorantes|Color natural del maíz."
+   ]
+  },
+  {
+   "id": "lata-de-bebida-de-maracuya",
+   "idea": "ren-botella",
+   "titulo": "Lata de bebida de maracuyá",
+   "tema": "bebida de maracuyá",
+   "descripcion": "Lata amarilla de aluminio con bebida de maracuyá girando en la playa",
+   "claves": "lata bebida maracuyá refresco soda can aluminio verano playa fruta",
+   "paleta": "limon",
+   "musica": "pop",
+   "objeto": "lata",
+   "aspecto": "lata amarilla de aluminio en la playa",
+   "rasgos": [
+    "Fruta peruana|Maracuyá ácido y dulce.",
+    "Lata reciclable|Aluminio que vuelve a usarse.",
+    "Bien helada|Perfecta para el verano."
+   ]
+  },
+  {
+   "id": "lata-de-agua-con-gas",
+   "idea": "ren-botella",
+   "titulo": "Lata de agua con gas",
+   "tema": "agua con gas",
+   "descripcion": "Lata celeste de aluminio con agua con gas girando sobre hielo",
+   "claves": "lata agua con gas soda can burbujas sin azúcar aluminio celeste",
+   "paleta": "mar",
+   "musica": "pop",
+   "objeto": "lata",
+   "aspecto": "lata celeste de aluminio en el hielo",
+   "rasgos": [
+    "Burbujas finas|Refresca sin azúcar.",
+    "Cero calorías|Solo agua y gas.",
+    "Práctica|Llévala a donde vayas."
+   ]
+  },
+  {
+   "id": "botella-de-aceite-de-sacha-inchi",
+   "idea": "ren-botella",
+   "titulo": "Botella de aceite de sacha inchi",
+   "tema": "aceite de sacha inchi",
+   "descripcion": "Botella verde de vidrio con aceite de sacha inchi girando en el bosque amazónico",
+   "claves": "botella aceite sacha inchi amazonía selva vidrio cocina envase oil",
+   "paleta": "selva",
+   "musica": "calma",
+   "objeto": "botella",
+   "aspecto": "botella verde de vidrio en el bosque",
+   "rasgos": [
+    "De la Amazonía|Semilla de sacha inchi.",
+    "Prensado en frío|Conserva su sabor.",
+    "Para tus ensaladas|Un toque suave."
+   ]
+  },
+  {
+   "id": "botella-deportiva-de-acero",
+   "idea": "ren-botella",
+   "titulo": "Botella deportiva de acero",
+   "tema": "botella deportiva",
+   "descripcion": "Botella negra de acero mate girando, para gimnasio y entrenamiento",
+   "claves": "botella deportiva termo acero gimnasio agua water bottle negra mochila",
+   "paleta": "tecno",
+   "musica": "epico",
+   "objeto": "botella",
+   "aspecto": "botella negra de acero mate",
+   "rasgos": [
+    "Doble pared|Fría por horas.",
+    "Tapa sin fugas|Va segura en la mochila.",
+    "Sin sabor a metal|Tu agua sabe a agua."
+   ]
+  },
+  {
+   "id": "botella-de-champu-de-sabila",
+   "idea": "ren-botella",
+   "titulo": "Botella de champú de sábila",
+   "tema": "champú de sábila",
+   "descripcion": "Botella verde de champú con tapa blanca girando, para cuidado del cabello",
+   "claves": "botella champú shampoo sábila cabello cuidado personal envase verde",
+   "paleta": "selva",
+   "musica": "pop",
+   "objeto": "botella",
+   "aspecto": "botella verde de plástico con tapa blanca",
+   "rasgos": [
+    "Sábila natural|Suavidad para tu cabello.",
+    "Aroma fresco|Te acompaña todo el día.",
+    "Uso diario|Para toda la familia."
+   ]
+  },
+  {
+   "id": "botella-de-miel-de-abeja",
+   "idea": "ren-botella",
+   "titulo": "Botella de miel de abeja",
+   "tema": "miel de abeja",
+   "descripcion": "Botella dorada de vidrio con miel pura girando en el campo",
+   "claves": "botella miel de abeja pura apicultor vidrio honey dorada campo",
+   "paleta": "oro",
+   "musica": "calma",
+   "objeto": "botella",
+   "aspecto": "botella dorada de vidrio en el campo",
+   "rasgos": [
+    "Miel pura|Directo del apicultor.",
+    "Flores de la sierra|Sabor único.",
+    "Envase de vidrio|Conserva su aroma."
+   ]
+  },
+  {
+   "id": "botella-de-emoliente-tibio",
+   "idea": "ren-botella",
+   "titulo": "Botella de emoliente tibio",
+   "tema": "emoliente",
+   "descripcion": "Botella marrón de vidrio con emoliente girando en la ciudad de noche",
+   "claves": "botella emoliente bebida caliente linaza cebada hierbas peruano noche",
+   "paleta": "teatro",
+   "musica": "andino",
+   "objeto": "botella",
+   "aspecto": "botella marrón de vidrio en la ciudad de noche",
+   "rasgos": [
+    "Receta del barrio|Linaza, cebada y hierbas.",
+    "Tibio y reconfortante|Para las noches frías.",
+    "Endulzado a tu gusto|Con miel o sin azúcar."
+   ]
+  },
+  {
+   "id": "botella-de-yogur-de-fresa",
+   "idea": "ren-botella",
+   "titulo": "Botella de yogur de fresa",
+   "tema": "yogur de fresa",
+   "descripcion": "Botella rosada de yogur de fresa girando en el campo, para loncheras",
+   "claves": "botella yogur fresa lácteo lonchera bebida niños yogurt rosado",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "objeto": "botella",
+   "aspecto": "botella rosada de plástico en el campo",
+   "rasgos": [
+    "Leche fresca|De vacas del valle.",
+    "Trozos de fresa|En cada sorbo.",
+    "Lonchera lista|Tamaño ideal para el cole."
+   ]
+  },
+  {
+   "id": "casa-moderna-blanca-frente-al-mar",
+   "idea": "ren-casa",
+   "titulo": "Casa moderna blanca frente al mar",
+   "tema": "casa frente al mar",
+   "descripcion": "Casa moderna blanca girando frente al mar, para una inmobiliaria",
+   "claves": "casa de playa frente al mar moderna blanca inmobiliaria venta house beach",
+   "paleta": "mar",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "casa moderna blanca frente al mar",
+   "rasgos": [
+    "Vista al mar|Desde cada ambiente.",
+    "Terraza amplia|Reuniones al aire libre.",
+    "Diseño moderno|Líneas limpias y mucha luz."
+   ]
+  },
+  {
+   "id": "casa-de-campo-de-adobe",
+   "idea": "ren-casa",
+   "titulo": "Casa de campo de adobe",
+   "tema": "casa de adobe",
+   "descripcion": "Casa de adobe con techo rojo girando en el campo",
+   "claves": "casa de campo adobe chacra rural techo rojo vivienda casa de campo house",
+   "paleta": "selva",
+   "musica": "andino",
+   "objeto": "casa",
+   "aspecto": "casa de adobe con techo rojo en el campo",
+   "rasgos": [
+    "Adobe fresco|Fresca de día, abrigada de noche.",
+    "Huerta propia|Siembra tus verduras.",
+    "Aire puro|Lejos del ruido."
+   ]
+  },
+  {
+   "id": "cabana-de-madera-en-la-montana",
+   "idea": "ren-casa",
+   "titulo": "Cabaña de madera en la montaña",
+   "tema": "cabaña de madera",
+   "descripcion": "Cabaña de madera girando en la montaña con nieve, para hospedaje",
+   "claves": "cabaña madera montaña nieve hospedaje refugio cabin sierra casa de campo",
+   "paleta": "papel",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "cabaña de madera en la montaña con nieve",
+   "rasgos": [
+    "Chimenea|Calor en las noches frías.",
+    "Vista a los nevados|Despierta frente a la cordillera.",
+    "Madera local|Construida por artesanos."
+   ]
+  },
+  {
+   "id": "casa-de-dos-pisos-en-condominio",
+   "idea": "ren-casa",
+   "titulo": "Casa de dos pisos en condominio",
+   "tema": "casa en condominio",
+   "descripcion": "Casa crema de ladrillo de dos pisos girando en un condominio de la ciudad",
+   "claves": "casa dos pisos condominio inmobiliaria venta vivienda ladrillo crema house",
+   "paleta": "pastel",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "casa crema de ladrillo, moderna, en la ciudad",
+   "rasgos": [
+    "Dos pisos|Sala abajo, dormitorios arriba.",
+    "Condominio seguro|Acceso controlado.",
+    "Áreas comunes|Parque y zona de juegos."
+   ]
+  },
+  {
+   "id": "departamento-de-estreno-con-vista",
+   "idea": "ren-casa",
+   "titulo": "Departamento de estreno con vista",
+   "tema": "departamento de estreno",
+   "descripcion": "Departamento moderno gris girando en la ciudad, para venta o alquiler",
+   "claves": "departamento estreno venta alquiler inmobiliaria flat apartment ciudad moderno",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "departamento gris moderno en la ciudad",
+   "rasgos": [
+    "Estreno|Nadie lo ha habitado.",
+    "Vista abierta|Mucha luz natural.",
+    "Cerca de todo|Mercados, colegios y paraderos."
+   ]
+  },
+  {
+   "id": "casa-colonial-restaurada",
+   "idea": "ren-casa",
+   "titulo": "Casa colonial restaurada",
+   "tema": "casa colonial",
+   "descripcion": "Casa colonial amarilla con puerta de madera girando, para turismo o venta",
+   "claves": "casa colonial antigua restaurada balcones patio centro histórico house",
+   "paleta": "oro",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "casa colonial amarilla con puerta de madera",
+   "rasgos": [
+    "Historia|Balcones y patios originales.",
+    "Restaurada|Instalaciones nuevas.",
+    "Céntrica|A pasos de la plaza."
+   ]
+  },
+  {
+   "id": "casa-de-playa-con-terraza",
+   "idea": "ren-casa",
+   "titulo": "Casa de playa con terraza",
+   "tema": "casa de playa",
+   "descripcion": "Casa blanca de concreto con terraza girando en la playa, para alquiler de verano",
+   "claves": "casa de playa terraza alquiler verano vacaciones beach house blanca",
+   "paleta": "mar",
+   "musica": "alegre",
+   "objeto": "casa",
+   "aspecto": "casa blanca de concreto en la playa",
+   "rasgos": [
+    "A pasos de la orilla|Baja a la playa caminando.",
+    "Terraza con parrilla|Almuerzos en familia.",
+    "Ducha exterior|Sal del mar y enjuágate."
+   ]
+  },
+  {
+   "id": "casa-de-madera-en-la-selva",
+   "idea": "ren-casa",
+   "titulo": "Casa de madera en la selva",
+   "tema": "casa en la selva",
+   "descripcion": "Casa de madera con techo verde girando en la selva, para un albergue",
+   "claves": "casa madera selva albergue amazonía lodge bosque techo verde",
+   "paleta": "selva",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "casa de madera con techo verde en la selva",
+   "rasgos": [
+    "Sobre pilotes|A salvo de la humedad.",
+    "Ventilación natural|Fresca todo el día.",
+    "Rodeada de verde|Despierta con las aves."
+   ]
+  },
+  {
+   "id": "casa-minimalista-con-jardin",
+   "idea": "ren-casa",
+   "titulo": "Casa minimalista con jardín",
+   "tema": "casa minimalista",
+   "descripcion": "Casa minimalista gris con ventanales girando, para un estudio de arquitectura",
+   "claves": "casa minimalista moderna arquitectura jardín ventanales diseño house gris",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "casa minimalista gris con ventanas de vidrio",
+   "rasgos": [
+    "Espacios abiertos|Sala, comedor y cocina juntos.",
+    "Jardín interior|Verde dentro de casa.",
+    "Ventanales|Luz natural todo el día."
+   ]
+  },
+  {
+   "id": "casa-de-campo-con-piscina",
+   "idea": "ren-casa",
+   "titulo": "Casa de campo con piscina",
+   "tema": "casa con piscina",
+   "descripcion": "Casa blanca con techo rojo girando en una chacra, con piscina y parrilla",
+   "claves": "casa de campo piscina chacra parrilla fin de semana alquiler casa de campo",
+   "paleta": "limon",
+   "musica": "alegre",
+   "objeto": "casa",
+   "aspecto": "casa blanca con techo rojo en la chacra",
+   "rasgos": [
+    "Piscina|Para los días de calor.",
+    "Zona de parrilla|Reúne a la familia.",
+    "Amplio terreno|Espacio para sembrar."
+   ]
+  },
+  {
+   "id": "edificio-de-departamentos-frente-al-parque",
+   "idea": "ren-casa",
+   "titulo": "Edificio de departamentos frente al parque",
+   "tema": "edificio de departamentos",
+   "descripcion": "Edificio moderno de vidrio girando en la ciudad, proyecto inmobiliario",
+   "claves": "edificio departamentos proyecto inmobiliario torre venta en planos building",
+   "paleta": "pastel",
+   "musica": "calma",
+   "objeto": "edificio",
+   "aspecto": "edificio blanco de vidrio, moderno, en la ciudad",
+   "rasgos": [
+    "Departamentos flat|De dos y tres dormitorios.",
+    "Frente al parque|Verde en tu puerta.",
+    "Ascensor y cochera|Comodidad diaria."
+   ]
+  },
+  {
+   "id": "casa-ecologica-con-paneles-solares",
+   "idea": "ren-casa",
+   "titulo": "Casa ecológica con paneles solares",
+   "tema": "casa ecológica",
+   "descripcion": "Casa de madera con paneles solares girando en el campo",
+   "claves": "casa ecológica paneles solares sostenible madera campo eco house verde",
+   "paleta": "selva",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "casa verde de madera en el campo",
+   "rasgos": [
+    "Energía solar|Ahorra en tu recibo de luz.",
+    "Agua de lluvia|Se recoge para el jardín.",
+    "Materiales naturales|Menos impacto, más confort."
+   ]
+  },
+  {
+   "id": "casa-familiar-de-tres-dormitorios",
+   "idea": "ren-casa",
+   "titulo": "Casa familiar de tres dormitorios",
+   "tema": "casa familiar",
+   "descripcion": "Casa celeste de ladrillo girando en un barrio tranquilo",
+   "claves": "casa familiar tres dormitorios venta barrio vivienda hogar house celeste",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "objeto": "casa",
+   "aspecto": "casa celeste de ladrillo en el barrio",
+   "rasgos": [
+    "Tres dormitorios|Cada quien con su espacio.",
+    "Patio trasero|Para los niños y la mascota.",
+    "Barrio tranquilo|Con colegios cerca."
+   ]
+  },
+  {
+   "id": "casa-de-munecas-de-madera",
+   "idea": "ren-casa",
+   "titulo": "Casa de muñecas de madera",
+   "tema": "casa de muñecas",
+   "descripcion": "Casa de muñecas rosada de madera girando, para una juguetería",
+   "claves": "casa de muñecas juguete madera juguetería niñas regalo dollhouse rosada",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "objeto": "casa",
+   "aspecto": "casa rosada de madera, pequeña",
+   "rasgos": [
+    "Hecha a mano|Madera lijada y segura.",
+    "Muebles incluidos|Para jugar desde el inicio.",
+    "Techo que se abre|Juega por dentro."
+   ]
+  },
+  {
+   "id": "casa-hospedaje-en-el-desierto",
+   "idea": "ren-casa",
+   "titulo": "Casa hospedaje en el desierto",
+   "tema": "hospedaje en el desierto",
+   "descripcion": "Casa de adobe crema girando entre dunas, para un hospedaje",
+   "claves": "casa hospedaje desierto dunas oasis turismo adobe alojamiento hostal",
+   "paleta": "oro",
+   "musica": "calma",
+   "objeto": "casa",
+   "aspecto": "casa de adobe crema en el desierto",
+   "rasgos": [
+    "Junto a las dunas|Aventura en la puerta.",
+    "Patio con hamacas|Descansa bajo el cielo.",
+    "Desayuno incluido|Empieza bien el día."
+   ]
+  },
+  {
+   "id": "la-tierra-girando-en-el-espacio",
+   "idea": "ren-planeta",
+   "titulo": "La Tierra girando en el espacio",
+   "tema": "la Tierra",
+   "descripcion": "El planeta Tierra azul con nubes girando en el espacio, con datos básicos",
+   "claves": "tierra planeta mundo earth espacio globo terráqueo astronomía ciencia",
+   "paleta": "noche",
+   "musica": "epico",
+   "objeto": "planeta",
+   "aspecto": "planeta azul con nubes blancas en el espacio",
+   "rasgos": [
+    "Nuestro hogar|El único planeta con vida conocida.",
+    "Planeta de agua|El agua cubre más de dos tercios.",
+    "Un giro al día|Rota sobre sí misma en un día."
+   ]
+  },
+  {
+   "id": "saturno-y-sus-anillos",
+   "idea": "ren-planeta",
+   "titulo": "Saturno y sus anillos",
+   "tema": "Saturno",
+   "descripcion": "Saturno con sus anillos dorados girando en el espacio, con datos curiosos",
+   "claves": "saturno planeta anillos sistema solar saturn astronomía espacio ciencia",
+   "paleta": "noche",
+   "musica": "epico",
+   "objeto": "planeta",
+   "aspecto": "planeta crema con anillos dorados en el espacio",
+   "rasgos": [
+    "Anillos|Hechos de hielo y roca.",
+    "Gigante gaseoso|Es el segundo más grande.",
+    "Muy liviano|Es menos denso que el agua."
+   ]
+  },
+  {
+   "id": "marte-el-planeta-rojo",
+   "idea": "ren-planeta",
+   "titulo": "Marte, el planeta rojo",
+   "tema": "Marte",
+   "descripcion": "Marte girando en el espacio con tres datos sobre el planeta rojo",
+   "claves": "marte planeta rojo mars sistema solar astronomía espacio ciencia",
+   "paleta": "noche",
+   "musica": "misterio",
+   "objeto": "planeta",
+   "aspecto": "planeta rojo de roca en el espacio",
+   "rasgos": [
+    "Color rojo|Viene del óxido de hierro.",
+    "Dos lunas|Fobos y Deimos.",
+    "Volcán gigante|El Monte Olimpo es enorme."
+   ]
+  },
+  {
+   "id": "jupiter-el-planeta-gigante",
+   "idea": "ren-planeta",
+   "titulo": "Júpiter, el planeta gigante",
+   "tema": "Júpiter",
+   "descripcion": "Júpiter con sus franjas girando en el espacio, el planeta más grande",
+   "claves": "júpiter planeta gigante jupiter sistema solar gran mancha roja astronomía",
+   "paleta": "noche",
+   "musica": "epico",
+   "objeto": "planeta",
+   "aspecto": "planeta naranja con franjas crema en el espacio",
+   "rasgos": [
+    "El más grande|Caben más de mil Tierras.",
+    "Gran Mancha Roja|Una tormenta mayor que la Tierra.",
+    "Muchas lunas|Decenas giran a su alrededor."
+   ]
+  },
+  {
+   "id": "la-luna-junto-a-la-tierra",
+   "idea": "ren-planeta",
+   "titulo": "La Luna junto a la Tierra",
+   "tema": "la Luna",
+   "descripcion": "La Luna gris girando en el espacio, con datos sobre sus fases y mareas",
+   "claves": "luna satélite natural moon tierra mareas astronomía espacio ciencia",
+   "paleta": "noche",
+   "musica": "calma",
+   "objeto": "planeta",
+   "aspecto": "luna gris de roca en el espacio",
+   "rasgos": [
+    "Siempre la misma cara|Gira al ritmo de su órbita.",
+    "Mareas|Su gravedad mueve los mares.",
+    "Sin luz propia|Refleja la luz del Sol."
+   ]
+  },
+  {
+   "id": "sistema-solar-con-sus-planetas",
+   "idea": "ren-planeta",
+   "titulo": "Sistema solar con sus planetas",
+   "tema": "sistema solar",
+   "descripcion": "Planetas del sistema solar girando en el espacio, para una clase de ciencias",
+   "claves": "sistema solar planetas solar system sol órbitas astronomía clase ciencia",
+   "paleta": "noche",
+   "musica": "epico",
+   "objeto": "planeta",
+   "aspecto": "planetas de colores en el espacio",
+   "rasgos": [
+    "Ocho planetas|Giran alrededor del Sol.",
+    "Cuatro rocosos|Mercurio, Venus, Tierra y Marte.",
+    "Cuatro gigantes|Júpiter, Saturno, Urano y Neptuno."
+   ]
+  },
+  {
+   "id": "cohete-despegando-de-noche",
+   "idea": "ren-planeta",
+   "titulo": "Cohete despegando de noche",
+   "tema": "cohete",
+   "descripcion": "Cohete blanco con detalles rojos despegando bajo un cielo de noche",
+   "claves": "cohete despegue lanzamiento rocket nave espacial noche espacio misión",
+   "paleta": "noche",
+   "musica": "epico",
+   "objeto": "cohete",
+   "aspecto": "cohete blanco con detalles rojos de noche",
+   "rasgos": [
+    "Despegue|Vence la gravedad con fuerza.",
+    "Por etapas|Suelta partes para ir más ligero.",
+    "Rumbo a la órbita|Sube en pocos minutos."
+   ]
+  },
+  {
+   "id": "cohete-rumbo-a-marte",
+   "idea": "ren-planeta",
+   "titulo": "Cohete rumbo a Marte",
+   "tema": "viaje a Marte",
+   "descripcion": "Cohete plateado viajando por el espacio rumbo a Marte",
+   "claves": "cohete nave espacial marte misión exploración rocket mars viaje espacio",
+   "paleta": "tecno",
+   "musica": "epico",
+   "objeto": "cohete",
+   "aspecto": "cohete plateado de metal en el espacio",
+   "rasgos": [
+    "Viaje largo|Meses de travesía.",
+    "Misión de exploración|Busca respuestas en otro planeta.",
+    "Paneles solares|Energía del Sol en el camino."
+   ]
+  },
+  {
+   "id": "neptuno-el-planeta-lejano",
+   "idea": "ren-planeta",
+   "titulo": "Neptuno, el planeta lejano",
+   "tema": "Neptuno",
+   "descripcion": "Neptuno azul girando en el espacio, el planeta más lejano del Sol",
+   "claves": "neptuno planeta azul lejano neptune sistema solar vientos astronomía",
+   "paleta": "noche",
+   "musica": "misterio",
+   "objeto": "planeta",
+   "aspecto": "planeta azul intenso en el espacio",
+   "rasgos": [
+    "El más lejano|Octavo planeta desde el Sol.",
+    "Vientos veloces|Los más fuertes del sistema solar.",
+    "Gigante helado|Agua, amoníaco y metano."
+   ]
+  },
+  {
+   "id": "estrella-fugaz-en-el-cielo",
+   "idea": "ren-planeta",
+   "titulo": "Estrella fugaz en el cielo",
+   "tema": "estrella fugaz",
+   "descripcion": "Una estrella fugaz cruzando el cielo de noche, con lo que realmente es",
+   "claves": "estrella fugaz meteoro lluvia de meteoros shooting star cielo noche astronomía",
+   "paleta": "noche",
+   "musica": "calma",
+   "objeto": "estrella",
+   "aspecto": "estrella amarilla brillante de noche",
+   "rasgos": [
+    "No es una estrella|Es una roca que arde en el aire.",
+    "Lluvias de meteoros|Varias veces al año.",
+    "Para verla|Busca un cielo oscuro."
+   ]
+  },
+  {
+   "id": "planeta-imaginario-para-un-cuento",
+   "idea": "ren-planeta",
+   "titulo": "Planeta imaginario para un cuento",
+   "tema": "planeta imaginario",
+   "descripcion": "Un planeta morado con anillos turquesa girando, para inventar una historia",
+   "claves": "planeta imaginario fantasía cuento niños mundo inventado anillos morado",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "objeto": "planeta",
+   "aspecto": "planeta morado con anillos turquesa en el espacio",
+   "rasgos": [
+    "Mundo nuevo|Inventa quién vive ahí.",
+    "Anillos de colores|Brillan al girar.",
+    "Tu historia|Empieza aquí."
+   ]
+  },
+  {
+   "id": "la-tierra-vista-de-noche",
+   "idea": "ren-planeta",
+   "titulo": "La Tierra vista de noche",
+   "tema": "la Tierra de noche",
+   "descripcion": "La Tierra girando con su lado nocturno, para hablar del día y la noche",
+   "claves": "tierra de noche planeta día y noche rotación earth night espacio luces",
+   "paleta": "noche",
+   "musica": "calma",
+   "objeto": "planeta",
+   "aspecto": "planeta azul oscuro de noche en el espacio",
+   "rasgos": [
+    "Luces de las urbes|Se ven desde el espacio.",
+    "Mitad en sombra|Siempre es de noche en algún lugar.",
+    "Sigue girando|Pronto llega el amanecer."
+   ]
+  },
+  {
+   "id": "venus-el-planeta-mas-caliente",
+   "idea": "ren-planeta",
+   "titulo": "Venus, el planeta más caliente",
+   "tema": "Venus",
+   "descripcion": "Venus amarillo con nubes girando en el espacio, con datos curiosos",
+   "claves": "venus planeta caliente lucero sistema solar astronomía espacio ciencia",
+   "paleta": "noche",
+   "musica": "misterio",
+   "objeto": "planeta",
+   "aspecto": "planeta amarillo con nubes en el espacio",
+   "rasgos": [
+    "El más caliente|Sus nubes atrapan el calor.",
+    "Gira al revés|Rota al contrario que casi todos.",
+    "Lucero|Se ve brillante al atardecer."
+   ]
+  },
+  {
+   "id": "el-sol-nuestra-estrella",
+   "idea": "ren-planeta",
+   "titulo": "El Sol, nuestra estrella",
+   "tema": "el Sol",
+   "descripcion": "El Sol naranja y brillante girando en el espacio, con datos básicos",
+   "claves": "sol estrella sun sistema solar luz energía astronomía ciencia",
+   "paleta": "noche",
+   "musica": "epico",
+   "objeto": "estrella",
+   "aspecto": "estrella naranja brillante en el espacio",
+   "rasgos": [
+    "Una estrella|La más cercana a la Tierra.",
+    "Luz que viaja|Tarda unos ocho minutos en llegar.",
+    "Energía|Da vida a nuestro planeta."
+   ]
+  },
+  {
+   "id": "logo-dorado-para-intro-de-canal",
+   "idea": "ren-logo",
+   "titulo": "Logo dorado para intro de canal",
+   "tema": "intro de canal",
+   "descripcion": "Logo dorado de metal girando de noche, intro para un canal de videos",
+   "claves": "logo intro canal videos dorado metálico marca animación 3d youtuber",
+   "paleta": "oro",
+   "musica": "epico",
+   "objeto": "logo",
+   "aspecto": "logo dorado de metal de noche",
+   "rasgos": [
+    "Bienvenido|Al canal donde aprendes creando.",
+    "Suscríbete|No te pierdas ningún video."
+   ]
+  },
+  {
+   "id": "logo-plateado-para-empresa-de-tecnologia",
+   "idea": "ren-logo",
+   "titulo": "Logo plateado para empresa de tecnología",
+   "tema": "empresa de tecnología",
+   "descripcion": "Logo plateado cromado girando en el espacio, intro para una empresa tecnológica",
+   "claves": "logo tecnología empresa software startup plateado cromado intro marca tech",
+   "paleta": "tecno",
+   "musica": "epico",
+   "objeto": "logo",
+   "aspecto": "logo plateado cromado en el espacio",
+   "rasgos": [
+    "Innovación|Soluciones que sí funcionan.",
+    "Confianza|Tus datos protegidos."
+   ]
+  },
+  {
+   "id": "logo-de-panaderia-en-3d",
+   "idea": "ren-logo",
+   "titulo": "Logo de panadería en 3D",
+   "tema": "panadería",
+   "descripcion": "Logo marrón de madera de estilo rústico girando, intro para una panadería",
+   "claves": "logo panadería pan bakery rústico madera marca intro negocio",
+   "paleta": "papel",
+   "musica": "alegre",
+   "objeto": "logo",
+   "aspecto": "logo marrón de madera, rústico",
+   "rasgos": [
+    "Pan de cada día|Horneado con cariño.",
+    "Del barrio|Para toda la familia."
+   ]
+  },
+  {
+   "id": "logo-de-cevicheria-frente-al-mar",
+   "idea": "ren-logo",
+   "titulo": "Logo de cevichería frente al mar",
+   "tema": "cevichería",
+   "descripcion": "Logo azul y blanco girando frente al mar, intro para una cevichería",
+   "claves": "logo cevichería marisquería pescado mar marca intro restaurante",
+   "paleta": "mar",
+   "musica": "alegre",
+   "objeto": "logo",
+   "aspecto": "logo azul y blanco frente al mar",
+   "rasgos": [
+    "Sabor marino|Pescado fresco cada día.",
+    "Bien peruano|Limón, ají y tradición."
+   ]
+  },
+  {
+   "id": "logo-para-estudio-de-fotografia",
+   "idea": "ren-logo",
+   "titulo": "Logo para estudio de fotografía",
+   "tema": "estudio de fotografía",
+   "descripcion": "Logo negro mate girando con estilo sobrio, intro para un fotógrafo",
+   "claves": "logo fotografía fotógrafo estudio foto marca intro negro elegante",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "objeto": "logo",
+   "aspecto": "logo negro mate",
+   "rasgos": [
+    "Tus momentos|Capturados con arte.",
+    "Estudio y exteriores|Vamos donde estés."
+   ]
+  },
+  {
+   "id": "logo-de-academia-preuniversitaria",
+   "idea": "ren-logo",
+   "titulo": "Logo de academia preuniversitaria",
+   "tema": "academia preuniversitaria",
+   "descripcion": "Logo rojo brillante girando, intro para una academia",
+   "claves": "logo academia preuniversitaria colegio educación marca intro estudio",
+   "paleta": "tecno",
+   "musica": "epico",
+   "objeto": "logo",
+   "aspecto": "logo rojo brillante",
+   "rasgos": [
+    "Prepárate|Para ingresar a la universidad.",
+    "Disciplina|Que da resultados."
+   ]
+  },
+  {
+   "id": "logo-de-taller-mecanico",
+   "idea": "ren-logo",
+   "titulo": "Logo de taller mecánico",
+   "tema": "taller mecánico",
+   "descripcion": "Logo rojo de acero girando de noche, intro para un taller mecánico",
+   "claves": "logo taller mecánico autos mecánica marca intro acero rojo",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "objeto": "logo",
+   "aspecto": "logo rojo de acero de noche",
+   "rasgos": [
+    "Diagnóstico preciso|Sabemos qué tiene tu auto.",
+    "Trabajo garantizado|Te entregamos a tiempo."
+   ]
+  },
+  {
+   "id": "estrella-dorada-para-intro-de-gala",
+   "idea": "ren-logo",
+   "titulo": "Estrella dorada para intro de gala",
+   "tema": "intro de gala",
+   "descripcion": "Estrella dorada de metal girando en el espacio, para abrir una noche de gala o reconocimientos",
+   "claves": "estrella dorada intro gala premiación reconocimientos ceremonia star logo",
+   "paleta": "oro",
+   "musica": "epico",
+   "objeto": "estrella",
+   "aspecto": "estrella dorada de metal en el espacio",
+   "rasgos": [
+    "La gran noche|Celebramos el talento.",
+    "Nominados|Conoce a los finalistas."
+   ]
+  },
+  {
+   "id": "corazon-rojo-para-intro-de-reposteria",
+   "idea": "ren-logo",
+   "titulo": "Corazón rojo para intro de repostería",
+   "tema": "canal de repostería",
+   "descripcion": "Corazón rojo brillante girando, intro para un canal de postres",
+   "claves": "corazón intro repostería postres dulces canal heart logo rojo",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "objeto": "corazon",
+   "aspecto": "corazón rojo brillante",
+   "rasgos": [
+    "Hecho con amor|Recetas dulces cada semana.",
+    "Endulza tu día|Postres para compartir."
+   ]
+  },
+  {
+   "id": "logo-para-ministerio-de-jovenes",
+   "idea": "ren-logo",
+   "titulo": "Logo para ministerio de jóvenes",
+   "tema": "ministerio de jóvenes",
+   "descripcion": "Logo blanco con detalles dorados girando de noche, intro para un grupo de jóvenes de la iglesia",
+   "claves": "logo ministerio jóvenes iglesia fe grupo juvenil intro marca blanco dorado",
+   "paleta": "noche",
+   "musica": "coral",
+   "objeto": "logo",
+   "aspecto": "logo blanco con detalles dorados de noche",
+   "rasgos": [
+    "Fe y amistad|Un lugar para crecer juntos.",
+    "Te esperamos|Hay un lugar para ti."
+   ]
+  },
+  {
+   "id": "logo-morado-para-podcast",
+   "idea": "ren-logo",
+   "titulo": "Logo morado para podcast",
+   "tema": "podcast",
+   "descripcion": "Logo morado brillante girando de noche, intro para un podcast",
+   "claves": "logo podcast audio programa episodio intro marca morado",
+   "paleta": "neon",
+   "musica": "urbano",
+   "objeto": "logo",
+   "aspecto": "logo morado brillante de noche",
+   "rasgos": [
+    "Nuevo episodio|Escúchalo donde quieras.",
+    "Conversaciones reales|Historias que inspiran."
+   ]
+  },
+  {
+   "id": "logo-verde-de-ferreteria",
+   "idea": "ren-logo",
+   "titulo": "Logo verde de ferretería",
+   "tema": "ferretería",
+   "descripcion": "Logo verde de metal girando, intro para una ferretería",
+   "claves": "logo ferretería herramientas construcción marca intro verde metal",
+   "paleta": "limon",
+   "musica": "pop",
+   "objeto": "logo",
+   "aspecto": "logo verde de metal",
+   "rasgos": [
+    "Todo para tu obra|Del clavo al cemento.",
+    "Atención experta|Te asesoramos bien."
+   ]
+  },
+  {
+   "id": "podio-del-concurso-de-dibujo",
+   "idea": "ren-podio",
+   "titulo": "Podio del concurso de dibujo",
+   "tema": "concurso de dibujo",
+   "descripcion": "Podio blanco con bordes dorados para anunciar a los ganadores de un concurso de dibujo",
+   "claves": "podio ganadores concurso dibujo pintura arte premiación primer puesto colegio",
+   "paleta": "pastel",
+   "musica": "epico",
+   "objeto": "podio",
+   "aspecto": "podio blanco con bordes dorados",
+   "rasgos": [
+    "Tercer puesto|Mención por su creatividad.",
+    "Segundo puesto|Mención por su técnica.",
+    "Primer puesto|¡Felicidades, artista!"
+   ]
+  },
+  {
+   "id": "podio-del-campeonato-de-fulbito",
+   "idea": "ren-podio",
+   "titulo": "Podio del campeonato de fulbito",
+   "tema": "campeonato de fulbito",
+   "descripcion": "Podio azul sobre el pasto para premiar a los equipos del campeonato",
+   "claves": "podio fulbito fútbol campeonato barrio ganadores premiación equipos",
+   "paleta": "selva",
+   "musica": "epico",
+   "objeto": "podio",
+   "aspecto": "podio azul sobre el pasto",
+   "rasgos": [
+    "Tercer puesto|¡Bien jugado!",
+    "Segundo puesto|¡Gran campaña!",
+    "Primer puesto|¡Los mejores del barrio!"
+   ]
+  },
+  {
+   "id": "podio-de-la-maraton-escolar",
+   "idea": "ren-podio",
+   "titulo": "Podio de la maratón escolar",
+   "tema": "maratón escolar",
+   "descripcion": "Podio rojo de madera en la ciudad para los ganadores de la maratón del colegio",
+   "claves": "podio maratón carrera escolar colegio ganadores atletismo premiación",
+   "paleta": "limon",
+   "musica": "epico",
+   "objeto": "podio",
+   "aspecto": "podio rojo de madera en la ciudad",
+   "rasgos": [
+    "Tercer lugar|Llegaste con todo.",
+    "Segundo lugar|A un paso de la meta.",
+    "Primer lugar|¡Nadie corrió más rápido!"
+   ]
+  },
+  {
+   "id": "podio-de-los-mejores-vendedores",
+   "idea": "ren-podio",
+   "titulo": "Podio de los mejores vendedores",
+   "tema": "mejores vendedores",
+   "descripcion": "Podio negro con bordes dorados para reconocer a los mejores vendedores",
+   "claves": "podio ventas vendedores reconocimiento empresa equipo comercial ranking premiación",
+   "paleta": "oro",
+   "musica": "epico",
+   "objeto": "podio",
+   "aspecto": "podio negro con bordes dorados, brillante",
+   "rasgos": [
+    "Tercer lugar|Constancia que suma.",
+    "Segundo lugar|Metas superadas.",
+    "Primer lugar|Récord de ventas."
+   ]
+  },
+  {
+   "id": "podio-del-concurso-de-marinera",
+   "idea": "ren-podio",
+   "titulo": "Podio del concurso de marinera",
+   "tema": "concurso de marinera",
+   "descripcion": "Podio rojo y blanco para anunciar a las parejas ganadoras de marinera",
+   "claves": "podio marinera concurso baile danza ganadores parejas premiación",
+   "paleta": "teatro",
+   "musica": "alegre",
+   "objeto": "podio",
+   "aspecto": "podio rojo con detalles blancos",
+   "rasgos": [
+    "Tercer puesto|Gracia y elegancia.",
+    "Segundo puesto|Pañuelo al compás.",
+    "Primer puesto|¡La mejor pareja!"
+   ]
+  },
+  {
+   "id": "trofeo-dorado-del-torneo-de-voley",
+   "idea": "ren-podio",
+   "titulo": "Trofeo dorado del torneo de vóley",
+   "tema": "torneo de vóley",
+   "descripcion": "Trofeo dorado de metal girando para el equipo campeón de vóley",
+   "claves": "trofeo copa vóley voleibol torneo campeonas premio dorado",
+   "paleta": "oro",
+   "musica": "epico",
+   "objeto": "trofeo",
+   "aspecto": "trofeo dorado de metal, brillante",
+   "rasgos": [
+    "Esfuerzo|Cada entrenamiento valió la pena.",
+    "Equipo|Nadie gana solo.",
+    "Campeonas|Su nombre queda en la historia."
+   ]
+  },
+  {
+   "id": "copa-del-campeonato-de-barrio",
+   "idea": "ren-podio",
+   "titulo": "Copa del campeonato de barrio",
+   "tema": "copa del barrio",
+   "descripcion": "Copa plateada girando de noche para la final del campeonato del barrio",
+   "claves": "copa trofeo final campeonato barrio fútbol campeón plateada",
+   "paleta": "noche",
+   "musica": "epico",
+   "objeto": "trofeo",
+   "aspecto": "copa plateada de metal de noche",
+   "rasgos": [
+    "La final|Dos equipos, una copa.",
+    "Hinchada|Todo el barrio alentando.",
+    "Campeón|Levanta la copa."
+   ]
+  },
+  {
+   "id": "podio-de-la-feria-de-ciencias",
+   "idea": "ren-podio",
+   "titulo": "Podio de la feria de ciencias",
+   "tema": "feria de ciencias",
+   "descripcion": "Podio celeste para premiar los mejores proyectos de la feria de ciencias",
+   "claves": "podio feria de ciencias colegio proyectos ganadores experimento premiación",
+   "paleta": "tecno",
+   "musica": "epico",
+   "objeto": "podio",
+   "aspecto": "podio celeste moderno",
+   "rasgos": [
+    "Tercer puesto|Un experimento ingenioso.",
+    "Segundo puesto|Investigación bien hecha.",
+    "Primer puesto|¡Pequeños científicos!"
+   ]
+  },
+  {
+   "id": "podio-de-la-feria-de-emprendedores",
+   "idea": "ren-podio",
+   "titulo": "Podio de la feria de emprendedores",
+   "tema": "feria de emprendedores",
+   "descripcion": "Podio verde de madera para premiar los mejores emprendimientos",
+   "claves": "podio emprendedores feria negocio ganadores emprendimiento premiación",
+   "paleta": "limon",
+   "musica": "pop",
+   "objeto": "podio",
+   "aspecto": "podio verde de madera",
+   "rasgos": [
+    "Tercer lugar|Idea con futuro.",
+    "Segundo lugar|Producto que enamora.",
+    "Primer lugar|¡Emprendimiento del año!"
+   ]
+  },
+  {
+   "id": "trofeo-al-colaborador-del-ano",
+   "idea": "ren-podio",
+   "titulo": "Trofeo al colaborador del año",
+   "tema": "colaborador del año",
+   "descripcion": "Trofeo de vidrio con base negra girando para reconocer al colaborador del año",
+   "claves": "trofeo reconocimiento colaborador empleado del año empresa premio",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "objeto": "trofeo",
+   "aspecto": "trofeo de vidrio transparente con base negra",
+   "rasgos": [
+    "Compromiso|Siempre dispuesto a ayudar.",
+    "Resultados|Metas cumplidas.",
+    "Gracias|Por tu gran trabajo."
+   ]
+  },
+  {
+   "id": "podio-del-concurso-de-cocina",
+   "idea": "ren-podio",
+   "titulo": "Podio del concurso de cocina",
+   "tema": "concurso de cocina",
+   "descripcion": "Podio blanco de piedra para anunciar los mejores platos del concurso",
+   "claves": "podio concurso cocina chef platos ganadores gastronomía premiación",
+   "paleta": "papel",
+   "musica": "alegre",
+   "objeto": "podio",
+   "aspecto": "podio blanco de piedra",
+   "rasgos": [
+    "Tercer puesto|Sazón que sorprende.",
+    "Segundo puesto|Presentación impecable.",
+    "Primer puesto|¡El mejor plato!"
+   ]
+  },
+  {
+   "id": "podio-de-la-competencia-de-natacion",
+   "idea": "ren-podio",
+   "titulo": "Podio de la competencia de natación",
+   "tema": "competencia de natación",
+   "descripcion": "Podio azul de metal para los ganadores de la competencia de natación",
+   "claves": "podio natación piscina competencia nadadores ganadores premiación club",
+   "paleta": "mar",
+   "musica": "epico",
+   "objeto": "podio",
+   "aspecto": "podio azul de metal",
+   "rasgos": [
+    "Tercer lugar|Brazada firme.",
+    "Segundo lugar|Por una mano.",
+    "Primer lugar|¡Récord del club!"
+   ]
+  },
+  {
+   "id": "ciudad-inteligente-del-futuro",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad inteligente del futuro",
+   "tema": "ciudad inteligente",
+   "descripcion": "Ciudad plateada moderna girando de noche, para hablar de ciudades inteligentes",
+   "claves": "ciudad inteligente smart city futuro tecnología urbanismo noche",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "objeto": "ciudad",
+   "aspecto": "ciudad plateada moderna de noche",
+   "rasgos": [
+    "Conectada|Semáforos que leen el tráfico.",
+    "Limpia|Transporte eléctrico.",
+    "Verde|Jardines en las azoteas."
+   ]
+  },
+  {
+   "id": "maqueta-de-ciudad-para-la-escuela",
+   "idea": "ren-ciudad",
+   "titulo": "Maqueta de ciudad para la escuela",
+   "tema": "maqueta escolar",
+   "descripcion": "Maqueta blanca de una ciudad girando, para un proyecto escolar",
+   "claves": "maqueta ciudad escuela colegio proyecto escolar cartón urbanismo",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "objeto": "ciudad",
+   "aspecto": "blanca de cartón, pequeña",
+   "rasgos": [
+    "Calles ordenadas|Con señales de tránsito.",
+    "Servicios|Hospital, colegio y mercado.",
+    "Hecha a mano|Cartón y mucha creatividad."
+   ]
+  },
+  {
+   "id": "ciudad-costera-junto-al-mar",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad costera junto al mar",
+   "tema": "ciudad costera",
+   "descripcion": "Ciudad blanca frente al mar girando, con malecón y puerto",
+   "claves": "ciudad costera malecón puerto mar playa turismo coastal city",
+   "paleta": "mar",
+   "musica": "calma",
+   "objeto": "ciudad",
+   "aspecto": "ciudad blanca frente al mar",
+   "rasgos": [
+    "Malecón|Para caminar al atardecer.",
+    "Puerto|Pesca y comercio.",
+    "Playas cercanas|A minutos del centro."
+   ]
+  },
+  {
+   "id": "ciudad-iluminada-de-noche",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad iluminada de noche",
+   "tema": "ciudad de noche",
+   "descripcion": "Ciudad dorada iluminada girando de noche",
+   "claves": "ciudad noche luces iluminada vida nocturna night city urbano",
+   "paleta": "noche",
+   "musica": "urbano",
+   "objeto": "ciudad",
+   "aspecto": "ciudad dorada de noche",
+   "rasgos": [
+    "Vida nocturna|Restaurantes y cultura.",
+    "Avenidas iluminadas|Seguras para caminar.",
+    "Siempre despierta|Algo pasa en cada esquina."
+   ]
+  },
+  {
+   "id": "ciudad-andina-entre-montanas",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad andina entre montañas",
+   "tema": "ciudad andina",
+   "descripcion": "Ciudad de adobe y piedra girando entre los Andes",
+   "claves": "ciudad andina sierra andes montañas pueblo turismo calles de piedra",
+   "paleta": "papel",
+   "musica": "andino",
+   "objeto": "ciudad",
+   "aspecto": "de adobe y piedra en los andes",
+   "rasgos": [
+    "Tradición|Calles de piedra.",
+    "Mercados|Productos de la chacra.",
+    "Paisaje|Cerros y nevados alrededor."
+   ]
+  },
+  {
+   "id": "torre-de-oficinas-de-vidrio",
+   "idea": "ren-ciudad",
+   "titulo": "Torre de oficinas de vidrio",
+   "tema": "torre de oficinas",
+   "descripcion": "Edificio azul de vidrio girando en la ciudad, para alquiler de oficinas",
+   "claves": "torre oficinas edificio corporativo alquiler vidrio building moderno",
+   "paleta": "sobrio",
+   "musica": "urbano",
+   "objeto": "edificio",
+   "aspecto": "edificio azul de vidrio, moderno, en la ciudad",
+   "rasgos": [
+    "Plantas libres|Arma la oficina de tu equipo.",
+    "Ubicación|A pasos de la avenida principal.",
+    "Seguridad|Control de acceso permanente."
+   ]
+  },
+  {
+   "id": "edificio-verde-con-jardines-verticales",
+   "idea": "ren-ciudad",
+   "titulo": "Edificio verde con jardines verticales",
+   "tema": "edificio verde",
+   "descripcion": "Edificio verde de concreto con plantas girando, arquitectura sostenible",
+   "claves": "edificio verde jardines verticales sostenible ecológico arquitectura building",
+   "paleta": "selva",
+   "musica": "calma",
+   "objeto": "edificio",
+   "aspecto": "edificio verde de concreto con plantas",
+   "rasgos": [
+    "Jardines verticales|Aire más fresco.",
+    "Ahorro de energía|Luz natural todo el día.",
+    "Agua reciclada|Para el riego."
+   ]
+  },
+  {
+   "id": "ciudad-con-parques-y-ciclovias",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad con parques y ciclovías",
+   "tema": "ciudad con ciclovías",
+   "descripcion": "Ciudad clara con parques verdes y ciclovías girando",
+   "claves": "ciudad parques ciclovías bicicleta urbanismo verde movilidad city",
+   "paleta": "limon",
+   "musica": "alegre",
+   "objeto": "ciudad",
+   "aspecto": "ciudad clara con parques verdes",
+   "rasgos": [
+    "Ciclovías|Muévete en bicicleta.",
+    "Parques|Uno cerca de cada hogar.",
+    "Menos autos|Más espacio para la gente."
+   ]
+  },
+  {
+   "id": "ciudad-cubierta-de-nieve",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad cubierta de nieve",
+   "tema": "ciudad con nieve",
+   "descripcion": "Ciudad blanca cubierta de nieve girando en invierno",
+   "claves": "ciudad nieve invierno nevada frío winter city paisaje blanco",
+   "paleta": "pastel",
+   "musica": "calma",
+   "objeto": "ciudad",
+   "aspecto": "blanca y cubierta de nieve",
+   "rasgos": [
+    "Techos blancos|Paisaje de invierno.",
+    "Calles despejadas|Equipos de limpieza.",
+    "Bebida caliente|Para el frío."
+   ]
+  },
+  {
+   "id": "ciudad-en-medio-del-desierto",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad en medio del desierto",
+   "tema": "ciudad en el desierto",
+   "descripcion": "Ciudad crema de concreto girando en medio del desierto",
+   "claves": "ciudad desierto dunas oasis urbano arena calor desert city",
+   "paleta": "oro",
+   "musica": "misterio",
+   "objeto": "ciudad",
+   "aspecto": "crema de concreto en el desierto",
+   "rasgos": [
+    "Oasis urbano|Verde en medio de la arena.",
+    "Sol abundante|Energía solar en cada techo.",
+    "Agua cuidada|Cada gota cuenta."
+   ]
+  },
+  {
+   "id": "ciudad-futurista-bajo-la-lluvia",
+   "idea": "ren-ciudad",
+   "titulo": "Ciudad futurista bajo la lluvia",
+   "tema": "ciudad futurista",
+   "descripcion": "Ciudad gris de metal girando bajo la lluvia de noche, estilo futurista",
+   "claves": "ciudad futurista lluvia noche neón ciencia ficción cyberpunk urbano",
+   "paleta": "neon",
+   "musica": "misterio",
+   "objeto": "ciudad",
+   "aspecto": "ciudad gris de metal con lluvia, de noche",
+   "rasgos": [
+    "Luces de neón|Reflejos en el asfalto.",
+    "Trenes elevados|Sobre las avenidas.",
+    "Calles techadas|Camina sin mojarte."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-morados-para-evento",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales morados para evento",
+   "tema": "fondo para evento",
+   "descripcion": "Fondo abstracto de cristales morados girando de noche, para la pantalla de un evento",
+   "claves": "fondo abstracto cristales loop evento pantalla visual morado vj background",
+   "paleta": "neon",
+   "musica": "urbano",
+   "objeto": "joya",
+   "aspecto": "cristales morados de vidrio de noche",
+   "rasgos": [
+    "Bienvenidos|Que empiece la noche.",
+    "Gracias|Por acompañarnos."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-azules-para-escenario",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales azules para escenario",
+   "tema": "fondo de escenario",
+   "descripcion": "Cristales azules brillantes girando en el espacio, fondo para pantalla de escenario",
+   "claves": "fondo escenario pantalla led cristales azules loop visual stage background",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "objeto": "joya",
+   "aspecto": "cristales azules brillantes en el espacio",
+   "rasgos": [
+    "En vivo|Pantalla principal.",
+    "Ya empezamos|Toma tu lugar."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-dorados-para-gala",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales dorados para gala",
+   "tema": "fondo de gala",
+   "descripcion": "Cristales dorados de lujo girando de noche, fondo para una cena de gala",
+   "claves": "fondo gala cena elegante cristales dorados lujo loop visual background",
+   "paleta": "oro",
+   "musica": "epico",
+   "objeto": "joya",
+   "aspecto": "cristales dorados de lujo de noche",
+   "rasgos": [
+    "Noche de gala|Bienvenidos.",
+    "Celebremos|Por un gran año juntos."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-turquesa-para-conferencia",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales turquesa para conferencia",
+   "tema": "fondo de conferencia",
+   "descripcion": "Cristales turquesa girando en bucle, fondo para una conferencia",
+   "claves": "fondo conferencia charla congreso cristales turquesa loop visual pantalla",
+   "paleta": "tecno",
+   "musica": "calma",
+   "objeto": "joya",
+   "aspecto": "cristales turquesa de vidrio",
+   "rasgos": [
+    "Conferencia|Ideas que mueven al país.",
+    "Siguiente ponente|En breve."
+   ]
+  },
+  {
+   "id": "fondo-de-estrellas-para-fiesta-de-promocion",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de estrellas para fiesta de promoción",
+   "tema": "fiesta de promoción",
+   "descripcion": "Estrellas doradas brillando de noche, fondo para la fiesta de promoción",
+   "claves": "fondo fiesta promoción graduación estrellas doradas loop visual noche",
+   "paleta": "noche",
+   "musica": "pop",
+   "objeto": "estrella",
+   "aspecto": "estrellas doradas brillantes de noche",
+   "rasgos": [
+    "Promoción|Lo logramos juntos.",
+    "A brillar|Esta noche es nuestra."
+   ]
+  },
+  {
+   "id": "fondo-de-corazones-rosados-para-boda",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de corazones rosados para boda",
+   "tema": "fondo de boda",
+   "descripcion": "Corazones rosados de vidrio girando, fondo para la pantalla de una boda",
+   "claves": "fondo boda matrimonio corazones rosados loop visual pantalla wedding",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "objeto": "corazon",
+   "aspecto": "corazones rosados de vidrio",
+   "rasgos": [
+    "Bienvenidos|A nuestra boda.",
+    "Gracias|Por ser parte de este día."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-rojos-para-concierto",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales rojos para concierto",
+   "tema": "fondo de concierto",
+   "descripcion": "Cristales rojos de vidrio girando de noche, fondo para un concierto",
+   "claves": "fondo concierto música en vivo cristales rojos loop visual vj escenario",
+   "paleta": "teatro",
+   "musica": "urbano",
+   "objeto": "joya",
+   "aspecto": "cristales rojos de vidrio de noche",
+   "rasgos": [
+    "Que suene fuerte|Arranca el concierto.",
+    "Manos arriba|Canta con nosotros."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-verdes-para-campamento",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales verdes para campamento",
+   "tema": "fondo de campamento",
+   "descripcion": "Cristales verdes girando en el bosque, fondo para un campamento de jóvenes",
+   "claves": "fondo campamento jóvenes iglesia cristales verdes bosque loop visual",
+   "paleta": "selva",
+   "musica": "coral",
+   "objeto": "joya",
+   "aspecto": "cristales verdes en el bosque",
+   "rasgos": [
+    "Campamento|Fe, amistad y aventura.",
+    "Fogata|Canciones bajo las estrellas."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-celestes-para-baby-shower",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales celestes para baby shower",
+   "tema": "fondo de baby shower",
+   "descripcion": "Cristales celestes con detalles blancos girando, fondo para un baby shower",
+   "claves": "fondo baby shower bebé cristales celestes loop visual pantalla",
+   "paleta": "pastel",
+   "musica": "cuna",
+   "objeto": "joya",
+   "aspecto": "cristales celestes con detalles blancos",
+   "rasgos": [
+    "Bienvenido bebé|Te esperamos con amor.",
+    "Gracias|Por compartir este momento."
+   ]
+  },
+  {
+   "id": "fondo-de-cristales-en-bucle-para-sala-de-espera",
+   "idea": "ren-cristales",
+   "titulo": "Fondo de cristales en bucle para sala de espera",
+   "tema": "fondo de sala de espera",
+   "descripcion": "Cristales crema de acabado mate girando en bucle, para la pantalla de una sala de espera",
+   "claves": "fondo sala de espera pantalla turnos cristales loop calma consultorio",
+   "paleta": "pastel",
+   "musica": "calma",
+   "objeto": "joya",
+   "aspecto": "cristales crema de acabado mate",
+   "rasgos": [
+    "Bienvenido|En breve te atendemos.",
+    "Gracias por esperar|Tu turno ya llega."
+   ]
+  },
+  {
+   "id": "fondo-abstracto-con-logo-para-pantalla-led",
+   "idea": "ren-cristales",
+   "titulo": "Fondo abstracto con logo para pantalla LED",
+   "tema": "logo en pantalla LED",
+   "descripcion": "Logo plateado entre cristales de noche, fondo para una pantalla gigante de evento",
+   "claves": "fondo abstracto logo pantalla led patrocinador evento loop visual",
+   "paleta": "neon",
+   "musica": "epico",
+   "objeto": "logo",
+   "aspecto": "logo plateado entre cristales de noche",
+   "rasgos": [
+    "Tu marca|En pantalla gigante.",
+    "Patrocinador oficial|Gracias por tu apoyo."
+   ]
+  },
+  {
+   "id": "unboxing-de-tu-pedido-en-caja",
+   "idea": "ren-unboxing",
+   "titulo": "Unboxing de tu pedido en caja",
+   "tema": "pedido en caja",
+   "descripcion": "Caja de cartón de un pedido abriéndose, para tiendas que venden por internet",
+   "claves": "unboxing caja pedido envío paquete tienda online cartón abrir delivery",
+   "paleta": "papel",
+   "musica": "pop",
+   "objeto": "caja",
+   "aspecto": "caja marrón de cartón",
+   "rasgos": [
+    "Llegó|Tu pedido, sano y salvo.",
+    "Bien protegido|Relleno para que nada se golpee.",
+    "Ábrelo fácil|Cinta con pestaña."
+   ]
+  },
+  {
+   "id": "regalo-sorpresa-de-cumpleanos",
+   "idea": "ren-unboxing",
+   "titulo": "Regalo sorpresa de cumpleaños",
+   "tema": "regalo de cumpleaños",
+   "descripcion": "Regalo rojo con detalles dorados abriéndose para un cumpleaños",
+   "claves": "regalo sorpresa cumpleaños obsequio caja de regalo gift abrir fiesta",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "objeto": "regalo",
+   "aspecto": "regalo rojo con detalles dorados",
+   "rasgos": [
+    "Para ti|Con todo nuestro cariño.",
+    "Ábrelo|La sorpresa está adentro.",
+    "Feliz cumpleaños|Que lo disfrutes."
+   ]
+  },
+  {
+   "id": "unboxing-de-celular-nuevo",
+   "idea": "ren-unboxing",
+   "titulo": "Unboxing de celular nuevo",
+   "tema": "celular nuevo",
+   "descripcion": "Celular negro saliendo de su caja, para una tienda de celulares",
+   "claves": "unboxing celular nuevo smartphone caja abrir phone tienda de celulares",
+   "paleta": "tecno",
+   "musica": "pop",
+   "objeto": "celular",
+   "aspecto": "celular negro de vidrio, brillante",
+   "rasgos": [
+    "Recién llegado|Sellado de fábrica.",
+    "Qué trae|Cable de carga y guía rápida.",
+    "Primer encendido|Configúralo en minutos."
+   ]
+  },
+  {
+   "id": "unboxing-de-laptop-para-estudiar",
+   "idea": "ren-unboxing",
+   "titulo": "Unboxing de laptop para estudiar",
+   "tema": "laptop nueva",
+   "descripcion": "Laptop gris de aluminio saliendo de su caja, para la campaña escolar",
+   "claves": "unboxing laptop nueva computadora portátil caja estudiar campaña escolar",
+   "paleta": "tecno",
+   "musica": "pop",
+   "objeto": "laptop",
+   "aspecto": "laptop gris de aluminio",
+   "rasgos": [
+    "Caja sellada|Nueva de verdad.",
+    "Cargador incluido|Lista para usar.",
+    "Garantía|Guarda tu comprobante."
+   ]
+  },
+  {
+   "id": "desayuno-sorpresa-en-caja",
+   "idea": "ren-unboxing",
+   "titulo": "Desayuno sorpresa en caja",
+   "tema": "desayuno sorpresa",
+   "descripcion": "Caja rosada de desayuno sorpresa abriéndose, para un emprendimiento de regalos",
+   "claves": "desayuno sorpresa caja regalo cumpleaños aniversario delivery detalle",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "objeto": "regalo",
+   "aspecto": "caja rosada de cartón con detalles dorados",
+   "rasgos": [
+    "Buenos días|Un desayuno con mensaje.",
+    "Todo casero|Pan, fruta y jugo.",
+    "A domicilio|Llega temprano a su puerta."
+   ]
+  },
+  {
+   "id": "caja-de-bienvenida-para-tu-equipo",
+   "idea": "ren-unboxing",
+   "titulo": "Caja de bienvenida para tu equipo",
+   "tema": "kit de bienvenida",
+   "descripcion": "Caja negra con detalles dorados abriéndose, kit de bienvenida para nuevos colaboradores",
+   "claves": "kit de bienvenida caja colaboradores empresa onboarding regalo corporativo",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "objeto": "caja",
+   "aspecto": "caja negra mate con detalles dorados",
+   "rasgos": [
+    "Bienvenido|Ya eres parte del equipo.",
+    "Kit completo|Taza, libreta y polo.",
+    "Hecho con cariño|Para tu primer día."
+   ]
+  },
+  {
+   "id": "caja-de-zapatillas-nuevas",
+   "idea": "ren-unboxing",
+   "titulo": "Caja de zapatillas nuevas",
+   "tema": "zapatillas nuevas",
+   "descripcion": "Caja blanca con tapa roja abriéndose, para una zapatería",
+   "claves": "unboxing zapatillas caja zapatería calzado nuevas sneakers abrir",
+   "paleta": "limon",
+   "musica": "urbano",
+   "objeto": "caja",
+   "aspecto": "caja blanca de cartón con tapa roja",
+   "rasgos": [
+    "Recién salidas|Nadie las ha usado.",
+    "Talla perfecta|Pruébatelas al toque.",
+    "Listas para correr|Amortiguación suave."
+   ]
+  },
+  {
+   "id": "canasta-navidena-de-regalo",
+   "idea": "ren-unboxing",
+   "titulo": "Canasta navideña de regalo",
+   "tema": "canasta navideña",
+   "descripcion": "Regalo verde con detalles rojos y nieve, canasta navideña para la familia",
+   "claves": "canasta navideña regalo navidad empresa familia panetón fiestas",
+   "paleta": "selva",
+   "musica": "coral",
+   "objeto": "regalo",
+   "aspecto": "regalo verde con detalles rojos con nieve",
+   "rasgos": [
+    "Para tu familia|Productos para la cena.",
+    "Panetón incluido|El clásico de la mesa.",
+    "Envío a domicilio|Llega listo para regalar."
+   ]
+  },
+  {
+   "id": "unboxing-de-reloj-inteligente",
+   "idea": "ren-unboxing",
+   "titulo": "Unboxing de reloj inteligente",
+   "tema": "reloj inteligente",
+   "descripcion": "Reloj inteligente negro saliendo de su caja",
+   "claves": "unboxing reloj inteligente smartwatch pulsera caja abrir tecnología",
+   "paleta": "tecno",
+   "musica": "pop",
+   "objeto": "reloj",
+   "aspecto": "reloj negro de aluminio",
+   "rasgos": [
+    "Cuenta tus pasos|Y tus minutos activos.",
+    "Notificaciones|Mensajes en tu muñeca.",
+    "Batería|Varios días con una carga."
+   ]
+  },
+  {
+   "id": "caja-de-snacks-peruanos",
+   "idea": "ren-unboxing",
+   "titulo": "Caja de snacks peruanos",
+   "tema": "snacks peruanos",
+   "descripcion": "Caja amarilla de cartón con snacks peruanos abriéndose",
+   "claves": "caja snacks peruanos piqueos chifles habas maní regalo box",
+   "paleta": "limon",
+   "musica": "alegre",
+   "objeto": "caja",
+   "aspecto": "caja amarilla de cartón",
+   "rasgos": [
+    "Sabores del Perú|Chifles, habas y maní.",
+    "Para compartir|En casa o en la oficina.",
+    "Tostado artesanal|Crocante y natural."
+   ]
+  },
+  {
+   "id": "unboxing-de-robot-de-juguete",
+   "idea": "ren-unboxing",
+   "titulo": "Unboxing de robot de juguete",
+   "tema": "robot de juguete",
+   "descripcion": "Robot azul de juguete saliendo de su caja, para una juguetería",
+   "claves": "unboxing robot juguete juguetería niños caja abrir toy regalo",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "objeto": "robot",
+   "aspecto": "robot azul de plástico, pequeño",
+   "rasgos": [
+    "Ábrelo|Viene listo para armar.",
+    "Juega|Camina y mueve los brazos.",
+    "Aprende|Programa sus luces."
+   ]
+  },
+  {
+   "id": "caja-de-reposteria-para-regalar",
+   "idea": "ren-unboxing",
+   "titulo": "Caja de repostería para regalar",
+   "tema": "caja de repostería",
+   "descripcion": "Caja rosada con tapa transparente llena de dulces caseros",
+   "claves": "caja repostería dulces alfajores brownies regalo postres box",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "objeto": "caja",
+   "aspecto": "caja rosada con tapa transparente",
+   "rasgos": [
+    "Dulces caseros|Alfajores, brownies y más.",
+    "Tapa transparente|Se ve lo rico que viene.",
+    "Lista para regalar|Con lazo y tarjeta."
+   ]
+  },
+  {
+   "id": "unboxing-de-libros-escolares",
+   "idea": "ren-unboxing",
+   "titulo": "Unboxing de libros escolares",
+   "tema": "libros escolares",
+   "descripcion": "Libros escolares saliendo de su caja, para una librería en campaña escolar",
+   "claves": "unboxing libros escolares útiles librería campaña escolar colegio caja",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "objeto": "libro",
+   "aspecto": "libro azul de tapa dura",
+   "rasgos": [
+    "Lista completa|Todo lo que pidió el cole.",
+    "Forrados|Listos para la primera clase.",
+    "Con nombre|Etiquetas personalizadas."
+   ]
+  },
+  {
+   "id": "anillo-de-compromiso-con-diamante",
+   "idea": "ren-joya",
+   "titulo": "Anillo de compromiso con diamante",
+   "tema": "anillo de compromiso",
+   "descripcion": "Anillo de oro con diamante girando despacio, para una joyería",
+   "claves": "anillo compromiso diamante oro joyería boda propuesta ring joya",
+   "paleta": "oro",
+   "musica": "romantico",
+   "objeto": "joya",
+   "aspecto": "anillo de oro con diamante, giro lento",
+   "rasgos": [
+    "Brillo|Corte que atrapa la luz.",
+    "Oro de ley|Hecho para durar.",
+    "Para siempre|Un sí que se recuerda."
+   ]
+  },
+  {
+   "id": "collar-de-plata-con-dije-de-corazon",
+   "idea": "ren-joya",
+   "titulo": "Collar de plata con dije de corazón",
+   "tema": "dije de corazón",
+   "descripcion": "Dije de corazón de plata brillante girando, para una joyería",
+   "claves": "collar dije corazón plata joyería regalo aniversario necklace",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "objeto": "corazon",
+   "aspecto": "corazón de plata brillante",
+   "rasgos": [
+    "Plata fina|Brillo que dura.",
+    "Dije de corazón|Un detalle con amor.",
+    "Cadena ajustable|Se adapta a ti."
+   ]
+  },
+  {
+   "id": "gema-verde-tallada",
+   "idea": "ren-joya",
+   "titulo": "Gema verde tallada",
+   "tema": "gema verde",
+   "descripcion": "Gema verde de cristal brillante girando, para presentar una pieza fina",
+   "claves": "gema esmeralda piedra preciosa verde tallada joya gem cristal",
+   "paleta": "selva",
+   "musica": "misterio",
+   "objeto": "joya",
+   "aspecto": "gema verde de cristal, brillante",
+   "rasgos": [
+    "Talla precisa|Cada cara refleja luz.",
+    "Color intenso|Verde profundo.",
+    "Pieza fina|Con su ficha de origen."
+   ]
+  },
+  {
+   "id": "reloj-de-oro-clasico",
+   "idea": "ren-joya",
+   "titulo": "Reloj de oro clásico",
+   "tema": "reloj de oro",
+   "descripcion": "Reloj dorado de metal de estilo clásico girando",
+   "claves": "reloj de oro dorado clásico elegante watch joyería regalo",
+   "paleta": "oro",
+   "musica": "romantico",
+   "objeto": "reloj",
+   "aspecto": "reloj dorado de metal, clásico",
+   "rasgos": [
+    "Elegancia|Para ocasiones especiales.",
+    "Precisión|La hora exacta.",
+    "Estuche de regalo|Listo para entregar."
+   ]
+  },
+  {
+   "id": "anillo-de-plata-artesanal",
+   "idea": "ren-joya",
+   "titulo": "Anillo de plata artesanal",
+   "tema": "anillo artesanal",
+   "descripcion": "Anillo de plata mate hecho a mano girando",
+   "claves": "anillo plata artesanal orfebrería hecho a mano joya ring",
+   "paleta": "papel",
+   "musica": "andino",
+   "objeto": "joya",
+   "aspecto": "anillo de plata mate",
+   "rasgos": [
+    "Hecho a mano|Por orfebres peruanos.",
+    "Plata de ley|Resistente y noble.",
+    "Diseño único|No hay dos iguales."
+   ]
+  },
+  {
+   "id": "diamante-azul-de-lujo",
+   "idea": "ren-joya",
+   "titulo": "Diamante azul de lujo",
+   "tema": "diamante azul",
+   "descripcion": "Diamante azul girando despacio de noche, pieza de colección",
+   "claves": "diamante azul gema lujo joya colección diamond brillante",
+   "paleta": "noche",
+   "musica": "misterio",
+   "objeto": "joya",
+   "aspecto": "diamante azul de lujo, giro lento",
+   "rasgos": [
+    "Rareza|Un color poco común.",
+    "Brillo intenso|Destella con cada giro.",
+    "Exclusivo|Pieza de colección."
+   ]
+  },
+  {
+   "id": "joya-de-filigrana-de-plata",
+   "idea": "ren-joya",
+   "titulo": "Joya de filigrana de plata",
+   "tema": "filigrana de plata",
+   "descripcion": "Joya de filigrana de plata girando, arte de orfebres del norte peruano",
+   "claves": "filigrana plata joya artesanía orfebrería norte peruano tradición",
+   "paleta": "oro",
+   "musica": "andino",
+   "objeto": "joya",
+   "aspecto": "joya de plata con detalles finos",
+   "rasgos": [
+    "Filigrana|Hilos de plata tejidos a mano.",
+    "Tradición|Arte de los orfebres del norte.",
+    "Liviana|Cómoda todo el día."
+   ]
+  },
+  {
+   "id": "estrella-de-cristal-decorativa",
+   "idea": "ren-joya",
+   "titulo": "Estrella de cristal decorativa",
+   "tema": "estrella de cristal",
+   "descripcion": "Estrella transparente de cristal tallado girando, adorno para regalar",
+   "claves": "estrella cristal decorativa adorno regalo tallado star transparente",
+   "paleta": "pastel",
+   "musica": "calma",
+   "objeto": "estrella",
+   "aspecto": "estrella transparente de cristal",
+   "rasgos": [
+    "Cristal tallado|Refleja la luz del día.",
+    "Decora tu espacio|Escritorio o repisa.",
+    "Para regalar|Viene en estuche."
+   ]
+  },
+  {
+   "id": "anillo-de-promocion-escolar",
+   "idea": "ren-joya",
+   "titulo": "Anillo de promoción escolar",
+   "tema": "anillo de promoción",
+   "descripcion": "Anillo dorado con escudo grabado girando, recuerdo de la promoción",
+   "claves": "anillo promoción graduación colegio escudo recuerdo joya dorado",
+   "paleta": "oro",
+   "musica": "epico",
+   "objeto": "joya",
+   "aspecto": "anillo de oro con escudo grabado",
+   "rasgos": [
+    "Tu promoción|Grabada para siempre.",
+    "Escudo del colegio|Detalle en relieve.",
+    "A tu medida|Hecho a tu talla."
+   ]
+  },
+  {
+   "id": "cristal-de-cuarzo-rosado",
+   "idea": "ren-joya",
+   "titulo": "Cristal de cuarzo rosado",
+   "tema": "cuarzo rosado",
+   "descripcion": "Cristal de cuarzo rosado girando como pieza decorativa",
+   "claves": "cuarzo rosado cristal piedra decorativa mineral roca adorno",
+   "paleta": "dulce",
+   "musica": "calma",
+   "objeto": "joya",
+   "aspecto": "cristal rosado de cuarzo",
+   "rasgos": [
+    "Natural|Formado durante siglos.",
+    "Color suave|Rosado delicado.",
+    "Decorativo|Luce en cualquier repisa."
+   ]
+  },
+  {
+   "id": "dije-de-estrella-para-quinceanera",
+   "idea": "ren-joya",
+   "titulo": "Dije de estrella para quinceañera",
+   "tema": "dije de estrella",
+   "descripcion": "Dije de estrella dorada pequeña y brillante, regalo de quince años",
+   "claves": "dije estrella quinceañera quince años regalo joya dorada collar",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "objeto": "estrella",
+   "aspecto": "estrella dorada pequeña, brillante",
+   "rasgos": [
+    "Quince años|Un recuerdo que brilla.",
+    "Baño de oro|Delicado y fino.",
+    "Con cadena|Lista para regalar."
+   ]
+  }
+ ]
+}

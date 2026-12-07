@@ -1,0 +1,45 @@
+{
+ "combinaciones": 15304,
+ "conteo": {
+  "total": 15304,
+  "actores": 29,
+  "acciones": 24,
+  "lugares": 16,
+  "momentos": 8
+ },
+ "narraciones": {
+  "falta": false,
+  "grupos": 236,
+  "variantes": 732,
+  "cobertura": "270/270 acción × lugar"
+ },
+ "modelo": "multilingual-e5-small",
+ "dimension": 384,
+ "frases": 10884,
+ "firma": "99143e788878aba5",
+ "precision": {
+  "reglas": {
+   "n": 680,
+   "campos": {
+    "actor": 100.0,
+    "accion": 99.7,
+    "lugar": 100.0,
+    "momento": 100.0,
+    "camara": 100.0
+   },
+   "tupla": 99.7
+  },
+  "reglas_y_vecinos": {
+   "n": 680,
+   "campos": {
+    "actor": 100.0,
+    "accion": 99.7,
+    "lugar": 100.0,
+    "momento": 100.0,
+    "camara": 100.0
+   },
+   "tupla": 99.7
+  }
+ },
+ "segundos": 53.8
+}

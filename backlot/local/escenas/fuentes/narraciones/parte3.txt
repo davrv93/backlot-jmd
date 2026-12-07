@@ -1,0 +1,243 @@
+@ volar *
+{Actor} vuela sobre {lugar} {momento}. | Desde arriba todo se ve pequeño y ordenado. | Volar es mirar el mundo con otros ojos.
+{Actor} avanza por el aire, sobre {lugar} {momento}. | El viento empuja suave y el paisaje pasa abajo. | Arriba, el camino no tiene curvas.
+En lo alto vuela {un_actor} {momento}. | Abajo queda {lugar}, cada vez más lejos. | El cielo es amplio para quien sueña.
+{Actor} vuela con calma {momento}. | Debajo, {lugar} se ve como un mapa. | Hay viajes que solo se entienden desde el aire.
+
+@ volar cielo
+{Actor} vuela por el cielo {momento}. | Las nubes pasan a su lado como algodón. | El cielo no tiene caminos, y aun así se llega.
+{Actor} vuela entre las nubes {momento}. | Abajo el mundo se ve chiquito y lejano. | Volar alto es soñar despierto.
+Por el cielo abierto vuela {un_actor} {momento}. | No hay nada alrededor, solo aire y nubes. | En las alturas cabe toda la libertad.
+
+@ volar mar
+{Actor} vuela sobre el mar {momento}. | Abajo las olas forman líneas blancas sin fin. | El mar y el cielo se encuentran en el horizonte.
+{Actor} vuela bajito sobre las olas {momento}. | La espuma salta y unas gaviotas acompañan el vuelo. | El mar visto desde arriba es un sueño sin orillas.
+Sobre el mar abierto vuela {un_actor} {momento}. | Unas islas aparecen a lo lejos, rodeadas de espuma. | Volar sobre el agua es sentir el horizonte.
+
+@ volar rio
+{Actor} vuela sobre el río {momento}. | El agua serpentea entre las orillas verdes. | Seguir el río desde arriba es seguir su historia.
+{Actor} vuela siguiendo el curso del río {momento}. | Abajo pasan piedras, juncos y un puente colgante. | El río marca el camino desde lo alto.
+Sobre el río vuela {un_actor} {momento}. | La corriente baja de la sierra y se abre en curvas. | Desde el aire, el río parece una cinta.
+
+@ volar lago
+{Actor} vuela sobre el lago {momento}. | El agua quieta refleja el cielo como un espejo. | Arriba y abajo, todo se ve en calma.
+{Actor} vuela bajito sobre el lago {momento}. | Los totorales y las islas flotantes pasan debajo. | El lago saluda con sus aguas tranquilas.
+Sobre el lago vuela {un_actor} {momento}. | Las orillas se curvan y unas balsas de totora esperan. | Un vuelo sereno sobre aguas serenas.
+
+@ volar montana
+{Actor} vuela sobre la montaña {momento}. | Los picos nevados pasan abajo, uno tras otro. | Desde arriba, la cordillera parece infinita.
+{Actor} vuela entre las cumbres {momento}. | El aire es frío y la puna se extiende abajo. | Las montañas se ven distintas desde el aire.
+Sobre la cordillera vuela {un_actor} {momento}. | Las quebradas se abren y las nubes rozan los picos. | Volar sobre los Andes es un regalo para la vista.
+
+@ volar campo
+{Actor} vuela sobre el campo {momento}. | Las chacras forman cuadros de muchos verdes. | El campo, desde arriba, parece una colcha.
+{Actor} vuela bajito sobre los sembríos {momento}. | Pasan cercos de piedra, eucaliptos y casitas de adobe. | Un vuelo tranquilo sobre tierra buena.
+Sobre el valle vuela {un_actor} {momento}. | Un riachuelo cruza entre los cultivos. | Desde el aire, el trabajo del campo se ve hermoso.
+
+@ volar selva
+{Actor} vuela sobre la selva {momento}. | Abajo, un mar de árboles cubre todo de verde. | La selva, vista desde arriba, no tiene fin.
+{Actor} vuela sobre las copas de los árboles {momento}. | La humedad sube y se escucha el canto de las aves. | Arriba de la selva también hay vida.
+Sobre la Amazonía vuela {un_actor} {momento}. | Un río ancho se abre camino entre el verde. | Es el verde más grande que se puede imaginar.
+
+@ volar desierto
+{Actor} vuela sobre el desierto {momento}. | Las dunas forman olas de arena hasta el horizonte. | El desierto desde el aire es un mar quieto.
+{Actor} vuela bajito sobre las dunas {momento}. | Un oasis pequeño aparece entre la arena. | Hasta en el desierto hay sorpresas.
+Sobre la arena vuela {un_actor} {momento}. | No hay caminos, solo dunas y viento. | Volar aquí es atravesar el silencio.
+
+@ volar playa
+{Actor} vuela sobre la playa {momento}. | La orilla dibuja una curva entre la arena y las olas. | La costa vista desde arriba es una pintura.
+{Actor} vuela a lo largo de la orilla {momento}. | Abajo pasan el malecón, la arena y la espuma. | Seguir la costa es un paseo sin igual.
+Sobre la playa vuela {un_actor} {momento}. | Las gaviotas comparten el aire y el mar suena abajo. | Un vuelo con sabor a verano.
+
+@ volar calle
+{Actor} vuela sobre la calle {momento}. | Abajo pasan techos, semáforos y veredas. | La ciudad desde arriba parece un tablero.
+{Actor} vuela entre los edificios {momento}. | Las ventanas pasan rápido y las esquinas se cruzan. | La ciudad tiene caminos también en el aire.
+Sobre la ciudad vuela {un_actor} {momento}. | Las calles se cruzan como líneas en un cuaderno. | Desde arriba, todo encaja.
+
+@ volar parque
+{Actor} vuela sobre el parque {momento}. | Las copas de los árboles se ven redondas desde arriba. | El parque es un respiro, incluso desde el aire.
+{Actor} vuela bajito entre los árboles del parque {momento}. | Pasan bancas, senderos y una pileta. | Un vuelo corto por el lugar más verde de la ciudad.
+Sobre el parque vuela {un_actor} {momento}. | Los jardines y el pasto forman figuras de colores. | Desde arriba, el parque parece un jardín de juguete.
+
+@ volar nieve
+{Actor} vuela sobre la nieve {momento}. | Abajo todo es blanco, sin una sola mancha. | La nieve desde el aire parece una hoja en blanco.
+{Actor} vuela sobre los campos nevados {momento}. | Los copos se mezclan con el aire frío. | Un vuelo blanco y silencioso.
+Sobre el paisaje nevado vuela {un_actor} {momento}. | Los picos y las laderas están cubiertos de blanco. | Hasta el frío se ve bonito desde arriba.
+
+@ volar estadio
+{Actor} vuela sobre el estadio {momento}. | Abajo se ven las tribunas y el rectángulo verde de la cancha. | Desde el aire, el estadio es un gran anillo.
+{Actor} da una vuelta sobre la cancha {momento}. | Las graderías forman círculos alrededor del césped. | Un vuelo digno de una final.
+Sobre el estadio vuela {un_actor} {momento}. | Las líneas blancas y los arcos se ven pequeños. | La tribuna mira hacia arriba con asombro.
+
+@ volar carretera
+{Actor} vuela sobre la carretera {momento}. | La pista se estira como un hilo gris entre los cerros. | Desde arriba, todos los caminos se ven cortos.
+{Actor} vuela siguiendo la carretera {momento}. | Abajo pasan postes, curvas y letreros de kilómetro. | Un viaje paralelo, sin tráfico ni semáforos.
+Sobre la carretera vuela {un_actor} {momento}. | Los cerros acompañan cada curva del camino. | El aire también es una buena ruta.
+
+@ volar espacio
+{Actor} vuela en el espacio, entre las estrellas. | Allá abajo, la Tierra brilla azul y redonda. | Más arriba del cielo, el viaje continúa.
+{Actor} avanza despacio por el espacio. | No hay aire ni nubes, solo estrellas sin fin. | El silencio del universo es enorme.
+Lejos de la Tierra vuela {un_actor}. | Un planeta gira cerca y la Tierra parece una canica. | Explorar es la aventura más grande.
+
+@ planear *
+{Actor} planea sobre {lugar} {momento}. | Da vueltas amplias, dejándose llevar por el aire. | Hay que saber cuándo dejar que el viento haga el trabajo.
+{Actor} traza círculos en el aire {momento}. | Abajo queda {lugar}, en calma. | Planear es volar sin esfuerzo.
+En lo alto planea {un_actor} {momento}. | El aire sostiene cada vuelta con suavidad. | La calma también sabe volar.
+{Actor} se deja llevar por las corrientes de aire {momento}. | Sube, gira y vuelve a pasar sobre {lugar}. | El cielo es un buen lugar para pensar.
+
+@ planear cielo
+{Actor} planea por el cielo {momento}. | Las nubes se apartan con cada vuelta amplia. | Arriba, todo va a su ritmo.
+{Actor} da círculos lentos en el cielo {momento}. | Solo hay aire, nubes y espacio sin fin. | Planear es confiar en el viento.
+En el cielo abierto planea {un_actor} {momento}. | Las corrientes suben y el vuelo se mece. | Así se ve la paz desde lo alto.
+
+@ planear montana
+{Actor} planea sobre la montaña {momento}. | Abajo, las cumbres y las quebradas se ven enormes. | El cielo andino es un hogar amplio.
+{Actor} da vueltas amplias sobre la cordillera {momento}. | El aire frío de la puna sube por las laderas. | Arriba de los Andes, el vuelo es majestuoso.
+Entre los picos planea {un_actor} {momento}. | Las nubes se enredan en las cumbres más altas. | Pocas vistas se comparan con esta.
+
+@ planear mar
+{Actor} planea sobre el mar {momento}. | Las olas se mueven abajo y la costa queda atrás. | El mar y el aire se entienden bien.
+{Actor} traza círculos sobre las olas {momento}. | La espuma blanca aparece y desaparece abajo. | Un vuelo lento con vista al horizonte.
+Sobre el mar abierto planea {un_actor} {momento}. | Unas islas guaneras se ven a lo lejos. | El mar visto desde lo alto no tiene fin.
+
+@ planear campo
+{Actor} planea sobre el campo {momento}. | Las chacras forman parches verdes y dorados abajo. | El valle entero cabe en una sola mirada.
+{Actor} da vueltas lentas sobre los sembríos {momento}. | Los cercos de piedra dibujan caminos abajo. | Desde arriba, el campo cuenta su historia.
+Sobre la chacra planea {un_actor} {momento}. | Un riachuelo corre entre los eucaliptos. | El campo es más grande visto desde el aire.
+
+@ planear desierto
+{Actor} planea sobre el desierto {momento}. | Las dunas forman curvas suaves hasta donde llega la vista. | Un vuelo lento sobre un mar de arena.
+{Actor} da círculos sobre las dunas {momento}. | El viento levanta un poco de arena abajo. | Hasta el aire del desierto ayuda a volar.
+Sobre la arena planea {un_actor} {momento}. | Una laguna rodeada de palmeras rompe el color de la arena. | El desierto guarda sorpresas para quien mira de arriba.
+
+@ planear selva
+{Actor} planea sobre la selva {momento}. | Las copas de los árboles forman una alfombra verde. | Arriba se respira la vida de la Amazonía.
+{Actor} da vueltas amplias sobre el verde de la selva {momento}. | Un río ancho y café serpentea entre los árboles. | Tanto verde junto parece un sueño.
+Sobre la selva planea {un_actor} {momento}. | La neblina húmeda se levanta entre los árboles. | Cada vuelta revela un verde nuevo.
+
+@ planear lago
+{Actor} planea sobre el lago {momento}. | El agua quieta repite cada vuelta como un espejo. | Un vuelo lento sobre aguas en calma.
+{Actor} traza círculos sobre el lago {momento}. | Los totorales forman islas verdes abajo. | La quietud del agua invita a volar despacio.
+Sobre el lago planea {un_actor} {momento}. | Unas islas flotantes de totora se ven allá abajo. | El lago de altura es un tesoro desde el aire.
+
+@ planear playa
+{Actor} planea sobre la playa {momento}. | La orilla dibuja una línea de espuma sobre la arena. | Un vuelo con brisa de mar.
+{Actor} da vueltas sobre la orilla {momento}. | Las olas llegan y se van en abanico. | La costa se disfruta mejor sin prisa.
+Sobre la playa planea {un_actor} {momento}. | Unas gaviotas se suman a las vueltas sobre la arena. | La brisa del mar sostiene cada vuelta.
+
+@ planear rio
+{Actor} planea sobre el río {momento}. | El agua baja en curvas entre las piedras. | Seguir el río es seguir la vida.
+{Actor} da vueltas sobre el valle del río {momento}. | Las orillas verdes acompañan la corriente. | Desde arriba, el río parece un hilo que une pueblos.
+Sobre el río planea {un_actor} {momento}. | Un puente colgante cruza el agua allá abajo. | El vuelo sigue al río sin apuro.
+
+@ planear nieve
+{Actor} planea sobre la nieve {momento}. | Las laderas blancas pasan abajo sin un ruido. | El blanco infinito invita a volar despacio.
+{Actor} da vueltas sobre los nevados {momento}. | El hielo cubre las cumbres y el aire es helado. | Arriba del frío, el vuelo sigue.
+Sobre el paisaje blanco planea {un_actor} {momento}. | Los copos se cruzan con cada vuelta. | La nieve vista de arriba parece un sueño.
+
+@ aterrizar *
+{Actor} baja despacio y aterriza en {lugar} {momento}. | Se acerca al suelo con cuidado, sin ninguna prisa. | Llegar bien también es parte del viaje.
+{Actor} desciende y toca tierra {momento}. | Todo se calma cuando por fin llega al suelo. | Después del vuelo, un buen descanso.
+Poco a poco, {actor} se acerca al suelo {momento}. | Ya se ve {lugar} cada vez más cerca. | Un aterrizaje suave es una pequeña victoria.
+{Actor} termina su vuelo en {lugar} {momento}. | El aire se calma y el suelo recibe la llegada. | Cada viaje merece un buen final.
+
+@ aterrizar campo
+{Actor} aterriza en medio del campo {momento}. | El pasto se mueve con la llegada y la chacra está en calma. | El campo siempre tiene sitio para llegar.
+{Actor} baja despacio sobre los sembríos {momento}. | Un cerco de piedra y unos eucaliptos marcan el lugar. | Tierra firme, tierra buena.
+En el campo aterriza {un_actor} {momento}. | El pasto se inclina y el valle recibe la llegada. | Después del cielo, el campo es un abrazo.
+
+@ aterrizar playa
+{Actor} aterriza en la arena de la playa {momento}. | Las olas siguen su ir y venir muy cerca. | El viaje termina con sonido de mar.
+{Actor} baja despacio junto a la orilla {momento}. | La espuma llega y la arena guarda la marca de la llegada. | La playa recibe a todos por igual.
+En la playa aterriza {un_actor} {momento}. | El malecón se ve atrás y el mar se extiende enorme. | Qué buen lugar para descansar del vuelo.
+
+@ aterrizar montana
+{Actor} aterriza en lo alto de la montaña {momento}. | Las cumbres rodean el lugar y el aire es helado. | Llegar arriba siempre vale la pena.
+{Actor} baja despacio sobre la puna {momento}. | El ichu se aparta y las piedras reciben la llegada. | La montaña tiene espacio para quien llega con calma.
+En una ladera de la montaña aterriza {un_actor} {momento}. | Las quebradas se ven abajo y los nevados al frente. | Un aterrizaje con la mejor vista de todas.
+
+@ aterrizar parque
+{Actor} aterriza en el parque {momento}. | Los árboles y las bancas rodean el lugar de llegada. | El parque da la bienvenida con su verde.
+{Actor} baja despacio sobre el pasto del parque {momento}. | Una pileta, unos senderos y flores alrededor. | Un lugar perfecto para tocar tierra.
+En el parque aterriza {un_actor} {momento}. | Las hojas se mueven con el aire de la llegada. | Hasta el vuelo más largo termina en un lugar amable.
+
+@ aterrizar estadio
+{Actor} aterriza en medio de la cancha {momento}. | Las tribunas rodean el césped por todos lados. | Una llegada digna de aplausos.
+{Actor} baja despacio sobre el estadio {momento}. | Las graderías y los arcos se ven cada vez más grandes. | El centro de la cancha es un buen destino.
+En el estadio aterriza {un_actor} {momento}. | Las líneas blancas marcan el lugar exacto. | Así se llega a una gran final.
+
+@ aterrizar desierto
+{Actor} aterriza entre las dunas {momento}. | La arena se levanta un poco y vuelve a calmarse. | El desierto recibe en silencio.
+{Actor} baja despacio sobre la arena del desierto {momento}. | Alrededor solo hay dunas, piedras y un huarango. | Llegar a tierra firme siempre reconforta.
+En el desierto aterriza {un_actor} {momento}. | El viento dibuja ondas en la arena cercana. | Un descanso en medio de la inmensidad.
+
+@ aterrizar nieve
+{Actor} aterriza sobre la nieve {momento}. | Los copos se levantan un instante y vuelven a caer. | El blanco recibe la llegada con suavidad.
+{Actor} baja despacio sobre el campo nevado {momento}. | El manto blanco se extiende sin una huella. | La primera marca en la nieve es la de la llegada.
+En la nieve aterriza {un_actor} {momento}. | El aire helado se calma y el paisaje queda quieto. | Un final de viaje fresco y silencioso.
+
+@ aterrizar espacio
+{Actor} aterriza en la superficie de un planeta. | El polvo se levanta lento y las estrellas miran. | Un nuevo mundo para explorar.
+{Actor} baja despacio hacia la luna. | La Tierra se ve azul en el cielo negro. | Llegar tan lejos es un sueño cumplido.
+Sobre un planeta lejano aterriza {un_actor}. | Cráteres grises rodean el lugar de llegada. | La aventura recién empieza.
+
+@ aterrizar plaza
+{Actor} aterriza en la plaza {momento}. | Las palomas se apartan y la pileta sigue sonando. | La plaza siempre tiene espacio para uno más.
+{Actor} baja despacio junto a la pileta {momento}. | Los adoquines y los jardines reciben la llegada. | Llegar al centro del pueblo es llegar a casa.
+En la plaza aterriza {un_actor} {momento}. | Los balcones de madera se asoman curiosos. | Un aterrizaje con público de pueblo.
+
+@ aterrizar calle
+{Actor} aterriza en la calle {momento}. | Los edificios rodean el lugar y el semáforo sigue cambiando. | La ciudad recibe a quien llega del cielo.
+{Actor} baja despacio sobre la vereda {momento}. | Las ventanas y los postes de luz están muy cerca. | Un aterrizaje en plena ciudad.
+En la calle aterriza {un_actor} {momento}. | Las esquinas y las fachadas se ven de cerca. | Del cielo a la vereda en un instante.
+
+@ despegar *
+{Actor} despega desde {lugar} {momento}. | Poco a poco se eleva y el suelo queda atrás. | Todo gran viaje empieza con un primer impulso.
+{Actor} toma impulso y se eleva {momento}. | Abajo, {lugar} se queda cada vez más lejos. | Subir es el comienzo de algo nuevo.
+Con un buen impulso, {actor} despega {momento}. | El aire recibe el vuelo con suavidad. | Hacia arriba, siempre hacia arriba.
+{Actor} deja el suelo y sube {momento}. | Cada metro de altura muestra un paisaje más grande. | Despegar es animarse a mirar desde arriba.
+
+@ despegar campo
+{Actor} despega desde el campo {momento}. | El pasto se inclina y la chacra se ve cada vez más chica. | El cielo espera sobre el valle.
+{Actor} se eleva sobre los sembríos {momento}. | Los cercos de piedra se quedan abajo. | Del campo al cielo hay un solo impulso.
+Desde la chacra despega {un_actor} {momento}. | Los eucaliptos se mueven y los cerros se ven más cerca. | Subir sobre el valle es ver todo lo sembrado.
+
+@ despegar playa
+{Actor} despega desde la arena de la playa {momento}. | Las olas siguen llegando mientras el suelo se aleja. | El mar despide el vuelo con su música.
+{Actor} se eleva sobre la orilla {momento}. | La espuma y la arena quedan abajo. | La costa se ve más bonita desde arriba.
+Desde la playa despega {un_actor} {momento}. | El malecón se aleja y el horizonte se abre. | Hay vuelos que empiezan con olor a mar.
+
+@ despegar montana
+{Actor} despega desde lo alto de la montaña {momento}. | Las cumbres quedan abajo y el aire frío empuja hacia arriba. | Más alto que los picos, así empieza el viaje.
+{Actor} se eleva desde la puna {momento}. | El ichu se mueve y las quebradas se abren abajo. | La cordillera es el mejor trampolín.
+Desde una ladera despega {un_actor} {momento}. | Los nevados se ven de frente al subir. | En la montaña, el cielo está más cerca.
+
+@ despegar desierto
+{Actor} despega desde el desierto {momento}. | La arena se levanta en remolinos pequeños. | El cielo sobre las dunas es amplio y abierto.
+{Actor} se eleva sobre las dunas {momento}. | El horizonte de arena se hace cada vez más grande. | Subir en el desierto es descubrir un mar de arena.
+Desde la arena despega {un_actor} {momento}. | Un huarango queda abajo, firme entre las dunas. | Del suelo seco al cielo abierto.
+
+@ despegar estadio
+{Actor} despega desde la cancha del estadio {momento}. | Las tribunas se quedan abajo y el césped se aleja. | Una salida digna de campeón.
+{Actor} se eleva sobre el estadio {momento}. | Las graderías forman un anillo que se achica. | Hasta el cielo llega la emoción del estadio.
+Desde el centro de la cancha despega {un_actor} {momento}. | Los arcos y las líneas blancas quedan atrás. | Así empieza la vuelta olímpica por el aire.
+
+@ despegar parque
+{Actor} despega desde el parque {momento}. | Las bancas y los senderos se quedan abajo. | El parque despide el vuelo con sus árboles.
+{Actor} se eleva sobre el pasto del parque {momento}. | La pileta y los jardines se ven más pequeños. | Desde el parque, el cielo se ve cerquita.
+Desde el parque despega {un_actor} {momento}. | Las hojas se mueven con el impulso del despegue. | Arriba espera un cielo enorme.
+
+@ despegar nieve
+{Actor} despega desde la nieve {momento}. | Los copos se levantan en una nube blanca. | El frío queda abajo; arriba sigue el viaje.
+{Actor} se eleva sobre el campo nevado {momento}. | Las huellas en la nieve se ven cada vez más pequeñas. | De la nieve al cielo en un solo impulso.
+Desde la nieve despega {un_actor} {momento}. | Las laderas blancas se alejan hacia abajo. | Un despegue fresco para un gran viaje.
+
+@ despegar espacio
+{Actor} despega desde la superficie de un planeta. | El polvo se levanta y las estrellas esperan arriba. | Rumbo a casa, o a un lugar nuevo.
+{Actor} se eleva desde una base lunar. | Los cráteres se quedan atrás, cada vez más pequeños. | El universo entero es el destino.
+Entre las estrellas despega {un_actor}. | El planeta se aleja y el silencio lo llena todo. | Cada despegue es un sueño que sube.
+
+@ despegar plaza
+{Actor} despega desde la plaza {momento}. | Las palomas también levantan vuelo alrededor. | La plaza despide el vuelo con un aplauso de alas.
+{Actor} se eleva sobre la pileta de la plaza {momento}. | Los faroles y los balcones quedan abajo. | Desde arriba, la plaza parece un dibujo.
+Desde la plaza despega {un_actor} {momento}. | Los adoquines y las bancas se van alejando. | El centro del pueblo se ve hermoso desde el aire.

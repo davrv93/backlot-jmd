@@ -1,0 +1,3140 @@
+{
+ "categoria": "cuento",
+ "semillas": [
+  {
+   "id": "la-llamita-que-queria-ver-el-mar",
+   "idea": "cue-infantil",
+   "titulo": "La llamita que quería ver el mar",
+   "tema": "llamita viajera",
+   "descripcion": "Una llamita de Puno baja de las alturas hasta la costa para cumplir su sueño de conocer el mar",
+   "claves": "llama llamita Puno mar costa viaje sueño amigos picaflor vizcacha cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En las alturas de Puno vivía Lucerito, una llamita blanca que cada noche soñaba con algo que nunca había visto: el mar.",
+     "particulas"
+    ],
+    [
+     "Una mañana se despidió de su mamá y bajó por los caminos de piedra, siguiendo un río que, le dijeron, siempre termina en el mar.",
+     "mapa"
+    ],
+    [
+     "En el camino, una vizcacha le prestó su sombra y un picaflor le cantó para darle ánimo cuando se cansaba.",
+     "ondas"
+    ],
+    [
+     "Por fin, desde una loma de arena, vio el agua azul. Corrió, mojó sus patitas y se rio con las cosquillas de las olas.",
+     "mar"
+    ],
+    [
+     "Volvió a casa con una conchita colgada del cuello, para que su mamá también pudiera escuchar el mar.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Los sueños grandes se cumplen paso a paso, y con amigos en el camino."
+  },
+  {
+   "id": "el-oso-de-anteojos-que-perdio-sus-lentes",
+   "idea": "cue-infantil",
+   "titulo": "El oso de anteojos que perdió sus lentes",
+   "tema": "oso de anteojos",
+   "descripcion": "Un oso de anteojos cree que perdió sus lentes y todo el bosque lo ayuda a buscarlos",
+   "claves": "oso de anteojos bosque neblina lentes amigos tucán gallito las rocas humor cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En el bosque de neblina vivía Bruno, un oso de anteojos que una mañana despertó seguro de haber perdido sus lentes.",
+     "bosque"
+    ],
+    [
+     "«¡No veo bien!», decía, aunque veía perfectamente. Buscó entre las bromelias, bajo los helechos y dentro de un tronco hueco.",
+     "bosque"
+    ],
+    [
+     "Un tucán, una ardilla y un gallito de las rocas se unieron a la búsqueda. Nadie había visto unos lentes en todo el bosque.",
+     "particulas"
+    ],
+    [
+     "Cansado, Bruno se asomó a beber en un charco y vio su reflejo: ¡los anteojos estaban en su cara, dibujados con su propio pelo!",
+     "ondas"
+    ],
+    [
+     "Todos rieron juntos. Desde ese día, cuando alguien busca algo que ya tiene, en el bosque le dicen: «Mírate en el charco».",
+     "confeti"
+    ]
+   ],
+   "moraleja": "A veces lo que buscas ya está contigo."
+  },
+  {
+   "id": "el-delfin-rosado-que-aprendio-a-silbar",
+   "idea": "cue-infantil",
+   "titulo": "El delfín rosado que aprendió a silbar",
+   "tema": "delfín rosado",
+   "descripcion": "Un delfín rosado del Amazonas no sabe silbar como los demás y su voz termina guiando a una canoa perdida",
+   "claves": "delfín rosado bufeo Amazonas río Iquitos silbar canoa amigos aves cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En el río Amazonas vivía Rosita, una delfín rosada que no sabía silbar. Cuando lo intentaba, solo le salía un soplido gracioso.",
+     "mar"
+    ],
+    [
+     "Las garzas y los loros le enseñaron sus cantos. Rosita practicó cada tarde, aunque los peces se reían un poquito.",
+     "bosque"
+    ],
+    [
+     "Una noche de lluvia, una canoa con dos niños se perdió entre la neblina del río. No sabían hacia dónde remar.",
+     "lluvia"
+    ],
+    [
+     "Rosita nadó junto a ellos y soltó su soplido gracioso, una y otra vez, marcando el camino de regreso a la orilla.",
+     "ondas"
+    ],
+    [
+     "Los niños llegaron a casa sanos y felices. Desde entonces, en ese río, todos esperan el soplido de Rosita.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Tu voz es valiosa aunque suene distinta."
+  },
+  {
+   "id": "cien-hermanitas-taricaya",
+   "idea": "cue-infantil",
+   "titulo": "Cien hermanitas taricaya",
+   "tema": "tortuguitas taricaya",
+   "descripcion": "Una tortuguita taricaya nace en una playa de río y guía a sus cien hermanitas hasta el agua",
+   "claves": "taricaya tortuga tortuguitas Pacaya Samiria río playa nacer hermanos selva cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En una playita del río, en Pacaya Samiria, cien huevitos de taricaya esperaban calentitos bajo la arena.",
+     "mar"
+    ],
+    [
+     "Una noche, crac, crac, crac: nacieron cien tortuguitas al mismo tiempo. Todas miraban a todos lados sin saber qué hacer.",
+     "particulas"
+    ],
+    [
+     "La más pequeña, Chispita, vio el brillo de la luna sobre el agua y gritó: «¡Por allá, sigan la luz!».",
+     "estrellas"
+    ],
+    [
+     "Una detrás de otra caminaron por la arena, despacito, hasta que el río las recibió con una ola suave.",
+     "ondas"
+    ],
+    [
+     "Hoy Chispita es una tortuga grande, y cada año vuelve a esa playa a ver nacer a otras cien hermanitas.",
+     "bosque"
+    ]
+   ],
+   "moraleja": "Hasta el más pequeño puede mostrar el camino."
+  },
+  {
+   "id": "el-gallito-de-las-rocas-que-no-sabia-bailar",
+   "idea": "cue-infantil",
+   "titulo": "El gallito de las rocas que no sabía bailar",
+   "tema": "gallito de las rocas",
+   "descripcion": "Un gallito de las rocas tímido no se aprende el baile de los demás y descubre su propio paso",
+   "claves": "gallito de las rocas ave nacional baile bosque Cusco Manu tímido danza cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En los bosques de Manu, los gallitos de las rocas se reúnen cada mañana para bailar, mostrar sus plumas y cantar.",
+     "bosque"
+    ],
+    [
+     "Rojito era el más tímido. Cuando le tocaba bailar, se le enredaban las patas y todos se reían.",
+     "carita"
+    ],
+    [
+     "Una tarde, solito junto a una cascada, Rojito saltó al ritmo del agua. Su baile era distinto: pequeños saltitos y giros.",
+     "particulas"
+    ],
+    [
+     "Al día siguiente bailó así frente a todos. El bosque se quedó en silencio… y luego todos quisieron aprender sus pasos.",
+     "notas"
+    ],
+    [
+     "Ahora, en Manu, hay un baile que se llama «el salto de Rojito», y lo bailan hasta los más grandes.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "No tienes que bailar como los demás para brillar."
+  },
+  {
+   "id": "el-pinguino-de-paracas-que-tenia-calor",
+   "idea": "cue-infantil",
+   "titulo": "El pingüino de Paracas que tenía calor",
+   "tema": "pingüino de Humboldt",
+   "descripcion": "Un pingüino de Humboldt en Paracas se queja del calor hasta que descubre la corriente fría del mar",
+   "claves": "pingüino de Humboldt Paracas islas mar corriente fría calor playa aves marinas cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En las islas de Paracas vivía Pipo, un pingüino de Humboldt que no entendía por qué vivía en un lugar con tanto sol.",
+     "mar"
+    ],
+    [
+     "«Los pingüinos somos del hielo», se quejaba. Se escondía en las rocas y se abanicaba con sus aletas.",
+     "carita"
+    ],
+    [
+     "Un lobo marino viejo le dijo: «Métete al mar, pequeño». Pipo se zambulló y sintió el agua fría, fresquita, llena de peces.",
+     "ondas"
+    ],
+    [
+     "«¡Es una corriente fría que viene del sur!», explicó el lobo marino. «Por eso aquí vivimos tan bien».",
+     "mar"
+    ],
+    [
+     "Desde entonces Pipo pasa las tardes nadando feliz, y cuando hace calor dice: «¿Calor? Yo tengo mi propio aire acondicionado».",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Cada lugar tiene un regalo; solo hay que descubrirlo."
+  },
+  {
+   "id": "la-alpaca-que-tejia-nubes",
+   "idea": "cue-infantil",
+   "titulo": "La alpaca que tejía nubes",
+   "tema": "alpaca generosa",
+   "descripcion": "Una alpaca de lana muy suave regala su lana al viento para formar nubes que lleven lluvia a las chacras secas",
+   "claves": "alpaca lana nubes lluvia chacra sierra viento generosidad Andes cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En la puna vivía Nevada, una alpaca de lana tan suave que las nubes bajaban a acariciarla.",
+     "particulas"
+    ],
+    [
+     "Un año no llovió. Las chacras se pusieron amarillas y los niños del pueblo miraban el cielo con tristeza.",
+     "ondas"
+    ],
+    [
+     "Nevada le pidió al viento que se llevara un poco de su lana. El viento la peinó con cuidado y la subió al cielo.",
+     "papel"
+    ],
+    [
+     "La lana se volvió nube, la nube se volvió gris y, al fin, cayó una lluvia suave sobre todas las chacras.",
+     "lluvia"
+    ],
+    [
+     "Las papas crecieron y las flores volvieron. Nevada siguió en la puna, con la lana cortita y el corazón contento.",
+     "bosque"
+    ]
+   ],
+   "moraleja": "Dar lo que tienes hace crecer a todos."
+  },
+  {
+   "id": "el-cuy-explorador-de-la-casa",
+   "idea": "cue-infantil",
+   "titulo": "El cuy explorador de la casa",
+   "tema": "cuy curioso",
+   "descripcion": "Un cuy muy curioso sale de su rincón para explorar la casa de la familia y vive una gran aventura",
+   "claves": "cuy curioso mascota explorador casa Huancayo aventura familia cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En una casa de Huancayo vivía Cuchito, un cuy curioso que pasaba el día preguntándose qué había más allá de la cocina.",
+     "papel"
+    ],
+    [
+     "Una tarde, la puerta quedó entreabierta. Cuchito salió y cruzó el patio, la sala y hasta el cuarto de los juguetes.",
+     "mapa"
+    ],
+    [
+     "Vio un gato dormido, una pelota gigante y un espejo donde otro cuy lo miraba. ¡Se asustó de sí mismo!",
+     "carita"
+    ],
+    [
+     "Cuando quiso volver, no recordaba el camino. Pero el olor a alfalfa fresca lo guio de regreso a su rincón.",
+     "corazones"
+    ],
+    [
+     "Esa noche, Cuchito silbó bajito, contándoles a sus hermanos todo lo que había visto. Ellos no podían creerlo.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Explorar es bonito, pero siempre recuerda el camino a casa."
+  },
+  {
+   "id": "el-condorcito-que-tenia-miedo-de-volar",
+   "idea": "cue-infantil",
+   "titulo": "El condorcito que tenía miedo de volar",
+   "tema": "cóndor pequeño",
+   "descripcion": "Un cóndor pequeño del Colca teme lanzarse desde su nido hasta que su mamá le enseña a confiar en el viento",
+   "claves": "cóndor Colca cañón volar miedo nido mamá viento confianza aves cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En lo alto del cañón del Colca, en un nido de piedra, vivía Kunturcito, un cóndor pequeño que miraba el abismo con miedo.",
+     "particulas"
+    ],
+    [
+     "«¿Y si me caigo?», le preguntaba a su mamá. Sus primos ya volaban, y él solo abría las alas para estirarse.",
+     "carita"
+    ],
+    [
+     "Su mamá le dijo: «No vuelas tú solo. Te sostiene el viento caliente que sube del cañón. Solo tienes que confiar».",
+     "ondas"
+    ],
+    [
+     "Kunturcito respiró hondo, abrió las alas y saltó. El viento lo levantó suave, como una mano gigante.",
+     "rayos"
+    ],
+    [
+     "Ese día voló hasta que salieron las estrellas. Y desde arriba, el cañón ya no daba miedo: era hermoso.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "El miedo se hace pequeño cuando te atreves a intentarlo."
+  },
+  {
+   "id": "el-zorrito-de-las-lomas",
+   "idea": "cue-infantil",
+   "titulo": "El zorrito de las lomas",
+   "tema": "zorro de las lomas",
+   "descripcion": "Un zorrito de las lomas de Lachay descubre cómo la neblina del invierno llena de flores los cerros",
+   "claves": "zorro zorrito lomas de Lachay neblina flores invierno costa naturaleza cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En las lomas de Lachay vivía Pinto, un zorrito que no entendía por qué los cerros, secos todo el año, de pronto se volvían verdes.",
+     "ondas"
+    ],
+    [
+     "«¿Quién los pinta?», preguntó a una lagartija. «La neblina», contestó ella. «Pero nadie la ve trabajar».",
+     "particulas"
+    ],
+    [
+     "Una mañana, Pinto se quedó quieto entre la neblina. Vio gotitas pequeñitas quedarse en las hojas y bajar hasta la tierra.",
+     "lluvia"
+    ],
+    [
+     "Al día siguiente brotaron flores amarillas por todo el cerro. Pinto saltaba entre ellas como si fueran estrellas.",
+     "bosque"
+    ],
+    [
+     "Desde entonces, cada invierno, Pinto le da las gracias a la neblina con un aullido cortito y feliz.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Lo pequeño, sumado con paciencia, hace cosas grandes."
+  },
+  {
+   "id": "la-anchoveta-que-contaba-olas",
+   "idea": "cue-infantil",
+   "titulo": "La anchoveta que contaba olas",
+   "tema": "anchoveta valiente",
+   "descripcion": "Una anchoveta pequeña que cuenta las olas guía a su cardumen de regreso a casa en medio de la neblina",
+   "claves": "anchoveta cardumen peces mar peruano neblina guía olas valiente cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En el mar frío del Perú vivía Plateada, una anchoveta que tenía una costumbre rara: contaba las olas.",
+     "mar"
+    ],
+    [
+     "«Una, dos, tres…», decía, y las demás se burlaban: «¿Para qué cuentas, si el mar nunca se acaba?».",
+     "ondas"
+    ],
+    [
+     "Un día cayó una neblina tan espesa que el cardumen no sabía hacia dónde nadar. Todas daban vueltas, asustadas.",
+     "lluvia"
+    ],
+    [
+     "Plateada recordó: «Desde la roca grande hasta casa hay cien olas». Y empezó a contar en voz alta mientras nadaba.",
+     "mapa"
+    ],
+    [
+     "En la ola número cien, la neblina se abrió y apareció su bahía. Desde entonces, todo el cardumen cuenta olas con ella.",
+     "mar"
+    ]
+   ],
+   "moraleja": "Lo que otros llaman raro puede salvar el día."
+  },
+  {
+   "id": "una-chompa-para-el-perro-sin-pelo",
+   "idea": "cue-infantil",
+   "titulo": "Una chompa para el perro sin pelo",
+   "tema": "perro peruano sin pelo",
+   "descripcion": "Un perro peruano sin pelo tiene frío en invierno y los niños del barrio le tejen una chompa de colores",
+   "claves": "perro peruano sin pelo viringo chompa invierno niños tejer Trujillo mascota cuento infantil para había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En un barrio de Trujillo vivía Calatito, un perro peruano sin pelo, muy cariñoso, que en invierno temblaba de frío.",
+     "ciudad"
+    ],
+    [
+     "Los otros perros tenían abrigo de pelo. Calatito se escondía junto a la cocina y miraba la calle con tristeza.",
+     "carita"
+    ],
+    [
+     "Los niños del barrio juntaron lanas de colores. La abuela Mercedes les enseñó a tejer, punto por punto.",
+     "papel"
+    ],
+    [
+     "En una semana terminaron una chompa con rayas rojas, verdes y amarillas. ¡A Calatito le quedaba perfecta!",
+     "corazones"
+    ],
+    [
+     "Ahora pasea orgulloso por el barrio. Y cada invierno, los niños le tejen una chompa nueva.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Cuando ayudamos juntos, nadie se queda con frío."
+  },
+  {
+   "id": "la-rana-del-titicaca-y-el-sombrero-perdido",
+   "idea": "cue-infantil",
+   "titulo": "La rana del Titicaca y el sombrero perdido",
+   "tema": "rana gigante del Titicaca",
+   "descripcion": "Una rana gigante del lago Titicaca, de piel arrugada, encuentra en el fondo el sombrero perdido de un niño",
+   "claves": "rana gigante Titicaca lago Puno sombrero niño islas flotantes piel arrugada cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En el fondo del lago Titicaca vivía Arruguitas, una rana gigante con la piel llena de pliegues.",
+     "mar"
+    ],
+    [
+     "Los patos se burlaban: «¡Pareces una camisa sin planchar!». Ella se escondía entre las algas.",
+     "carita"
+    ],
+    [
+     "Un día, un niño de las islas de totora lloraba en la orilla: el viento había tirado su sombrero al agua.",
+     "ondas"
+    ],
+    [
+     "Arruguitas bajó muy hondo, donde nadie más llega. Sus pliegues le ayudan a respirar dentro del agua fría.",
+     "mar"
+    ],
+    [
+     "Subió con el sombrero en la boca. El niño la abrazó, y los patos nunca más se burlaron de sus arrugas.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Lo que te hace diferente también te hace especial."
+  },
+  {
+   "id": "el-colibri-y-la-cantuta",
+   "idea": "cue-infantil",
+   "titulo": "El colibrí y la cantuta",
+   "tema": "colibrí y flor",
+   "descripcion": "Un colibrí cuida a una flor de cantuta durante la temporada seca llevándole gotitas de agua",
+   "claves": "colibrí picaflor cantuta flor amistad agua temporada seca Andes cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En un jardín de los Andes vivía Chispa, un colibrí que todas las mañanas visitaba a su amiga, una cantuta roja.",
+     "bosque"
+    ],
+    [
+     "Llegó la temporada seca. La cantuta bajó sus pétalos y ya casi no tenía néctar para compartir.",
+     "particulas"
+    ],
+    [
+     "Chispa voló hasta el riachuelo y volvió con una gotita en el pico. Luego otra, y otra, durante todo el día.",
+     "lluvia"
+    ],
+    [
+     "La cantuta, poco a poco, volvió a levantar sus pétalos. «Gracias, amigo», le dijo con su color más brillante.",
+     "corazones"
+    ],
+    [
+     "Cuando volvieron las lluvias, el jardín se llenó de cantutas. Y todas, dicen, se abren primero para Chispa.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Los amigos se cuidan en los días difíciles."
+  },
+  {
+   "id": "las-hormigas-que-hicieron-un-puente",
+   "idea": "cue-infantil",
+   "titulo": "Las hormigas que hicieron un puente",
+   "tema": "hormigas trabajadoras",
+   "descripcion": "Un charco corta el camino de las hormigas del jardín y entre todas construyen un puente de hojas",
+   "claves": "hormigas puente trabajo en equipo jardín abuela charco hojas cooperación cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En el jardín de la abuela Rosa vivía una fila larga de hormigas que llevaba migajas a su casa.",
+     "bosque"
+    ],
+    [
+     "Una tarde, la manguera dejó un charco enorme en medio del camino. ¡Las migajas no podían pasar!",
+     "lluvia"
+    ],
+    [
+     "La hormiga más pequeña tuvo una idea: «Busquemos hojas secas y unámoslas, una tras otra».",
+     "flujo"
+    ],
+    [
+     "Todas cargaron hojas, las acomodaron con cuidado y, en un ratito, tenían un puente sobre el charco.",
+     "particulas"
+    ],
+    [
+     "Cruzaron cantando. Desde la ventana, la abuela Rosa sonrió: había visto la obra más bonita del jardín.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Juntos podemos cruzar cualquier charco."
+  },
+  {
+   "id": "la-vicuna-que-corria-con-el-viento",
+   "idea": "cue-infantil",
+   "titulo": "La vicuña que corría con el viento",
+   "tema": "vicuña veloz",
+   "descripcion": "Una vicuña joven quiere ganarle una carrera al viento de la puna y aprende a correr a su lado",
+   "claves": "vicuña puna carrera viento Andes velocidad naturaleza Ayacucho cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En la puna de Ayacucho vivía Ligera, una vicuña joven que se creía la más rápida del mundo.",
+     "ondas"
+    ],
+    [
+     "«Te reto a una carrera», le dijo al viento. El viento sopló fuerte y la dejó atrás en un segundo.",
+     "rayos"
+    ],
+    [
+     "Ligera lo intentó cada día y siempre perdía. Se sentó triste junto a un ichu.",
+     "carita"
+    ],
+    [
+     "El viento se detuvo a su lado y le susurró: «No corras contra mí. Corre conmigo». Y sopló a su espalda.",
+     "ondas"
+    ],
+    [
+     "Ligera corrió como nunca, con el viento empujándola. Desde entonces, en la puna, ellos dos son un solo equipo.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Es mejor sumar fuerzas que competir con todos."
+  },
+  {
+   "id": "el-lobito-marino-que-buscaba-su-roca",
+   "idea": "cue-infantil",
+   "titulo": "El lobito marino que buscaba su roca",
+   "tema": "lobo marino pequeño",
+   "descripcion": "Un lobo marino pequeño de las islas Ballestas busca su roca favorita y encuentra algo mejor: amigos",
+   "claves": "lobo marino islas Ballestas roca amigos mar Paracas aventura cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En las islas Ballestas vivía Bigotes, un lobito marino que tenía una roca favorita para tomar el sol.",
+     "mar"
+    ],
+    [
+     "Un día llegó y su roca estaba llena de pelícanos dormidos. «¡Es mía!», ladró, pero nadie se movió.",
+     "carita"
+    ],
+    [
+     "Nadó a buscar otra roca. Una era muy alta, otra muy resbalosa y otra estaba llena de cangrejos.",
+     "ondas"
+    ],
+    [
+     "En la última encontró a dos lobitos que no tenían dónde echarse. «Hay espacio para los tres», les dijo.",
+     "particulas"
+    ],
+    [
+     "Se echaron juntos al sol y jugaron toda la tarde. Bigotes descubrió que la mejor roca es la que compartes.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Compartir convierte cualquier lugar en el mejor lugar."
+  },
+  {
+   "id": "la-mariposa-que-tenia-miedo-a-la-lluvia",
+   "idea": "cue-infantil",
+   "titulo": "La mariposa que tenía miedo a la lluvia",
+   "tema": "mariposa de la selva",
+   "descripcion": "Una mariposa de Tingo María teme la lluvia hasta que descubre que gracias a ella nacen las flores",
+   "claves": "mariposa Tingo María selva lluvia flores miedo naturaleza cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En los bosques de Tingo María vivía Azulina, una mariposa de alas brillantes que temía mojarse.",
+     "bosque"
+    ],
+    [
+     "Cada vez que llovía, se escondía bajo una hoja grande y se quejaba: «¡Esta lluvia lo arruina todo!».",
+     "lluvia"
+    ],
+    [
+     "Una rana le dijo: «Espera a que pare y sal a mirar». Azulina no quería, pero le dio curiosidad.",
+     "carita"
+    ],
+    [
+     "Después de la lluvia, el bosque brillaba. Habían abierto cientos de flores nuevas, llenas de néctar.",
+     "bosque"
+    ],
+    [
+     "Azulina voló de flor en flor y entendió todo. Ahora, cuando llueve, espera tranquila bajo su hoja.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Lo que hoy te asusta puede traer algo bonito mañana."
+  },
+  {
+   "id": "el-caballito-de-totora-que-queria-navegar",
+   "idea": "cue-infantil",
+   "titulo": "El caballito de totora que quería navegar",
+   "tema": "caballito de totora",
+   "descripcion": "Un caballito de totora hecho por un niño de Huanchaco sueña con salir al mar como los grandes",
+   "claves": "caballito de totora Huanchaco mar pescadores niño barco olas Trujillo cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En la playa de Huanchaco, el pequeño Mateo hizo un caballito de totora del tamaño de su brazo.",
+     "mar"
+    ],
+    [
+     "El caballito miraba a los grandes, los de los pescadores, entrar al mar cada mañana. Él también quería navegar.",
+     "carita"
+    ],
+    [
+     "Mateo lo llevó a la orilla. La primera ola lo volteó, la segunda lo devolvió a la arena.",
+     "ondas"
+    ],
+    [
+     "El abuelo de Mateo le enseñó a amarrar mejor la totora y a esperar el momento entre ola y ola.",
+     "rayos"
+    ],
+    [
+     "Al tercer intento, el caballito flotó y avanzó, derechito. Mateo saltó de alegría en la orilla.",
+     "mar"
+    ]
+   ],
+   "moraleja": "Con paciencia y buena guía, todo se aprende."
+  },
+  {
+   "id": "el-retablo-que-cobro-vida",
+   "idea": "cue-infantil",
+   "titulo": "El retablo que cobró vida",
+   "tema": "retablo ayacuchano",
+   "descripcion": "Las figuritas de un retablo de Ayacucho cobran vida de noche para ayudar al artesano a terminar un pedido",
+   "claves": "retablo Ayacucho artesanía artesano figuritas noche magia ayuda cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En un taller de Ayacucho, don Mauro hacía retablos llenos de figuritas: músicos, vendedoras, danzantes y llamitas.",
+     "telon"
+    ],
+    [
+     "Tenía que terminar veinte retablos para una feria, pero estaba muy cansado y se quedó dormido.",
+     "reloj"
+    ],
+    [
+     "A medianoche, las figuritas abrieron los ojos. «Ayudemos a don Mauro», dijo la vendedora de flores.",
+     "particulas"
+    ],
+    [
+     "Los músicos lijaron, los danzantes pintaron y las llamitas cargaron colores de un lado a otro.",
+     "papel"
+    ],
+    [
+     "Al amanecer, don Mauro encontró los veinte retablos terminados. Y en cada uno, una figurita le guiñaba el ojo.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Lo que haces con amor siempre te devuelve cariño."
+  },
+  {
+   "id": "la-cometa-del-malecon",
+   "idea": "cue-infantil",
+   "titulo": "La cometa del malecón",
+   "tema": "cometa de papel",
+   "descripcion": "Un niño hace una cometa que quiere volar más alto que todas y aprende a soltar el hilo con calma",
+   "claves": "cometa volantín papel viento malecón niño papá cielo cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Gaelito hizo con su papá una cometa de papel azul, con una cola larga de cintas de colores.",
+     "papel"
+    ],
+    [
+     "En el malecón soplaba un viento fuerte. La cometa subió un poquito y cayó de cabeza sobre el pasto.",
+     "ondas"
+    ],
+    [
+     "Gaelito tiraba del hilo con fuerza, y cuanto más tiraba, más rápido caía. Casi se pone a llorar.",
+     "carita"
+    ],
+    [
+     "Su papá le dijo: «No la jales. Suelta el hilo despacio y deja que el viento haga su parte».",
+     "rayos"
+    ],
+    [
+     "Gaelito soltó con calma y la cometa subió y subió, hasta parecer un puntito azul bailando entre las nubes.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "A veces, para subir, hay que soltar con calma."
+  },
+  {
+   "id": "la-papa-que-queria-ser-la-estrella-de-la-fiesta",
+   "idea": "cue-infantil",
+   "titulo": "La papa que quería ser la estrella de la fiesta",
+   "tema": "papa amarilla",
+   "descripcion": "Una papa amarilla quiere brillar en la fiesta familiar y termina siendo parte de la causa más rica",
+   "claves": "papa amarilla causa cocina fiesta familia comida peruana humor ingredientes cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En la cocina de una casa vivía Doradita, una papa amarilla que soñaba con ser la estrella de la fiesta familiar.",
+     "papel"
+    ],
+    [
+     "«El pollo siempre se lleva los aplausos», suspiraba. «Y el ají, y el limón… ¿y yo?».",
+     "carita"
+    ],
+    [
+     "El día de la fiesta, la mamá la cocinó, la aplastó con cariño y la mezcló con ají amarillo y limón.",
+     "particulas"
+    ],
+    [
+     "Doradita se juntó con la palta, el pollo y la aceituna, capa por capa, formando algo nuevo.",
+     "corazones"
+    ],
+    [
+     "Cuando sirvieron la causa, todos aplaudieron. Y Doradita entendió que juntos se brilla más.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "No necesitas brillar sola: en equipo todo sabe mejor."
+  },
+  {
+   "id": "el-gatito-que-enredo-el-telar",
+   "idea": "cue-infantil",
+   "titulo": "El gatito que enredó el telar",
+   "tema": "gatito travieso",
+   "descripcion": "Un gatito travieso enreda los hilos de una tejedora de Chinchero y sin querer crea un diseño nuevo",
+   "claves": "gato gatito tejedora telar Chinchero Cusco hilos diseño travesura cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En Chinchero, la abuela Asunta tejía mantas de colores. Su gatito Ovillo la miraba mover los hilos.",
+     "papel"
+    ],
+    [
+     "Una tarde, mientras ella preparaba el té, Ovillo saltó al telar y jugó con los hilos rojos, azules y amarillos.",
+     "carita"
+    ],
+    [
+     "Cuando la abuela volvió, encontró un enredo enorme… y en medio del enredo, un dibujo que nunca había visto.",
+     "particulas"
+    ],
+    [
+     "En vez de enojarse, la abuela sonrió, ordenó los hilos con paciencia y siguió aquel dibujo nuevo.",
+     "corazones"
+    ],
+    [
+     "La manta salió preciosa. En el pueblo la llaman «el diseño de Ovillo», y él se siente un gran artista.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Hasta de un error puede nacer algo hermoso."
+  },
+  {
+   "id": "la-nina-que-guardaba-estrellas-en-el-desierto",
+   "idea": "cue-infantil",
+   "titulo": "La niña que guardaba estrellas en el desierto",
+   "tema": "estrellas del desierto",
+   "descripcion": "Una niña de Ica junta piedritas brillantes en el desierto creyendo que son estrellas caídas",
+   "claves": "niña desierto Ica estrellas piedras dunas noche abuelo cielo cuento infantil para niños había una vez historia animales del Perú",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "En un pueblito de Ica vivía Luna, una niña que cada mañana buscaba estrellas caídas en el desierto.",
+     "estrellas"
+    ],
+    [
+     "Encontraba piedritas que brillaban con el sol y las guardaba en una cajita: «Son estrellas que se cansaron», decía.",
+     "particulas"
+    ],
+    [
+     "Una noche vio que en el cielo había muchísimas estrellas. «Entonces, ¿no se cae ninguna?», preguntó a su abuelo.",
+     "carita"
+    ],
+    [
+     "El abuelo sonrió: «Las del cielo se quedan arriba. Las tuyas son estrellas de tierra, igual de bonitas».",
+     "estrellas"
+    ],
+    [
+     "Desde entonces, Luna mira las del cielo de noche y cuida las de tierra de día. Tiene dos cielos para ella.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "La belleza está arriba y también a tus pies."
+  },
+  {
+   "id": "la-luna-sobre-el-lago-titicaca",
+   "idea": "cue-dormir",
+   "titulo": "La luna sobre el lago Titicaca",
+   "tema": "luna sobre el lago",
+   "descripcion": "Un cuento tranquilo donde la luna se mira en el lago Titicaca y todo se va quedando dormido",
+   "claves": "luna lago Titicaca Puno noche totora barquito peces dormir calma cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Cuando la noche llega al lago Titicaca, la luna baja despacito para mirarse en el agua.",
+     "estrellas"
+    ],
+    [
+     "Los barquitos de totora se mecen suave, suave, como una cuna que alguien empuja con cariño.",
+     "ondas"
+    ],
+    [
+     "Los peces se esconden entre las algas y cierran sus ojitos. Las ranas cantan una última canción.",
+     "mar"
+    ],
+    [
+     "El viento frío se acuesta sobre las islas. Y tú también, despacito, puedes cerrar los ojos.",
+     "estrellas"
+    ],
+    [
+     "La luna se queda despierta, cuidando el lago… y cuidándote a ti hasta que amanezca.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Duerme tranquilo: la luna cuida tus sueños."
+  },
+  {
+   "id": "la-lluvia-que-cantaba-en-iquitos",
+   "idea": "cue-dormir",
+   "titulo": "La lluvia que cantaba en Iquitos",
+   "tema": "lluvia de la selva",
+   "descripcion": "La lluvia de la selva canta sobre los techos de Iquitos una canción suave para dormir",
+   "claves": "lluvia Iquitos selva techo canción dormir noche calma sonido cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En Iquitos, cuando cae la noche, a veces llega la lluvia y se pone a cantar sobre los techos.",
+     "lluvia"
+    ],
+    [
+     "Tic, tic, tac. Hace una música suavecita que las hojas grandes repiten bajito.",
+     "ondas"
+    ],
+    [
+     "Los monos se acurrucan en las ramas. Los loros esconden la cabeza bajo el ala.",
+     "bosque"
+    ],
+    [
+     "El río recibe cada gota sin apuro, y se va meciendo, lento, lento, hacia el mar.",
+     "lluvia"
+    ],
+    [
+     "Escucha la lluvia, respira despacio… y deja que su canción te lleve al sueño.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "La lluvia también sabe arrullar."
+  },
+  {
+   "id": "la-llama-que-contaba-estrellas",
+   "idea": "cue-dormir",
+   "titulo": "La llama que contaba estrellas",
+   "tema": "llama contando estrellas",
+   "descripcion": "Una llamita no puede dormir y su mamá le enseña a contar estrellas hasta que se le cierran los ojos",
+   "claves": "llama llamita contar estrellas puna dormir mamá noche insomnio cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En la puna, una llamita llamada Copito no podía dormir. Abría los ojos y miraba el cielo.",
+     "estrellas"
+    ],
+    [
+     "«Cuenta estrellas», le dijo su mamá. «Una, la que brilla más. Dos, la que parpadea…».",
+     "particulas"
+    ],
+    [
+     "Copito contó: tres, cuatro, cinco… la estrella roja, la azul, la que está sola junto al cerro.",
+     "estrellas"
+    ],
+    [
+     "Seis, siete… el viento soplaba suavecito. Ocho… sus orejitas se fueron bajando.",
+     "ondas"
+    ],
+    [
+     "Nueve… y antes de llegar a diez, Copito ya soñaba que caminaba entre las estrellas.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Cuenta despacio y el sueño llegará solito."
+  },
+  {
+   "id": "el-tren-de-los-suenos",
+   "idea": "cue-dormir",
+   "titulo": "El tren de los sueños",
+   "tema": "tren nocturno",
+   "descripcion": "Un tren de juguete recorre de noche la sierra y en cada estación deja un sueño bonito",
+   "claves": "tren sueños sierra estaciones noche viaje dormir imaginación cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Cuando cierras los ojos, llega un tren pequeñito de vagones azules que viaja por la sierra de noche.",
+     "estrellas"
+    ],
+    [
+     "En la primera estación deja un sueño de campos verdes con ovejas que saltan.",
+     "mapa"
+    ],
+    [
+     "En la segunda, un sueño de ríos que cantan y de puentes de piedra.",
+     "ondas"
+    ],
+    [
+     "En la tercera, un sueño de estrellas tan cerca que se pueden tocar con la mano.",
+     "estrellas"
+    ],
+    [
+     "Y la última estación es tu almohada. Ahí el tren se detiene, apaga su luz… y te deja dormir.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Buenas noches: tu sueño ya llegó a su estación."
+  },
+  {
+   "id": "la-nube-que-se-durmio-sobre-el-misti",
+   "idea": "cue-dormir",
+   "titulo": "La nube que se durmió sobre el Misti",
+   "tema": "nube cansada",
+   "descripcion": "Una nube cansada de viajar se acuesta sobre el volcán Misti y Arequipa se queda en silencio",
+   "claves": "nube volcán Misti Arequipa noche dormir cielo calma cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Había una nube viajera que pasaba el día recorriendo el cielo de Arequipa.",
+     "ondas"
+    ],
+    [
+     "Al atardecer estaba tan cansada que buscó un lugar para descansar.",
+     "particulas"
+    ],
+    [
+     "Vio la punta del Misti, redondita y tranquila, y se acostó encima como sobre una almohada.",
+     "estrellas"
+    ],
+    [
+     "Abajo, la ciudad blanca encendió sus luces una por una, y después las fue apagando.",
+     "ciudad"
+    ],
+    [
+     "La nube durmió sobre el volcán toda la noche. Si miras temprano, todavía la verás ahí, soñando.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Hasta las nubes necesitan descansar."
+  },
+  {
+   "id": "las-luciernagas-que-apagan-la-selva",
+   "idea": "cue-dormir",
+   "titulo": "Las luciérnagas que apagan la selva",
+   "tema": "luciérnagas",
+   "descripcion": "Las luciérnagas de la selva apagan su luz una por una cuando todos se van a dormir",
+   "claves": "luciérnagas selva noche luz dormir río Amazonía calma cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Cuando cae la noche en la selva, las luciérnagas encienden sus lucecitas entre los árboles.",
+     "bosque"
+    ],
+    [
+     "Vuelan sobre el río, sobre las hojas y junto a las casitas, como estrellas que bajaron a pasear.",
+     "particulas"
+    ],
+    [
+     "A medida que todos se van a dormir, las luciérnagas apagan su luz, una por una.",
+     "bosque"
+    ],
+    [
+     "La última luciérnaga se posa cerca de tu ventana y te mira con su luz chiquitita.",
+     "estrellas"
+    ],
+    [
+     "Cuando cierras los ojos, ella también apaga su luz. Ya es hora de soñar.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Apaga tu luz, que la noche cuida de ti."
+  },
+  {
+   "id": "el-buho-del-bosque-de-neblina",
+   "idea": "cue-dormir",
+   "titulo": "El búho del bosque de neblina",
+   "tema": "búho guardián",
+   "descripcion": "Un búho sabio vigila el bosque de neblina para que todos los animales duerman tranquilos",
+   "claves": "búho bosque de neblina noche guardián dormir animales calma cuento para antes relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En el bosque de neblina hay un búho viejo que se despierta justo cuando los demás van a dormir.",
+     "bosque"
+    ],
+    [
+     "Abre sus ojos grandes y redondos y mira con calma todo el bosque.",
+     "estrellas"
+    ],
+    [
+     "«Uuuh, uuuh», canta bajito. Es su manera de decir: «Duerman tranquilos, yo estoy aquí».",
+     "ondas"
+    ],
+    [
+     "El venado se echa en el musgo, la ardilla se enrolla en su cola y los pajaritos se juntan en el nido.",
+     "bosque"
+    ],
+    [
+     "Y tú, desde tu cama, puedes oír al búho cuidándote. Cierra los ojos: está todo en orden.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Duerme en paz: siempre hay alguien que te cuida."
+  },
+  {
+   "id": "la-abuela-que-tejia-la-noche",
+   "idea": "cue-dormir",
+   "titulo": "La abuela que tejía la noche",
+   "tema": "abuela tejedora",
+   "descripcion": "Una abuela teje cada noche una manta oscura llena de estrellas para cubrir el cielo",
+   "claves": "abuela tejer manta noche estrellas cielo dormir telar cariño cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Dicen que en un pueblo de los Andes vive una abuela que, cuando se oculta el sol, empieza a tejer.",
+     "papel"
+    ],
+    [
+     "Teje con hilo azul oscuro una manta enorme y le borda estrellitas blancas, una por una.",
+     "estrellas"
+    ],
+    [
+     "Cuando la manta está lista, la extiende sobre el cielo, despacito, para cubrir el mundo.",
+     "ondas"
+    ],
+    [
+     "Debajo de esa manta todos duermen calentitos: los cerros, los ríos, los animales y tú.",
+     "estrellas"
+    ],
+    [
+     "Al amanecer, la abuela la dobla con cuidado y la guarda. Y esta noche, otra vez, la volverá a tejer.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Bajo la manta de la noche, todos descansamos."
+  },
+  {
+   "id": "el-faro-que-cuidaba-los-suenos",
+   "idea": "cue-dormir",
+   "titulo": "El faro que cuidaba los sueños",
+   "tema": "faro de noche",
+   "descripcion": "Un faro de la costa norte gira su luz toda la noche para cuidar a los barcos y a los niños que duermen",
+   "claves": "faro Paita mar noche luz barcos dormir costa calma cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En la costa de Paita hay un faro alto y blanco que despierta cuando el sol se va.",
+     "mar"
+    ],
+    [
+     "Su luz da vueltas sobre el mar, lenta, muy lenta: una vuelta, otra vuelta, otra vuelta.",
+     "rayos"
+    ],
+    [
+     "Los barquitos la ven y saben por dónde volver. Las olas se calman y susurran.",
+     "ondas"
+    ],
+    [
+     "La luz también pasa sobre las casas del puerto, sobre las ventanas, sobre tu cama.",
+     "estrellas"
+    ],
+    [
+     "Sigue sus vueltas con los ojos cerrados: una, otra, otra más… hasta quedarte dormido.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Siempre hay una luz que te guía a casa."
+  },
+  {
+   "id": "el-gato-del-techo-de-barranco",
+   "idea": "cue-dormir",
+   "titulo": "El gato del techo de Barranco",
+   "tema": "gato en el techo",
+   "descripcion": "Un gato mira desde un techo de Barranco cómo la ciudad y el mar se van quedando dormidos",
+   "claves": "gato techo Barranco Lima mar ciudad noche dormir luces cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En un techo de Barranco vive un gato gris que cada noche sube a mirar la ciudad.",
+     "ciudad"
+    ],
+    [
+     "Ve las luces de las casas encendidas, amarillas y tibias, como velitas.",
+     "bokeh"
+    ],
+    [
+     "Escucha el mar a lo lejos, que respira lento, sube y baja, sube y baja.",
+     "mar"
+    ],
+    [
+     "Una a una, las luces se apagan. Las calles se quedan quietas y la garúa cae sin hacer ruido.",
+     "ciudad"
+    ],
+    [
+     "El gato se enrosca, cierra los ojos y ronronea. Tú también puedes acurrucarte como él.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Cuando la ciudad duerme, todo vuelve a la calma."
+  },
+  {
+   "id": "la-canoa-en-la-cocha",
+   "idea": "cue-dormir",
+   "titulo": "La canoa en la cocha",
+   "tema": "canoa en el lago de la selva",
+   "descripcion": "Una canoa se mece en una cocha de la selva mientras las ranas cantan su canción de cuna",
+   "claves": "canoa cocha laguna selva ranas noche Amazonía dormir calma cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En medio de la selva hay una cocha, un lago redondo y quieto donde duerme una canoa.",
+     "mar"
+    ],
+    [
+     "La canoa se mece apenas, de un lado a otro, como si alguien la arrullara.",
+     "ondas"
+    ],
+    [
+     "En la orilla, las ranas empiezan su concierto: «croac, croac», bajito y parejo.",
+     "bosque"
+    ],
+    [
+     "Las estrellas se reflejan en el agua y la cocha parece un cielo que se puede tocar.",
+     "estrellas"
+    ],
+    [
+     "La canoa cierra los ojos, las ranas bajan la voz, y la selva entera se queda dormida.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Déjate mecer por la noche, suave como el agua."
+  },
+  {
+   "id": "el-valle-del-colca-bajo-las-estrellas",
+   "idea": "cue-dormir",
+   "titulo": "El valle del Colca bajo las estrellas",
+   "tema": "valle dormido",
+   "descripcion": "Los andenes del valle del Colca se quedan dormidos bajo un cielo lleno de estrellas",
+   "claves": "Colca valle andenes estrellas noche dormir calma Arequipa cielo cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Cuando oscurece en el valle del Colca, los andenes se ven como escaleras que suben hasta el cielo.",
+     "estrellas"
+    ],
+    [
+     "El río, allá abajo, murmura una canción muy antigua, siempre igual, siempre suave.",
+     "ondas"
+    ],
+    [
+     "Los cóndores ya duermen en sus rocas. Las ovejas se juntan para darse calor.",
+     "particulas"
+    ],
+    [
+     "Arriba se encienden tantas estrellas que el cielo parece un campo sembrado de luz.",
+     "estrellas"
+    ],
+    [
+     "Imagina que subes un andén, y otro, y otro… y en el último te espera tu sueño.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Paso a paso, como los andenes, llega el descanso."
+  },
+  {
+   "id": "las-olas-que-cantaban-bajito",
+   "idea": "cue-dormir",
+   "titulo": "Las olas que cantaban bajito",
+   "tema": "olas del mar",
+   "descripcion": "Las olas de una playa del norte cantan bajito para que los cangrejos y los niños se duerman",
+   "claves": "olas mar playa noche cangrejos dormir calma canción cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En una playa del norte, cuando se va el sol, las olas empiezan a cantar bajito.",
+     "mar"
+    ],
+    [
+     "Shhh… llegan a la orilla. Shhh… se van otra vez. Así, una y otra vez, sin apuro.",
+     "ondas"
+    ],
+    [
+     "Los cangrejitos se meten en sus huecos y los pelícanos esconden la cabeza.",
+     "particulas"
+    ],
+    [
+     "La arena se pone fresquita y la luna dibuja un camino plateado sobre el agua.",
+     "estrellas"
+    ],
+    [
+     "Respira como las olas: entra el aire… sale el aire… Shhh… ya estás dormido.",
+     "mar"
+    ]
+   ],
+   "moraleja": "Respira como el mar y el sueño llegará."
+  },
+  {
+   "id": "el-osito-y-la-manta-de-alpaca",
+   "idea": "cue-dormir",
+   "titulo": "El osito y la manta de alpaca",
+   "tema": "osito de peluche",
+   "descripcion": "Un osito de peluche le cuenta a su niña cómo la manta de alpaca guarda el calor de la puna",
+   "claves": "osito peluche manta alpaca niña dormir calor noche cama cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Cada noche, la pequeña Ariana se acuesta con su osito Algodón y su manta de alpaca.",
+     "estrellas"
+    ],
+    [
+     "«¿Sabes por qué esta manta es tan calientita?», le pregunta el osito en sus sueños.",
+     "papel"
+    ],
+    [
+     "«Porque guarda el calor del sol de la puna, donde las alpacas pasean despacio entre el ichu».",
+     "ondas"
+    ],
+    [
+     "Ariana se tapa hasta la nariz y siente el sol de la puna, tibio, tibio, en sus mejillas.",
+     "corazones"
+    ],
+    [
+     "El osito la abraza fuerte. Y los dos se quedan dormidos, calentitos, hasta la mañana.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Un abrazo calientito es el mejor camino al sueño."
+  },
+  {
+   "id": "la-panaderia-que-trabaja-mientras-duermes",
+   "idea": "cue-dormir",
+   "titulo": "La panadería que trabaja mientras duermes",
+   "tema": "panadería de madrugada",
+   "descripcion": "Mientras los niños duermen, en la panadería del barrio preparan el pan calientito del desayuno",
+   "claves": "panadería pan madrugada noche barrio panadero dormir desayuno cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Cuando tú te vas a dormir, en la esquina del barrio se enciende una luz: la de la panadería.",
+     "ciudad"
+    ],
+    [
+     "El panadero amasa despacito, con las manos llenas de harina, mientras canta en voz baja.",
+     "papel"
+    ],
+    [
+     "El horno se calienta y los panes se inflan, redonditos, como si también estuvieran soñando.",
+     "reloj"
+    ],
+    [
+     "Afuera todo está en silencio. Solo se oye el reloj y el pan crujiendo un poquito.",
+     "estrellas"
+    ],
+    [
+     "Duerme tranquilo. Cuando despiertes, el pan estará calientito esperándote en la mesa.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Mientras descansas, el mundo prepara cosas buenas para ti."
+  },
+  {
+   "id": "el-viento-de-paracas-se-va-a-dormir",
+   "idea": "cue-dormir",
+   "titulo": "El viento de Paracas se va a dormir",
+   "tema": "viento que se calma",
+   "descripcion": "El viento de Paracas, que sopla fuerte todo el día, por fin se cansa y se acuesta sobre el desierto",
+   "claves": "viento Paracas desierto mar noche calma dormir arena cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En Paracas vive un viento juguetón que se pasa el día levantando arena y empujando olas.",
+     "ondas"
+    ],
+    [
+     "Sopla sobre los botes, despeina a los pelícanos y hace bailar las banderas de la playa.",
+     "mar"
+    ],
+    [
+     "Pero cuando el sol se esconde, el viento se cansa. Sopla más despacio… más despacio…",
+     "particulas"
+    ],
+    [
+     "Se acuesta sobre las dunas y se queda quieto. La arena se calma y el mar se pone liso.",
+     "estrellas"
+    ],
+    [
+     "Ahora todo es silencio en Paracas. Y tú también, como el viento, puedes descansar.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Después de jugar todo el día, el cuerpo pide descanso."
+  },
+  {
+   "id": "la-estrella-que-bajo-a-la-chacra",
+   "idea": "cue-dormir",
+   "titulo": "La estrella que bajó a la chacra",
+   "tema": "estrella en el maizal",
+   "descripcion": "Una estrella pequeña baja a descansar en un maizal y los niños del campo la cuidan hasta el amanecer",
+   "claves": "estrella maizal chacra campo noche niños dormir cielo cuento para antes de relajante buenas noches calma",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Una noche, una estrella pequeñita se cansó de brillar y bajó a descansar en un maizal.",
+     "estrellas"
+    ],
+    [
+     "Se acomodó entre las hojas del maíz, que la abrazaron como una cuna verde.",
+     "particulas"
+    ],
+    [
+     "Los grillos le cantaron bajito y las luciérnagas le hicieron compañía.",
+     "bosque"
+    ],
+    [
+     "Los niños del campo la vieron desde su ventana y le dijeron: «Duerme, nosotros te cuidamos».",
+     "estrellas"
+    ],
+    [
+     "Al amanecer, la estrella volvió al cielo. Y esa noche brilló más fuerte, para darles las gracias.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Descansar también es parte de brillar."
+  },
+  {
+   "id": "la-lluvia-en-el-techo-de-calamina",
+   "idea": "cue-dormir",
+   "titulo": "La lluvia en el techo de calamina",
+   "tema": "lluvia en el techo",
+   "descripcion": "El sonido de la lluvia sobre el techo de calamina acompaña a una familia de la sierra hasta dormirse",
+   "claves": "lluvia techo calamina sierra casa familia noche sonido dormir cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En una casita de la sierra, la lluvia empieza a caer sobre el techo de calamina.",
+     "lluvia"
+    ],
+    [
+     "Tin, tin, tin. Primero despacito, luego más parejo, como un tambor muy suave.",
+     "ondas"
+    ],
+    [
+     "Adentro, la familia se junta bajo las frazadas. La tetera ya está tibia sobre la cocina.",
+     "papel"
+    ],
+    [
+     "La mamá cuenta un cuento corto, el papá apaga la luz y la lluvia sigue con su música.",
+     "lluvia"
+    ],
+    [
+     "Tin, tin, tin… Cierra los ojos y escucha. La lluvia te está cantando para dormir.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "El sonido de la lluvia es una canción de cuna."
+  },
+  {
+   "id": "los-patitos-del-lago-se-acurrucan",
+   "idea": "cue-dormir",
+   "titulo": "Los patitos del lago se acurrucan",
+   "tema": "patitos durmiendo",
+   "descripcion": "Una mamá pata andina reúne a sus patitos en la orilla del lago para dormir juntos y calentitos",
+   "claves": "patos patitos pata andina lago orilla noche dormir familia cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "A la orilla de una laguna en los Andes, una mamá pata nada despacio con sus cinco patitos.",
+     "mar"
+    ],
+    [
+     "El sol se pone naranja y el agua se vuelve dorada. Es hora de ir a la orilla.",
+     "particulas"
+    ],
+    [
+     "Uno, dos, tres, cuatro, cinco: los patitos se juntan debajo de las alas de su mamá.",
+     "ondas"
+    ],
+    [
+     "El viento frío no puede entrar. Ahí adentro todo es tibio, suave y seguro.",
+     "estrellas"
+    ],
+    [
+     "Los patitos cierran los ojos, uno por uno. Y tú, como ellos, ya puedes dormir.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Juntos y abrazados, la noche no da frío."
+  },
+  {
+   "id": "el-reloj-de-la-sala-que-bostezaba",
+   "idea": "cue-dormir",
+   "titulo": "El reloj de la sala que bostezaba",
+   "tema": "reloj cansado",
+   "descripcion": "El reloj de la sala bosteza cada noche y avisa a toda la casa que ya es hora de dormir",
+   "claves": "reloj sala casa noche bostezo hora de dormir calma cuento para antes relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En la sala de una casa hay un reloj antiguo que hace tic tac todo el día.",
+     "reloj"
+    ],
+    [
+     "Pero cuando llega la noche, su tic tac se vuelve más lento… tiiic… taaac…",
+     "reloj"
+    ],
+    [
+     "Entonces bosteza, abre su puertita y dice: «Es hora de dormir, es hora de dormir».",
+     "carita"
+    ],
+    [
+     "Los juguetes se acomodan, las cortinas se cierran y la casa entera apaga sus luces.",
+     "estrellas"
+    ],
+    [
+     "Tiiic… taaac… El reloj cuida tu sueño hasta que vuelva a salir el sol.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Cada cosa a su hora: ahora toca descansar."
+  },
+  {
+   "id": "la-ballena-que-cantaba-nanas",
+   "idea": "cue-dormir",
+   "titulo": "La ballena que cantaba nanas",
+   "tema": "ballena jorobada",
+   "descripcion": "Una ballena jorobada le canta una canción de cuna a su ballenato en el mar cálido del norte del Perú",
+   "claves": "ballena jorobada ballenato mar Máncora canto nana dormir océano cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Cada año, las ballenas jorobadas viajan hasta el mar tibio del norte del Perú para cuidar a sus crías.",
+     "mar"
+    ],
+    [
+     "Ahí, una mamá ballena nada lento al lado de su ballenato, que todavía es pequeño.",
+     "ondas"
+    ],
+    [
+     "Cuando oscurece, ella canta una canción larga y profunda, que viaja muy lejos bajo el agua.",
+     "notas"
+    ],
+    [
+     "El ballenato se acerca a su mamá, mece la colita y se queda flotando, tranquilo.",
+     "mar"
+    ],
+    [
+     "Arriba brilla la luna. Abajo, la canción sigue. Y el pequeño, poco a poco, se duerme.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Una canción de amor es el mejor abrigo."
+  },
+  {
+   "id": "el-colibri-que-duerme-profundo",
+   "idea": "cue-dormir",
+   "titulo": "El colibrí que duerme profundo",
+   "tema": "colibrí durmiendo",
+   "descripcion": "Un colibrí que vuela sin parar todo el día descubre de noche su sueño profundo para recuperar fuerzas",
+   "claves": "colibrí picaflor dormir noche descanso energía flores sueño profundo cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Todo el día, el colibrí vuela de flor en flor, tan rápido que sus alas casi no se ven.",
+     "rayos"
+    ],
+    [
+     "Pero cuando el sol se va, busca una ramita escondida y se queda muy, muy quieto.",
+     "particulas"
+    ],
+    [
+     "Su corazón late más despacio y su cuerpito se enfría un poco: es su sueño profundo.",
+     "estrellas"
+    ],
+    [
+     "Así ahorra fuerzas para el día siguiente. Nada lo apura, nada lo despierta.",
+     "bosque"
+    ],
+    [
+     "Igual que el colibrí, tú también necesitas un sueño profundo. Cierra los ojos y descansa.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Descansar bien es lo que te da alas al día siguiente."
+  },
+  {
+   "id": "el-perezoso-que-no-tenia-prisa",
+   "idea": "cue-dormir",
+   "titulo": "El perezoso que no tenía prisa",
+   "tema": "perezoso durmiendo",
+   "descripcion": "Un perezoso de la selva enseña que se puede vivir despacito y dormir tranquilo en lo alto de un árbol",
+   "claves": "perezoso oso selva árbol lento calma dormir cuento para antes de relajante buenas noches niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En lo alto de un árbol de la selva vive un perezoso que hace todo despacito.",
+     "bosque"
+    ],
+    [
+     "Se estira despacito, come una hojita despacito, y se rasca la panza muy, muy despacito.",
+     "ondas"
+    ],
+    [
+     "Si llueve, no se apura. Deja que el agua le moje el pelo y espera a que el sol lo seque.",
+     "lluvia"
+    ],
+    [
+     "Cuando llega la noche, se abraza a su rama y cierra los ojos, sin ningún apuro.",
+     "estrellas"
+    ],
+    [
+     "Haz como él: suelta los brazos, afloja las piernas, respira lento… y duerme.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Sin prisa también se llega al sueño."
+  },
+  {
+   "id": "el-pastorcito-que-contaba-ovejas-de-verdad",
+   "idea": "cue-dormir",
+   "titulo": "El pastorcito que contaba ovejas de verdad",
+   "tema": "pastor y ovejas",
+   "descripcion": "Un pastorcito de la puna cuenta sus ovejas al volver al corral y se queda dormido antes de terminar",
+   "claves": "pastor pastorcito ovejas puna corral contar noche dormir campo cuento para antes de relajante buenas noches calma niños",
+   "paleta": "noche",
+   "musica": "cuna",
+   "partes": [
+    [
+     "En la puna, un pastorcito llamado Wayta vuelve con sus ovejas cuando el cielo se pone rosado.",
+     "particulas"
+    ],
+    [
+     "Las lleva despacito hasta el corral de piedra, junto a su casita de adobe.",
+     "mapa"
+    ],
+    [
+     "Antes de cerrar la puerta las cuenta: una oveja blanca, dos ovejas blancas, tres con mancha negra…",
+     "ondas"
+    ],
+    [
+     "Cuatro, cinco, seis… el frío baja del cerro y Wayta se sienta un ratito junto al corral.",
+     "estrellas"
+    ],
+    [
+     "Siete, ocho… Su mamá lo encontró dormido, con la última oveja echadita a su lado.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Al final del día, el descanso es el mejor premio."
+  },
+  {
+   "id": "la-leyenda-de-la-huacachina",
+   "idea": "cue-leyenda",
+   "titulo": "La leyenda de la Huacachina",
+   "tema": "leyenda de la Huacachina",
+   "descripcion": "Leyenda de Ica que cuenta cómo una princesa, un espejo y un manto dieron origen al oasis y a sus dunas",
+   "claves": "Huacachina Ica oasis laguna dunas princesa ñusta espejo sirena desierto leyenda peruana tradición cuentan los abuelos Perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan en Ica que una joven princesa solía bañarse en una pequeña laguna, en medio del desierto.",
+     "mar"
+    ],
+    [
+     "Una tarde, mientras se miraba en su espejo, vio reflejado a un cazador que se acercaba entre los arbustos.",
+     "particulas"
+    ],
+    [
+     "Asustada, corrió. El espejo se le cayó y, al tocar la arena, se convirtió en una laguna verde y brillante.",
+     "ondas"
+    ],
+    [
+     "Su manto quedó flotando en el viento y, al caer, formó las dunas que hoy rodean el oasis.",
+     "rayos"
+    ],
+    [
+     "Ella se refugió en el agua y se volvió sirena. Si vas a la Huacachina en noche de luna, quizás escuches su canto.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "La belleza de un lugar guarda las historias de quienes lo amaron."
+  },
+  {
+   "id": "la-laguna-de-paca",
+   "idea": "cue-leyenda",
+   "titulo": "La laguna de Paca",
+   "tema": "leyenda de la laguna de Paca",
+   "descripcion": "Leyenda de Jauja que cuenta cómo un pueblo egoísta se volvió laguna y una mujer generosa quedó en piedra",
+   "claves": "laguna de Paca Jauja Junín pueblo egoísta anciano mujer piedra generosidad leyenda andina peruana tradición cuentan los abuelos Perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan en Jauja que, donde hoy brilla la laguna de Paca, hubo un pueblo rico donde nadie compartía nada.",
+     "ciudad"
+    ],
+    [
+     "Un día llegó un anciano pobre pidiendo un poco de comida. Le cerraron todas las puertas.",
+     "carita"
+    ],
+    [
+     "Solo una mujer, con su bebé en brazos, le dio un plato de mote caliente y un lugar junto al fogón.",
+     "corazones"
+    ],
+    [
+     "El anciano le dijo: «Vete esta noche con tu hijo y no mires atrás». Esa noche llovió como nunca.",
+     "lluvia"
+    ],
+    [
+     "Al amanecer, el pueblo era una laguna. La mujer, por mirar atrás, quedó convertida en piedra junto a la orilla.",
+     "mar"
+    ]
+   ],
+   "moraleja": "La generosidad salva; el egoísmo deja todo bajo el agua."
+  },
+  {
+   "id": "pitusiray-y-sawasiray",
+   "idea": "cue-leyenda",
+   "titulo": "Pitusiray y Sawasiray",
+   "tema": "leyenda de los cerros enamorados",
+   "descripcion": "Leyenda de Calca, en el Valle Sagrado, sobre dos jóvenes enamorados convertidos en montañas",
+   "claves": "Pitusiray Sawasiray Calca Valle Sagrado Cusco montañas enamorados amor leyenda andina peruana tradición cuentan los abuelos Perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "En Calca, en el Valle Sagrado, dos montañas se miran desde siempre: Pitusiray y Sawasiray.",
+     "particulas"
+    ],
+    [
+     "Cuentan que eran dos jóvenes que se amaban mucho, pero sus familias no aceptaban ese amor.",
+     "corazones"
+    ],
+    [
+     "Decidieron huir juntos por los cerros, de noche, sin mirar atrás.",
+     "mapa"
+    ],
+    [
+     "Subieron tan alto que el frío de la noche los alcanzó en la cumbre, y allí se quedaron, convertidos en montañas.",
+     "rayos"
+    ],
+    [
+     "Desde entonces están juntos para siempre. Cuando la nieve los cubre, dicen que se abrigan uno al otro.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "El amor verdadero encuentra la forma de permanecer."
+  },
+  {
+   "id": "la-piedra-cansada",
+   "idea": "cue-leyenda",
+   "titulo": "La piedra cansada",
+   "tema": "leyenda de la piedra cansada",
+   "descripcion": "Leyenda del Cusco sobre una piedra gigante que se cansó de ser arrastrada hacia Sacsayhuamán y se quedó en el camino",
+   "claves": "piedra cansada Sacsayhuamán Cusco incas gigante constructores leyenda andina peruana tradición cuentan los abuelos Perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan que para construir Sacsayhuamán, miles de hombres arrastraban piedras enormes desde canteras lejanas.",
+     "estrellas"
+    ],
+    [
+     "Una de ellas era la más grande de todas. La movían con sogas, troncos y mucho esfuerzo, día tras día.",
+     "mapa"
+    ],
+    [
+     "Pero en medio del camino, la piedra se detuvo. No hubo fuerza que la hiciera avanzar.",
+     "carita"
+    ],
+    [
+     "Dicen que la piedra estaba tan cansada que lloró, y que por eso se quedó para siempre donde está.",
+     "lluvia"
+    ],
+    [
+     "Hoy la llaman la piedra cansada. Si pasas a su lado, salúdala: lleva siglos descansando.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Hasta lo más fuerte necesita descanso."
+  },
+  {
+   "id": "el-puente-de-los-suspiros",
+   "idea": "cue-leyenda",
+   "titulo": "El puente de los suspiros",
+   "tema": "leyenda del puente de Barranco",
+   "descripcion": "Leyenda limeña del puente de Barranco, donde una joven esperaba a su amor y nació la costumbre del deseo",
+   "claves": "puente de los suspiros Barranco Lima amor deseo leyenda limeña romántica peruana tradición cuentan abuelos Perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "En Barranco hay un puente de madera sobre una bajada que llega hasta el mar: el puente de los suspiros.",
+     "ciudad"
+    ],
+    [
+     "Cuentan que una joven de familia acomodada se enamoró de un muchacho humilde del barrio.",
+     "corazones"
+    ],
+    [
+     "Su padre no aceptó ese amor. Ella, cada tarde, iba al puente a esperarlo y suspiraba mirando el mar.",
+     "carita"
+    ],
+    [
+     "Los vecinos la escuchaban suspirar tanto que el puente terminó llevando ese nombre.",
+     "mar"
+    ],
+    [
+     "Dicen que si cruzas el puente por primera vez aguantando la respiración, tu deseo se cumplirá.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "La esperanza también es una forma de amor."
+  },
+  {
+   "id": "el-paititi-la-ciudad-escondida",
+   "idea": "cue-leyenda",
+   "titulo": "El Paititi, la ciudad escondida",
+   "tema": "leyenda del Paititi",
+   "descripcion": "Leyenda de la ciudad perdida del Paititi, escondida en la selva, donde se guardarían los tesoros de los incas",
+   "claves": "Paititi ciudad perdida oro incas selva Madre de Dios tesoro exploradores leyenda peruana tradición cuentan los abuelos Perú",
+   "paleta": "selva",
+   "musica": "misterio",
+   "partes": [
+    [
+     "Cuentan que más allá de los Andes, donde empieza la selva, existe una ciudad escondida: el Paititi.",
+     "bosque"
+    ],
+    [
+     "Dicen que allí los antiguos guardaron sus tesoros de oro, para protegerlos cuando llegaron tiempos difíciles.",
+     "particulas"
+    ],
+    [
+     "Muchos exploradores la buscaron con mapas, mulas y canoas. Subieron ríos y cruzaron montañas.",
+     "mapa"
+    ],
+    [
+     "Pero la selva cambia de forma: los caminos se borran, la lluvia los cubre y los ríos cambian de lugar.",
+     "lluvia"
+    ],
+    [
+     "Hasta hoy nadie la ha encontrado. Quizás la selva la cuida… o quizás espera a quien la busque con respeto.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Algunos tesoros se cuidan mejor cuando permanecen escondidos."
+  },
+  {
+   "id": "los-uros-hijos-del-lago",
+   "idea": "cue-leyenda",
+   "titulo": "Los Uros, hijos del lago",
+   "tema": "leyenda de los Uros",
+   "descripcion": "Leyenda del lago Titicaca sobre los Uros, el pueblo que vive en islas flotantes de totora",
+   "claves": "Uros islas flotantes totora lago Titicaca Puno altiplano leyenda andina peruana tradición cuentan los abuelos Perú floating islands",
+   "paleta": "mar",
+   "musica": "andino",
+   "partes": [
+    [
+     "En el lago Titicaca cuentan que los Uros son hijos del lago: el agua fue su primera casa.",
+     "mar"
+    ],
+    [
+     "No tenían tierra firme, así que aprendieron a tejer la totora que crece en la orilla.",
+     "ondas"
+    ],
+    [
+     "Con capas y capas de totora hicieron islas que flotan, y sobre ellas casas, barcas y fogones.",
+     "papel"
+    ],
+    [
+     "Cuando el lago sube, sus islas suben con él. Cuando hay viento, las amarran todos juntos.",
+     "flujo"
+    ],
+    [
+     "Cada semana ponen totora nueva, porque la de abajo se gasta. Así su casa nunca se hunde.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Lo que cuidamos juntos nos sostiene."
+  },
+  {
+   "id": "las-lagunas-de-llanganuco",
+   "idea": "cue-leyenda",
+   "titulo": "Las lagunas de Llanganuco",
+   "tema": "leyenda de Llanganuco",
+   "descripcion": "Leyenda de Áncash sobre dos enamorados convertidos en las lagunas Chinancocha y Orconcocha",
+   "claves": "Llanganuco lagunas Chinancocha Orconcocha Áncash Huascarán enamorados leyenda andina peruana tradición cuentan los abuelos Perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Al pie del Huascarán, en la quebrada de Llanganuco, hay dos lagunas de color turquesa.",
+     "particulas"
+    ],
+    [
+     "Cuentan que eran una princesa y un joven del pueblo que se amaban, aunque el padre de ella no lo aceptaba.",
+     "corazones"
+    ],
+    [
+     "Los dos huyeron por la quebrada, de noche, buscando un lugar donde vivir juntos.",
+     "mapa"
+    ],
+    [
+     "Las montañas, para protegerlos, los convirtieron en dos lagunas, una al lado de la otra.",
+     "lluvia"
+    ],
+    [
+     "Por eso una se llama Chinancocha, la laguna mujer, y la otra Orconcocha, la laguna hombre. Siguen juntas.",
+     "mar"
+    ]
+   ],
+   "moraleja": "Lo que se ama de verdad permanece unido."
+  },
+  {
+   "id": "la-cadena-de-oro-de-la-laguna",
+   "idea": "cue-leyenda",
+   "titulo": "La cadena de oro de la laguna",
+   "tema": "leyenda de la laguna de Urcos",
+   "descripcion": "Leyenda del Cusco que cuenta que una enorme cadena de oro fue escondida en el fondo de la laguna de Urcos",
+   "claves": "cadena de oro laguna Urcos Cusco tesoro incas escondido leyenda andina peruana tradición cuentan los abuelos Perú",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan que los antiguos incas mandaron hacer una cadena de oro tan larga que podía rodear toda una plaza.",
+     "particulas"
+    ],
+    [
+     "La usaban en las grandes fiestas, y brillaba tanto que parecía hecha de sol.",
+     "confeti"
+    ],
+    [
+     "Cuando llegaron tiempos difíciles, la llevaron en secreto hasta la laguna de Urcos para protegerla.",
+     "mapa"
+    ],
+    [
+     "Allí la hundieron en el agua, para que nadie pudiera llevársela nunca.",
+     "mar"
+    ],
+    [
+     "Dicen que en algunas noches la laguna brilla de dorado. Muchos la buscaron, pero la laguna guarda su secreto.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Lo que un pueblo valora, lo protege con todo."
+  },
+  {
+   "id": "el-condor-orgulloso-y-el-picaflor",
+   "idea": "cue-fabula",
+   "titulo": "El cóndor orgulloso y el picaflor",
+   "tema": "cóndor y picaflor",
+   "descripcion": "Fábula andina original: un cóndor presumido se burla de un picaflor, hasta que una tormenta lo pone en apuros",
+   "claves": "cóndor picaflor colibrí orgullo humildad tormenta ayuda Andes fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "En lo alto de los Andes, un cóndor presumía de sus alas enormes: «Nadie vuela más alto ni más fuerte que yo».",
+     "particulas"
+    ],
+    [
+     "Un día se burló de un picaflor: «¿Y tú qué puedes hacer con esas alitas de juguete?».",
+     "carita"
+    ],
+    [
+     "Esa tarde llegó una tormenta de granizo. El cóndor, tan grande, no encontraba dónde esconderse.",
+     "lluvia"
+    ],
+    [
+     "El picaflor lo guio hasta una grieta entre las rocas que solo alguien pequeño conocía.",
+     "bosque"
+    ],
+    [
+     "Pasada la tormenta, el cóndor bajó la cabeza: «Gracias, amigo. Hoy aprendí que el tamaño no lo es todo».",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Nadie es tan grande que no necesite ayuda, ni tan pequeño que no pueda darla."
+  },
+  {
+   "id": "la-vizcacha-que-lo-dejaba-para-manana",
+   "idea": "cue-fabula",
+   "titulo": "La vizcacha que lo dejaba para mañana",
+   "tema": "vizcacha perezosa",
+   "descripcion": "Fábula original: una vizcacha posterga arreglar el techo de su madriguera hasta que llega la lluvia",
+   "claves": "vizcacha procrastinar mañana madriguera lluvia puna responsabilidad fábula moraleja enseñanza valores animales lección",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Entre las rocas de la puna vivía una vizcacha a la que le encantaba tomar sol.",
+     "rayos"
+    ],
+    [
+     "«Tu madriguera tiene un hueco en el techo», le dijo el zorrino. «Mañana lo arreglo», respondió ella.",
+     "carita"
+    ],
+    [
+     "Al día siguiente dijo lo mismo, y al otro también. Siempre había un rayito de sol más importante.",
+     "reloj"
+    ],
+    [
+     "Una noche llegó la lluvia y el agua entró por el hueco. La vizcacha pasó la noche empapada y temblando.",
+     "lluvia"
+    ],
+    [
+     "Al amanecer, sin esperar más, tapó el hueco con piedras y paja. Desde entonces, lo de hoy lo hace hoy.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "No dejes para mañana lo que puedes hacer hoy."
+  },
+  {
+   "id": "el-loro-que-repetia-todo",
+   "idea": "cue-fabula",
+   "titulo": "El loro que repetía todo",
+   "tema": "loro chismoso",
+   "descripcion": "Fábula original: un loro repite todo lo que escucha y llena de peleas su árbol hasta que la lechuza le aconseja",
+   "claves": "loro chisme rumor repetir palabras selva lechuza consejo amistad fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "En un árbol de la selva vivía un loro que repetía todo lo que escuchaba.",
+     "bosque"
+    ],
+    [
+     "Oyó al mono decir que el tucán tenía el pico muy grande, y fue volando a contárselo al tucán.",
+     "carita"
+    ],
+    [
+     "Oyó a la garza quejarse de la rana, y se lo contó a la rana con todos los detalles.",
+     "carita"
+    ],
+    [
+     "Pronto nadie se hablaba en el árbol. Todos estaban molestos y ya nadie sabía bien por qué.",
+     "lluvia"
+    ],
+    [
+     "La lechuza llamó al loro: «Antes de repetir algo, pregúntate si es verdad, si es bueno y si es necesario».",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Piensa antes de repetir: las palabras pueden unir o separar."
+  },
+  {
+   "id": "el-motelo-y-el-otorongo",
+   "idea": "cue-fabula",
+   "titulo": "El motelo y el otorongo",
+   "tema": "tortuga y jaguar",
+   "descripcion": "Fábula amazónica original: un otorongo se burla de la lentitud del motelo, hasta que la creciente del río lo atrapa",
+   "claves": "motelo tortuga otorongo jaguar selva río creciente orgullo ayuda fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "En la selva, el otorongo se burlaba del motelo: «Eres tan lento que nunca llegarás a ningún lado».",
+     "bosque"
+    ],
+    [
+     "El motelo no respondía. Seguía su camino, paso a paso, comiendo las frutas que caían de los árboles.",
+     "particulas"
+    ],
+    [
+     "Una tarde, el río creció y el otorongo quedó atrapado en una isla de arena que el agua iba cubriendo.",
+     "lluvia"
+    ],
+    [
+     "El motelo, que conocía cada piedra del río, le mostró por dónde cruzar sin hundirse.",
+     "mar"
+    ],
+    [
+     "Ya en la orilla, el otorongo le dijo avergonzado: «Lo lento no era tu paso, era mi manera de mirar».",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Ayuda incluso a quien se burló de ti: así se acaba el orgullo."
+  },
+  {
+   "id": "la-llama-que-no-quiso-cargar",
+   "idea": "cue-fabula",
+   "titulo": "La llama que no quiso cargar",
+   "tema": "llama terca",
+   "descripcion": "Fábula andina original: una llama se niega a llevar su carga en la caravana y se queda sola en el camino",
+   "claves": "llama caravana carga trabajo en equipo queja feria Andes fábula moraleja enseñanza valores animales lección",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Una caravana de llamas bajaba del cerro llevando papas a la feria del pueblo.",
+     "mapa"
+    ],
+    [
+     "Una llama joven se echó en el camino: «Mi carga pesa más que la de todas. No camino más».",
+     "carita"
+    ],
+    [
+     "Las demás, para no perder la feria, repartieron su carga entre ellas y siguieron andando.",
+     "particulas"
+    ],
+    [
+     "Cuando la caravana volvió, la llama terca seguía en el camino, con frío y sin comer.",
+     "estrellas"
+    ],
+    [
+     "Una llama vieja le dijo: «Tu carga pesaba lo mismo que las nuestras. Lo que pesaba era tu queja».",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Las cargas se alivian cuando se llevan entre todos, no cuando se rechazan."
+  },
+  {
+   "id": "el-gallo-que-creia-traer-el-sol",
+   "idea": "cue-fabula",
+   "titulo": "El gallo que creía traer el sol",
+   "tema": "gallo presumido",
+   "descripcion": "Fábula original: un gallo cree que el sol sale gracias a su canto, hasta que una mañana se queda dormido",
+   "claves": "gallo sol amanecer chacra Cajamarca presumido humildad fábula moraleja enseñanza valores animales lección",
+   "paleta": "limon",
+   "musica": "calma",
+   "partes": [
+    [
+     "En una chacra de Cajamarca vivía un gallo que cantaba cada madrugada y luego veía salir el sol.",
+     "rayos"
+    ],
+    [
+     "«El sol sale porque yo canto», presumía ante las gallinas. «Sin mí, sería de noche para siempre».",
+     "carita"
+    ],
+    [
+     "Una mañana se quedó dormido. Despertó asustado, seguro de que el mundo seguía a oscuras.",
+     "reloj"
+    ],
+    [
+     "Pero el sol ya estaba alto, iluminando la chacra, y las gallinas desayunaban tranquilas.",
+     "rayos"
+    ],
+    [
+     "Desde entonces el gallo sigue cantando, pero ahora dice «buenos días, sol», en vez de darle órdenes.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Haz tu parte con alegría, pero sin creerte el centro del mundo."
+  },
+  {
+   "id": "la-alpaca-que-no-queria-esquilarse",
+   "idea": "cue-fabula",
+   "titulo": "La alpaca que no quería esquilarse",
+   "tema": "alpaca vanidosa",
+   "descripcion": "Fábula andina original: una alpaca orgullosa de su lana no quiere compartirla y termina pasando calor",
+   "claves": "alpaca lana esquila compartir vanidad chompas puna fábula moraleja enseñanza valores animales lección",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Hilacha era una alpaca orgullosa de su lana larga y esponjosa. No dejaba que nadie se la cortara.",
+     "particulas"
+    ],
+    [
+     "Llegó la época de esquila y todas las alpacas compartieron su lana para tejer chompas y mantas.",
+     "papel"
+    ],
+    [
+     "Hilacha se escondió. Con el sol del mediodía, su lana pesaba tanto que apenas podía caminar.",
+     "rayos"
+    ],
+    [
+     "Mientras tanto, los niños del pueblo estrenaban chompas hechas con la lana de sus amigas.",
+     "corazones"
+    ],
+    [
+     "Al año siguiente, Hilacha fue la primera en la fila. Se sintió más ligera… y mucho más feliz.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Lo que compartes no te quita: te aligera."
+  },
+  {
+   "id": "el-perezoso-y-el-mono-apurado",
+   "idea": "cue-fabula",
+   "titulo": "El perezoso y el mono apurado",
+   "tema": "perezoso y mono",
+   "descripcion": "Fábula amazónica original: un mono apurado se burla del perezoso, pero es el perezoso quien ve venir la creciente",
+   "claves": "perezoso mono prisa calma observar selva creciente río fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "El mono vivía a los saltos: siempre corriendo, siempre gritando, siempre con prisa.",
+     "bosque"
+    ],
+    [
+     "«¿Para qué sirves tú, perezoso, si no haces nada?», le decía a su vecino del árbol.",
+     "carita"
+    ],
+    [
+     "El perezoso, desde su rama, miraba con calma el río, las nubes y las hojas.",
+     "ondas"
+    ],
+    [
+     "Un día notó que el río subía y que las hormigas trepaban a los árboles. «Viene una creciente», avisó.",
+     "lluvia"
+    ],
+    [
+     "Todos subieron a tiempo gracias a él. El mono, por primera vez, se quedó quieto y le dio las gracias.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Quien va con calma ve lo que el apurado no alcanza a ver."
+  },
+  {
+   "id": "el-carachupa-que-queria-otra-casa",
+   "idea": "cue-fabula",
+   "titulo": "El carachupa que quería otra casa",
+   "tema": "armadillo",
+   "descripcion": "Fábula amazónica original: un armadillo se queja de su caparazón y prueba las casas de otros animales",
+   "claves": "carachupa armadillo caparazón casa valorarse selva lluvia fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "Un carachupa, el armadillo de la selva, se quejaba de su caparazón: «Es duro, pesado y feo».",
+     "bosque"
+    ],
+    [
+     "Probó vivir en el nido de los pájaros, pero era muy alto. Probó la casa de la rana, pero era muy mojada.",
+     "mapa"
+    ],
+    [
+     "Probó el tronco de la ardilla, pero no cabía. Cansado, se echó a descansar bajo un árbol.",
+     "carita"
+    ],
+    [
+     "Esa noche cayó una lluvia fuerte, con ramas volando. El carachupa se enrolló en su caparazón y no sintió nada.",
+     "lluvia"
+    ],
+    [
+     "A la mañana, sano y seco, sonrió: «Mi casa siempre estuvo conmigo».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Valora lo que eres antes de desear ser otro."
+  },
+  {
+   "id": "el-burro-del-molino-y-el-caballo-de-paso",
+   "idea": "cue-fabula",
+   "titulo": "El burro del molino y el caballo de paso",
+   "tema": "burro y caballo",
+   "descripcion": "Fábula original: un caballo de paso elegante se burla del burro de carga, hasta que el camino se llena de barro",
+   "claves": "burro caballo de paso hacienda molino barro valor humildad fábula moraleja enseñanza valores animales lección",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "En una hacienda vivían un caballo de paso, elegante y brillante, y un burro que cargaba sacos al molino.",
+     "papel"
+    ],
+    [
+     "«Mira cómo camino», decía el caballo. «Tú solo sabes cargar y andar despacio».",
+     "carita"
+    ],
+    [
+     "Un día de lluvia, el camino se llenó de barro y piedras sueltas. Había que llevar harina urgente.",
+     "lluvia"
+    ],
+    [
+     "El caballo resbaló en la primera bajada. El burro, pisando firme, llegó con toda la carga.",
+     "mapa"
+    ],
+    [
+     "Esa noche el caballo le dijo: «Mi paso es bonito, pero el tuyo es seguro. Los dos valemos».",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Cada uno tiene un valor distinto; ninguno vale menos."
+  },
+  {
+   "id": "el-cuy-que-queria-orejas-de-conejo",
+   "idea": "cue-fabula",
+   "titulo": "El cuy que quería orejas de conejo",
+   "tema": "cuy envidioso",
+   "descripcion": "Fábula original: un cuy envidia las orejas largas del conejo y descubre que él también tiene algo especial",
+   "claves": "cuy conejo envidia orejas silbido autoestima casa andina fábula moraleja enseñanza valores animales lección",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Un cuy miraba al conejo del corral: «¡Qué orejas tan largas y bonitas! Yo también quiero unas así».",
+     "carita"
+    ],
+    [
+     "Se pegó dos hojas de maíz en la cabeza y salió a pasear muy orgulloso.",
+     "papel"
+    ],
+    [
+     "Pero las hojas se le caían, le tapaban los ojos y se tropezaba con todo.",
+     "carita"
+    ],
+    [
+     "El conejo le dijo: «Tú escuchas perfecto con tus orejitas. Yo, en cambio, te envidio tu silbido».",
+     "corazones"
+    ],
+    [
+     "El cuy se quitó las hojas y silbó feliz. Ahora cada uno admira al otro, sin querer ser el otro.",
+     "notas"
+    ]
+   ],
+   "moraleja": "No envidies lo ajeno; descubre lo bueno que ya tienes."
+  },
+  {
+   "id": "las-dos-llamas-del-puente-colgante",
+   "idea": "cue-fabula",
+   "titulo": "Las dos llamas del puente colgante",
+   "tema": "cooperación en el puente",
+   "descripcion": "Fábula andina: dos llamas se encuentran en medio de un puente colgante y descubren cómo pasar las dos",
+   "claves": "llamas puente colgante ichu río cooperar ceder Andes fábula moraleja enseñanza valores animales lección",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Sobre un río de los Andes había un puente colgante de ichu, tan angosto que solo pasaba un animal a la vez.",
+     "mar"
+    ],
+    [
+     "Una mañana, dos llamas empezaron a cruzarlo al mismo tiempo, cada una desde un lado.",
+     "mapa"
+    ],
+    [
+     "En el medio se encontraron. «Retrocede tú», dijo una. «No, tú», dijo la otra. El puente se balanceaba.",
+     "carita"
+    ],
+    [
+     "Entonces la mayor tuvo una idea: «Yo me echo, y tú pasas por encima con cuidado».",
+     "corazones"
+    ],
+    [
+     "Así lo hicieron, y las dos llegaron a su destino. Ninguna perdió: las dos ganaron.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Cediendo un poco, todos pueden avanzar."
+  },
+  {
+   "id": "el-colibri-y-el-incendio-del-bosque",
+   "idea": "cue-fabula",
+   "titulo": "El colibrí y el incendio del bosque",
+   "tema": "colibrí que hace su parte",
+   "descripcion": "Fábula tradicional: un colibrí lleva gotas de agua a un incendio mientras los demás huyen",
+   "claves": "colibrí picaflor incendio bosque hacer tu parte responsabilidad fábula tradicional moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "Cuentan que un día hubo un gran incendio en el bosque. Todos los animales huían asustados.",
+     "bosque"
+    ],
+    [
+     "Solo un colibrí volaba en sentido contrario: iba al río, llenaba su pico de agua y la dejaba caer sobre el fuego.",
+     "rayos"
+    ],
+    [
+     "«¿Qué haces?», le gritó un animal grande. «¡Con esas gotitas no vas a apagar nada!».",
+     "carita"
+    ],
+    [
+     "El colibrí respondió sin detenerse: «Ya lo sé. Pero estoy haciendo mi parte».",
+     "corazones"
+    ],
+    [
+     "Los demás, avergonzados, volvieron a ayudar. Entre todos, gota a gota, salvaron el bosque.",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "Haz tu parte, aunque parezca pequeña."
+  },
+  {
+   "id": "el-zorro-y-el-cuy-astuto",
+   "idea": "cue-fabula",
+   "titulo": "El zorro y el cuy astuto",
+   "tema": "zorro y cuy",
+   "descripcion": "Fábula tradicional andina: un cuy atrapado convence al zorro de tomar su lugar con una promesa de boda",
+   "claves": "zorro cuy astucia vanidad chacra alfalfa fábula tradicional andina moraleja enseñanza valores animales lección",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "En una chacra del Cusco, un cuy entraba cada noche a comer la alfalfa más fresca del campo.",
+     "bosque"
+    ],
+    [
+     "El dueño, cansado, puso una trampa con una soga, y a la mañana siguiente el cuy amaneció amarrado.",
+     "papel"
+    ],
+    [
+     "Pasó el zorro y preguntó qué hacía ahí. «El dueño quiere casarme con su hija», mintió el cuy, «pero soy muy chiquito».",
+     "carita"
+    ],
+    [
+     "El zorro, vanidoso, dijo: «Yo soy más grande y más guapo». Desató al cuy y se amarró en su lugar.",
+     "corazones"
+    ],
+    [
+     "Cuando llegó el dueño, el zorro se llevó un tremendo susto y huyó del campo. El cuy ya estaba lejos.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "La vanidad te hace creer cualquier promesa."
+  },
+  {
+   "id": "el-sapo-que-queria-cantar",
+   "idea": "cue-fabula",
+   "titulo": "El sapo que quería cantar",
+   "tema": "sapo cantor",
+   "descripcion": "Fábula original: un sapo de voz gruesa es la burla de los pájaros, hasta que su canto anuncia la lluvia",
+   "claves": "sapo canto voz laguna sequía lluvia autoestima sierra fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "En una laguna de la sierra vivía un sapo que soñaba con cantar como los pajaritos.",
+     "mar"
+    ],
+    [
+     "Cada vez que lo intentaba, le salía un «croac» grueso y los zorzales se reían de él.",
+     "carita"
+    ],
+    [
+     "Llegó una sequía larga. La laguna se volvió un charco y todos estaban tristes.",
+     "rayos"
+    ],
+    [
+     "Una noche, el sapo cantó su «croac» con todas sus fuerzas, y otros sapos le respondieron desde lejos.",
+     "notas"
+    ],
+    [
+     "Los abuelos del pueblo dijeron: «Cuando los sapos cantan así, viene la lluvia». Y esa madrugada llovió.",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "Tu voz tiene un propósito, aunque no suene como la de otros."
+  },
+  {
+   "id": "el-pelicano-paciente-y-las-gaviotas",
+   "idea": "cue-fabula",
+   "titulo": "El pelícano paciente y las gaviotas",
+   "tema": "pelícano paciente",
+   "descripcion": "Fábula original: en un muelle, las gaviotas pelean por cada pescado mientras un pelícano espera tranquilo",
+   "claves": "pelícano gaviotas muelle Chimbote pescadores paciencia buen trato mar fábula moraleja enseñanza valores animales lección",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "En el muelle de Chimbote, las gaviotas gritaban y peleaban por cada pescadito que caía de los botes.",
+     "mar"
+    ],
+    [
+     "Un pelícano viejo esperaba tranquilo, flotando cerca, sin empujar a nadie.",
+     "ondas"
+    ],
+    [
+     "«¿Por qué no peleas por tu comida?», le preguntaban. «Porque el mar siempre tiene para quien sabe esperar».",
+     "carita"
+    ],
+    [
+     "Las gaviotas se cansaban de tanto pelear y muchas veces se quedaban sin nada.",
+     "particulas"
+    ],
+    [
+     "Al atardecer, cuando limpiaban las redes, los pescadores le daban al pelícano lo mejor. Era su amigo.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "La paciencia y el buen trato llegan más lejos que el empujón."
+  },
+  {
+   "id": "el-cangrejo-que-no-queria-mudar",
+   "idea": "cue-fabula",
+   "titulo": "El cangrejo que no quería mudar",
+   "tema": "cangrejo del manglar",
+   "descripcion": "Fábula original: un cangrejo del manglar no quiere dejar su caparazón apretado y no puede crecer",
+   "claves": "cangrejo manglar Tumbes caparazón crecer cambio miedo fábula moraleja enseñanza valores animales lección",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "En los manglares de Tumbes vivía un cangrejo que adoraba su caparazón, aunque ya le quedaba apretado.",
+     "mar"
+    ],
+    [
+     "«Tienes que mudarlo para crecer», le decía su abuela. «¡Ni loco!», respondía. «Me quedo con el mío».",
+     "carita"
+    ],
+    [
+     "Cada día se movía con más dificultad. Ya no podía correr ni jugar con los demás cangrejitos.",
+     "reloj"
+    ],
+    [
+     "Un día, armándose de valor, dejó el caparazón viejo. Se sintió blandito y con miedo por un tiempo.",
+     "particulas"
+    ],
+    [
+     "Pronto le creció uno nuevo, más grande y más fuerte. Y corrió por el manglar como nunca.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Para crecer hay que soltar lo que ya te queda chico."
+  },
+  {
+   "id": "el-lobo-marino-y-el-pinguino",
+   "idea": "cue-fabula",
+   "titulo": "El lobo marino y el pingüino",
+   "tema": "carrera en el mar",
+   "descripcion": "Fábula original: un lobo marino fuerte reta a un pingüino a una carrera y aprende el valor de la constancia",
+   "claves": "lobo marino pingüino carrera mar constancia fuerza islas fábula moraleja enseñanza valores animales lección",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "En las islas del sur, un lobo marino fuerte se burlaba de un pingüino: «Eres pequeño y caminas chueco».",
+     "mar"
+    ],
+    [
+     "«Hagamos una carrera hasta la roca blanca», propuso el lobo marino, seguro de ganar.",
+     "rayos"
+    ],
+    [
+     "El lobo nadó con fuerza al principio, salpicando agua por todos lados, pero pronto se cansó.",
+     "ondas"
+    ],
+    [
+     "El pingüino nadó parejo, sin gastar energía, deslizándose bajo el agua como una flecha.",
+     "mar"
+    ],
+    [
+     "Llegó primero a la roca blanca. El lobo marino, jadeando, aprendió que la fuerza sin constancia no basta.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "La constancia vale más que la fuerza de un momento."
+  },
+  {
+   "id": "el-otorongo-que-no-sabia-escuchar",
+   "idea": "cue-fabula",
+   "titulo": "El otorongo que no sabía escuchar",
+   "tema": "jaguar que no escucha",
+   "descripcion": "Fábula amazónica original: el otorongo nunca escucha a nadie hasta que cae en un pozo del que todos le habían advertido",
+   "claves": "otorongo jaguar escuchar selva consejo orgullo tucán hormiga fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "El otorongo era el animal más respetado de la selva, pero tenía un defecto: nunca escuchaba.",
+     "bosque"
+    ],
+    [
+     "Cuando el tucán quiso avisarle algo, lo interrumpió. Cuando la hormiga le habló, ni la miró.",
+     "carita"
+    ],
+    [
+     "Una noche, caminando orgulloso, cayó en un pozo de barro que todos sabían que estaba ahí.",
+     "estrellas"
+    ],
+    [
+     "«Te lo quisimos decir», le dijeron desde arriba, mientras le bajaban una liana para que saliera.",
+     "corazones"
+    ],
+    [
+     "Desde entonces, el otorongo escucha primero y habla después. Y la selva vive más tranquila.",
+     "bosque"
+    ]
+   ],
+   "moraleja": "Escuchar a los demás te evita muchos tropiezos."
+  },
+  {
+   "id": "el-paiche-y-los-peces-pequenos",
+   "idea": "cue-fabula",
+   "titulo": "El paiche y los peces pequeños",
+   "tema": "paiche orgulloso",
+   "descripcion": "Fábula amazónica original: un paiche enorme desprecia a los peces pequeños hasta que ellos lo sacan de un apuro",
+   "claves": "paiche peces cocha selva tamaño desprecio ayuda Amazonía fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "En una cocha de la selva vivía un paiche enorme que se creía el dueño del agua.",
+     "mar"
+    ],
+    [
+     "«Los peces pequeños no sirven para nada», decía, y los espantaba con un coletazo.",
+     "carita"
+    ],
+    [
+     "Un verano, el agua bajó y el paiche quedó atrapado en un canal angosto, sin poder dar la vuelta.",
+     "rayos"
+    ],
+    [
+     "Los peces pequeños, que conocían cada rincón, le mostraron un pasaje escondido hacia la cocha grande.",
+     "flujo"
+    ],
+    [
+     "El paiche, agradecido, los invitó a vivir a su lado. Desde entonces, la cocha es de todos.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "No desprecies a nadie por su tamaño."
+  },
+  {
+   "id": "la-lechuza-de-la-huaca",
+   "idea": "cue-fabula",
+   "titulo": "La lechuza de la huaca",
+   "tema": "lechuza sabia",
+   "descripcion": "Fábula original: dos lagartijas pelean por una piedra caliente y la lechuza de la huaca les da un consejo",
+   "claves": "lechuza búho huaca lagartijas pelea consejo compartir sabiduría costa fábula moraleja enseñanza valores animales lección",
+   "paleta": "papel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Sobre una huaca antigua vivía una lechuza a la que todos los animales iban a pedir consejo.",
+     "estrellas"
+    ],
+    [
+     "Un día llegaron dos lagartijas peleando por una piedra calientita. «¡Es mía!», decían las dos.",
+     "carita"
+    ],
+    [
+     "La lechuza les preguntó: «¿Para qué la quieren?». «Para tomar sol», contestaron a la vez.",
+     "particulas"
+    ],
+    [
+     "«Entonces quédense las dos. Esta piedra es grande y el sol alcanza para todas».",
+     "rayos"
+    ],
+    [
+     "Las lagartijas se miraron, se rieron y tomaron sol juntas toda la tarde.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Muchas peleas se acaban cuando preguntamos qué necesita cada uno."
+  },
+  {
+   "id": "el-picaflor-y-la-abeja-de-la-retama",
+   "idea": "cue-fabula",
+   "titulo": "El picaflor y la abeja de la retama",
+   "tema": "compartir las flores",
+   "descripcion": "Fábula original: un picaflor y una abeja pelean por la misma flor de retama y se quedan sin néctar",
+   "claves": "picaflor colibrí abeja flor retama compartir pelea Huancayo fábula moraleja enseñanza valores animales lección",
+   "paleta": "limon",
+   "musica": "calma",
+   "partes": [
+    [
+     "En un jardín de Huancayo, un picaflor y una abeja se peleaban por la misma flor amarilla de retama.",
+     "bosque"
+    ],
+    [
+     "«Yo llegué primero», zumbaba la abeja. «Pero yo tengo el pico más largo», decía el picaflor.",
+     "carita"
+    ],
+    [
+     "Mientras discutían, el sol se ocultó y tuvieron que volver a casa sin probar el néctar.",
+     "estrellas"
+    ],
+    [
+     "A la mañana siguiente, la retama amaneció llena de flores. «Hay para los dos», dijo la abeja.",
+     "rayos"
+    ],
+    [
+     "Desde entonces comparten el jardín: la abeja temprano y el picaflor un poquito después.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Compartir deja más que pelear."
+  },
+  {
+   "id": "el-suri-que-huia-de-su-sombra",
+   "idea": "cue-fabula",
+   "titulo": "El suri que huía de su sombra",
+   "tema": "suri asustado",
+   "descripcion": "Fábula andina original: un suri del altiplano huye todo el día de su propia sombra hasta que una vicuña se lo explica",
+   "claves": "suri ñandú altiplano Puno sombra miedo vicuña entender fábula moraleja enseñanza valores animales lección",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "En el altiplano de Puno vivía un suri, un ave grande que no vuela, pero corre muy rápido.",
+     "particulas"
+    ],
+    [
+     "Una mañana vio una mancha oscura que lo seguía a todas partes y se asustó muchísimo.",
+     "carita"
+    ],
+    [
+     "Corrió todo el día para escaparse, pero la mancha siempre iba pegada a sus patas.",
+     "rayos"
+    ],
+    [
+     "Cansado, se detuvo junto a una vicuña. «Es tu sombra», le dijo ella. «Existe porque el sol te alumbra».",
+     "corazones"
+    ],
+    [
+     "El suri se rio de sí mismo, y desde entonces corre por gusto, no por miedo.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Muchos miedos desaparecen cuando entendemos lo que son."
+  },
+  {
+   "id": "el-pajaro-carpintero-doctor-del-bosque",
+   "idea": "cue-fabula",
+   "titulo": "El pájaro carpintero, doctor del bosque",
+   "tema": "pájaro carpintero",
+   "descripcion": "Fábula original: los pájaros creen que el carpintero destruye un árbol, pero en realidad lo está curando",
+   "claves": "pájaro carpintero árbol bosque juzgar apariencias cuidar naturaleza fábula moraleja enseñanza valores animales lección",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "En el bosque, un pájaro carpintero picoteaba un árbol todos los días: toc, toc, toc.",
+     "bosque"
+    ],
+    [
+     "«¡Lo vas a destruir!», le gritaban los otros pájaros. «¡Deja de hacer tanto ruido!».",
+     "carita"
+    ],
+    [
+     "El carpintero siguió. Sacaba de la corteza los bichitos que estaban enfermando al árbol.",
+     "particulas"
+    ],
+    [
+     "Con el tiempo, el árbol se llenó de hojas verdes y flores, más sano que nunca.",
+     "bosque"
+    ],
+    [
+     "Los pájaros entendieron. Ahora, cuando oyen el toc toc, dicen: «Ahí está el doctor del bosque».",
+     "confeti"
+    ]
+   ],
+   "moraleja": "No juzgues a nadie sin entender lo que hace."
+  },
+  {
+   "id": "el-zorro-que-fue-a-la-fiesta-del-cielo",
+   "idea": "cue-mito",
+   "titulo": "El zorro que fue a la fiesta del cielo",
+   "tema": "origen de la quinua",
+   "descripcion": "Relato andino del zorro que subió a una fiesta en el cielo y, al caer, regó la quinua por la tierra",
+   "claves": "zorro cielo fiesta cóndor loros soga quinua semillas origen mito andino de cómo nació mitología las cosas",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan en los Andes que el zorro supo que en el cielo habría una gran fiesta, y quiso ir a toda costa.",
+     "particulas"
+    ],
+    [
+     "El cóndor aceptó llevarlo en su espalda. Allá arriba, el zorro comió de todo, sobre todo quinua.",
+     "estrellas"
+    ],
+    [
+     "Para bajar le dieron una soga larguísima. Mientras bajaba, el zorro se burló de unos loros que pasaban.",
+     "mapa"
+    ],
+    [
+     "Los loros, ofendidos, mordieron la soga, y el zorro cayó dando vueltas hasta las pampas.",
+     "carita"
+    ],
+    [
+     "Su alforja llena de semillas se rompió, y la quinua se regó por la tierra. Así llegó la quinua a los Andes.",
+     "bosque"
+    ]
+   ],
+   "moraleja": "Burlarse cuesta caro, pero hasta un tropiezo puede sembrar algo bueno."
+  },
+  {
+   "id": "el-regalo-escondido-bajo-la-tierra",
+   "idea": "cue-mito",
+   "titulo": "El regalo escondido bajo la tierra",
+   "tema": "origen de la papa",
+   "descripcion": "Relato del altiplano sobre un pueblo con hambre que recibió semillas de papa y descubrió su tesoro bajo tierra",
+   "claves": "papa origen altiplano semillas cosecha hambre aimara alimento mito andino de cómo nació mitología las cosas",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan en el altiplano que un pueblo pasaba hambre porque otros más poderosos se llevaban sus cosechas.",
+     "particulas"
+    ],
+    [
+     "Los pobladores pidieron ayuda al cielo y recibieron unas semillas extrañas con un consejo: «Siémbrenlas».",
+     "estrellas"
+    ],
+    [
+     "En la cosecha, los poderosos se llevaron las hojas y los tallos, creyendo que eso era lo valioso.",
+     "bosque"
+    ],
+    [
+     "Pero el verdadero alimento estaba escondido bajo la tierra: eran las papas.",
+     "rayos"
+    ],
+    [
+     "Así el pueblo aprendió a cultivarlas, y desde entonces la papa alimenta a los Andes y al mundo.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Lo más valioso a veces está escondido donde nadie mira."
+  },
+  {
+   "id": "por-que-el-picaflor-tiene-mil-colores",
+   "idea": "cue-mito",
+   "titulo": "Por qué el picaflor tiene mil colores",
+   "tema": "colores del picaflor",
+   "descripcion": "Cuento original de origen: el picaflor, que era gris, junta los colores del arcoíris roto y se queda con ellos",
+   "claves": "picaflor colibrí colores arcoíris origen por qué cuento original mito de cómo nació mitología las cosas",
+   "paleta": "pastel",
+   "musica": "epico",
+   "partes": [
+    [
+     "Cuentan que al principio el picaflor era gris, pequeño y muy, muy rápido.",
+     "particulas"
+    ],
+    [
+     "Una vez, el arcoíris se rompió en una tormenta. Sus colores cayeron sobre los cerros y nadie podía juntarlos.",
+     "lluvia"
+    ],
+    [
+     "El picaflor, que volaba como nadie, recogió cada pedacito de color con su pico para devolverlo al cielo.",
+     "rayos"
+    ],
+    [
+     "Fueron tantos los viajes que los colores se le quedaron pegados en las plumas.",
+     "confeti"
+    ],
+    [
+     "El arcoíris, agradecido, le dijo: «Quédatelos». Por eso hoy el picaflor brilla con mil colores.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "La ayuda que das se queda contigo para siempre."
+  },
+  {
+   "id": "por-que-la-vicuna-viste-de-seda",
+   "idea": "cue-mito",
+   "titulo": "Por qué la vicuña viste de seda",
+   "tema": "lana de la vicuña",
+   "descripcion": "Cuento original de origen: la luna premia el buen corazón de la vicuña con la lana más fina del mundo",
+   "claves": "vicuña lana fina seda luna puna bondad origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "oro",
+   "musica": "epico",
+   "partes": [
+    [
+     "Cuentan que cuando el mundo era nuevo, la vicuña tenía una lana áspera y vivía en la parte más fría de la puna.",
+     "particulas"
+    ],
+    [
+     "Cada noche la helada la hacía temblar, pero nunca se quejaba y compartía su refugio con otros animales.",
+     "estrellas"
+    ],
+    [
+     "La luna la veía desde arriba y decidió premiar su buen corazón.",
+     "corazones"
+    ],
+    [
+     "Bajó una noche y la cubrió con hilos de luz plateada, finos y calientitos.",
+     "estrellas"
+    ],
+    [
+     "Desde entonces la vicuña tiene la lana más fina de todas, suave como la seda y tibia como un abrazo.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "La bondad siempre encuentra su recompensa."
+  },
+  {
+   "id": "como-nacio-la-garua-de-lima",
+   "idea": "cue-mito",
+   "titulo": "Cómo nació la garúa de Lima",
+   "tema": "origen de la garúa",
+   "descripcion": "Cuento original de origen: el cielo de Lima quiere llorar, pero lo hace bajito para no mojar los techos",
+   "claves": "garúa Lima lluvia cielo invierno neblina origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "Cuentan que hace mucho, el cielo de Lima quería llorar como los cielos de la sierra, con lluvias fuertes.",
+     "ciudad"
+    ],
+    [
+     "Pero la ciudad estaba llena de casas de adobe y techos planos que se podían deshacer con el agua.",
+     "carita"
+    ],
+    [
+     "El cielo, preocupado, decidió llorar bajito, con gotas tan pequeñitas que apenas mojaran.",
+     "particulas"
+    ],
+    [
+     "Así nació la garúa: una lluvia que se siente en la cara, pero que casi no moja los techos.",
+     "lluvia"
+    ],
+    [
+     "Por eso, en invierno, cuando cae la garúa, dicen que el cielo de Lima está pensativo.",
+     "ciudad"
+    ]
+   ],
+   "moraleja": "Hasta la tristeza puede ser delicada con los demás."
+  },
+  {
+   "id": "por-que-el-condor-vuela-tan-alto",
+   "idea": "cue-mito",
+   "titulo": "Por qué el cóndor vuela tan alto",
+   "tema": "vuelo del cóndor",
+   "descripcion": "Cuento original de origen: el sol invita a las aves a visitarlo y solo el cóndor logra llegar tan alto",
+   "claves": "cóndor vuelo alto sol Andes collar blanco origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan que al principio todas las aves volaban bajito, cerca de los ríos y los árboles.",
+     "bosque"
+    ],
+    [
+     "Un día el sol se sintió solo allá arriba y preguntó: «¿Quién se atreve a visitarme?».",
+     "rayos"
+    ],
+    [
+     "Todas las aves lo intentaron, pero se cansaban. Solo el cóndor siguió subiendo, aprovechando el viento.",
+     "ondas"
+    ],
+    [
+     "El sol, contento, le regaló el cielo más alto de los Andes y un collar blanco hecho de nubes.",
+     "particulas"
+    ],
+    [
+     "Por eso el cóndor vuela tan alto y lleva siempre su collar blanco: es el mensajero del sol.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "La constancia te lleva más alto de lo que imaginas."
+  },
+  {
+   "id": "por-que-el-maiz-tiene-tantos-colores",
+   "idea": "cue-mito",
+   "titulo": "Por qué el maíz tiene tantos colores",
+   "tema": "colores del maíz",
+   "descripcion": "Cuento original de origen: en una fiesta de cosecha, cada familia regala un color y la tierra los guarda en el maíz",
+   "claves": "maíz colores morado choclo cosecha fiesta Andes origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "limon",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan que al principio todo el maíz era blanco, como la luna.",
+     "particulas"
+    ],
+    [
+     "Un año, las familias de los Andes hicieron una gran fiesta para agradecer la cosecha.",
+     "confeti"
+    ],
+    [
+     "Cada familia trajo algo: unos el morado de sus flores, otros el amarillo del sol, otros el rojo de sus tejidos.",
+     "papel"
+    ],
+    [
+     "La tierra, emocionada, guardó todos esos colores en las semillas del maíz.",
+     "corazones"
+    ],
+    [
+     "Por eso hay maíz blanco, amarillo, morado, rojo y hasta pintado: cada color es un recuerdo de esa fiesta.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Lo que compartimos se convierte en riqueza para todos."
+  },
+  {
+   "id": "por-que-brillan-las-luciernagas",
+   "idea": "cue-mito",
+   "titulo": "Por qué brillan las luciérnagas",
+   "tema": "luz de las luciérnagas",
+   "descripcion": "Cuento original de origen: las luciérnagas piden a las estrellas un poco de luz para guiar a los perdidos",
+   "claves": "luciérnagas luz estrellas noche selva guiar origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "selva",
+   "musica": "epico",
+   "partes": [
+    [
+     "Cuentan en la selva que al principio las noches eran tan oscuras que los animales pequeños se perdían.",
+     "bosque"
+    ],
+    [
+     "Las luciérnagas eran insectos sin luz, pero eran las más curiosas del bosque.",
+     "particulas"
+    ],
+    [
+     "Una noche subieron hasta lo más alto de un árbol y pidieron a las estrellas un poquito de su brillo.",
+     "estrellas"
+    ],
+    [
+     "Las estrellas aceptaron con una condición: usar esa luz para guiar a quien estuviera perdido.",
+     "corazones"
+    ],
+    [
+     "Desde entonces las luciérnagas brillan, y nadie pequeño se pierde de noche en la selva.",
+     "bokeh"
+    ]
+   ],
+   "moraleja": "Lo que recibes, úsalo para iluminar a otros."
+  },
+  {
+   "id": "por-que-el-amazonas-nunca-se-detiene",
+   "idea": "cue-mito",
+   "titulo": "Por qué el Amazonas nunca se detiene",
+   "tema": "viaje del río Amazonas",
+   "descripcion": "Cuento original de origen: una laguna quieta de la selva sueña con el mar y se convierte en el gran río",
+   "claves": "río Amazonas laguna mar viaje selva afluentes origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "selva",
+   "musica": "epico",
+   "partes": [
+    [
+     "Cuentan que al principio el gran río era una laguna quieta en medio de la selva.",
+     "mar"
+    ],
+    [
+     "Un día, la laguna escuchó a las nubes hablar del mar, enorme y azul, al otro lado del mundo.",
+     "ondas"
+    ],
+    [
+     "Quiso conocerlo y empezó a moverse, abriendo camino entre los árboles.",
+     "mapa"
+    ],
+    [
+     "Las quebradas y los ríos pequeños quisieron acompañarla, y se le unieron uno por uno.",
+     "flujo"
+    ],
+    [
+     "Por eso el Amazonas es tan ancho y nunca se detiene: todavía viaja, con todos sus amigos, hacia el mar.",
+     "mar"
+    ]
+   ],
+   "moraleja": "Los sueños grandes se hacen más fuertes cuando otros se unen."
+  },
+  {
+   "id": "como-nacio-el-primer-tejido",
+   "idea": "cue-mito",
+   "titulo": "Cómo nació el primer tejido",
+   "tema": "origen del tejido",
+   "descripcion": "Cuento original de origen: una pastora aprende de una araña a cruzar los hilos y nace el primer tejido andino",
+   "claves": "tejido telar araña pastora lana llama hilar origen Andes cuento original mito de cómo nació mitología las cosas",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan que hace mucho, en un pueblo de los Andes, la gente se abrigaba solo con pieles y hojas.",
+     "particulas"
+    ],
+    [
+     "Una joven pastora observaba cada mañana a una araña que tejía su tela entre las ramas de un molle.",
+     "bosque"
+    ],
+    [
+     "La araña le habló: «Mira cómo cruzo los hilos. Uno va, otro viene, y juntos se sostienen».",
+     "papel"
+    ],
+    [
+     "La joven tomó la lana de sus llamas, la hiló y cruzó los hilos como le enseñó la araña.",
+     "papel"
+    ],
+    [
+     "Así nació el primer tejido. Por eso dicen que las tejedoras andinas tienen la paciencia de la araña.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Aprender mirando con paciencia abre caminos nuevos."
+  },
+  {
+   "id": "por-que-ladra-el-lobo-marino",
+   "idea": "cue-mito",
+   "titulo": "Por qué ladra el lobo marino",
+   "tema": "voz del lobo marino",
+   "descripcion": "Cuento original de origen: un lobo marino sin voz encuentra su ladrido para salvar a unos pescadores en la neblina",
+   "claves": "lobo marino ladrido voz pescadores neblina islas mar origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "mar",
+   "musica": "epico",
+   "partes": [
+    [
+     "Cuentan que al principio el lobo marino no tenía voz y vivía en silencio sobre las rocas.",
+     "mar"
+    ],
+    [
+     "Una noche de neblina, un bote de pescadores se perdía cerca de las islas, sin ver dónde estaban las rocas.",
+     "lluvia"
+    ],
+    [
+     "El lobo marino quiso avisarles con todas sus fuerzas, y de su pecho salió un sonido nuevo: ¡ouf, ouf!",
+     "rayos"
+    ],
+    [
+     "Los pescadores lo escucharon, giraron a tiempo y llegaron a salvo a la caleta.",
+     "ondas"
+    ],
+    [
+     "Desde entonces los lobos marinos ladran, y en las noches de neblina su voz avisa dónde está la orilla.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Cuando alguien necesita ayuda, encuentras la voz que no sabías que tenías."
+  },
+  {
+   "id": "por-que-el-ichu-crece-en-la-puna",
+   "idea": "cue-mito",
+   "titulo": "Por qué el ichu crece en la puna",
+   "tema": "origen del ichu",
+   "descripcion": "Cuento original de origen: ninguna planta quería vivir en la puna fría, salvo el ichu, humilde y fuerte",
+   "claves": "ichu paja puna frío plantas llamas humildad fortaleza origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan que cuando el mundo se llenaba de plantas, ninguna quería vivir en la puna fría y ventosa.",
+     "particulas"
+    ],
+    [
+     "Las flores se fueron a los valles, los árboles a la selva y los cactus a los desiertos.",
+     "mapa"
+    ],
+    [
+     "Solo el ichu, una hierba humilde y fuerte, dijo: «Yo me quedo. Alguien tiene que cuidar a las llamas».",
+     "corazones"
+    ],
+    [
+     "El viento y la helada lo pusieron a prueba, pero el ichu se dobló sin romperse.",
+     "ondas"
+    ],
+    [
+     "Por eso hoy cubre la puna de dorado, alimenta a los animales y techa las casas de los pastores.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Ser humilde y fuerte te permite estar donde otros no se atreven."
+  },
+  {
+   "id": "como-nacio-el-arcoiris-de-los-andes",
+   "idea": "cue-mito",
+   "titulo": "Cómo nació el arcoíris de los Andes",
+   "tema": "origen del arcoíris",
+   "descripcion": "Cuento original de origen: la lluvia y el sol dejan de pelear por las chacras y aparece el arcoíris",
+   "claves": "arcoíris lluvia sol chacras colores cooperación Andes origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "pastel",
+   "musica": "epico",
+   "partes": [
+    [
+     "Cuentan que una vez la lluvia y el sol se pelearon por quién era más importante para las chacras.",
+     "lluvia"
+    ],
+    [
+     "La lluvia decía: «Sin mí, nada crece». El sol respondía: «Sin mí, nada madura».",
+     "carita"
+    ],
+    [
+     "Las plantas, cansadas de la pelea, les pidieron que trabajaran juntos aunque fuera un rato.",
+     "bosque"
+    ],
+    [
+     "Cuando la lluvia cayó mientras el sol brillaba, en el cielo apareció un puente de siete colores.",
+     "rayos"
+    ],
+    [
+     "Desde entonces, cada arcoíris recuerda que la lluvia y el sol se dieron la mano por el bien de todos.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Cuando dejamos de competir, aparecen cosas hermosas."
+  },
+  {
+   "id": "por-que-silba-el-cuy",
+   "idea": "cue-mito",
+   "titulo": "Por qué silba el cuy",
+   "tema": "silbido del cuy",
+   "descripcion": "Cuento original de origen: un cuy callado encuentra su silbido para avisar que el fogón de la casa se apagaba",
+   "claves": "cuy silbido fogón casa andina guardián hogar origen cuento original mito de cómo nació mitología las cosas",
+   "paleta": "oro",
+   "musica": "andino",
+   "partes": [
+    [
+     "Cuentan que al principio el cuy era muy callado y vivía escondido en los rincones de las casas andinas.",
+     "papel"
+    ],
+    [
+     "Una noche fría, la familia dormía y el fogón empezó a apagarse poco a poco.",
+     "estrellas"
+    ],
+    [
+     "El cuy quiso avisar, pero no sabía hablar ni ladrar. Entonces sopló con todas sus fuerzas: ¡fiu, fiu!",
+     "carita"
+    ],
+    [
+     "La abuela despertó, avivó el fogón y la casa volvió a llenarse de calor.",
+     "rayos"
+    ],
+    [
+     "Desde entonces los cuyes silban cuando algo cambia en la casa, como pequeños guardianes del hogar.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Hasta el más callado puede cuidar a los demás."
+  }
+ ]
+}

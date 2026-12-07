@@ -1,0 +1,292 @@
+/* Estudio local — plantilla genérica de Backlot Local (GSAP + p5 + three.js, todo copiado en assets/lib).
+   Se incrusta en index.html, así que las rutas url() son relativas a la raíz del workspace.
+   Los colores llegan del plan como variables en #root (--fondo, --fondo2, --tinta, --suave, --acento, --acento2, --claro).
+   --u es el 1 % del lado corto del cuadro: 10,8 px en 1080×1920 y en 1920×1080. */
+
+@font-face { font-family: "JMD Archivo"; src: url("assets/fonts/ArchivoBlack-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "JMD Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "JMD Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { margin: 0; overflow: hidden; background: #000; }
+
+#root {
+  --u: 10.8px;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: "JMD Inter", sans-serif;
+  color: var(--tinta);
+  background: var(--fondo);
+}
+
+/* ── Capas fijas ─────────────────────────────────────────────── */
+.est-fondo {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(165deg, var(--fondo) 0%, var(--fondo2) 100%);
+}
+.est-lienzo { position: absolute; left: 0; top: 0; z-index: 1; }
+.est-lienzo canvas { display: block; }
+.est-tres { position: absolute; left: 0; top: 0; z-index: 2; width: 100%; height: 100%; display: block; }
+
+.est-marca {
+  position: absolute;
+  z-index: 6;
+  top: calc(var(--u) * 4);
+  left: calc(var(--u) * 5);
+  right: calc(var(--u) * 5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  font-size: calc(var(--u) * 2.4);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--suave);
+}
+.est-marca b { color: var(--acento); }
+
+.est-barra {
+  position: absolute;
+  z-index: 6;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(var(--u) * 0.7);
+  background: color-mix(in srgb, var(--tinta) 12%, transparent);
+}
+.est-barra-relleno {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--acento);
+  transform-origin: 0% 50%;
+}
+
+/* ── Escenas ─────────────────────────────────────────────────── */
+.escena {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: calc(var(--u) * 12) calc(var(--u) * 7);
+}
+.escena.abajo { justify-content: flex-end; padding-bottom: calc(var(--u) * 10); }
+.escena.arriba { justify-content: flex-start; padding-top: calc(var(--u) * 14); }
+.est--horizontal .escena { padding-left: calc(var(--u) * 14); padding-right: calc(var(--u) * 14); }
+.escena.lado { align-items: flex-start; text-align: left; }
+.escena.lado .bloque { max-width: 46%; }
+
+.bloque { display: block; width: 100%; max-width: calc(var(--u) * 150); }
+.panel {
+  display: block;
+  width: 100%;
+  padding: calc(var(--u) * 4) calc(var(--u) * 5);
+  border-radius: calc(var(--u) * 3);
+  background: color-mix(in srgb, var(--fondo) 82%, transparent);
+  box-shadow: 0 calc(var(--u) * 2) calc(var(--u) * 6) rgba(0, 0, 0, 0.25);
+}
+
+.kicker {
+  display: block;
+  font-weight: 700;
+  font-size: calc(var(--u) * 2.6);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--acento);
+  margin-bottom: calc(var(--u) * 2.4);
+}
+.titulo {
+  display: block;
+  font-family: "JMD Archivo", sans-serif;
+  font-weight: 400;
+  font-size: calc(var(--u) * 8.4);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  color: var(--tinta);
+  overflow-wrap: break-word;
+}
+.titulo.mediano { font-size: calc(var(--u) * 6.4); }
+.titulo.chico { font-size: calc(var(--u) * 4.8); }
+.titulo b, .texto b, .linea b { color: var(--acento); font-weight: inherit; }
+.texto {
+  display: block;
+  margin-top: calc(var(--u) * 2.6);
+  font-size: calc(var(--u) * 3.4);
+  line-height: 1.32;
+  color: var(--suave);
+}
+.pal, .le { display: inline-block; }
+
+.num {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: calc(var(--u) * 11);
+  height: calc(var(--u) * 11);
+  margin: 0 auto calc(var(--u) * 3);
+  border-radius: 50%;
+  background: var(--acento);
+  color: var(--claro);
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 6);
+}
+.puesto {
+  display: block;
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 22);
+  line-height: 0.9;
+  color: var(--acento);
+}
+
+/* Letra de canción: el relleno avanza con --k (GSAP la anima). */
+.letra { display: flex; flex-direction: column; gap: calc(var(--u) * 2.4); width: 100%; }
+.linea {
+  display: block;
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 5.6);
+  line-height: 1.12;
+  --k: 0%;
+  color: transparent;
+  background-image: linear-gradient(90deg, var(--acento) 0, var(--acento) var(--k), color-mix(in srgb, var(--tinta) 40%, transparent) var(--k));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.linea.coro { font-size: calc(var(--u) * 6.6); }
+
+/* Diálogo de novela */
+.dialogo { display: block; width: 100%; text-align: left; }
+.dialogo.der { text-align: right; }
+.nombre {
+  display: inline-block;
+  padding: calc(var(--u) * 0.9) calc(var(--u) * 2.6);
+  border-radius: calc(var(--u) * 1.2);
+  background: var(--acento);
+  color: var(--claro);
+  font-weight: 700;
+  font-size: calc(var(--u) * 2.8);
+  letter-spacing: 0.04em;
+}
+.globo {
+  display: block;
+  margin-top: calc(var(--u) * 1.4);
+  padding: calc(var(--u) * 3.2) calc(var(--u) * 4);
+  border-radius: calc(var(--u) * 2.6);
+  background: color-mix(in srgb, var(--fondo) 88%, transparent);
+  border: calc(var(--u) * 0.35) solid color-mix(in srgb, var(--acento) 55%, transparent);
+  font-size: calc(var(--u) * 3.8);
+  line-height: 1.34;
+  color: var(--tinta);
+  text-align: left;
+  min-height: calc(var(--u) * 12);
+}
+.lugar {
+  display: block;
+  margin-bottom: calc(var(--u) * 3);
+  font-weight: 700;
+  font-size: calc(var(--u) * 2.4);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--suave);
+}
+
+/* Preguntas */
+.opciones { display: grid; grid-template-columns: 1fr; gap: calc(var(--u) * 2); width: 100%; margin-top: calc(var(--u) * 4); }
+.est--horizontal .opciones { grid-template-columns: 1fr 1fr; }
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--u) * 2);
+  padding: calc(var(--u) * 2.4) calc(var(--u) * 3);
+  border-radius: calc(var(--u) * 2);
+  background: color-mix(in srgb, var(--fondo) 86%, transparent);
+  border: calc(var(--u) * 0.3) solid color-mix(in srgb, var(--tinta) 18%, transparent);
+  font-size: calc(var(--u) * 3.4);
+  font-weight: 700;
+  color: var(--tinta);
+  text-align: left;
+}
+.opcion i {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: none;
+  width: calc(var(--u) * 6);
+  height: calc(var(--u) * 6);
+  border-radius: 50%;
+  background: var(--acento2);
+  color: var(--claro);
+  font-style: normal;
+}
+
+/* Cuenta regresiva y palabra oculta */
+.cuenta {
+  display: block;
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 16);
+  line-height: 1;
+  color: var(--acento);
+}
+.palabra {
+  display: inline-block;
+  margin-top: calc(var(--u) * 3);
+  padding: calc(var(--u) * 2) calc(var(--u) * 5);
+  border-radius: calc(var(--u) * 2);
+  background: var(--acento);
+  color: var(--claro);
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 7);
+}
+
+/* Cifras y citas */
+.cifra {
+  display: block;
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 17);
+  line-height: 1;
+  color: var(--acento);
+  font-variant-numeric: tabular-nums;
+}
+.cita {
+  display: block;
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 6);
+  line-height: 1.14;
+  color: var(--tinta);
+}
+.comillas {
+  display: block;
+  font-family: "JMD Archivo", sans-serif;
+  font-size: calc(var(--u) * 16);
+  line-height: 0.6;
+  color: var(--acento);
+}
+.autor { display: block; margin-top: calc(var(--u) * 3); font-weight: 700; font-size: calc(var(--u) * 3); color: var(--suave); }
+
+.url {
+  display: inline-block;
+  margin-top: calc(var(--u) * 4);
+  padding: calc(var(--u) * 1.6) calc(var(--u) * 4);
+  border-radius: calc(var(--u) * 6);
+  background: var(--tinta);
+  color: var(--fondo);
+  font-weight: 700;
+  font-size: calc(var(--u) * 3.2);
+}
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: calc(var(--u) * 1.4); margin-top: calc(var(--u) * 3.4); }
+.chip {
+  display: inline-block;
+  padding: calc(var(--u) * 1) calc(var(--u) * 2.4);
+  border-radius: calc(var(--u) * 4);
+  background: color-mix(in srgb, var(--acento) 16%, transparent);
+  color: var(--tinta);
+  font-weight: 700;
+  font-size: calc(var(--u) * 2.6);
+}
+.precio-antes { display: block; font-size: calc(var(--u) * 4); color: var(--suave); text-decoration: line-through; }

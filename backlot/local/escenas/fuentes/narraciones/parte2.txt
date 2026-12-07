@@ -1,0 +1,204 @@
+@ saludar *
+{Actor} saluda con la mano {por_lugar} {momento}. | Un gesto sencillo que llega lejos. | Saludar es la forma más corta de decir: aquí estoy.
+{Actor} levanta la mano y saluda {por_lugar} {momento}. | Alrededor, {lugar} parece responder con alegría. | Un saludo a tiempo alegra cualquier jornada.
+Desde lejos, {actor} saluda {por_lugar} {momento}. | La mano se mueve de un lado a otro con cariño. | Nadie se siente lejos cuando alguien saluda.
+{Actor} saluda feliz {por_lugar} {momento}. | El gesto es pequeño, pero la sonrisa es grande. | Así empiezan los buenos encuentros.
+
+@ saludar calle
+{Actor} saluda desde la vereda {momento}. | Los edificios, el semáforo y las tiendas completan la escena. | En la cuadra todos se conocen.
+{Actor} saluda en una esquina de la calle {momento}. | Las ventanas de los edificios parecen devolver el saludo. | La ciudad es más amable con un gesto así.
+En la calle saluda {un_actor} {momento}. | Los postes de luz y las fachadas acompañan el gesto. | Un hola en la calle vale mucho.
+
+@ saludar parque
+{Actor} saluda desde el parque {momento}. | Detrás hay árboles altos y una banca de madera. | Los parques son lugares para encontrarse.
+{Actor} saluda junto a la pileta del parque {momento}. | El pasto está verde y los senderos invitan a pasear. | Un saludo en el parque sabe a domingo en familia.
+En el parque saluda {un_actor} {momento}. | Las hojas de los árboles se mueven como si saludaran también. | Qué bonito es empezar con un hola.
+
+@ saludar plaza
+{Actor} saluda desde la plaza {momento}. | La pileta, los faroles y las bancas rodean el lugar. | La plaza es el punto de encuentro de todos.
+{Actor} saluda frente a los portales de la plaza {momento}. | Las palomas caminan entre los adoquines. | En el centro del pueblo nadie pasa sin saludar.
+En la plaza saluda {un_actor} {momento}. | Los balcones de madera se asoman sobre los jardines. | Un saludo en la plaza suena a bienvenida.
+
+@ saludar playa
+{Actor} saluda desde la orilla {momento}. | Las olas llegan una tras otra sobre la arena. | El mar parece devolver el saludo.
+{Actor} saluda en la playa {momento}. | Detrás, la espuma blanca y el malecón a lo lejos. | Un hola junto al mar se siente más fresco.
+Sobre la arena saluda {un_actor} {momento}. | Las gaviotas pasan y el horizonte se ve enorme. | La playa siempre recibe con los brazos abiertos.
+
+@ saludar campo
+{Actor} saluda desde el campo {momento}. | Atrás se ven los sembríos y un cerco de piedra. | En el campo los saludos se dan de lejos y con cariño.
+{Actor} saluda junto a la chacra {momento}. | El maizal se mece y una casita de adobe espera. | La gente del campo saluda con todo el corazón.
+En medio del campo saluda {un_actor} {momento}. | El pasto se extiende hasta los cerros lejanos. | Un gesto amable recorre todo el valle.
+
+@ saludar montana
+{Actor} saluda desde lo alto de la montaña {momento}. | Abajo se ven las quebradas y arriba los picos nevados. | Desde la cima, el saludo llega a todo el valle.
+{Actor} saluda en la puna {momento}. | El ichu cubre la ladera y el frío se siente en el aire. | Cuesta subir, pero la vista lo vale todo.
+En la montaña saluda {un_actor} {momento}. | Las cumbres se alinean a lo lejos, una tras otra. | Desde arriba, todo se ve más claro.
+
+@ saludar estadio
+{Actor} saluda desde la cancha del estadio {momento}. | Las tribunas rodean el césped de punta a punta. | Un saludo así se siente como el de un campeón.
+{Actor} saluda a la tribuna {momento}. | Las graderías se elevan y los arcos esperan en cada lado. | El estadio guarda los mejores recuerdos.
+En el estadio saluda {un_actor} {momento}. | El césped está parejo y las líneas blancas bien marcadas. | Cada saludo en la cancha suena a fiesta.
+
+@ saludar espacio
+{Actor} saluda desde el espacio. | Atrás brillan las estrellas y la Tierra se ve azul. | Un saludo que viaja de vuelta a casa.
+{Actor} saluda desde la superficie de un planeta. | Muy lejos, la Tierra gira despacio entre las estrellas. | Aunque esté lejos, el cariño llega.
+{Actor} levanta la mano en medio del espacio. | No hay arriba ni abajo, solo estrellas por todos lados. | Hola desde el lugar más lejano de todos.
+
+@ saludar nieve
+{Actor} saluda desde la nieve {momento}. | Todo alrededor está cubierto de blanco. | Un saludo cálido en medio del frío.
+{Actor} saluda en el campo nevado {momento}. | Las huellas en la nieve marcan el camino recorrido. | El frío no puede con un buen gesto.
+Sobre la nieve saluda {un_actor} {momento}. | Los copos cubren el suelo y el aire está helado. | Hasta el invierno sonríe con un saludo.
+
+@ esperar *
+{Actor} espera con calma {por_lugar} {momento}. | No hay prisa: el tiempo pasa despacio. | Saber esperar también es un arte.
+{Actor} se detiene y espera {por_lugar} {momento}. | Alrededor, el mundo sigue su ritmo de siempre. | Las cosas buenas llegan a su hora.
+{Actor} aguarda {por_lugar} {momento}. | Todo alrededor se mueve, mientras el momento se estira. | Una pausa también es parte del viaje.
+Con paciencia, {actor} espera {por_lugar} {momento}. | El paisaje se queda quieto, como si esperara también. | Lo que vale la pena merece una espera.
+
+@ esperar carretera
+{Actor} espera a un lado de la carretera {momento}. | Los postes se alinean y los cerros asoman al fondo. | Pronto el camino seguirá.
+{Actor} se detiene en la berma de la carretera {momento}. | La pista dibuja una curva y se esconde entre los cerros. | Toda ruta tiene sus pausas.
+Junto a la carretera espera {un_actor} {momento}. | Un letrero marca los kilómetros que faltan. | El viaje continúa cuando llega su momento.
+
+@ esperar calle
+{Actor} espera en la esquina {momento}. | El semáforo está en rojo y los edificios dan a la calle. | En la ciudad, esperar el verde es parte del camino.
+{Actor} espera junto a la vereda {momento}. | Las fachadas, los postes y las ventanas rodean la escena. | Cada calle tiene su pausa.
+En la calle espera {un_actor} {momento}. | El semáforo cambia de color, una y otra vez. | La paciencia también se aprende en la ciudad.
+
+@ esperar parque
+{Actor} espera junto a una banca del parque {momento}. | Los árboles se mecen y el pasto está fresco. | Esperar en el parque es casi descansar.
+{Actor} espera bajo un árbol del parque {momento}. | Los senderos se cruzan y la pileta suena cerca. | Un buen lugar para que el tiempo pase.
+En el parque espera {un_actor} {momento}. | Las hojas caen despacio sobre el pasto. | La calma del parque hace corta cualquier espera.
+
+@ esperar plaza
+{Actor} espera en la plaza {momento}. | La pileta suena y las palomas caminan sin apuro. | En la plaza siempre alguien llega.
+{Actor} espera frente a la pileta {momento}. | Los faroles y los balcones rodean el lugar. | Un punto de encuentro hecho para esperar.
+En una esquina de la plaza espera {un_actor} {momento}. | Los adoquines y las bancas cuentan historias de encuentros. | La espera se hace corta en un lugar así.
+
+@ esperar campo
+{Actor} espera en medio del campo {momento}. | El pasto se mueve y los sembríos se extienden. | En el campo el tiempo va a su propio paso.
+{Actor} espera junto a un cerco de piedra {momento}. | La chacra está verde y los cerros se ven cerca. | La paciencia del campo da buenos frutos.
+En la chacra espera {un_actor} {momento}. | Un eucalipto alto y una casita de adobe completan el cuadro. | Todo crece a su tiempo.
+
+@ esperar playa
+{Actor} espera en la orilla {momento}. | Las olas van y vienen sin cansarse. | El mar enseña a esperar con calma.
+{Actor} espera sobre la arena de la playa {momento}. | La espuma se acerca y luego se aleja. | Cada ola trae algo nuevo.
+En la playa espera {un_actor} {momento}. | El malecón queda atrás y el horizonte está quieto. | Una espera frente al mar nunca es larga.
+
+@ esperar montana
+{Actor} espera en un mirador de la montaña {momento}. | Las cumbres se ven cerca y el frío se siente en la piel. | Arriba, la paciencia tiene la mejor vista.
+{Actor} se detiene en la puna y espera {momento}. | El ichu se mueve y las nubes pasan bajito. | La montaña no tiene apuro.
+En la montaña espera {un_actor} {momento}. | Las quebradas se abren abajo y los nevados se alzan al fondo. | Una pausa en la altura vale oro.
+
+@ esperar desierto
+{Actor} espera en medio del desierto {momento}. | Las dunas se extienden hasta el horizonte. | En el desierto, la calma es enorme.
+{Actor} se detiene entre las dunas {momento}. | El viento mueve la arena despacito. | Hasta la arena sabe esperar.
+En el desierto espera {un_actor} {momento}. | Un huarango y unas piedras son toda la compañía. | Lo simple también es hermoso.
+
+@ esperar nieve
+{Actor} espera en la nieve {momento}. | Los copos cubren la tierra y el paisaje calla. | El frío pasa, la calma queda.
+{Actor} se detiene sobre la nieve {momento}. | Las huellas quedan quietas en el manto blanco. | Una pausa blanca y silenciosa.
+En el paisaje nevado espera {un_actor} {momento}. | La escarcha cubre todo y el aire es frío. | Hasta el invierno tiene su encanto.
+
+@ esperar estadio
+{Actor} espera en la cancha del estadio {momento}. | Las tribunas están en calma y el césped aguarda el partido. | Antes de la fiesta, siempre hay una pausa.
+{Actor} espera junto a la tribuna {momento}. | Las graderías vacías y los arcos quietos rodean la cancha. | Pronto empezará algo grande.
+En el estadio espera {un_actor} {momento}. | Las líneas blancas están recién pintadas sobre el césped. | La espera antes del partido también emociona.
+
+@ dormir *
+{Actor} duerme {por_lugar} {momento}. | Todo alrededor baja la voz. | Un buen descanso devuelve las fuerzas.
+{Actor} se echa a descansar {por_lugar} {momento}. | Respira despacio y cierra los ojos. | Hay momentos que piden calma.
+{Actor} duerme en paz {por_lugar} {momento}. | El mundo sigue, pero aquí nada tiene prisa. | Dormir bien es un regalo.
+Muy en calma, {actor} se queda a dormir {por_lugar} {momento}. | La respiración es lenta y el lugar se siente seguro. | Que el descanso traiga buenos sueños.
+
+@ dormir parque
+{Actor} duerme bajo un árbol del parque {momento}. | Las hojas se mueven arriba y el pasto está suave. | Una siesta en el parque es un pequeño lujo.
+{Actor} descansa sobre el pasto del parque {momento}. | Las bancas y los senderos están en calma. | El parque cuida a quien descansa.
+En el parque duerme {un_actor} {momento}. | Los árboles se mecen como una canción de cuna. | Nada como dormir rodeado de verde.
+
+@ dormir campo
+{Actor} duerme sobre el pasto del campo {momento}. | Los sembríos se mecen y el aire huele a tierra. | En el campo se duerme profundo.
+{Actor} descansa junto a un cerco de piedra {momento}. | La chacra está en silencio y los cerros se ven a lo lejos. | El campo invita a cerrar los ojos un rato.
+En la chacra duerme {un_actor} {momento}. | Un eucalipto se mece y el riachuelo suena despacito. | Así se descansa después de una buena jornada.
+
+@ dormir playa
+{Actor} duerme sobre la arena de la playa {momento}. | Las olas suenan suaves, como una canción. | El mar arrulla a quien descansa en su orilla.
+{Actor} descansa cerca de la orilla {momento}. | La espuma va y viene, sin hacer ruido. | Una siesta junto al mar renueva todo.
+En la playa duerme {un_actor} {momento}. | El rumor de las olas llena el aire. | Pocas cosas relajan tanto como el sonido del mar.
+
+@ dormir montana
+{Actor} duerme en una ladera de la montaña {momento}. | El ichu abriga el suelo y las cumbres están en calma. | En la altura, el descanso es profundo.
+{Actor} descansa entre las piedras de la puna {momento}. | El aire es frío y las nubes pasan muy cerca. | La montaña también sabe hacer silencio.
+En la montaña duerme {un_actor} {momento}. | Los picos nevados rodean el valle en silencio. | Arriba, hasta el sueño respira aire limpio.
+
+@ dormir selva
+{Actor} duerme bajo las hojas grandes de la selva {momento}. | La humedad envuelve todo y las aves cantan bajito. | La selva también tiene sus horas de calma.
+{Actor} descansa entre las raíces de un árbol de la selva {momento}. | Alrededor hay mil tonos de verde y el aire es tibio. | El canto de los grillos acompaña el descanso.
+En la selva duerme {un_actor} {momento}. | Las lianas cuelgan quietas y un ave canta a lo lejos. | El verde arrulla a quien descansa.
+
+@ dormir plaza
+{Actor} duerme junto a una banca de la plaza {momento}. | La pileta suena despacio y los faroles están quietos. | Hasta en el centro del pueblo hay rincones de paz.
+{Actor} descansa sobre el pasto de la plaza {momento}. | Las palomas caminan cerca sin hacer ruido. | Un descanso corto en medio del ir y venir.
+En la plaza duerme {un_actor} {momento}. | Los balcones y los portales guardan silencio. | La plaza sabe cuidar los sueños pequeños.
+
+@ comer *
+{Actor} come con calma {por_lugar} {momento}. | Cada bocado se disfruta sin prisa. | Comer con calma es cuidarse.
+{Actor} se detiene a comer {por_lugar} {momento}. | Baja la cabeza y saborea lo que encuentra. | Un buen descanso empieza con un buen bocado.
+{Actor} disfruta su comida {por_lugar} {momento}. | Alrededor, {lugar} está en paz. | La mesa más bonita es la que está al aire libre.
+Despacito, {actor} come {por_lugar} {momento}. | No hay apuro: el lugar invita a quedarse. | Compartir el lugar y el momento es un regalo.
+
+@ comer campo
+{Actor} come en medio del campo {momento}. | El pasto es tierno y la chacra se extiende verde. | En el campo nunca falta qué comer.
+{Actor} se detiene a comer junto a los sembríos {momento}. | Un cerco de piedra y unos eucaliptos rodean la escena. | La tierra buena siempre da.
+En la chacra come {un_actor} {momento}. | El maizal se mece y el riachuelo corre cerca. | Lo sencillo del campo sabe a gloria.
+
+@ comer parque
+{Actor} come junto a una banca del parque {momento}. | Los árboles dan un techo verde y el pasto rodea todo. | Un picnic en el parque siempre cae bien.
+{Actor} come sobre el pasto del parque {momento}. | Hay senderos, flores y una pileta cerca. | Comer al aire libre sabe mejor.
+En el parque come {un_actor} {momento}. | Unas hojas secas giran en el sendero. | El parque es un buen comedor para todos.
+
+@ comer montana
+{Actor} come en una ladera de la montaña {momento}. | El ichu crece entre las piedras y el aire es frío. | En la puna, cada bocado da fuerzas.
+{Actor} se detiene a comer en la puna {momento}. | Alrededor se alzan las cumbres nevadas. | Comer en la altura es un descanso con vista.
+En la montaña come {un_actor} {momento}. | Las quebradas bajan verdes y el frío se siente. | La sierra siempre comparte lo que tiene.
+
+@ comer playa
+{Actor} come sobre la arena de la playa {momento}. | Las olas llegan cerca y las gaviotas pasan. | Comer junto al mar es una fiesta sencilla.
+{Actor} se detiene a comer cerca de la orilla {momento}. | La espuma blanca dibuja líneas en la arena. | El mar pone la música de la comida.
+En la playa come {un_actor} {momento}. | El malecón queda atrás y el horizonte se ve infinito. | Un bocado con vista al mar sabe distinto.
+
+@ comer selva
+{Actor} come entre las plantas de la selva {momento}. | Las hojas grandes y la humedad lo envuelven todo. | La selva es una despensa enorme.
+{Actor} se detiene a comer bajo los árboles de la selva {momento}. | Las aves cantan arriba y el verde está por todas partes. | En la selva, la comida crece en cada rama.
+En la selva come {un_actor} {momento}. | Hay frutas en las ramas y el aire está húmedo. | La naturaleza siempre pone la mesa.
+
+@ comer plaza
+{Actor} come en una banca de la plaza {momento}. | Las palomas se acercan curiosas. | Un descanso en la plaza sabe a pueblo.
+{Actor} come junto a la pileta {momento}. | Los faroles y los jardines rodean el lugar. | Comer en la plaza es parte de la vida del pueblo.
+En la plaza come {un_actor} {momento}. | Los balcones de madera dan al centro del pueblo. | Lo rico se disfruta mejor con calma.
+
+@ nadar *
+{Actor} nada en {lugar} {momento}. | El agua se abre a su paso en pequeñas ondas. | Nadar es dejarse llevar sin dejar de avanzar.
+{Actor} se desliza por el agua {momento}. | Cada movimiento deja una estela que se borra despacio. | El agua siempre abraza a quien la visita.
+{Actor} nada con calma en {lugar} {momento}. | Las ondas suben y bajan alrededor. | En el agua todo se mueve más suave.
+Ahí va {un_actor}, nadando en {lugar} {momento}. | La superficie se arruga con cada movimiento. | Qué bonito es avanzar al ritmo del agua.
+
+@ nadar mar
+{Actor} nada en el mar {momento}. | Las olas suben y bajan, y el horizonte se ve lejano. | El mar es grande, y hay espacio para todos.
+{Actor} nada mar adentro {momento}. | La espuma blanca corona cada ola. | Nadar en el mar es sentirse parte de algo enorme.
+Entre las olas nada {un_actor} {momento}. | Unas gaviotas pasan y la costa se ve a lo lejos. | El agua salada acompaña cada movimiento.
+
+@ nadar rio
+{Actor} nada en el río {momento}. | La corriente baja suave entre las piedras. | El río sabe a dónde va, y lo dice cantando.
+{Actor} nada cerca de la orilla del río {momento}. | Las cañas se mueven y el agua suena al pasar. | Siguiendo el río se llega lejos.
+En el río nada {un_actor} {momento}. | Un puente colgante cruza de lado a lado sobre el agua. | El agua dulce trae frescura y vida.
+
+@ nadar lago
+{Actor} nada en el lago {momento}. | El agua está quieta y refleja todo lo que la rodea. | Un lago en calma invita a nadar sin prisa.
+{Actor} nada entre los totorales del lago {momento}. | Los juncos se mecen y unas islas flotan a lo lejos. | El lago guarda la calma de las alturas.
+En el lago nada {un_actor} {momento}. | Las ondas se abren en círculos sobre el agua. | La quietud del lago se rompe con suavidad.
+
+@ nadar playa
+{Actor} nada cerca de la orilla de la playa {momento}. | Las olas rompen suave y la arena se ve muy cerca. | Un chapuzón en la playa lo arregla todo.
+{Actor} nada entre las olas de la playa {momento}. | La espuma sube y baja junto a la orilla. | El mar recibe con un abrazo fresco.
+Junto a la playa nada {un_actor} {momento}. | Detrás se ven la arena, el malecón y las gaviotas. | Nadar cerca de la orilla es puro disfrute.

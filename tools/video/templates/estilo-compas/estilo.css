@@ -1,0 +1,36 @@
+/* «Al compás»: triángulos blanco, negro y rojo que cortan en el pulso (formato sna). Letra condensada en mayúsculas,
+   rótulos monoespaciados con medidas reales del triángulo. El texto va en «difference» sobre el triángulo interior. */
+.estilo-compas { background: #000; }
+.estilo-compas .beat { background: transparent; }
+.estilo-compas .b-fondo { background: var(--fondo, #000); }
+.estilo-compas .b-cuerpo { justify-content: center; align-items: center; text-align: center; gap: calc(var(--u) * 2.6);
+  padding: calc(var(--u) * 9) calc(var(--u) * 7); color: #fff; mix-blend-mode: difference; }
+.estilo-compas .rojo .b-cuerpo { mix-blend-mode: normal; color: #000; }
+.estilo-compas .b-kicker { font: 700 calc(var(--u) * 3) / 1 "BL Mono", monospace; letter-spacing: .3em; text-transform: uppercase; }
+.estilo-compas .b-titulo, .estilo-compas .b-lista.grande { width: 100%; display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 1.2); }
+.estilo-compas .ln { font-family: "BL Anton", sans-serif; font-weight: 400; line-height: .9; letter-spacing: .01em; text-transform: uppercase;
+  white-space: nowrap; }
+.estilo-compas .b-texto { max-width: 92%; font: 700 calc(var(--u) * 3.6) / 1.35 "BL Mono", monospace; letter-spacing: .02em; }
+.estilo-compas .b-texto.relato { font-size: calc(var(--u) * 4.4); line-height: 1.3; text-transform: uppercase; }
+.estilo-compas .b-lista.opciones { display: flex; flex-direction: column; gap: calc(var(--u) * 1.6); width: 88%; }
+.estilo-compas .b-lista.opciones li { padding: calc(var(--u) * 1.6) calc(var(--u) * 2.4); border: calc(var(--u) * .45) solid currentColor;
+  font: 700 calc(var(--u) * 3.6) / 1.15 "BL Mono", monospace; text-align: left; }
+.estilo-compas .b-lista.opciones li.marcada { background: currentColor; }
+.estilo-compas .b-lista.opciones li.marcada span { color: #000; mix-blend-mode: normal; }
+.estilo-compas .rojo .b-lista.opciones li.marcada span { color: #e10600; }
+.estilo-compas .b-cifra, .estilo-compas .b-cuenta { font: 400 calc(var(--u) * 26) / .9 "BL Anton", sans-serif; }
+.estilo-compas .b-dialogo { display: flex; flex-direction: column; gap: calc(var(--u) * 3); width: 100%; }
+.estilo-compas .b-linea { display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 1); }
+.estilo-compas .b-quien { font: 700 calc(var(--u) * 2.6) / 1 "BL Mono", monospace; letter-spacing: .28em; text-transform: uppercase;
+  padding: calc(var(--u) * .8) calc(var(--u) * 1.6); border: calc(var(--u) * .35) solid currentColor; }
+.estilo-compas .b-dicho { font: 400 calc(var(--u) * 6.4) / 1 "BL Anton", sans-serif; text-transform: uppercase; }
+.estilo-compas .b-contacto { display: flex; flex-direction: column; align-items: center; gap: calc(var(--u) * 2.4); }
+.estilo-compas .b-contacto ul { list-style: none; display: flex; flex-direction: column; gap: calc(var(--u) * 1.4);
+  font: 700 calc(var(--u) * 3.6) / 1.1 "BL Mono", monospace; }
+.estilo-compas .b-contacto small { display: block; font-size: .55em; letter-spacing: .3em; opacity: .8; text-transform: uppercase; }
+.estilo-compas .b-qr { background: #fff; padding: calc(var(--u) * 1.6); border: calc(var(--u) * .8) solid #000; mix-blend-mode: normal;
+  width: calc(var(--u) * 34); }
+.estilo-compas .b-url { font: 700 calc(var(--u) * 3.4) / 1 "BL Mono", monospace; }
+.estilo-compas .b-logo { background: #fff; padding: calc(var(--u) * 2.4); mix-blend-mode: normal; max-width: 70%; }
+.estilo-compas .b-logo img { max-height: calc(var(--u) * 22); width: auto; }
+.estilo-compas.fmt-horizontal .b-cuerpo { padding: calc(var(--u) * 7) calc(var(--u) * 16); }

@@ -1,0 +1,218 @@
+@ caminar *
+{Actor} camina {por_lugar} {momento}. | Un paso y luego otro, sin ninguna prisa. | Así, de a poquito, se recorre el mundo.
+{Actor} avanza a paso tranquilo {por_lugar} {momento}. | Alrededor, {lugar} se mueve al ritmo de sus pasos. | Caminar también es una forma de mirar.
+Ahí va {un_actor}, caminando {por_lugar} {momento}. | El aire se siente limpio y el camino sigue adelante. | No hay apuro cuando el paseo es bonito.
+{Actor} sale a dar un paseo {por_lugar} {momento}. | Mira a un lado, mira al otro y sigue andando. | Cada rincón tiene algo nuevo que enseñar.
+
+@ caminar carretera
+{Actor} camina por el borde de la carretera {momento}. | Los postes pasan uno a uno y los cerros se ven a lo lejos. | El camino es largo, pero cada paso acerca.
+Por la berma de la carretera camina {un_actor} {momento}. | La pista se pierde en una curva entre los cerros. | Hay caminos que se disfrutan mejor sin prisa.
+{Actor} avanza a pie junto a la carretera {momento}. | Un letrero de kilómetro queda atrás y aparece otra curva. | Lejos o cerca, todo se alcanza caminando.
+
+@ caminar calle
+{Actor} camina por la vereda {momento}. | Los edificios se alinean y el semáforo cambia de color. | La ciudad también tiene su ritmo de paseo.
+{Actor} recorre la calle a paso sereno {momento}. | Pasa frente a ventanas, balcones y una bodega de esquina. | Cada cuadra guarda una pequeña historia.
+Por la calle camina {un_actor} {momento}. | Los postes de luz marcan el camino de esquina a esquina. | Hasta la cuadra más conocida se ve distinta al andar.
+
+@ caminar parque
+{Actor} pasea entre los árboles del parque {momento}. | Las bancas esperan y el pasto se ve muy verde. | Un parque siempre invita a dar una vuelta más.
+{Actor} camina por el sendero del parque {momento}. | A los lados hay jardines, una pileta y bancas de madera. | Qué bonito es caminar donde todo respira.
+{Actor} da su paseo por el parque {momento}. | Las hojas se mueven arriba y las bancas descansan abajo. | Los mejores paseos son los de siempre.
+
+@ caminar plaza
+{Actor} camina alrededor de la pileta de la plaza {momento}. | Las palomas se apartan y los faroles miran en silencio. | En la plaza el tiempo parece ir más despacio.
+{Actor} recorre la plaza paso a paso {momento}. | Los adoquines guardan el eco de muchas caminatas. | Toda la ciudad se encuentra en este lugar.
+Por la plaza camina {un_actor} {momento}. | Hay bancas, jardines y balcones de madera alrededor. | Un lugar de encuentro para quien pasa con calma.
+
+@ caminar campo
+{Actor} camina por el campo {momento}. | Los sembríos se extienden y un cerco de piedra marca el camino. | En la chacra cada paso huele a tierra buena.
+{Actor} avanza entre el pasto alto del campo {momento}. | A lo lejos se ven una casita de adobe y unos eucaliptos. | El campo enseña a caminar sin reloj.
+Por el borde de la chacra camina {un_actor} {momento}. | El maizal se mece y un riachuelo corre al costado. | Hay paz en los caminos de tierra.
+
+@ caminar playa
+{Actor} camina por la orilla de la playa {momento}. | Las olas llegan, mojan la arena y se vuelven al mar. | Las huellas se borran, pero el paseo queda.
+{Actor} pasea por la arena {momento}. | Hay conchitas en la orilla y espuma blanca entre las olas. | El mar siempre acompaña a quien camina a su lado.
+Por la playa camina {un_actor} {momento}. | El malecón queda atrás y la orilla se estira sin fin. | Caminar junto al mar es conversar sin palabras.
+
+@ caminar montana
+{Actor} camina por la montaña {momento}. | Las cumbres se asoman y el aire de la puna es frío. | Arriba, cada paso se siente más cerca del cielo.
+{Actor} sube por un sendero de la montaña {momento}. | El ichu se mece entre las piedras y al fondo hay picos nevados. | Paso firme, respiración tranquila y una vista enorme.
+Por la puna camina {un_actor} {momento}. | Los cerros se doblan uno detrás de otro y el frío se siente. | La montaña premia a quien va sin apuro.
+
+@ caminar desierto
+{Actor} camina entre las dunas del desierto {momento}. | La arena forma ondas que el viento dibuja y borra. | En el desierto cada huella cuenta un viaje.
+{Actor} avanza por la arena del desierto {momento}. | Las dunas suben y bajan como olas quietas. | El horizonte parece lejos, pero se llega.
+Por el desierto camina {un_actor} {momento}. | Un huarango aparece entre las dunas, firme en la arena. | Hasta la tierra más seca tiene su belleza.
+
+@ caminar nieve
+{Actor} camina sobre la nieve {momento}. | Cada paso deja una huella en el manto blanco. | El frío se olvida cuando el paisaje es tan bonito.
+{Actor} avanza despacio por la nieve {momento}. | Alrededor todo es blanco y el aire se siente helado. | Detrás queda un camino de huellas nuevas.
+Por el campo nevado camina {un_actor} {momento}. | La escarcha cubre las piedras y el silencio es grande. | Hay belleza en un mundo que se pintó de blanco.
+
+@ caminar selva
+{Actor} camina por la selva {momento}. | Todo es verde y el aire está lleno de humedad. | La selva recibe a quien entra con respeto.
+{Actor} avanza entre hojas grandes y lianas {momento}. | Se escucha el canto de las aves en lo alto de los árboles. | Cada paso descubre un verde distinto.
+Por un sendero de la selva camina {un_actor} {momento}. | Los árboles son altos y el suelo está cubierto de hojas. | La vida aquí crece por todas partes.
+
+@ caminar estadio
+{Actor} camina por la cancha del estadio {momento}. | Las tribunas rodean el campo y el césped se ve parejo. | Hasta un paseo se siente importante en un estadio.
+{Actor} recorre el borde de la cancha {momento}. | Las graderías se elevan alrededor, una fila tras otra. | Un lugar hecho para celebrar, hoy en calma.
+Por el césped del estadio camina {un_actor} {momento}. | Las líneas blancas marcan la cancha de arco a arco. | Cada paso suena a partido por venir.
+
+@ caminar espacio
+{Actor} camina sobre un planeta lejano. | Las estrellas llenan el cielo y la Tierra se ve allá lejos. | Un paso pequeño en un lugar enorme.
+{Actor} da pasos lentos sobre el suelo de un planeta. | Arriba brillan miles de estrellas en silencio. | Explorar también es ir despacio.
+{Actor} avanza por la superficie gris de un planeta. | La Tierra se ve chiquita y azul, muy lejos. | Qué lejos puede llevar la curiosidad.
+
+@ correr *
+{Actor} corre {por_lugar} {momento}. | El aire pasa rápido y el paisaje se queda atrás. | Correr es sentir que el mundo se abre.
+{Actor} sale corriendo {por_lugar} {momento}. | Cada zancada suma ganas y alegría. | A veces provoca correr sin mirar el reloj.
+A toda velocidad va {un_actor} {por_lugar} {momento}. | Todo alrededor parece moverse más rápido. | La energía se nota en cada paso.
+{Actor} corre con ganas {por_lugar} {momento}. | El camino se acorta con cada impulso hacia adelante. | Qué rico es moverse con libertad.
+
+@ correr carretera
+{Actor} corre por el borde de la carretera {momento}. | Los postes se quedan atrás uno tras otro. | El camino largo se hace corto con buen ritmo.
+{Actor} trota por la berma de la carretera {momento}. | La pista dibuja curvas entre los cerros. | Kilómetro a kilómetro, sin parar.
+Junto a la carretera corre {un_actor} {momento}. | Los cerros pasan al costado y el horizonte espera. | La meta está donde termina la curva.
+
+@ correr calle
+{Actor} corre por la vereda {momento}. | Pasa edificios, esquinas y un semáforo en verde. | La ciudad se recorre mejor con buen paso.
+{Actor} trota por la calle {momento}. | Las ventanas de los edificios pasan como cuadros. | Cada cuadra es una pequeña meta.
+Por la calle corre {un_actor} {momento}. | Los postes de luz marcan el ritmo de la carrera. | La vereda conoce bien los pasos rápidos.
+
+@ correr parque
+{Actor} corre por el parque {momento}. | Pasa entre árboles y bancas, por el sendero de siempre. | En el parque cualquier carrera es un juego.
+{Actor} corre sobre el pasto del parque {momento}. | Los árboles pasan rápido y las bancas quedan atrás. | Correr al aire libre llena el corazón.
+Por el sendero del parque corre {un_actor} {momento}. | Una pileta, unos columpios y mucho verde alrededor. | Aquí se corre por puro gusto.
+
+@ correr plaza
+{Actor} corre por la plaza {momento}. | Las palomas levantan vuelo a su paso. | La plaza se llena de movimiento en un instante.
+{Actor} corre alrededor de la pileta {momento}. | Los adoquines suenan y los faroles se quedan quietos. | Dar vueltas a la plaza también es una aventura.
+Por la plaza corre {un_actor} {momento}. | Bancas, jardines y balcones pasan a toda prisa. | La alegría también se mueve rápido.
+
+@ correr campo
+{Actor} corre por el campo {momento}. | El pasto se abre a su paso y la chacra queda atrás. | El campo es grande para correr sin límites.
+{Actor} corre entre los sembríos {momento}. | Un cerco de piedra, un eucalipto y mucho espacio libre. | Correr en el campo es pura libertad.
+Por el camino de tierra corre {un_actor} {momento}. | El riachuelo suena cerca y el maizal se mece al costado. | La tierra del campo recibe cada paso.
+
+@ correr playa
+{Actor} corre por la orilla {momento}. | Las olas salpican y la arena mojada guarda sus huellas. | Correr junto al mar renueva las fuerzas.
+{Actor} corre sobre la arena de la playa {momento}. | Las gaviotas se apartan y la espuma llega muy cerca. | La playa es la mejor pista para correr.
+Por la playa corre {un_actor} {momento}. | Cada ola que llega trae un poco de frescura. | El mar aplaude a su manera.
+
+@ correr montana
+{Actor} corre por un sendero de la montaña {momento}. | Las cumbres rodean el camino y el aire es frío. | En la altura, cada paso vale el doble.
+{Actor} corre por la puna {momento}. | El ichu se dobla y al fondo asoman los picos nevados. | La montaña da fuerza a quien la recorre.
+Entre los cerros corre {un_actor} {momento}. | Las quebradas se abren y el frío se mete en los pulmones. | Arriba, el corazón late más fuerte.
+
+@ correr desierto
+{Actor} corre por las dunas {momento}. | La arena se escurre y el horizonte no tiene fin. | En el desierto la carrera la marca el viento.
+{Actor} corre sobre la arena del desierto {momento}. | Las dunas suben y bajan como un mar dorado. | Cada paso deja una marca que el viento guarda un rato.
+Entre las dunas corre {un_actor} {momento}. | No hay árboles ni casas, solo arena y cielo. | Hasta el desierto se alegra con un poco de movimiento.
+
+@ correr nieve
+{Actor} corre sobre la nieve {momento}. | La nieve salta a cada paso y todo se ve blanco. | Correr en la nieve es jugar con el frío.
+{Actor} corre por el campo nevado {momento}. | Las huellas quedan marcadas en el manto blanco. | El frío se olvida cuando el corazón se calienta.
+Por la nieve corre {un_actor} {momento}. | El aire helado pasa rápido y la escarcha cruje. | Un paisaje blanco para una carrera feliz.
+
+@ correr selva
+{Actor} corre por un sendero de la selva {momento}. | Las hojas grandes se mueven y las aves cantan arriba. | En la selva todo vibra con vida.
+{Actor} corre entre los árboles de la selva {momento}. | El verde lo cubre todo y el aire está húmedo. | Correr aquí es moverse dentro de un jardín gigante.
+Por la selva corre {un_actor} {momento}. | Las lianas cuelgan y el canto de un ave acompaña. | Cada rincón verde invita a seguir.
+
+@ correr estadio
+{Actor} corre por la cancha del estadio {momento}. | Las graderías miran y el césped recibe cada pisada. | Cada vuelta se siente como una victoria.
+{Actor} corre por la pista alrededor de la cancha {momento}. | Las tribunas se elevan, fila sobre fila. | En el estadio, correr es un pequeño espectáculo.
+Por el césped del estadio corre {un_actor} {momento}. | Las líneas blancas pasan rápido bajo sus pasos. | La tribuna imagina un gol en cada carrera.
+
+@ saltar *
+{Actor} salta {por_lugar} {momento}. | Arriba y abajo, con un ritmo alegre. | Un salto siempre es una pequeña fiesta.
+{Actor} da saltos {por_lugar} {momento}. | Cada brinco levanta el ánimo de todo alrededor. | La alegría a veces se mueve hacia arriba.
+De pronto, {actor} empieza a saltar {por_lugar} {momento}. | Sube, baja y vuelve a subir sin cansarse. | Hay energía que no cabe quieta.
+{Actor} brinca con ganas {por_lugar} {momento}. | Por un momento, todo alrededor pesa menos. | Saltar es la forma más simple de celebrar.
+
+@ saltar calle
+{Actor} salta en la vereda {momento}. | Los edificios se asoman y el semáforo cambia de luz. | Hasta la calle más seria puede ser un patio de juegos.
+{Actor} da saltitos por la calle {momento}. | Las esquinas, los postes y las ventanas pasan de un brinco. | La ciudad sonríe con un poco de juego.
+En la calle salta {un_actor} {momento}. | La vereda es larga y el cruce peatonal parece una rayuela. | Un juego sencillo alegra cualquier cuadra.
+
+@ saltar parque
+{Actor} salta sobre el pasto del parque {momento}. | Los árboles y las bancas hacen de público. | En el parque los saltos salen solos.
+{Actor} brinca cerca de los columpios {momento}. | Hay árboles altos, bancas y senderos de tierra. | Un parque es el mejor lugar para jugar.
+En el parque salta {un_actor} {momento}. | Las hojas se mueven y el pasto amortigua cada brinco. | Saltar al aire libre es pura alegría.
+
+@ saltar plaza
+{Actor} salta junto a la pileta de la plaza {momento}. | Las palomas se elevan y vuelven a bajar. | La plaza también sabe jugar.
+{Actor} brinca sobre los adoquines {momento}. | Los faroles y las bancas rodean la escena. | Un salto aquí suena a fiesta de pueblo.
+En la plaza salta {un_actor} {momento}. | Los balcones coloniales se asoman alrededor. | Cada brinco suma color al centro del pueblo.
+
+@ saltar campo
+{Actor} salta en medio del campo {momento}. | El pasto se mece y la chacra se extiende sin fin. | En el campo hay espacio para toda la alegría.
+{Actor} brinca sobre la hierba {momento}. | Un cerco de piedra y unos sembríos completan el paisaje. | El campo celebra con quien juega.
+Entre los sembríos salta {un_actor} {momento}. | El maizal se mueve como si quisiera jugar también. | Pocas cosas son tan libres como un salto en el campo.
+
+@ saltar playa
+{Actor} salta en la orilla de la playa {momento}. | Las olas llegan justo a tiempo para mojar la arena. | La playa es un patio enorme junto al mar.
+{Actor} brinca sobre la arena {momento}. | La espuma blanca va y viene con cada ola. | Cada salto deja una marca en la arena.
+En la playa salta {un_actor} {momento}. | Las gaviotas pasan y el mar suena cerca. | El mar y la alegría se llevan bien.
+
+@ saltar montana
+{Actor} salta entre las piedras de la montaña {momento}. | Alrededor hay picos altos y el aire de la puna es helado. | En la altura, hasta un brinco se siente grande.
+{Actor} brinca por la ladera {momento}. | El ichu cubre los cerros y las quebradas se abren abajo. | La montaña tiene escalones hechos por la naturaleza.
+En lo alto de la puna salta {un_actor} {momento}. | El frío pica y los nevados se ven al fondo. | Arriba se salta más cerca de las nubes.
+
+@ saltar nieve
+{Actor} salta en la nieve {momento}. | Cada brinco levanta copos blancos alrededor. | Jugar en la nieve no tiene edad.
+{Actor} brinca sobre el manto blanco {momento}. | La nieve cruje y el aire se siente helado. | Un salto, una huella, una risa.
+En la nieve salta {un_actor} {momento}. | Todo es blanco hasta donde alcanza la vista. | El frío también puede ser divertido.
+
+@ saltar estadio
+{Actor} salta en medio de la cancha {momento}. | Las tribunas rodean el césped como un abrazo. | Cada salto en el estadio suena a celebración.
+{Actor} brinca sobre el césped del estadio {momento}. | Las graderías y los arcos completan el cuadro. | Así se celebra un gol imaginario.
+En el estadio salta {un_actor} {momento}. | Las líneas blancas y las tribunas lo enmarcan todo. | La cancha se alegra con cada brinco.
+
+@ saltar espacio
+{Actor} da saltos largos sobre un planeta. | Con poca gravedad, cada brinco dura un buen rato. | En el espacio saltar es casi volar.
+{Actor} salta despacio en la superficie de una luna. | Las estrellas brillan y la Tierra es un punto azul a lo lejos. | Un brinco pequeño, una aventura enorme.
+{Actor} brinca entre los cráteres de un planeta lejano. | El polvo sube lento y vuelve a caer sin prisa. | El universo también tiene su patio de juegos.
+
+@ bailar *
+{Actor} baila {por_lugar} {momento}. | Los pies siguen un ritmo que solo se escucha por dentro. | Bailar es dejar que la alegría se mueva.
+{Actor} se pone a bailar {por_lugar} {momento}. | Un paso a la izquierda, otro a la derecha y una vuelta. | No hace falta escenario para celebrar.
+Al ritmo de la música, {actor} baila {por_lugar} {momento}. | Alrededor, {lugar} parece moverse a su compás. | Cuando el corazón está feliz, el cuerpo lo cuenta.
+{Actor} baila con alegría {por_lugar} {momento}. | Las manos dibujan en el aire y los pies marcan el tiempo. | Un baile sencillo puede alegrar el día.
+
+@ bailar parque
+{Actor} baila en el parque {momento}. | Los árboles se mecen como si siguieran el ritmo. | El parque se vuelve una pista de baile.
+{Actor} baila junto a una banca del parque {momento}. | El pasto verde y los senderos hacen de escenario. | La música se siente mejor al aire libre.
+En el parque baila {un_actor} {momento}. | Una pileta, unas flores y mucho espacio para moverse. | Todo el parque se suma a la fiesta.
+
+@ bailar plaza
+{Actor} baila en medio de la plaza {momento}. | Los faroles y la pileta parecen un escenario de fiesta. | La plaza del pueblo siempre tiene música.
+{Actor} baila sobre los adoquines de la plaza {momento}. | Los balcones se asoman y las palomas dan vueltas. | Así se celebra en el centro del pueblo.
+En la plaza baila {un_actor} {momento}. | Las bancas, los jardines y los portales miran la escena. | Un baile en la plaza es una invitación para todos.
+
+@ bailar calle
+{Actor} baila en la vereda {momento}. | Los edificios hacen de telón y el semáforo marca el compás. | La calle también puede ser un escenario.
+{Actor} baila en una esquina de la calle {momento}. | Las ventanas se llenan de curiosidad. | La ciudad aprende a moverse con su ritmo.
+En plena calle baila {un_actor} {momento}. | Los postes y las tiendas hacen de público. | Un paso de baile cambia toda la cuadra.
+
+@ bailar playa
+{Actor} baila en la arena de la playa {momento}. | Las olas marcan el ritmo con su ir y venir. | El mar siempre tiene buena música.
+{Actor} baila en la orilla {momento}. | La espuma llega hasta la arena y todo se mueve. | Bailar junto al mar es sentirse libre.
+En la playa baila {un_actor} {momento}. | Las gaviotas pasan y el malecón queda de fondo. | Hasta las olas parecen aplaudir.
+
+@ bailar campo
+{Actor} baila en medio del campo {momento}. | Los sembríos se mecen y el pasto acompaña el compás. | En la chacra también se celebra.
+{Actor} baila junto a una casita de adobe {momento}. | El campo abierto se extiende verde hasta los cerros. | La alegría del campo tiene su propio ritmo.
+Entre los maizales baila {un_actor} {momento}. | Un cerco de piedra y unos eucaliptos miran la fiesta. | Un baile en el campo es pura tradición.
+
+@ bailar estadio
+{Actor} baila en el centro de la cancha {momento}. | Las tribunas rodean el césped como un gran teatro. | El estadio se convierte en una fiesta.
+{Actor} baila sobre el césped del estadio {momento}. | Las graderías imaginan aplausos de todos lados. | Bailar en la cancha es celebrar en grande.
+En el estadio baila {un_actor} {momento}. | Los arcos y las líneas blancas hacen de escenario. | Un baile así merece una vuelta olímpica.
+
+@ bailar montana
+{Actor} baila en lo alto de la montaña {momento}. | Los picos nevados rodean la puna y el aire es frío. | La música llega lejos en la altura.
+{Actor} baila un huaino en la puna {momento}. | El ichu se mece y los cerros se ven uno tras otro. | Así suena la alegría de la sierra.
+En la montaña baila {un_actor} {momento}. | Las quebradas y las cumbres son su escenario. | Bailar en las alturas calienta el corazón.

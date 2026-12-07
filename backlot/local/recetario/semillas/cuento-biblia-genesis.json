@@ -1,0 +1,2822 @@
+{
+ "categoria": "cuento",
+ "semillas": [
+  {
+   "id": "biblia-dia-uno-dios-hace-la-luz",
+   "idea": "cue-biblia",
+   "titulo": "Día uno: Dios hace la luz",
+   "tema": "el primer día de la creación",
+   "descripcion": "En la oscuridad del principio, Dios dice «Sea la luz», separa el día de la noche y termina el primer día",
+   "claves": "primer día creación luz oscuridad día noche sea la luz principio génesis first day light creation bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Al principio, la tierra estaba vacía y todo estaba oscuro. El Espíritu de Dios se movía sobre las aguas.",
+     "ondas"
+    ],
+    [
+     "Entonces Dios habló: «Sea la luz». ¡Y la luz apareció!",
+     "rayos"
+    ],
+    [
+     "Dios vio que la luz era buena, y separó la luz de la oscuridad.",
+     "particulas"
+    ],
+    [
+     "A la luz la llamó Día, y a la oscuridad la llamó Noche.",
+     "estrellas"
+    ],
+    [
+     "Y fue la tarde y la mañana: el primer día.",
+     "reloj"
+    ]
+   ],
+   "moraleja": "Si la oscuridad te da miedo, recuerda que Dios hizo la luz (Génesis 1:1–5)"
+  },
+  {
+   "id": "biblia-dia-dos-dios-hace-el-cielo",
+   "idea": "cue-biblia",
+   "titulo": "Día dos: Dios hace el cielo",
+   "tema": "el segundo día de la creación",
+   "descripcion": "Dios abre una gran expansión en medio de las aguas y la llama Cielos: así termina el segundo día",
+   "claves": "segundo día creación cielo firmamento expansión aguas arriba abajo azul génesis second day sky creation bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "En el segundo día de la creación, había agua por todas partes.",
+     "mar"
+    ],
+    [
+     "Dios dijo: «Haya una expansión en medio de las aguas». Y separó unas aguas abajo y otras arriba.",
+     "ondas"
+    ],
+    [
+     "A esa gran expansión que se abrió en medio, Dios la llamó Cielos.",
+     "bokeh"
+    ],
+    [
+     "Y fue la tarde y la mañana: el día segundo.",
+     "reloj"
+    ],
+    [
+     "Cuando miras hacia arriba y ves el cielo, estás mirando lo que Dios hizo el segundo día.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Mira el cielo hoy y dale gracias a Dios por su obra (Génesis 1:6–8)"
+  },
+  {
+   "id": "biblia-dia-tres-los-mares-y-la-tierra-seca",
+   "idea": "cue-biblia",
+   "titulo": "Día tres: los mares y la tierra seca",
+   "tema": "Dios junta las aguas y aparece la tierra",
+   "descripcion": "El tercer día, Dios junta las aguas en un lugar, aparece la tierra firme y la llama Tierra, y a las aguas Mares",
+   "claves": "tercer día creación mares tierra seca orilla playa aguas juntas orden génesis third day seas land creation bible story",
+   "paleta": "mar",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Llegó el tercer día. El agua todavía lo cubría todo.",
+     "mar"
+    ],
+    [
+     "Dios dijo: «Júntense las aguas en un lugar, y que se vea lo seco».",
+     "ondas"
+    ],
+    [
+     "Y así fue: las aguas se juntaron, y apareció la tierra firme.",
+     "mapa"
+    ],
+    [
+     "A lo seco lo llamó Tierra, y a las aguas juntas las llamó Mares. Y Dios vio que era bueno.",
+     "mar"
+    ],
+    [
+     "Cuando juegues en la orilla, recuerda que Dios juntó los mares y te dio tierra firme para caminar.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Dios puso cada cosa en su lugar: ordena tus juguetes con alegría (Génesis 1:9–10)"
+  },
+  {
+   "id": "biblia-dia-tres-plantas-y-arboles-con-semilla",
+   "idea": "cue-biblia",
+   "titulo": "Día tres: plantas y árboles con semilla",
+   "tema": "Dios crea las plantas y los árboles frutales",
+   "descripcion": "La tierra produce hierba verde, plantas y árboles con fruto, y cada fruto guarda su semilla adentro",
+   "claves": "tercer día creación plantas árboles frutas semillas hierba verde huerto génesis third day plants trees seeds bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Ese mismo tercer día, Dios dijo: «Produzca la tierra hierba verde».",
+     "bosque"
+    ],
+    [
+     "Brotó la hierba, salieron plantas con semillas y crecieron árboles que daban fruto.",
+     "bosque"
+    ],
+    [
+     "Cada fruto traía su semilla adentro. Así, de una semilla podía salir una planta nueva.",
+     "particulas"
+    ],
+    [
+     "Dios vio que era bueno. Y fue la tarde y la mañana: el día tercero.",
+     "reloj"
+    ],
+    [
+     "Cuando comas una fruta y encuentres sus semillas, recuerda que Dios lo pensó así desde el principio.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Siembra una semilla y mira cómo Dios la hace crecer (Génesis 1:11–13)"
+  },
+  {
+   "id": "biblia-dia-cuatro-el-sol-la-luna-y-las-estrellas",
+   "idea": "cue-biblia",
+   "titulo": "Día cuatro: el sol, la luna y las estrellas",
+   "tema": "Dios pone las luces en el cielo",
+   "descripcion": "El cuarto día, Dios pone una luz grande para el día, una menor para la noche y las estrellas",
+   "claves": "cuarto día creación sol luna estrellas lumbreras día noche estaciones años génesis fourth day sun moon stars bible story",
+   "paleta": "noche",
+   "musica": "calma",
+   "partes": [
+    [
+     "El cuarto día, Dios puso luces en el cielo para alumbrar la tierra.",
+     "rayos"
+    ],
+    [
+     "Hizo una luz grande para el día: el sol. Y una luz más pequeña para la noche: la luna.",
+     "rayos"
+    ],
+    [
+     "También hizo las estrellas, y las puso en el cielo.",
+     "estrellas"
+    ],
+    [
+     "Esas luces servirían de señales para marcar los días, los años y las estaciones.",
+     "reloj"
+    ],
+    [
+     "Dios vio que era bueno. Y fue la tarde y la mañana: el día cuarto.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Cada mañana, el sol te recuerda que Dios cumple fielmente (Génesis 1:14–19)"
+  },
+  {
+   "id": "biblia-dia-cinco-peces-ballenas-y-aves",
+   "idea": "cue-biblia",
+   "titulo": "Día cinco: peces, ballenas y aves",
+   "tema": "Dios llena el mar y el cielo de vida",
+   "descripcion": "El quinto día, Dios crea las grandes ballenas, los peces y toda ave con alas, y los bendice",
+   "claves": "quinto día creación peces ballenas aves pájaros mar cielo bendición génesis fifth day fish whales birds bible story",
+   "paleta": "mar",
+   "musica": "alegre",
+   "partes": [
+    [
+     "El quinto día, Dios dijo: «Que las aguas se llenen de seres vivos, y que las aves vuelen por el cielo».",
+     "mar"
+    ],
+    [
+     "Hizo las grandes ballenas y todos los seres que nadan y se mueven en el agua.",
+     "mar"
+    ],
+    [
+     "Hizo también toda ave con alas, cada una según su especie.",
+     "particulas"
+    ],
+    [
+     "Dios los bendijo y les dijo: «Multiplíquense y llenen las aguas de los mares». Y que las aves se multiplicaran.",
+     "corazones"
+    ],
+    [
+     "Dios vio que era bueno. Y fue la tarde y la mañana: el día quinto.",
+     "reloj"
+    ]
+   ],
+   "moraleja": "Cuida a los peces y a los pájaros: Dios los bendijo (Génesis 1:20–23)"
+  },
+  {
+   "id": "biblia-dia-seis-los-animales-de-la-tierra",
+   "idea": "cue-biblia",
+   "titulo": "Día seis: los animales de la tierra",
+   "tema": "Dios crea el ganado y los animales del campo",
+   "descripcion": "El sexto día, la tierra se llena de animales: el ganado, las bestias del campo y los que andan arrastrándose",
+   "claves": "sexto día creación animales ganado vacas campo bestias insectos especies génesis sixth day animals creation bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Llegó el sexto día. Dios dijo: «Produzca la tierra seres vivientes».",
+     "bosque"
+    ],
+    [
+     "Aparecieron los animales del campo, el ganado y todos los que andan arrastrándose por el suelo.",
+     "bosque"
+    ],
+    [
+     "Cada uno fue hecho según su especie, y cada especie era distinta de las demás.",
+     "particulas"
+    ],
+    [
+     "Dios miró a todos sus animales, y vio que era bueno.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Trata con cariño a los animales que Dios creó (Génesis 1:24–25)"
+  },
+  {
+   "id": "biblia-dia-seis-a-imagen-de-dios",
+   "idea": "cue-biblia",
+   "titulo": "Día seis: el hombre y la mujer a imagen de Dios",
+   "tema": "la creación de las personas",
+   "descripcion": "Dios crea al hombre y a la mujer a su imagen, los bendice y les encarga cuidar los peces, las aves y los animales",
+   "claves": "sexto día creación hombre mujer imagen de dios personas bendición cuidar la tierra génesis image of god creation bible story",
+   "paleta": "dulce",
+   "musica": "coral",
+   "partes": [
+    [
+     "Ese mismo sexto día, Dios hizo algo muy especial.",
+     "particulas"
+    ],
+    [
+     "Dijo: «Hagamos al hombre a nuestra imagen». Y creó al hombre y a la mujer a su imagen.",
+     "muneco"
+    ],
+    [
+     "Dios los bendijo y les dijo: «Multiplíquense y llenen la tierra».",
+     "corazones"
+    ],
+    [
+     "Les encargó cuidar a los peces del mar, a las aves del cielo y a todos los animales de la tierra.",
+     "bosque"
+    ],
+    [
+     "Tú también fuiste hecho a imagen de Dios. Por eso eres tan valioso.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Eres valioso: fuiste hecho a imagen de Dios (Génesis 1:26–28)"
+  },
+  {
+   "id": "biblia-la-primera-comida-que-dios-dio",
+   "idea": "cue-biblia",
+   "titulo": "La primera comida que Dios dio",
+   "tema": "frutas y semillas, el alimento del principio",
+   "descripcion": "Dios da a las personas las plantas con semilla y los árboles con fruto como comida, y a los animales la hierba verde",
+   "claves": "comida sana frutas semillas granos hierba verde alimento creación salud vida sana génesis healthy food creation bible story",
+   "paleta": "limon",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Cuando terminó de crear al hombre y a la mujer, Dios les habló de su comida.",
+     "bosque"
+    ],
+    [
+     "Les dijo: «Les he dado toda planta que da semilla y todo árbol que da fruto. Eso será su comida».",
+     "particulas"
+    ],
+    [
+     "A los animales y a las aves del cielo les dio la hierba verde para comer.",
+     "bosque"
+    ],
+    [
+     "Era una mesa llena de colores: semillas y frutas, todo hecho por Dios.",
+     "corazones"
+    ],
+    [
+     "Dios miró todo lo que había hecho, y era bueno en gran manera. Así terminó el día sexto.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Come frutas y semillas con gratitud: son regalos de Dios (Génesis 1:29–31)"
+  },
+  {
+   "id": "biblia-la-neblina-que-regaba-la-tierra",
+   "idea": "cue-biblia",
+   "titulo": "La neblina que regaba la tierra",
+   "tema": "cuando todavía no había llovido",
+   "descripcion": "Al principio todavía no había llovido, pero de la tierra subía un vapor que regaba toda la superficie",
+   "claves": "neblina vapor rocío agua sin lluvia principio creación plantas riego génesis mist watered the earth bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Al principio, cuando Dios hizo la tierra y los cielos, todavía no había llovido sobre la tierra.",
+     "ondas"
+    ],
+    [
+     "Tampoco había nadie que trabajara el campo.",
+     "bosque"
+    ],
+    [
+     "Pero Dios no dejó seca su tierra: de la tierra subía un vapor suave.",
+     "bokeh"
+    ],
+    [
+     "Ese vapor regaba toda la superficie de la tierra, aunque del cielo no caía lluvia.",
+     "particulas"
+    ],
+    [
+     "Dios sabe cuidar lo que hizo, aun de maneras que no imaginamos.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios sabe cómo cuidarte, aunque tú no veas cómo (Génesis 2:4–6)"
+  },
+  {
+   "id": "biblia-el-huerto-del-eden-y-sus-cuatro-rios",
+   "idea": "cue-biblia",
+   "titulo": "El huerto del Edén y sus cuatro ríos",
+   "tema": "el jardín que Dios plantó",
+   "descripcion": "Dios planta un huerto en Edén con árboles hermosos, el árbol de la vida y un río que se divide en cuatro",
+   "claves": "edén huerto jardín cuatro ríos pisón gihón hidekel éufrates árbol de la vida oro génesis garden of eden rivers bible story",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "Dios plantó un huerto en Edén, hacia el oriente, y allí puso al hombre que había formado.",
+     "bosque"
+    ],
+    [
+     "Hizo crecer árboles hermosos de ver y buenos para comer. En medio estaba el árbol de la vida.",
+     "bosque"
+    ],
+    [
+     "Un río salía de Edén para regar el huerto, y de allí se dividía en cuatro ríos.",
+     "ondas"
+    ],
+    [
+     "Se llamaban Pisón, Gihón, Hidekel y Éufrates. Cerca del Pisón había una tierra con oro bueno.",
+     "mapa"
+    ],
+    [
+     "Agua fresca, frutos y árboles por todas partes: así era el hogar que Dios preparó.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Disfruta los ríos y los árboles: Dios los hizo con amor (Génesis 2:8–14)"
+  },
+  {
+   "id": "biblia-adan-cuida-el-huerto",
+   "idea": "cue-biblia",
+   "titulo": "Adán recibe su primer trabajo",
+   "tema": "Adán labra y cuida el huerto",
+   "descripcion": "Dios pone a Adán en el Edén para que lo labre y lo cuide, y le pide no comer de un solo árbol",
+   "claves": "adán huerto edén trabajo cuidar jardín labrar árbol obediencia responsabilidad génesis adam works the garden bible story",
+   "paleta": "selva",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Dios tomó al hombre y lo puso en el huerto de Edén.",
+     "bosque"
+    ],
+    [
+     "Le dio un trabajo: labrar el huerto y cuidarlo.",
+     "muneco"
+    ],
+    [
+     "Adán podía comer de todos los árboles del huerto. ¡Había frutos de sobra!",
+     "bosque"
+    ],
+    [
+     "Solo había un árbol del que no debía comer: el árbol de la ciencia del bien y del mal.",
+     "papel"
+    ],
+    [
+     "Dios le confió muchísimo, y le pidió obedecer en una sola cosa.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Ayuda a cuidar tu casa y tus plantas, como Adán (Génesis 2:15–17)"
+  },
+  {
+   "id": "biblia-adan-pone-nombre-a-los-animales",
+   "idea": "cue-biblia",
+   "titulo": "Adán pone nombre a los animales",
+   "tema": "los nombres de los animales",
+   "descripcion": "Dios trae a Adán los animales del campo y las aves del cielo, y Adán le pone nombre a cada uno",
+   "claves": "adán nombres animales aves ganado edén compañera ayuda idónea solo génesis adam names the animals bible story",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Dios dijo: «No es bueno que el hombre esté solo».",
+     "carita"
+    ],
+    [
+     "Entonces trajo ante Adán a los animales del campo y a las aves del cielo, para ver qué nombre les pondría.",
+     "bosque"
+    ],
+    [
+     "Uno por uno, Adán les fue poniendo nombre. Y el nombre que les daba, ese era su nombre.",
+     "muneco"
+    ],
+    [
+     "Puso nombre a todo el ganado, a las aves y a cada animal del campo. ¡Qué gran trabajo!",
+     "particulas"
+    ],
+    [
+     "Pero entre todos ellos, Adán no encontró una compañera como él.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Aprende el nombre de los animales y cuídalos con cariño (Génesis 2:18–20)"
+  },
+  {
+   "id": "biblia-dios-hace-a-eva",
+   "idea": "cue-biblia",
+   "titulo": "Dios hace a Eva, la compañera de Adán",
+   "tema": "la primera familia",
+   "descripcion": "Dios hace dormir a Adán, de una costilla forma a la mujer y se la presenta: así empieza la primera familia",
+   "claves": "eva adán costilla mujer primera familia matrimonio esposos edén hueso de mis huesos génesis god makes eve bible story",
+   "paleta": "dulce",
+   "musica": "calma",
+   "partes": [
+    [
+     "Dios hizo que Adán se quedara profundamente dormido.",
+     "estrellas"
+    ],
+    [
+     "Tomó una de sus costillas, y de ella hizo una mujer. Luego la llevó ante Adán.",
+     "muneco"
+    ],
+    [
+     "Adán dijo: «Esta es hueso de mis huesos». La llamó Varona, porque fue tomada del varón.",
+     "corazones"
+    ],
+    [
+     "Así Dios formó la primera familia: un esposo y una esposa.",
+     "corazones"
+    ],
+    [
+     "Por eso, cuando un hombre se casa, deja a su papá y a su mamá y se une a su esposa.",
+     "muneco"
+    ]
+   ],
+   "moraleja": "La familia es un regalo de Dios: cuida a los tuyos (Génesis 2:21–24)"
+  },
+  {
+   "id": "biblia-cain-y-abel-traen-sus-ofrendas",
+   "idea": "cue-biblia",
+   "titulo": "Caín y Abel traen sus ofrendas",
+   "tema": "Dios advierte a Caín",
+   "descripcion": "Abel trae corderitos y Caín frutos de la tierra; Caín se enoja y Dios le advierte que puede dominar el pecado",
+   "claves": "caín abel hermanos ofrenda pastor labrador enojo advertencia pecado a la puerta elegir el bien génesis cain abel bible story",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "Adán y Eva tuvieron dos hijos: Caín y Abel.",
+     "muneco"
+    ],
+    [
+     "Abel era pastor de ovejas, y Caín trabajaba la tierra.",
+     "bosque"
+    ],
+    [
+     "Con el tiempo, Caín llevó a Dios frutos de la tierra, y Abel trajo de las primeras crías de sus ovejas.",
+     "particulas"
+    ],
+    [
+     "Dios miró con agrado a Abel y su ofrenda, pero no a la de Caín. Caín se enojó mucho, y su cara se puso triste.",
+     "lluvia"
+    ],
+    [
+     "Dios le dijo: «Si haces lo bueno, ¿no serás aceptado? El pecado está a la puerta, pero tú puedes dominarlo».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Cuando te enojes, escucha a Dios y elige lo bueno (Génesis 4:1–7)"
+  },
+  {
+   "id": "biblia-jabal-jubal-y-tubal-cain",
+   "idea": "cue-biblia",
+   "titulo": "Jabal, Jubal y Tubal-caín: los primeros oficios",
+   "tema": "pastores, músicos y herreros",
+   "descripcion": "En la familia de Lamec nacen Jabal, padre de los pastores en tiendas, Jubal, de los músicos, y Tubal-caín, que trabajaba el metal",
+   "claves": "jabal jubal tubal caín naama oficios pastores tiendas músicos arpa flauta herrero metal hierro génesis first jobs bible story",
+   "paleta": "papel",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Mucho tiempo después de Adán, en la familia de un hombre llamado Lamec, nacieron niños con dones muy distintos.",
+     "muneco"
+    ],
+    [
+     "Jabal fue el padre de los que viven en tiendas y crían ganado.",
+     "bosque"
+    ],
+    [
+     "Su hermano Jubal fue el padre de todos los que tocan el arpa y la flauta.",
+     "notas"
+    ],
+    [
+     "Tubal-caín hacía toda clase de obras de metal y de hierro. Y tenían una hermana llamada Naama.",
+     "cuadricula"
+    ],
+    [
+     "Pastores, músicos y herreros: cada uno trabajó con lo que sabía hacer.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Descubre lo que sabes hacer bien y úsalo para ayudar (Génesis 4:20–22)"
+  },
+  {
+   "id": "biblia-set-y-enos-invocan-a-dios",
+   "idea": "cue-biblia",
+   "titulo": "Set y Enós: la gente empieza a invocar a Dios",
+   "tema": "el nacimiento de Set y la oración",
+   "descripcion": "Dios da a Adán y Eva otro hijo, Set; a Set le nace Enós, y en esos días la gente comienza a invocar a Jehová",
+   "claves": "set enós adán eva hijo nuevo oración invocar el nombre de jehová familia adorar génesis seth enosh prayer bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Adán y Eva habían pasado días muy tristes: ya no tenían a su hijo Abel.",
+     "lluvia"
+    ],
+    [
+     "Entonces Dios les dio otro hijo. Eva lo llamó Set, y dijo que Dios le había dado otro hijo en lugar de Abel.",
+     "corazones"
+    ],
+    [
+     "Set creció, y también tuvo un hijo. Lo llamó Enós.",
+     "muneco"
+    ],
+    [
+     "En esos días, la gente comenzó a invocar el nombre de Jehová.",
+     "notas"
+    ],
+    [
+     "Invocar a Dios es llamarlo, hablarle, orar. Tú también puedes hacerlo hoy.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Llama a Dios en oración: Él escucha a toda la familia (Génesis 4:25–26)"
+  },
+  {
+   "id": "biblia-enoc-camina-con-dios",
+   "idea": "cue-biblia",
+   "titulo": "Enoc camina con Dios",
+   "tema": "el amigo de Dios que fue llevado vivo",
+   "descripcion": "Enoc camina con Dios trescientos años, y un día ya no lo encuentran porque Dios se lo llevó vivo",
+   "claves": "enoc henoc matusalén caminar con dios amistad fe llevado vivo al cielo trescientos años génesis enoch walked with god bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Hace mucho tiempo vivió un hombre llamado Enoc.",
+     "muneco"
+    ],
+    [
+     "Cuando tenía sesenta y cinco años, nació su hijo Matusalén.",
+     "corazones"
+    ],
+    [
+     "Desde entonces, Enoc caminó con Dios trescientos años, como un amigo que va siempre a su lado.",
+     "mapa"
+    ],
+    [
+     "Enoc agradaba a Dios. Vivió trescientos sesenta y cinco años, y tuvo más hijos e hijas.",
+     "carita"
+    ],
+    [
+     "Un día ya no lo encontraron, porque Dios se lo llevó. Enoc fue llevado vivo, por su fe.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Camina con Dios cada día, como con tu mejor amigo (Génesis 5:21–24; Hebreos 11:5)"
+  },
+  {
+   "id": "biblia-matusalen-y-el-bebe-noe",
+   "idea": "cue-biblia",
+   "titulo": "Matusalén y el nacimiento de Noé",
+   "tema": "el bebé que traería alivio",
+   "descripcion": "Matusalén, el hombre que más años vivió, tiene un hijo, Lamec, y Lamec llama Noé a su bebé",
+   "claves": "matusalén lamec noé bebé nacimiento novecientos sesenta y nueve años alivio familia génesis methuselah noah born bible story",
+   "paleta": "dulce",
+   "musica": "cuna",
+   "partes": [
+    [
+     "Matusalén, el hijo de Enoc, vivió novecientos sesenta y nueve años. ¡Nadie en la Biblia vivió tanto!",
+     "reloj"
+    ],
+    [
+     "Matusalén tuvo un hijo llamado Lamec.",
+     "muneco"
+    ],
+    [
+     "Cuando Lamec tenía ciento ochenta y dos años, nació su hijo.",
+     "corazones"
+    ],
+    [
+     "Lo llamó Noé, y dijo: «Este nos aliviará del trabajo de nuestras manos».",
+     "estrellas"
+    ],
+    [
+     "Ese bebé crecería y un día obedecería a Dios construyendo el arca.",
+     "mar"
+    ]
+   ],
+   "moraleja": "Dios tiene un plan bueno para ti desde que naciste (Génesis 5:25–29)"
+  },
+  {
+   "id": "biblia-noe-hallo-gracia",
+   "idea": "cue-biblia",
+   "titulo": "Noé halló gracia ante Dios",
+   "tema": "un hombre justo en un mundo malo",
+   "descripcion": "La gente de la tierra solo pensaba en hacer el mal y a Dios le dolió el corazón, pero Noé caminaba con Dios",
+   "claves": "noé gracia justo bueno caminaba con dios maldad del mundo hacer lo correcto valentía génesis noah found grace bible story",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "Pasaron muchos años, y la gente de la tierra se volvió muy mala.",
+     "ciudad"
+    ],
+    [
+     "Todo lo que pensaban era hacer el mal, todo el tiempo. A Dios le dolió el corazón.",
+     "lluvia"
+    ],
+    [
+     "Pero había un hombre distinto: Noé halló gracia ante los ojos de Dios.",
+     "rayos"
+    ],
+    [
+     "Noé era justo, y caminaba con Dios.",
+     "muneco"
+    ],
+    [
+     "Aunque a su alrededor muchos hacían lo malo, Noé seguía a Dios.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Haz lo bueno aunque los demás no lo hagan (Génesis 6:5–9)"
+  },
+  {
+   "id": "biblia-las-medidas-del-arca",
+   "idea": "cue-biblia",
+   "titulo": "Las medidas del arca de Noé",
+   "tema": "Dios da instrucciones para el arca",
+   "descripcion": "Dios le explica a Noé cómo hacer el arca: madera, brea, trescientos codos de largo, una ventana, una puerta y tres pisos",
+   "claves": "noé arca medidas codos madera brea ventana puerta tres pisos instrucciones construir barco génesis ark measurements bible story",
+   "paleta": "papel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Dios le dio a Noé instrucciones muy claras para construir el arca.",
+     "papel"
+    ],
+    [
+     "Debía hacerla de madera de gofer, con cuartos por dentro, y cubrirla con brea por dentro y por fuera.",
+     "cuadricula"
+    ],
+    [
+     "Mediría trescientos codos de largo, cincuenta de ancho y treinta de alto. Un codo es lo que mide un brazo, del codo a los dedos.",
+     "grafico"
+    ],
+    [
+     "Tendría una ventana arriba, una puerta a un costado y tres pisos.",
+     "cuadricula"
+    ],
+    [
+     "Noé escuchó con atención cada detalle que Dios le dio.",
+     "muneco"
+    ]
+   ],
+   "moraleja": "Sigue las instrucciones con cuidado, paso a paso (Génesis 6:14–16)"
+  },
+  {
+   "id": "biblia-comida-para-todos-en-el-arca",
+   "idea": "cue-biblia",
+   "titulo": "Comida para todos en el arca",
+   "tema": "Noé guarda alimento para su familia y los animales",
+   "descripcion": "Dios le pide a Noé que junte toda clase de comida para su familia y para los animales, y Noé lo hace todo",
+   "claves": "noé arca comida alimento animales familia preparar guardar obediencia hizo todo génesis noah food for the animals bible story",
+   "paleta": "limon",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Dios le prometió a Noé: «Entrarás en el arca tú, tus hijos, tu esposa y las esposas de tus hijos».",
+     "corazones"
+    ],
+    [
+     "También entrarían animales de cada especie, macho y hembra, para que siguieran con vida.",
+     "bosque"
+    ],
+    [
+     "Y Dios le dijo: «Toma de toda comida que se come y guárdala. Será alimento para ti y para ellos».",
+     "particulas"
+    ],
+    [
+     "Noé juntó comida para su familia y para todos los animales. ¡Imagina cuánta comida!",
+     "carita"
+    ],
+    [
+     "Noé hizo todo tal como Dios le mandó.",
+     "muneco"
+    ]
+   ],
+   "moraleja": "Prepárate con tiempo y piensa también en los demás (Génesis 6:18–22)"
+  },
+  {
+   "id": "biblia-siete-dias-antes-de-la-lluvia",
+   "idea": "cue-biblia",
+   "titulo": "Siete días antes de la lluvia",
+   "tema": "Noé obedece a tiempo",
+   "descripcion": "Dios avisa a Noé que en siete días lloverá; Noé entra al arca con su familia y los animales, y al séptimo día llega el agua",
+   "claves": "noé arca siete días aviso animales limpios de siete en siete de dos en dos entrar obedecer a tiempo génesis seven days rain bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Dios le dijo a Noé: «Entra en el arca tú y toda tu familia, porque te he visto justo».",
+     "muneco"
+    ],
+    [
+     "Le pidió llevar los animales limpios y las aves de siete en siete, y los demás animales de dos en dos.",
+     "particulas"
+    ],
+    [
+     "Y le avisó: «Dentro de siete días haré llover cuarenta días y cuarenta noches».",
+     "reloj"
+    ],
+    [
+     "Noé obedeció. Entraron él, su familia y los animales, de dos en dos, como Dios mandó.",
+     "bosque"
+    ],
+    [
+     "Pasaron los siete días, y al séptimo día llegaron las aguas.",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "Cuando Dios te avisa, obedece a tiempo y sin demora (Génesis 7:1–10)"
+  },
+  {
+   "id": "biblia-dios-se-acordo-de-noe",
+   "idea": "cue-biblia",
+   "titulo": "Dios se acordó de Noé",
+   "tema": "el viento que secó las aguas",
+   "descripcion": "Dios se acuerda de Noé y de los animales, hace soplar un viento, se detiene la lluvia y el arca descansa sobre los montes",
+   "claves": "noé arca dios se acordó viento aguas bajan lluvia se detiene montes de armenia ararat animales génesis god remembered noah bible story",
+   "paleta": "mar",
+   "musica": "calma",
+   "partes": [
+    [
+     "Durante muchos días, el arca flotó sobre las aguas.",
+     "mar"
+    ],
+    [
+     "Entonces Dios se acordó de Noé y de todos los animales que estaban con él en el arca.",
+     "corazones"
+    ],
+    [
+     "Dios hizo soplar un viento sobre la tierra, y las aguas empezaron a bajar.",
+     "ondas"
+    ],
+    [
+     "Se cerraron las fuentes del abismo y se detuvo la lluvia.",
+     "lluvia"
+    ],
+    [
+     "El arca se asentó sobre los montes de Armenia. Más adelante, se vieron las cimas de los montes.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Dios nunca se olvida de ti ni de tus animalitos (Génesis 8:1–5)"
+  },
+  {
+   "id": "biblia-noe-espera-al-cuervo-y-la-paloma",
+   "idea": "cue-biblia",
+   "titulo": "Noé espera con paciencia junto a la ventana",
+   "tema": "el cuervo, la paloma y los días de espera",
+   "descripcion": "Noé abre la ventana, suelta un cuervo y una paloma, y espera siete días y siete días más hasta que la paloma no vuelve",
+   "claves": "noé ventana cuervo paloma esperar paciencia siete días hoja de olivo arca agua génesis raven dove waiting bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Pasaron cuarenta días más. Entonces Noé abrió la ventana del arca.",
+     "reloj"
+    ],
+    [
+     "Primero soltó un cuervo, que iba y venía hasta que se secaron las aguas.",
+     "particulas"
+    ],
+    [
+     "Luego soltó una paloma. No encontró dónde posarse y volvió. Noé extendió la mano y la hizo entrar.",
+     "corazones"
+    ],
+    [
+     "Esperó siete días y la envió otra vez. Al atardecer volvió con una hoja de olivo en el pico.",
+     "bosque"
+    ],
+    [
+     "Esperó otros siete días y la soltó de nuevo. Esta vez la paloma ya no volvió: afuera había tierra para ella.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Espera con paciencia: Dios tiene su tiempo para todo (Génesis 8:6–12)"
+  },
+  {
+   "id": "biblia-noe-quita-la-cubierta-del-arca",
+   "idea": "cue-biblia",
+   "titulo": "Noé quita la cubierta del arca",
+   "tema": "salir del arca cuando Dios lo dice",
+   "descripcion": "Noé ve que la tierra está seca pero espera hasta que Dios le dice «Sal del arca», y salen todos los animales",
+   "claves": "noé arca cubierta tierra seca esperar dios dijo sal del arca animales salen familia obedecer génesis leaving the ark bible story",
+   "paleta": "limon",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Un día, Noé quitó la cubierta del arca y miró afuera: ¡la tierra se estaba secando!",
+     "rayos"
+    ],
+    [
+     "Aun así, Noé no salió de inmediato. Esperó hasta que Dios le habló.",
+     "reloj"
+    ],
+    [
+     "Dios le dijo: «Sal del arca tú, tu esposa, tus hijos y sus esposas. Saca también a todos los animales».",
+     "muneco"
+    ],
+    [
+     "Salieron todos: animales, aves y los que se arrastran, cada uno con los de su especie.",
+     "bosque"
+    ],
+    [
+     "Dios quería que se multiplicaran y llenaran otra vez la tierra.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Espera la señal de Dios antes de dar el siguiente paso (Génesis 8:13–19)"
+  },
+  {
+   "id": "biblia-siembra-y-cosecha-frio-y-calor",
+   "idea": "cue-biblia",
+   "titulo": "Siembra y cosecha, frío y calor",
+   "tema": "la promesa de las estaciones",
+   "descripcion": "Noé adora a Dios y Dios promete que, mientras la tierra exista, no faltarán la siembra, la cosecha, el verano y el invierno",
+   "claves": "noé altar promesa estaciones siembra cosecha frío calor verano invierno día noche fidelidad génesis seasons promise bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Al salir del arca, Noé construyó un altar y adoró a Dios.",
+     "particulas"
+    ],
+    [
+     "A Dios le agradó, y dijo en su corazón: «No volveré a acabar con todo ser vivo como lo hice».",
+     "corazones"
+    ],
+    [
+     "Y prometió: «Mientras la tierra exista, no faltarán la siembra y la cosecha».",
+     "bosque"
+    ],
+    [
+     "«Ni el frío y el calor, ni el verano y el invierno, ni el día y la noche».",
+     "reloj"
+    ],
+    [
+     "Cada vez que llega la cosecha o cambia la estación, Dios está cumpliendo su promesa.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Cada estación del año te recuerda que Dios es fiel (Génesis 8:20–22)"
+  },
+  {
+   "id": "biblia-abram-construye-altares-en-el-camino",
+   "idea": "cue-biblia",
+   "titulo": "Abram construye altares en el camino",
+   "tema": "Dios primero en cada parada del viaje",
+   "descripcion": "Abram recorre Canaán; en Siquem y entre Betel y Hai arma su tienda, levanta un altar e invoca a Dios",
+   "claves": "abram abraham altar siquem more betel hai tienda viaje adorar invocar promesa tierra canaán génesis abram builds altars bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Abram viajó con su familia por la tierra de Canaán, hasta Siquem, en el valle de More.",
+     "mapa"
+    ],
+    [
+     "Allí Dios se le apareció y le dijo: «A tu descendencia daré esta tierra».",
+     "rayos"
+    ],
+    [
+     "Abram construyó un altar para adorar a Dios, que se le había aparecido.",
+     "particulas"
+    ],
+    [
+     "Luego armó su tienda en un monte, entre Betel y Hai. Allí también hizo un altar e invocó el nombre de Jehová.",
+     "bosque"
+    ],
+    [
+     "Donde armaba su tienda, Abram levantaba un altar: Dios iba primero en su viaje.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Adonde vayas, empieza el día hablando con Dios (Génesis 12:6–9)"
+  },
+  {
+   "id": "biblia-abram-rescata-a-lot",
+   "idea": "cue-biblia",
+   "titulo": "Abram sale de noche a rescatar a Lot",
+   "tema": "Abram no abandona a su sobrino",
+   "descripcion": "Se llevan prisionero a Lot, y Abram sale de noche con trescientos dieciocho criados; Dios le da la victoria y trae a todos de vuelta",
+   "claves": "abram lot rescate prisionero trescientos dieciocho criados noche mamre familia valentía victoria génesis abram rescues lot bible story",
+   "paleta": "noche",
+   "musica": "epico",
+   "partes": [
+    [
+     "Unos reyes hicieron guerra en el valle y se llevaron prisionero a Lot, el sobrino de Abram, con todo lo que tenía.",
+     "ciudad"
+    ],
+    [
+     "Uno que escapó corrió a avisarle a Abram, que vivía en Mamre.",
+     "mapa"
+    ],
+    [
+     "Abram reunió a los criados de su casa: trescientos dieciocho hombres. Y salió a buscar a Lot.",
+     "muneco"
+    ],
+    [
+     "Llegaron de noche. Dios le dio la victoria a Abram, y los enemigos huyeron.",
+     "estrellas"
+    ],
+    [
+     "Abram rescató a Lot, recuperó todos sus bienes y trajo de vuelta a las mujeres y a la demás gente.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "No abandones a tu familia cuando está en problemas (Génesis 14:12–16)"
+  },
+  {
+   "id": "biblia-melquisedec-y-el-diezmo",
+   "idea": "cue-biblia",
+   "titulo": "Melquisedec bendice a Abram",
+   "tema": "Abram da el diezmo",
+   "descripcion": "Melquisedec, rey de Salem y sacerdote del Dios Altísimo, sale con pan, bendice a Abram y Abram le da el diezmo de todo",
+   "claves": "melquisedec abram diezmo décima parte rey de salem sacerdote dios altísimo pan bendición gratitud génesis melchizedek tithe bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Cuando Abram volvía de rescatar a Lot, salió a su encuentro Melquisedec, rey de Salem.",
+     "ciudad"
+    ],
+    [
+     "Melquisedec era sacerdote del Dios Altísimo, y salió con pan para recibirlo.",
+     "particulas"
+    ],
+    [
+     "Bendijo a Abram y dijo: «Bendito sea Abram del Dios Altísimo, dueño de los cielos y de la tierra».",
+     "rayos"
+    ],
+    [
+     "«Y bendito sea el Dios Altísimo, que te dio la victoria».",
+     "notas"
+    ],
+    [
+     "Entonces Abram le dio el diezmo de todo: la décima parte. Así reconoció que la victoria venía de Dios.",
+     "barras"
+    ]
+   ],
+   "moraleja": "De cada diez que recibes, uno es de Dios: da tu diezmo con gratitud (Génesis 14:17–20)"
+  },
+  {
+   "id": "biblia-ni-un-hilo-ni-una-correa",
+   "idea": "cue-biblia",
+   "titulo": "Ni un hilo ni una correa de sandalia",
+   "tema": "Abram no acepta riquezas del rey de Sodoma",
+   "descripcion": "El rey de Sodoma le ofrece a Abram quedarse con los bienes, pero Abram no toma nada y solo pide lo justo para sus compañeros",
+   "claves": "abram rey de sodoma riquezas hilo correa sandalia honradez generosidad aner escol mamre justo génesis not a thread bible story",
+   "paleta": "papel",
+   "musica": "calma",
+   "partes": [
+    [
+     "El rey de Sodoma le dijo a Abram: «Dame a las personas, y quédate tú con los bienes».",
+     "ciudad"
+    ],
+    [
+     "Eran muchos bienes, y Abram los había recuperado.",
+     "barras"
+    ],
+    [
+     "Pero Abram respondió: «No tomaré nada de lo tuyo, ni un hilo ni una correa de sandalia».",
+     "papel"
+    ],
+    [
+     "«Así nadie podrá decir: Yo hice rico a Abram». Abram sabía que era Dios quien lo bendecía.",
+     "corazones"
+    ],
+    [
+     "Solo pidió lo que habían comido sus jóvenes y la parte justa para los que fueron con él: Aner, Escol y Mamre.",
+     "muneco"
+    ]
+   ],
+   "moraleja": "Ayuda sin pedir pago, y sé justo con quienes te ayudan (Génesis 14:21–24)"
+  },
+  {
+   "id": "biblia-no-temas-abram-yo-soy-tu-escudo",
+   "idea": "cue-biblia",
+   "titulo": "«No temas, Abram: yo soy tu escudo»",
+   "tema": "Abram le cuenta a Dios su preocupación",
+   "descripcion": "Dios le habla a Abram en una visión; Abram le dice que no tiene hijos, y Dios le promete que tendrá un hijo suyo",
+   "claves": "abram visión no temas escudo recompensa eliezer heredero hijo preocupación oración promesa génesis i am your shield bible story",
+   "paleta": "noche",
+   "musica": "calma",
+   "partes": [
+    [
+     "Después de todo esto, Dios le habló a Abram en una visión.",
+     "estrellas"
+    ],
+    [
+     "«No temas, Abram. Yo soy tu escudo, y tu recompensa será muy grande».",
+     "rayos"
+    ],
+    [
+     "Pero Abram tenía una pena: «Señor, ¿qué me darás, si no tengo hijos? Mi heredero será Eliezer, mi mayordomo».",
+     "lluvia"
+    ],
+    [
+     "Dios le respondió: «No será él. Tu heredero será un hijo tuyo».",
+     "corazones"
+    ],
+    [
+     "Abram le contó a Dios lo que le preocupaba, y Dios le contestó con una promesa.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Cuéntale a Dios lo que te preocupa: Él es tu escudo (Génesis 15:1–4)"
+  },
+  {
+   "id": "biblia-agar-y-el-dios-que-me-ve",
+   "idea": "cue-biblia",
+   "titulo": "Agar y el Dios que me ve",
+   "tema": "Dios encuentra a Agar en el desierto",
+   "descripcion": "Agar huye al desierto y el ángel de Jehová la encuentra junto a una fuente; ella llama a Dios «el Dios que me ve»",
+   "claves": "agar ismael desierto fuente pozo ángel saraí abram el dios que me ve dios oye sola consuelo génesis hagar the god who sees bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Agar era la sierva egipcia de Saraí, y estaba esperando un bebé de Abram.",
+     "muneco"
+    ],
+    [
+     "Hubo problemas en la casa. Saraí la trató con dureza, y Agar huyó al desierto.",
+     "lluvia"
+    ],
+    [
+     "Junto a una fuente de agua, el ángel de Jehová la encontró: «Agar, ¿de dónde vienes y a dónde vas?».",
+     "ondas"
+    ],
+    [
+     "Le dijo: «Vuelve. Tendrás un hijo y lo llamarás Ismael, porque Dios ha oído tu aflicción».",
+     "corazones"
+    ],
+    [
+     "Agar dijo: «Tú eres el Dios que me ve». Y el pozo se llamó «Pozo del Viviente que me ve».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Aunque te sientas solo, Dios te ve y te escucha (Génesis 16:1–14)"
+  },
+  {
+   "id": "biblia-abraham-y-sara-nombres-nuevos",
+   "idea": "cue-biblia",
+   "titulo": "Abram y Saraí reciben nombres nuevos",
+   "tema": "Abraham y Sara",
+   "descripcion": "A los noventa y nueve años, Dios cambia el nombre de Abram a Abraham y el de Saraí a Sara, y promete a Isaac",
+   "claves": "abram abraham saraí sara nombre nuevo pacto dios todopoderoso padre de naciones isaac ismael noventa y nueve años génesis new names bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Abram tenía noventa y nueve años cuando Dios se le apareció: «Yo soy el Dios Todopoderoso. Anda delante de mí».",
+     "rayos"
+    ],
+    [
+     "«Ya no te llamarás Abram, sino Abraham, porque serás padre de muchas naciones».",
+     "papel"
+    ],
+    [
+     "A su esposa también le cambió el nombre: «Ya no se llamará Saraí, sino Sara. La bendeciré y te daré un hijo de ella».",
+     "corazones"
+    ],
+    [
+     "Abraham se inclinó hasta el suelo y se rió. ¿Un hijo, a los cien años? ¡Y Sara tenía noventa!",
+     "carita"
+    ],
+    [
+     "Pero Dios le dijo: «Sara te dará un hijo, y lo llamarás Isaac». Y prometió bendecir también a Ismael.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Dios conoce tu nombre y tiene promesas para ti (Génesis 17:1–8; Génesis 17:15–21)"
+  },
+  {
+   "id": "biblia-abraham-ensenara-a-sus-hijos",
+   "idea": "cue-biblia",
+   "titulo": "Abraham enseñará a sus hijos el camino",
+   "tema": "Dios confía en Abraham como amigo",
+   "descripcion": "Abraham acompaña a sus visitantes y Dios dice: sé que enseñará a sus hijos y a su casa a seguir el camino de Jehová",
+   "claves": "abraham hijos familia enseñar camino de jehová justicia amigo de dios visitantes padres hogar génesis abraham teaches his children bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Los tres visitantes se levantaron para seguir su camino, y Abraham salió a acompañarlos.",
+     "mapa"
+    ],
+    [
+     "Dios conocía bien a Abraham, y dijo: «¿Le ocultaré a Abraham lo que voy a hacer?».",
+     "estrellas"
+    ],
+    [
+     "«Yo sé que él enseñará a sus hijos y a su familia a seguir el camino de Jehová».",
+     "papel"
+    ],
+    [
+     "«Les enseñará a hacer lo justo y lo recto».",
+     "corazones"
+    ],
+    [
+     "Por eso Abraham fue llamado amigo de Dios: Dios le habló de sus planes, como se habla con un amigo.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Escucha cuando tu familia te enseña el camino de Dios (Génesis 18:16–19; Santiago 2:23)"
+  },
+  {
+   "id": "biblia-abraham-ora-por-la-ciudad",
+   "idea": "cue-biblia",
+   "titulo": "Abraham pide por la ciudad: «¿Y si hay diez?»",
+   "tema": "la oración de Abraham por Sodoma",
+   "descripcion": "Abraham le pide a Dios que perdone la ciudad si hay cincuenta justos, luego cuarenta y cinco, cuarenta… hasta diez",
+   "claves": "abraham oración interceder sodoma gomorra cincuenta justos diez justos pedir por otros humildad polvo y ceniza génesis abraham intercedes bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Dios le dijo a Abraham que la maldad de Sodoma y Gomorra era muy grande.",
+     "ciudad"
+    ],
+    [
+     "Abraham se acercó a Dios y le preguntó: «¿Y si hay cincuenta justos en la ciudad? ¿No la perdonarás por ellos?».",
+     "estrellas"
+    ],
+    [
+     "Dios respondió: «Si hallo cincuenta justos, perdonaré a toda la ciudad».",
+     "corazones"
+    ],
+    [
+     "Abraham siguió pidiendo con humildad, aunque se sentía «polvo y ceniza»: «¿Y si son cuarenta y cinco? ¿Cuarenta? ¿Treinta? ¿Veinte?».",
+     "barras"
+    ],
+    [
+     "Al final dijo: «¿Y si solo hay diez?». Y Dios respondió: «Por amor de los diez, no lo haré».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Ora por otras personas: Dios te escucha con paciencia (Génesis 18:20–33)"
+  },
+  {
+   "id": "biblia-los-angeles-toman-de-la-mano-a-lot",
+   "idea": "cue-biblia",
+   "titulo": "Los ángeles toman de la mano a Lot",
+   "tema": "la misericordia de Dios con Lot",
+   "descripcion": "Al amanecer, Lot se demora, y los ángeles lo toman de la mano a él y a su familia y los sacan de la ciudad hasta ponerlos a salvo",
+   "claves": "lot ángeles sodoma de la mano misericordia amanecer prisa escapar zoar dios se acordó de abraham no demorarse génesis angels lead lot out bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "Dios iba a acabar con la maldad de Sodoma, la ciudad donde vivía Lot.",
+     "ciudad"
+    ],
+    [
+     "Al amanecer, los ángeles le dieron prisa: «Levántate, toma a tu esposa y a tus dos hijas, y salgan de aquí».",
+     "rayos"
+    ],
+    [
+     "Pero Lot se demoraba. Entonces los ángeles lo tomaron de la mano, a él, a su esposa y a sus hijas, y los sacaron de la ciudad.",
+     "corazones"
+    ],
+    [
+     "Así fue la misericordia de Dios con Lot. Le dijeron: «Escapa y no te detengas».",
+     "mapa"
+    ],
+    [
+     "Lot llegó a una ciudad pequeña, Zoar, cuando salía el sol. Dios se había acordado de Abraham y de su oración.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Cuando Dios te avisa de un peligro, no te demores (Génesis 19:15–23; Génesis 19:29)"
+  },
+  {
+   "id": "biblia-agar-e-ismael-junto-al-pozo",
+   "idea": "cue-biblia",
+   "titulo": "Agar e Ismael junto al pozo del desierto",
+   "tema": "Dios oye la voz del muchacho",
+   "descripcion": "En el desierto de Beerseba se acaba el agua; Agar llora, Dios oye a Ismael y le muestra a Agar un pozo",
+   "claves": "agar ismael desierto beerseba odre agua pan arbusto llanto dios oye pozo ángel arquero génesis hagar ishmael well bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Hubo problemas en casa, y Agar y su hijo Ismael tuvieron que irse. Dios le prometió a Abraham cuidar al muchacho.",
+     "lluvia"
+    ],
+    [
+     "Abraham se levantó muy temprano y le dio a Agar pan y un odre de agua. Ella se fue al desierto de Beerseba.",
+     "mapa"
+    ],
+    [
+     "Se acabó el agua. Agar puso al muchacho bajo un arbusto, se sentó un poco lejos y lloró.",
+     "lluvia"
+    ],
+    [
+     "Pero Dios oyó la voz del muchacho. El ángel de Dios llamó a Agar: «No temas. Levanta al muchacho y tómalo de la mano».",
+     "rayos"
+    ],
+    [
+     "Dios abrió los ojos de Agar, y vio un pozo de agua. Llenó el odre y le dio de beber a Ismael.",
+     "ondas"
+    ],
+    [
+     "Dios estaba con el muchacho. Ismael creció en el desierto y llegó a ser un buen arquero.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Cuando llores, Dios te oye y te muestra lo que necesitas (Génesis 21:9–20)"
+  },
+  {
+   "id": "biblia-el-pozo-de-beerseba-y-las-siete-corderas",
+   "idea": "cue-biblia",
+   "titulo": "El pozo de Beerseba y las siete corderas",
+   "tema": "Abraham hace las paces con Abimelec",
+   "descripcion": "Abimelec y Abraham hacen un pacto de amistad; Abraham da siete corderas como prueba de que cavó el pozo y planta árboles",
+   "claves": "abraham abimelec pozo beerseba siete corderas pacto amistad paz árboles dios eterno agua resolver problemas génesis well of beersheba bible story",
+   "paleta": "selva",
+   "musica": "infantil",
+   "partes": [
+    [
+     "El rey Abimelec fue a ver a Abraham y le dijo: «Dios está contigo en todo lo que haces».",
+     "ciudad"
+    ],
+    [
+     "Le pidió que se trataran siempre con bondad, y Abraham aceptó.",
+     "corazones"
+    ],
+    [
+     "Pero Abraham le contó que los siervos del rey le habían quitado un pozo de agua que él había cavado.",
+     "ondas"
+    ],
+    [
+     "Hicieron un pacto, y Abraham apartó siete corderas y se las dio, como prueba de que el pozo era suyo.",
+     "particulas"
+    ],
+    [
+     "Aquel lugar se llamó Beerseba. Allí Abraham plantó árboles e invocó el nombre de Jehová, el Dios eterno.",
+     "bosque"
+    ]
+   ],
+   "moraleja": "Resuelve los problemas hablando, sin pelear (Génesis 21:22–34)"
+  },
+  {
+   "id": "biblia-dios-proveera-en-el-monte-moriah",
+   "idea": "cue-biblia",
+   "titulo": "«Dios proveerá»: Abraham e Isaac en el monte",
+   "tema": "la fe de Abraham en Moriah",
+   "descripcion": "Abraham sube al monte con Isaac, que pregunta por el cordero; Dios detiene a Abraham y provee un carnero en lugar de Isaac",
+   "claves": "abraham isaac monte moriah dios proveerá cordero carnero zarzal leña fe prueba obediencia jesús cordero de dios génesis god will provide bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Dios quiso probar la fe de Abraham. Lo llamó, y él respondió: «Aquí estoy».",
+     "rayos"
+    ],
+    [
+     "Le pidió algo muy difícil: llevar a su hijo Isaac a un monte en Moriah y ofrecérselo a Dios.",
+     "mapa"
+    ],
+    [
+     "Subieron juntos. Isaac cargaba la leña y preguntó: «Padre, ¿dónde está el cordero?».",
+     "bosque"
+    ],
+    [
+     "Abraham respondió: «Dios proveerá el cordero, hijo mío». Y siguieron caminando juntos.",
+     "corazones"
+    ],
+    [
+     "En el monte, el ángel de Jehová lo llamó: «¡Abraham! No le hagas nada al muchacho». Allí había un carnero enredado por los cuernos.",
+     "rayos"
+    ],
+    [
+     "Abraham lo ofreció en lugar de Isaac y llamó al lugar «Jehová proveerá». Un día, Dios daría a Jesús, el Cordero de Dios.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Confía en Dios: Él provee lo que necesitas (Génesis 22:1–14; Juan 1:29)"
+  },
+  {
+   "id": "biblia-como-la-arena-a-la-orilla-del-mar",
+   "idea": "cue-biblia",
+   "titulo": "Como la arena a la orilla del mar",
+   "tema": "la bendición para todas las naciones",
+   "descripcion": "Después del monte, el ángel llama otra vez a Abraham: su familia será como la arena del mar y bendecirá a todas las naciones",
+   "claves": "abraham isaac promesa arena del mar estrellas del cielo bendición naciones obediencia beerseba descendencia génesis sand of the sea bible story",
+   "paleta": "mar",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Después de lo que pasó en el monte, el ángel de Jehová llamó a Abraham por segunda vez desde el cielo.",
+     "rayos"
+    ],
+    [
+     "«Porque obedeciste, te bendeciré muchísimo».",
+     "corazones"
+    ],
+    [
+     "«Tu descendencia será como las estrellas del cielo y como la arena a la orilla del mar».",
+     "mar"
+    ],
+    [
+     "«Y en tu descendencia serán benditas todas las naciones de la tierra».",
+     "mapa"
+    ],
+    [
+     "Abraham e Isaac volvieron juntos a Beerseba, donde vivía la familia.",
+     "muneco"
+    ]
+   ],
+   "moraleja": "Obedecer a Dios trae bendición para ti y para muchos (Génesis 22:15–19)"
+  },
+  {
+   "id": "biblia-abraham-paga-la-cueva-de-macpela",
+   "idea": "cue-biblia",
+   "titulo": "Abraham paga el precio justo por la cueva",
+   "tema": "la honradez de Abraham con Efrón",
+   "descripcion": "Sara descansa en Hebrón; Efrón le quiere regalar el campo de Macpela, pero Abraham insiste en pagar cuatrocientos siclos",
+   "claves": "abraham sara efrón macpela cueva campo hebrón cuatrocientos siclos de plata honradez pagar lo justo respeto resurrección génesis cave of machpelah bible story",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "Sara vivió ciento veintisiete años y descansó en Hebrón. Abraham lloró por ella.",
+     "lluvia"
+    ],
+    [
+     "Abraham necesitaba un lugar para sepultarla, y fue a hablar con los hijos de Het en la puerta de la ciudad.",
+     "ciudad"
+    ],
+    [
+     "Efrón le dijo delante de todos: «Te regalo el campo y la cueva de Macpela».",
+     "bosque"
+    ],
+    [
+     "Pero Abraham se inclinó con respeto y respondió: «Te daré el precio justo». Y pesó cuatrocientos siclos de plata.",
+     "barras"
+    ],
+    [
+     "El campo, la cueva y sus árboles quedaron para Abraham. Allí Sara descansaría hasta que Dios despierte a los que duermen.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Sé honrado: paga lo justo, aunque te lo quieran regalar (Génesis 23:1–20)"
+  },
+  {
+   "id": "biblia-isaac-ora-y-nacen-esau-y-jacob",
+   "idea": "cue-biblia",
+   "titulo": "Isaac ora y nacen Esaú y Jacob",
+   "tema": "veinte años esperando a los gemelos",
+   "descripcion": "Isaac ora por Rebeca, Dios lo escucha y nacen gemelos: Esaú, velludo, y Jacob, agarrado del talón de su hermano",
+   "claves": "isaac rebeca oración gemelos mellizos esaú jacob talón velludo bebés esperar paciencia génesis esau jacob born twins bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Isaac tenía cuarenta años cuando se casó con Rebeca. Pasaba el tiempo, y no tenían hijos.",
+     "reloj"
+    ],
+    [
+     "Isaac oró a Jehová por su esposa, y Dios lo escuchó: Rebeca iba a tener bebés.",
+     "estrellas"
+    ],
+    [
+     "Los bebés se movían mucho dentro de ella. Rebeca le preguntó a Dios, y Él le dijo: «Dos pueblos hay en ti».",
+     "corazones"
+    ],
+    [
+     "Nacieron gemelos. El primero era rojizo y todo cubierto de vello: lo llamaron Esaú.",
+     "carita"
+    ],
+    [
+     "Después salió su hermano, agarrado del talón de Esaú: lo llamaron Jacob. Isaac ya tenía sesenta años: ¡veinte años esperando!",
+     "muneco"
+    ]
+   ],
+   "moraleja": "Sigue orando con paciencia, aunque la respuesta tarde (Génesis 25:19–26)"
+  },
+  {
+   "id": "biblia-esau-y-el-guiso-de-lentejas",
+   "idea": "cue-biblia",
+   "titulo": "Esaú y el guiso de lentejas",
+   "tema": "Esaú cambia su primogenitura por comida",
+   "descripcion": "Esaú llega cansado del campo y cambia sus derechos de hijo mayor por un plato del guiso rojo de lentejas de Jacob",
+   "claves": "esaú jacob lentejas guiso rojo primogenitura hijo mayor hambre antojo cazador tiendas decisión génesis esau lentil stew birthright bible story",
+   "paleta": "papel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Esaú y Jacob crecieron. Esaú era cazador y amaba el campo; Jacob era tranquilo y se quedaba en las tiendas.",
+     "bosque"
+    ],
+    [
+     "Un día, Jacob cocinó un guiso de lentejas. Esaú llegó del campo muy cansado.",
+     "particulas"
+    ],
+    [
+     "«Dame de ese guiso rojo», le pidió. Jacob respondió: «Véndeme primero tu primogenitura».",
+     "carita"
+    ],
+    [
+     "La primogenitura eran los derechos del hijo mayor. Pero Esaú dijo: «Me estoy muriendo de hambre, ¿de qué me sirve?».",
+     "papel"
+    ],
+    [
+     "Esaú lo juró, comió pan y lentejas, y se fue. Así despreció su primogenitura por un plato de comida.",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "No cambies lo que vale mucho por un antojo de un momento (Génesis 25:27–34)"
+  },
+  {
+   "id": "biblia-isaac-cosecha-cien-veces-mas",
+   "idea": "cue-biblia",
+   "titulo": "Isaac cosecha cien veces más",
+   "tema": "Isaac obedece en tiempo de hambre",
+   "descripcion": "En tiempo de hambre Dios le dice a Isaac que no baje a Egipto; Isaac se queda en Gerar, siembra y cosecha ciento por uno",
+   "claves": "isaac gerar hambre no bajes a egipto obediencia sembrar cosecha ciento por uno bendición ovejas vacas filisteos génesis isaac harvest hundredfold bible story",
+   "paleta": "selva",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Hubo hambre en la tierra, e Isaac fue a Gerar, donde vivían los filisteos.",
+     "mapa"
+    ],
+    [
+     "Dios se le apareció y le dijo: «No bajes a Egipto. Quédate en esta tierra, y yo estaré contigo y te bendeciré».",
+     "rayos"
+    ],
+    [
+     "Isaac obedeció y se quedó en Gerar.",
+     "muneco"
+    ],
+    [
+     "Sembró en aquella tierra, y ese año cosechó cien veces más de lo que había sembrado.",
+     "bosque"
+    ],
+    [
+     "Dios lo bendijo: llegó a tener rebaños de ovejas, manadas de vacas y muchos siervos.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Obedece a Dios donde estés: Él te bendice allí (Génesis 26:1–6; Génesis 26:12–14)"
+  },
+  {
+   "id": "biblia-isaac-y-los-pozos-de-gerar",
+   "idea": "cue-biblia",
+   "titulo": "Isaac y los pozos de Gerar",
+   "tema": "Esek, Sitna y Rehobot",
+   "descripcion": "Los pastores de Gerar discuten por los pozos que cavan los siervos de Isaac, y él se aparta hasta hallar uno en paz: Rehobot",
+   "claves": "isaac pozos esek sitna rehobot gerar pastores discusión agua paz ceder espacio abraham filisteos génesis isaac digs wells bible story",
+   "paleta": "oro",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Los filisteos habían tapado con tierra los pozos que había abierto Abraham, el papá de Isaac.",
+     "ondas"
+    ],
+    [
+     "Isaac volvió a abrirlos, y les puso los mismos nombres que les había dado su padre.",
+     "mapa"
+    ],
+    [
+     "Sus siervos cavaron en el valle y hallaron agua fresca. Pero los pastores de Gerar dijeron: «¡El agua es nuestra!».",
+     "ondas"
+    ],
+    [
+     "Isaac llamó a ese pozo Esek, que quiere decir pleito, y cavaron otro. También discutieron por él, y lo llamó Sitna.",
+     "lluvia"
+    ],
+    [
+     "Se fue más lejos y cavó otro. Por ese nadie discutió, y lo llamó Rehobot: «Ahora Dios nos ha dado espacio».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Si alguien te quita algo, busca la paz: Dios abre espacio (Génesis 26:15–22)"
+  },
+  {
+   "id": "biblia-isaac-hace-un-banquete-de-paz",
+   "idea": "cue-biblia",
+   "titulo": "Isaac hace un banquete de paz",
+   "tema": "Isaac recibe al rey que lo había echado",
+   "descripcion": "Dios anima a Isaac en Beerseba; luego llega Abimelec a pedirle un pacto, e Isaac le prepara un banquete y lo despide en paz",
+   "claves": "isaac beerseba abimelec ahuzat ficol pacto de paz banquete altar no temas perdón reconciliación pozo génesis isaac makes peace bible story",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Isaac subió a Beerseba. Esa noche Dios se le apareció: «No temas, porque yo estoy contigo».",
+     "estrellas"
+    ],
+    [
+     "Isaac construyó un altar, invocó el nombre de Jehová y armó allí su tienda. Sus siervos cavaron otro pozo.",
+     "particulas"
+    ],
+    [
+     "Entonces llegó el rey Abimelec con su amigo Ahuzat y con Ficol, el jefe de su ejército.",
+     "ciudad"
+    ],
+    [
+     "Isaac les preguntó: «¿Por qué vienen, si me echaron?». Ellos respondieron: «Hemos visto que Dios está contigo. Hagamos un pacto de paz».",
+     "corazones"
+    ],
+    [
+     "Isaac les preparó un banquete. Comieron juntos, y por la mañana se despidieron en paz.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Recibe con bondad incluso a quien te trató mal (Génesis 26:23–31)"
+  },
+  {
+   "id": "biblia-jacob-engana-a-su-padre",
+   "idea": "cue-biblia",
+   "titulo": "Las manos velludas: Jacob engaña a su padre",
+   "tema": "la bendición tomada con engaño",
+   "descripcion": "Jacob se disfraza con la ropa de Esaú y pieles de cabrito para recibir la bendición de Isaac; la mentira trae tristeza a la familia",
+   "claves": "jacob esaú isaac rebeca bendición engaño mentira disfraz pieles de cabrito guiso ciego verdad familia labán génesis jacob deceives isaac bible story",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "Isaac ya era anciano y no podía ver. Le pidió a Esaú que cazara algo y le preparara su guiso favorito, para bendecirlo.",
+     "muneco"
+    ],
+    [
+     "Rebeca lo escuchó y le dijo a Jacob: «Trae dos cabritos. Yo haré el guiso, y tú se lo llevarás a tu padre».",
+     "particulas"
+    ],
+    [
+     "Le puso a Jacob la ropa de Esaú, y pieles de cabrito en las manos y el cuello, para que pareciera velludo como su hermano.",
+     "telon"
+    ],
+    [
+     "Isaac lo tocó y dijo: «La voz es la de Jacob, pero las manos son las de Esaú». Y Jacob le mintió: «Yo soy Esaú».",
+     "carita"
+    ],
+    [
+     "Isaac lo bendijo. Poco después llegó Esaú y, al saberlo, lloró con mucha pena.",
+     "lluvia"
+    ],
+    [
+     "Esaú se enojó tanto que Jacob tuvo que irse lejos, a casa de su tío Labán. La mentira trajo tristeza a toda la familia.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Di siempre la verdad: el engaño lastima a toda la familia (Génesis 27:1–45)"
+  },
+  {
+   "id": "biblia-isaac-bendice-a-jacob-antes-del-viaje",
+   "idea": "cue-biblia",
+   "titulo": "Isaac bendice a Jacob antes del viaje",
+   "tema": "la bendición de un papá",
+   "descripcion": "Antes de que Jacob parta a Padán-aram, Isaac lo llama, lo bendice con la bendición de Abraham y lo envía a casa de Labán",
+   "claves": "isaac jacob bendición viaje padán-aram labán betuel rebeca consejo papá dios todopoderoso abraham génesis isaac blesses jacob journey bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Antes de que Jacob partiera, Isaac lo llamó.",
+     "muneco"
+    ],
+    [
+     "Esta vez Isaac sabía bien a quién bendecía: bendijo a Jacob y le dio un consejo para su viaje.",
+     "corazones"
+    ],
+    [
+     "«Ve a Padán-aram, a la casa de tu abuelo Betuel, y busca esposa entre las hijas de tu tío Labán».",
+     "mapa"
+    ],
+    [
+     "«Que el Dios Todopoderoso te bendiga y te dé la bendición de Abraham, a ti y a tus hijos».",
+     "rayos"
+    ],
+    [
+     "Así, con la bendición de su papá, Jacob salió hacia Padán-aram.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Pide a tu familia que ore por ti antes de salir de viaje (Génesis 28:1–5)"
+  },
+  {
+   "id": "biblia-raquel-junto-al-pozo",
+   "idea": "cue-biblia",
+   "titulo": "Raquel, la pastora junto al pozo",
+   "tema": "Jacob conoce a Raquel",
+   "descripcion": "Jacob llega a un pozo tapado con una gran piedra; aparece Raquel con las ovejas, Jacob mueve la piedra y da de beber al rebaño",
+   "claves": "raquel jacob pozo piedra pastora ovejas harán labán tío primos agua ayudar fuerza génesis rachel at the well bible story",
+   "paleta": "selva",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Jacob caminó muchos días y llegó a un pozo en el campo. Junto a él descansaban tres rebaños de ovejas.",
+     "mapa"
+    ],
+    [
+     "Sobre la boca del pozo había una piedra grande. Los pastores esperaban a que llegaran todos los rebaños para moverla.",
+     "cuadricula"
+    ],
+    [
+     "Entonces llegó Raquel, la hija de Labán, con las ovejas de su padre. Ella era la pastora.",
+     "muneco"
+    ],
+    [
+     "Cuando Jacob la vio, se acercó, movió la gran piedra del pozo y dio de beber a las ovejas de su tío.",
+     "ondas"
+    ],
+    [
+     "Jacob le contó que era hijo de Rebeca, y lloró emocionado. Raquel corrió a avisar a su papá, y Labán salió a abrazarlo.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Usa tu fuerza para ayudar a los demás (Génesis 29:1–14)"
+  },
+  {
+   "id": "biblia-siete-anos-que-parecieron-pocos-dias",
+   "idea": "cue-biblia",
+   "titulo": "Siete años que parecieron pocos días",
+   "tema": "Jacob trabaja por Raquel",
+   "descripcion": "Jacob trabaja siete años por Raquel y le parecen pocos días; Labán lo engaña con Lea y Jacob trabaja siete años más",
+   "claves": "jacob raquel lea labán siete años trabajo amor boda engaño esfuerzo paciencia catorce años génesis jacob works for rachel bible story",
+   "paleta": "dulce",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jacob se quedó a trabajar con su tío Labán. Labán tenía dos hijas: Lea, la mayor, y Raquel, la menor.",
+     "muneco"
+    ],
+    [
+     "Jacob amaba a Raquel, y le dijo a Labán: «Trabajaré para ti siete años por Raquel».",
+     "corazones"
+    ],
+    [
+     "Jacob trabajó siete años, ¡y le parecieron pocos días, porque la amaba!",
+     "reloj"
+    ],
+    [
+     "Pero en la boda, Labán lo engañó y le dio como esposa a Lea. El que había engañado a su padre, ahora fue engañado.",
+     "telon"
+    ],
+    [
+     "Al final, Jacob se casó también con Raquel, y trabajó para Labán otros siete años.",
+     "reloj"
+    ]
+   ],
+   "moraleja": "Cuando amas a alguien, el esfuerzo se hace liviano (Génesis 29:15–30)"
+  },
+  {
+   "id": "biblia-lea-alaba-a-dios",
+   "idea": "cue-biblia",
+   "titulo": "Lea dice: «Esta vez alabaré a Jehová»",
+   "tema": "Dios ve a Lea",
+   "descripcion": "Lea se siente poco querida; Dios la ve y le da hijos, y cuando nace Judá ella solo dice: esta vez alabaré a Jehová",
+   "claves": "lea jacob raquel rubén simeón leví judá alabar a dios sentirse dejado de lado dios ve gratitud génesis leah praises god bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "Jacob amaba más a Raquel que a Lea, y Lea se sentía poco querida.",
+     "lluvia"
+    ],
+    [
+     "Pero Dios vio a Lea y le dio un hijo. Lo llamó Rubén, porque dijo: «Dios ha mirado mi aflicción».",
+     "corazones"
+    ],
+    [
+     "Después tuvo a Simeón, porque «Dios oyó», y luego a Leví.",
+     "muneco"
+    ],
+    [
+     "Cuando nació su cuarto hijo, Lea dijo: «Esta vez alabaré a Jehová». Y lo llamó Judá.",
+     "notas"
+    ],
+    [
+     "Esta vez Lea no habló de lo que le faltaba: solo alabó a Dios.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Si te sientes dejado de lado, alaba a Dios: Él te ve (Génesis 29:31–35)"
+  },
+  {
+   "id": "biblia-nace-jose-el-hijo-de-raquel",
+   "idea": "cue-biblia",
+   "titulo": "Nace José, el hijo de Raquel",
+   "tema": "Dios se acuerda de Raquel",
+   "descripcion": "Dios se acuerda de Raquel y nace José; Jacob quiere volver a casa y Labán reconoce que Dios lo bendijo por Jacob",
+   "claves": "raquel josé bebé jacob labán dios se acordó oración volver a casa bendición trabajo ganado génesis joseph is born bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Raquel había esperado mucho tiempo un hijo. Y Dios se acordó de Raquel y la escuchó.",
+     "estrellas"
+    ],
+    [
+     "Tuvo un bebé y lo llamó José. Dijo: «Dios ha quitado mi vergüenza».",
+     "corazones"
+    ],
+    [
+     "Entonces Jacob le dijo a Labán: «Déjame volver a mi tierra con mi familia».",
+     "mapa"
+    ],
+    [
+     "Labán le respondió: «Quédate. He visto que Dios me ha bendecido por causa de ti».",
+     "rayos"
+    ],
+    [
+     "Jacob había trabajado tan bien que el poco ganado de Labán se había vuelto muchísimo.",
+     "barras"
+    ]
+   ],
+   "moraleja": "Trabaja bien: tu esfuerzo puede ser bendición para otros (Génesis 30:22–30)"
+  },
+  {
+   "id": "biblia-veinte-anos-de-calor-y-helada",
+   "idea": "cue-biblia",
+   "titulo": "Veinte años de calor y de helada",
+   "tema": "el trabajo fiel de Jacob",
+   "descripcion": "Jacob le recuerda a Labán sus veinte años de pastor: pagaba lo perdido, sufría calor de día y helada de noche, y Dios lo vio",
+   "claves": "jacob labán pastor veinte años trabajo fiel calor helada salario diez veces dios ve galaad honradez génesis jacob faithful work bible story",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "Cuando Labán alcanzó a Jacob en el monte de Galaad, Jacob le habló de sus años de trabajo.",
+     "mapa"
+    ],
+    [
+     "«Veinte años cuidé tus ovejas y tus cabras. Nunca me comí un carnero de tu rebaño».",
+     "reloj"
+    ],
+    [
+     "«Si una fiera se llevaba alguna, yo pagaba el daño».",
+     "muneco"
+    ],
+    [
+     "«De día me consumía el calor, y de noche la helada. El sueño huía de mis ojos. Y tú me cambiaste el salario diez veces».",
+     "estrellas"
+    ],
+    [
+     "«Pero el Dios de mi padre estuvo conmigo. Dios vio mi aflicción y el trabajo de mis manos».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Haz bien tu trabajo aunque nadie te lo agradezca: Dios lo ve (Génesis 31:38–42)"
+  },
+  {
+   "id": "biblia-el-monton-de-piedras-de-mizpa",
+   "idea": "cue-biblia",
+   "titulo": "El montón de piedras de Mizpa",
+   "tema": "Jacob y Labán hacen las paces",
+   "descripcion": "Labán persigue a Jacob, pero Dios le habla en sueños; hacen un pacto con un montón de piedras y Labán bendice a sus nietos",
+   "claves": "jacob labán mizpa galaad montón de piedras pacto paz sueño despedida nietos bendición jehová vigile génesis mizpah stones bible story",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jacob se fue de casa de Labán con su familia y sus rebaños, sin avisarle. Labán salió a buscarlo.",
+     "mapa"
+    ],
+    [
+     "Pero esa noche Dios le habló a Labán en sueños: «Cuidado con hablarle mal a Jacob».",
+     "estrellas"
+    ],
+    [
+     "Cuando se encontraron, decidieron hacer un pacto. Juntaron piedras, hicieron un montón y comieron juntos allí.",
+     "cuadricula"
+    ],
+    [
+     "Labán lo llamó Mizpa y dijo: «Que Jehová vigile entre tú y yo cuando estemos lejos el uno del otro».",
+     "rayos"
+    ],
+    [
+     "Por la mañana, Labán besó a sus nietos y a sus hijas, los bendijo y volvió a su casa.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Hagan las paces y despídanse con un abrazo (Génesis 31:44–55; Génesis 31:24)"
+  },
+  {
+   "id": "biblia-la-oracion-de-jacob-con-miedo",
+   "idea": "cue-biblia",
+   "titulo": "Jacob ora con miedo: «Crucé con mi bastón»",
+   "tema": "los ángeles de Mahanaim y la oración humilde",
+   "descripcion": "Ángeles de Dios salen al encuentro de Jacob; luego, con miedo a Esaú, Jacob ora con humildad y recuerda las promesas de Dios",
+   "claves": "jacob mahanaim ángeles campamento de dios esaú miedo oración humildad bastón jordán promesa arena del mar génesis jacob prays bible story",
+   "paleta": "noche",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jacob volvía a su tierra, y unos ángeles de Dios le salieron al encuentro. Jacob dijo: «Este es el campamento de Dios».",
+     "rayos"
+    ],
+    [
+     "Después supo que su hermano Esaú venía hacia él con cuatrocientos hombres. Jacob tuvo mucho miedo.",
+     "lluvia"
+    ],
+    [
+     "Entonces oró: «Dios de mi padre Abraham y de mi padre Isaac, tú me dijiste: Vuelve a tu tierra».",
+     "estrellas"
+    ],
+    [
+     "«No merezco todo tu amor. Crucé este Jordán solo con mi bastón, y ahora tengo dos campamentos».",
+     "papel"
+    ],
+    [
+     "«Líbrame, porque tengo miedo. Tú prometiste hacerme bien».",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Si tienes miedo, ora y recuerda lo que Dios ya hizo por ti (Génesis 32:1–12)"
+  },
+  {
+   "id": "biblia-jacob-lucha-hasta-el-amanecer",
+   "idea": "cue-biblia",
+   "titulo": "Jacob lucha hasta el amanecer",
+   "tema": "Jacob recibe el nombre de Israel",
+   "descripcion": "Junto al arroyo Jaboc, Jacob lucha toda la noche y no suelta al varón hasta que lo bendice; recibe el nombre de Israel",
+   "claves": "jacob israel lucha noche arroyo jaboc peniel bendición nombre nuevo cara a cara amanecer cojeando génesis jacob wrestles bible story",
+   "paleta": "noche",
+   "musica": "coral",
+   "partes": [
+    [
+     "De noche, Jacob hizo cruzar el arroyo Jaboc a toda su familia: sus esposas, sus siervas y sus once hijos.",
+     "mar"
+    ],
+    [
+     "Jacob se quedó solo. Y un varón luchó con él hasta que empezó a amanecer.",
+     "estrellas"
+    ],
+    [
+     "El varón le tocó el muslo, pero Jacob no lo soltaba: «No te dejaré ir si no me bendices».",
+     "muneco"
+    ],
+    [
+     "«¿Cuál es tu nombre?». «Jacob». «Ya no te llamarás Jacob, sino Israel». Y allí lo bendijo.",
+     "papel"
+    ],
+    [
+     "Jacob llamó a ese lugar Peniel: «Vi a Dios cara a cara». Salió el sol, y Jacob siguió su camino cojeando.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Aférrate a Dios y pídele su bendición sin rendirte (Génesis 32:22–31)"
+  },
+  {
+   "id": "biblia-al-paso-de-los-ninos",
+   "idea": "cue-biblia",
+   "titulo": "Jacob camina al paso de los niños",
+   "tema": "no apurar a los pequeños",
+   "descripcion": "Esaú quiere ir adelante, pero Jacob prefiere avanzar poco a poco, al paso de los niños y de las crías, hasta llegar a Sucot",
+   "claves": "jacob esaú niños crías ovejas vacas despacio poco a poco sucot cabañas cuidar a los pequeños paciencia génesis at the pace of the children bible story",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Jacob y Esaú ya se habían abrazado. Esaú le dijo: «Vamos, yo iré delante de ti».",
+     "corazones"
+    ],
+    [
+     "Pero Jacob respondió: «Mis niños son pequeños, y tengo ovejas y vacas con sus crías».",
+     "muneco"
+    ],
+    [
+     "«Si los apuro aunque sea un día, se agotarán. Ve tú adelante».",
+     "reloj"
+    ],
+    [
+     "«Yo iré poco a poco, al paso de los animales y al paso de los niños».",
+     "mapa"
+    ],
+    [
+     "Llegó a Sucot, se hizo una casa y les hizo cabañas a sus animales. Por eso el lugar se llamó Sucot, que quiere decir cabañas.",
+     "bosque"
+    ]
+   ],
+   "moraleja": "Camina al paso de los más pequeños: no dejes a nadie atrás (Génesis 33:12–17)"
+  },
+  {
+   "id": "biblia-limpien-su-casa-y-suban-a-betel",
+   "idea": "cue-biblia",
+   "titulo": "«Límpiense y suban a Betel»",
+   "tema": "la familia de Jacob se prepara para adorar",
+   "descripcion": "Dios manda a Jacob a Betel; la familia entrega sus estatuas y aretes, se lava, cambia de ropa y Jacob construye un altar",
+   "claves": "jacob betel familia limpiarse cambiar de ropa estatuas aretes encina altar adorar prepararse dios que me respondió génesis return to bethel bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "Dios le dijo a Jacob: «Sube a Betel y haz allí un altar al Dios que se te apareció cuando huías de tu hermano».",
+     "rayos"
+    ],
+    [
+     "Jacob le dijo a su familia: «Entreguen las estatuas que tengan, que no pueden ver, oír ni ayudar. Lávense y cámbiense de ropa».",
+     "ondas"
+    ],
+    [
+     "«Vamos a Betel. Allí haré un altar al Dios que me respondió en el día de mi angustia y me acompañó en el camino».",
+     "mapa"
+    ],
+    [
+     "Todos le entregaron las estatuas y los aretes de sus orejas, y Jacob los enterró bajo una encina.",
+     "bosque"
+    ],
+    [
+     "Llegaron a Betel, y Jacob construyó un altar a Dios en el lugar donde, años antes, Dios se le había aparecido.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Antes de adorar a Dios, pon en orden tu corazón y tu casa (Génesis 35:1–7)"
+  },
+  {
+   "id": "biblia-dios-bendice-a-israel-en-betel",
+   "idea": "cue-biblia",
+   "titulo": "La columna de piedra de Betel",
+   "tema": "Dios renueva sus promesas a Jacob",
+   "descripcion": "En Betel, Dios bendice otra vez a Jacob, le confirma el nombre de Israel y le promete la tierra; Jacob levanta una columna con aceite",
+   "claves": "jacob israel betel casa de dios columna de piedra aceite promesa tierra naciones abraham isaac dios todopoderoso génesis pillar at bethel bible story",
+   "paleta": "papel",
+   "musica": "coral",
+   "partes": [
+    [
+     "En Betel, Dios se le apareció otra vez a Jacob y lo bendijo.",
+     "rayos"
+    ],
+    [
+     "«Ya no te llamarás Jacob, sino Israel». Así le confirmó su nombre nuevo.",
+     "papel"
+    ],
+    [
+     "«Yo soy el Dios Todopoderoso. De ti saldrá una nación, y muchas naciones».",
+     "mapa"
+    ],
+    [
+     "«La tierra que di a Abraham y a Isaac, te la daré a ti y a tus hijos después de ti».",
+     "bosque"
+    ],
+    [
+     "Jacob levantó una columna de piedra donde Dios le habló, derramó aceite sobre ella y llamó al lugar Betel: casa de Dios.",
+     "particulas"
+    ]
+   ],
+   "moraleja": "Recuerda las promesas de Dios y dale gracias por ellas (Génesis 35:9–15)"
+  },
+  {
+   "id": "biblia-jose-en-casa-de-potifar",
+   "idea": "cue-biblia",
+   "titulo": "José, el mayordomo fiel de Potifar",
+   "tema": "José trabaja bien lejos de casa",
+   "descripcion": "José llega a Egipto a la casa de Potifar; Dios está con él, todo le sale bien y Potifar le confía toda su casa",
+   "claves": "josé potifar egipto mayordomo trabajo fiel responsabilidad dios estaba con él bendición casa campo capitán de la guardia génesis joseph in potiphar's house bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "José fue llevado a Egipto, y lo compró Potifar, el capitán de la guardia del faraón.",
+     "mapa"
+    ],
+    [
+     "Pero Jehová estaba con José, y todo lo que hacía le salía bien.",
+     "rayos"
+    ],
+    [
+     "Potifar vio que Dios estaba con él, y lo puso a cargo de toda su casa.",
+     "ciudad"
+    ],
+    [
+     "Desde entonces, Dios bendijo la casa de Potifar por causa de José, en la casa y en el campo.",
+     "bosque"
+    ],
+    [
+     "Potifar le confió todo a José. ¡Ya solo se preocupaba de qué pan iba a comer!",
+     "muneco"
+    ]
+   ],
+   "moraleja": "Trabaja con cuidado donde estés: Dios está contigo (Génesis 39:1–6)"
+  },
+  {
+   "id": "biblia-jose-en-la-carcel",
+   "idea": "cue-biblia",
+   "titulo": "José en la cárcel: Dios estaba con él",
+   "tema": "José sigue haciendo el bien aunque lo traten injustamente",
+   "descripcion": "Acusan a José de algo que no hizo y lo encierran, pero Dios está con él y el jefe de la cárcel lo pone a cargo de todo",
+   "claves": "josé cárcel prisión injusticia acusado jefe de la cárcel presos confianza misericordia dios estaba con él fidelidad génesis joseph in prison bible story",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "Acusaron a José de algo que no había hecho, y Potifar lo mandó a la cárcel del rey.",
+     "lluvia"
+    ],
+    [
+     "Pero también allí Jehová estaba con José, y le mostró su misericordia.",
+     "corazones"
+    ],
+    [
+     "El jefe de la cárcel lo trató bien y puso a José a cargo de todos los presos.",
+     "muneco"
+    ],
+    [
+     "Todo lo que se hacía allí, José lo organizaba.",
+     "cuadricula"
+    ],
+    [
+     "El jefe ya no tenía que revisar nada, porque Dios hacía prosperar todo lo que José hacía.",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Aunque te traten injustamente, sigue haciendo lo bueno (Génesis 39:20–23)"
+  },
+  {
+   "id": "biblia-jose-pregunta-por-que-estan-tristes",
+   "idea": "cue-biblia",
+   "titulo": "José pregunta: «¿Por qué están tristes?»",
+   "tema": "José se fija en el copero y el panadero",
+   "descripcion": "En la cárcel, José ve tristes al copero y al panadero del faraón, les pregunta qué tienen y les dice que las explicaciones son de Dios",
+   "claves": "josé cárcel copero panadero faraón sueños tristeza empatía preguntar cómo estás fijarse en los demás dios explica génesis joseph notices sadness bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "En la cárcel, José cuidaba a dos servidores del faraón: su copero y su panadero.",
+     "muneco"
+    ],
+    [
+     "Una noche, los dos tuvieron un sueño, cada uno el suyo.",
+     "estrellas"
+    ],
+    [
+     "Por la mañana, José los miró y vio que estaban tristes.",
+     "carita"
+    ],
+    [
+     "Les preguntó: «¿Por qué tienen hoy esas caras tan tristes?».",
+     "corazones"
+    ],
+    [
+     "«Tuvimos un sueño, y nadie nos lo explica». José respondió: «Las explicaciones son de Dios. Cuéntenmelo».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Fíjate en quien está triste y pregúntale cómo está (Génesis 40:1–8)"
+  },
+  {
+   "id": "biblia-el-copero-y-la-vid-de-tres-ramas",
+   "idea": "cue-biblia",
+   "titulo": "El copero y la vid de tres ramas",
+   "tema": "el copero se olvida de José",
+   "descripcion": "José explica el sueño de la vid con tres ramas: en tres días el copero vuelve a su puesto, pero se olvida de José",
+   "claves": "josé copero sueño vid tres ramas uvas copa del faraón tres días acuérdate de mí olvido gratitud cárcel génesis cupbearer dream bible story",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "El copero contó su sueño: «Vi una vid con tres ramas. Brotaron, florecieron y dieron racimos de uvas».",
+     "bosque"
+    ],
+    [
+     "«Yo exprimía las uvas en la copa del faraón y se la ponía en la mano».",
+     "particulas"
+    ],
+    [
+     "José le dijo: «Las tres ramas son tres días. En tres días, el faraón te devolverá tu puesto».",
+     "reloj"
+    ],
+    [
+     "«Cuando te vaya bien, acuérdate de mí y háblale al faraón de mí».",
+     "corazones"
+    ],
+    [
+     "Al tercer día, el copero volvió a servir al faraón. Pero no se acordó de José: se olvidó de él.",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "No te olvides de quienes te ayudaron (Génesis 40:9–15; Génesis 40:21; Génesis 40:23)"
+  },
+  {
+   "id": "biblia-manases-y-efrain-los-hijos-de-jose",
+   "idea": "cue-biblia",
+   "titulo": "Manasés y Efraín, los hijos de José",
+   "tema": "nombres que dan gracias a Dios",
+   "descripcion": "Antes del hambre, José tiene dos hijos en Egipto y les pone nombres que agradecen a Dios: Manasés y Efraín",
+   "claves": "josé hijos manasés efraín nombres gratitud egipto olvidar el sufrimiento fruto aflicción dar gracias génesis manasseh ephraim born bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Antes de que llegaran los años de hambre, José tuvo dos hijos en Egipto.",
+     "corazones"
+    ],
+    [
+     "Al primero lo llamó Manasés, porque dijo: «Dios me hizo olvidar todo mi sufrimiento».",
+     "muneco"
+    ],
+    [
+     "Al segundo lo llamó Efraín, porque dijo: «Dios me hizo dar fruto en la tierra donde sufrí».",
+     "bosque"
+    ],
+    [
+     "José había pasado años difíciles, pero eligió nombres que daban gracias a Dios.",
+     "notas"
+    ],
+    [
+     "Cada vez que llamaba a sus hijos, José recordaba lo que Dios había hecho por él.",
+     "carita"
+    ]
+   ],
+   "moraleja": "Después de días difíciles, busca lo bueno que Dios te dio (Génesis 41:50–52)"
+  },
+  {
+   "id": "biblia-todos-venian-a-comprar-trigo",
+   "idea": "cue-biblia",
+   "titulo": "De toda la tierra venían por trigo",
+   "tema": "José abre los graneros",
+   "descripcion": "Llegan los siete años de hambre; el faraón dice «Vayan a José», y José abre los graneros para todos los que vienen",
+   "claves": "josé graneros trigo hambre siete años faraón vayan a josé ahorrar guardar compartir egipto países génesis joseph opens the storehouses bible story",
+   "paleta": "limon",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Terminaron los siete años de abundancia, y llegaron los siete años de hambre, tal como José había dicho.",
+     "reloj"
+    ],
+    [
+     "Hubo hambre en todos los países, pero en Egipto había pan.",
+     "ciudad"
+    ],
+    [
+     "Cuando la gente pidió pan, el faraón dijo: «Vayan a José, y hagan lo que él les diga».",
+     "muneco"
+    ],
+    [
+     "José abrió todos los graneros y vendía trigo a la gente.",
+     "barras"
+    ],
+    [
+     "Y de toda la tierra venían a Egipto para comprarle trigo a José.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Guarda en tiempos buenos para ayudar en tiempos difíciles (Génesis 41:53–57)"
+  },
+  {
+   "id": "biblia-los-hermanos-se-inclinan-ante-jose",
+   "idea": "cue-biblia",
+   "titulo": "Los diez hermanos se inclinan ante José",
+   "tema": "se cumplen los sueños de José",
+   "descripcion": "Jacob envía a diez hijos a Egipto por trigo; se inclinan ante el señor de Egipto sin saber que es José, y él recuerda sus sueños",
+   "claves": "josé hermanos egipto trigo hambre se inclinan sueños cumplidos benjamín jacob espías reconocer génesis joseph's brothers bow down bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "En Canaán también había hambre. Jacob dijo a sus hijos: «¿Por qué se quedan mirándose? Vayan a Egipto a comprar trigo».",
+     "carita"
+    ],
+    [
+     "Fueron diez hermanos de José. Benjamín, el menor, se quedó con su papá, porque Jacob temía que le pasara algo.",
+     "muneco"
+    ],
+    [
+     "Llegaron ante el señor de Egipto y se inclinaron con el rostro en tierra. ¡Era José, pero ellos no lo reconocieron!",
+     "ciudad"
+    ],
+    [
+     "José sí los reconoció, y se acordó de los sueños que había tenido de joven.",
+     "estrellas"
+    ],
+    [
+     "Les habló con dureza: «Ustedes son espías». «No, señor, somos doce hermanos, hijos de un mismo padre».",
+     "papel"
+    ]
+   ],
+   "moraleja": "Dios cumple sus planes, aunque pasen muchos años (Génesis 42:1–13)"
+  },
+  {
+   "id": "biblia-hemos-pecado-contra-nuestro-hermano",
+   "idea": "cue-biblia",
+   "titulo": "«Hemos pecado contra nuestro hermano»",
+   "tema": "los hermanos reconocen su culpa",
+   "descripcion": "José prueba a sus hermanos; ellos se dicen que pecaron contra su hermano sin saber que José entiende, y José se aparta a llorar",
+   "claves": "josé hermanos arrepentimiento culpa reconocer pecado simeón intérprete llanto prueba verdad conciencia génesis we sinned against our brother bible story",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "partes": [
+    [
+     "José quería saber si sus hermanos decían la verdad. Los tuvo guardados tres días.",
+     "reloj"
+    ],
+    [
+     "Luego les dijo: «Yo temo a Dios. Uno se quedará aquí, y los demás llevarán trigo a sus familias. Pero tráiganme a su hermano menor».",
+     "papel"
+    ],
+    [
+     "Entonces se dijeron unos a otros: «De verdad pecamos contra nuestro hermano. Vimos su angustia cuando nos rogaba, y no lo escuchamos».",
+     "lluvia"
+    ],
+    [
+     "No sabían que José los entendía, porque le hablaban por medio de un intérprete.",
+     "muneco"
+    ],
+    [
+     "José se apartó de ellos y lloró. Luego volvió, y Simeón se quedó en Egipto mientras los demás regresaban.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Si hiciste algo malo, reconócelo y arrepiéntete (Génesis 42:14–24)"
+  },
+  {
+   "id": "biblia-el-dinero-en-los-costales",
+   "idea": "cue-biblia",
+   "titulo": "El dinero escondido en los costales",
+   "tema": "los hermanos encuentran su dinero",
+   "descripcion": "De regreso, los hermanos hallan su dinero en los costales y se asustan; Jacob, triste, no quiere dejar ir a Benjamín",
+   "claves": "josé hermanos costales sacos dinero devuelto trigo burro posada miedo conciencia jacob benjamín simeón génesis money in the sacks bible story",
+   "paleta": "papel",
+   "musica": "calma",
+   "partes": [
+    [
+     "José mandó llenar de trigo los costales de sus hermanos, devolverles su dinero y darles comida para el camino.",
+     "particulas"
+    ],
+    [
+     "En una posada, uno abrió su costal para darle de comer a su burro, y ¡allí estaba su dinero!",
+     "carita"
+    ],
+    [
+     "Asustados, se dijeron: «¿Qué es esto que Dios nos ha hecho?».",
+     "lluvia"
+    ],
+    [
+     "Al llegar a casa, todos encontraron su dinero, y le contaron a Jacob que el señor de Egipto quería ver a Benjamín.",
+     "papel"
+    ],
+    [
+     "Jacob, muy triste, dijo: «Ya no tengo a José, ni a Simeón. Benjamín no irá».",
+     "lluvia"
+    ]
+   ],
+   "moraleja": "Una conciencia limpia no tiene miedo: haz siempre lo correcto (Génesis 42:25–38)"
+  },
+  {
+   "id": "biblia-juda-responde-por-benjamin",
+   "idea": "cue-biblia",
+   "titulo": "Judá promete cuidar a Benjamín",
+   "tema": "Judá se hace responsable",
+   "descripcion": "Se acaba el trigo; Judá le promete a Jacob que responderá por Benjamín, y Jacob los envía con regalos y el doble de dinero",
+   "claves": "judá benjamín jacob responsabilidad promesa cuidar hermano menor regalo miel almendras nueces doble dinero honradez génesis judah pledges for benjamin bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "El hambre seguía, y se acabó el trigo. Jacob pidió a sus hijos que volvieran a Egipto.",
+     "reloj"
+    ],
+    [
+     "Judá le dijo: «El señor de Egipto dijo que no veríamos su rostro sin nuestro hermano menor».",
+     "papel"
+    ],
+    [
+     "«Envía al muchacho conmigo. Yo respondo por él. Si no te lo traigo de vuelta, la culpa será mía para siempre».",
+     "corazones"
+    ],
+    [
+     "Jacob aceptó: «Lleven un regalo: un poco de bálsamo, miel, especias, nueces y almendras. Y lleven el doble de dinero».",
+     "particulas"
+    ],
+    [
+     "«Devuelvan el dinero que encontraron; quizá fue un error. Que el Dios Todopoderoso les dé misericordia».",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Hazte responsable y cumple lo que prometes (Génesis 43:1–14)"
+  },
+  {
+   "id": "biblia-paz-a-ustedes-no-teman",
+   "idea": "cue-biblia",
+   "titulo": "El mayordomo de José: «Paz a ustedes»",
+   "tema": "los hermanos devuelven el dinero",
+   "descripcion": "Los hermanos llegan con Benjamín y explican al mayordomo que traen de vuelta su dinero; él les dice «no teman» y les trae a Simeón",
+   "claves": "josé mayordomo hermanos benjamín simeón devolver dinero honradez paz no teman lavar los pies almuerzo casa de josé génesis peace be with you bible story",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "partes": [
+    [
+     "Los hermanos volvieron a Egipto con Benjamín, el regalo y el doble de dinero.",
+     "mapa"
+    ],
+    [
+     "José los vio y mandó que los llevaran a su casa, para comer con ellos al mediodía.",
+     "ciudad"
+    ],
+    [
+     "Ellos tuvieron miedo y le explicaron al mayordomo: «Encontramos nuestro dinero en los costales, y aquí lo traemos de vuelta».",
+     "barras"
+    ],
+    [
+     "El mayordomo respondió: «Paz a ustedes, no teman. Su Dios les puso ese tesoro en los costales». Y les trajo a Simeón.",
+     "corazones"
+    ],
+    [
+     "Les dio agua para lavarse los pies y comida para sus burros. Ellos prepararon su regalo para José.",
+     "ondas"
+    ]
+   ],
+   "moraleja": "Devuelve lo que no es tuyo, aunque nadie te lo pida (Génesis 43:15–25)"
+  },
+  {
+   "id": "biblia-jose-llora-al-ver-a-benjamin",
+   "idea": "cue-biblia",
+   "titulo": "José llora al ver a Benjamín",
+   "tema": "el almuerzo en la casa de José",
+   "descripcion": "José ve a su hermano menor, corre a su cuarto a llorar y luego sienta a sus hermanos del mayor al menor; Benjamín recibe cinco veces más",
+   "claves": "josé benjamín hermano menor llorar emoción almuerzo banquete del mayor al menor cinco veces más asombro amor de hermanos génesis joseph weeps benjamin bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Cuando José llegó, sus hermanos le dieron el regalo y se inclinaron hasta el suelo.",
+     "muneco"
+    ],
+    [
+     "José les preguntó: «¿Cómo está su padre, el anciano? ¿Vive todavía?».",
+     "corazones"
+    ],
+    [
+     "Vio a Benjamín, su hermano de la misma mamá, y le dijo: «Dios tenga misericordia de ti, hijo mío».",
+     "carita"
+    ],
+    [
+     "José se emocionó tanto que corrió a su cuarto a llorar. Luego se lavó la cara, salió y dijo: «Sirvan la comida».",
+     "lluvia"
+    ],
+    [
+     "Los sentó del mayor al menor, y ellos se miraban asombrados. ¡A Benjamín le sirvieron cinco veces más que a los demás!",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Está bien llorar cuando extrañas a alguien que amas (Génesis 43:26–34)"
+  },
+  {
+   "id": "biblia-la-copa-de-plata-en-el-costal",
+   "idea": "cue-biblia",
+   "titulo": "La copa de plata en el costal de Benjamín",
+   "tema": "la prueba de los hermanos",
+   "descripcion": "José hace poner su copa de plata en el costal de Benjamín; el mayordomo la encuentra y los hermanos vuelven todos juntos a la ciudad",
+   "claves": "josé copa de plata costal benjamín prueba mayordomo hermanos no lo dejaron solo lealtad volver juntos egipto génesis silver cup in benjamin's sack bible story",
+   "paleta": "oro",
+   "musica": "calma",
+   "partes": [
+    [
+     "José mandó llenar los costales de comida y poner su copa de plata en el costal de Benjamín, el menor.",
+     "particulas"
+    ],
+    [
+     "Al amanecer, los hermanos se fueron con sus burros. Aún no estaban lejos cuando el mayordomo los alcanzó.",
+     "mapa"
+    ],
+    [
+     "«¿Por qué devolvieron mal por bien? Falta la copa de mi señor».",
+     "papel"
+    ],
+    [
+     "Ellos respondieron: «Te devolvimos el dinero que encontramos. ¿Cómo íbamos a robar plata u oro?».",
+     "corazones"
+    ],
+    [
+     "Buscaron del mayor al menor, ¡y la copa apareció en el costal de Benjamín! Muy tristes, todos volvieron juntos a la ciudad.",
+     "ciudad"
+    ]
+   ],
+   "moraleja": "En los problemas, no dejes solo a tu hermano (Génesis 44:1–13)"
+  },
+  {
+   "id": "biblia-juda-se-ofrece-en-lugar-de-benjamin",
+   "idea": "cue-biblia",
+   "titulo": "Judá se ofrece en lugar de Benjamín",
+   "tema": "un corazón que cambió",
+   "descripcion": "José dice que Benjamín se quedará como siervo, y Judá le ruega quedarse él en su lugar para que el muchacho vuelva con su padre",
+   "claves": "judá benjamín josé siervo ofrecerse en su lugar amor por el padre corazón cambiado arrepentimiento hermanos sacrificio génesis judah offers himself bible story",
+   "paleta": "dulce",
+   "musica": "coral",
+   "partes": [
+    [
+     "Los hermanos se postraron ante José. Él dijo: «El que tenía la copa se quedará como mi siervo. Los demás vuelvan en paz».",
+     "muneco"
+    ],
+    [
+     "Entonces Judá se acercó: «Señor, por favor, déjame decirte una palabra».",
+     "papel"
+    ],
+    [
+     "«Nuestro padre es anciano y ama mucho a este muchacho. Si volvemos sin él, su corazón no lo resistirá».",
+     "lluvia"
+    ],
+    [
+     "«Yo prometí cuidarlo. Déjame quedarme yo como tu siervo en lugar del muchacho, y que él vuelva con sus hermanos».",
+     "corazones"
+    ],
+    [
+     "El hermano que un día dijo «vendámoslo», ahora daba su libertad por Benjamín. ¡Su corazón había cambiado!",
+     "rayos"
+    ]
+   ],
+   "moraleja": "Dios puede cambiar tu corazón para que cuides a los demás (Génesis 44:14–34)"
+  },
+  {
+   "id": "biblia-no-rinan-por-el-camino",
+   "idea": "cue-biblia",
+   "titulo": "«No se peleen por el camino»",
+   "tema": "los regalos del faraón y de José",
+   "descripcion": "El faraón envía carros para traer a la familia de Jacob; José da ropa y provisiones a sus hermanos y les dice: no se peleen por el camino",
+   "claves": "josé faraón carros regalos ropa nueva benjamín trescientas monedas diez burros no peleen por el camino viaje en familia hermanos génesis do not quarrel on the way bible story",
+   "paleta": "limon",
+   "musica": "alegre",
+   "partes": [
+    [
+     "La noticia llegó a la casa del faraón: «¡Vinieron los hermanos de José!». Y el faraón se alegró.",
+     "ciudad"
+    ],
+    [
+     "El faraón dijo: «Que traigan a su padre y a sus familias. Llévense carros de Egipto para los niños y las mujeres».",
+     "mapa"
+    ],
+    [
+     "José les dio comida para el camino y ropa nueva a cada uno. A Benjamín le dio trescientas monedas de plata y cinco mudas de ropa.",
+     "particulas"
+    ],
+    [
+     "A su papá le envió diez burros cargados de lo mejor de Egipto, y diez burras con trigo, pan y comida.",
+     "barras"
+    ],
+    [
+     "Al despedirlos, José les dijo: «No se peleen por el camino».",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Cuando viajen en familia, no se peleen por el camino (Génesis 45:16–24)"
+  },
+  {
+   "id": "biblia-jose-vive-todavia",
+   "idea": "cue-biblia",
+   "titulo": "«¡José vive todavía!»",
+   "tema": "Jacob recibe la gran noticia",
+   "descripcion": "Los hijos de Jacob le cuentan que José vive y gobierna Egipto; Jacob no lo cree hasta que ve los carros, y su ánimo revive",
+   "claves": "jacob israel josé vive buena noticia carros alegría no lo creía revivió iré a verlo hijos canaán génesis joseph is still alive bible story",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "partes": [
+    [
+     "Los hermanos llegaron a Canaán, a la casa de su padre Jacob.",
+     "mapa"
+    ],
+    [
+     "Le dijeron: «¡José vive todavía, y es el señor de toda la tierra de Egipto!».",
+     "confeti"
+    ],
+    [
+     "Jacob se quedó sin fuerzas: no podía creerlo.",
+     "lluvia"
+    ],
+    [
+     "Le contaron todo lo que José les había dicho. Y cuando vio los carros que José le enviaba, el ánimo de Jacob revivió.",
+     "rayos"
+    ],
+    [
+     "Jacob, a quien Dios llamó Israel, dijo: «¡Basta! Mi hijo José vive todavía. Iré a verlo».",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Comparte las buenas noticias: alegran un corazón triste (Génesis 45:25–28)"
+  },
+  {
+   "id": "biblia-no-temas-bajar-a-egipto",
+   "idea": "cue-biblia",
+   "titulo": "«No temas bajar a Egipto»",
+   "tema": "Dios habla a Jacob en Beerseba",
+   "descripcion": "Jacob adora a Dios en Beerseba y esa noche Dios le dice que no tema bajar a Egipto: Él irá con él; toda la familia sube a los carros",
+   "claves": "jacob israel beerseba visión de noche no temas egipto mudanza dios va contigo familia carros hijos nietos génesis do not fear to go down to egypt bible story",
+   "paleta": "noche",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jacob salió con todo lo que tenía, y al llegar a Beerseba adoró al Dios de su padre Isaac.",
+     "mapa"
+    ],
+    [
+     "Esa noche, Dios le habló en una visión: «Jacob, Jacob». Él respondió: «Aquí estoy».",
+     "estrellas"
+    ],
+    [
+     "«No temas bajar a Egipto, porque allí haré de ti una gran nación».",
+     "rayos"
+    ],
+    [
+     "«Yo bajaré contigo a Egipto, y yo también te haré volver».",
+     "corazones"
+    ],
+    [
+     "Jacob subió a los carros del faraón con sus hijos, sus hijas, sus nietos y sus nietas, y se fueron a Egipto.",
+     "mapa"
+    ]
+   ],
+   "moraleja": "Si te mudas o empiezas algo nuevo, Dios va contigo (Génesis 46:1–7)"
+  },
+  {
+   "id": "biblia-jacob-y-jose-se-abrazan-en-gosen",
+   "idea": "cue-biblia",
+   "titulo": "Jacob y José se abrazan en Gosén",
+   "tema": "el reencuentro de padre e hijo",
+   "descripcion": "José sale en su carro a recibir a su padre en Gosén y lo abraza llorando largo rato después de más de veinte años",
+   "claves": "jacob israel josé abrazo reencuentro gosén carro llanto padre e hijo familia unida veinte años judá génesis jacob and joseph embrace bible story",
+   "paleta": "dulce",
+   "musica": "coral",
+   "partes": [
+    [
+     "Jacob envió a Judá por delante, para avisar a José que llegaban a Gosén.",
+     "mapa"
+    ],
+    [
+     "José preparó su carro y salió a recibir a su padre.",
+     "ciudad"
+    ],
+    [
+     "Cuando lo vio, José lo abrazó por el cuello y lloró abrazado a él mucho tiempo.",
+     "corazones"
+    ],
+    [
+     "¡Habían pasado más de veinte años sin verse!",
+     "reloj"
+    ],
+    [
+     "Jacob le dijo: «Ya he visto tu rostro, y sé que todavía vives». La familia estaba junta otra vez.",
+     "confeti"
+    ]
+   ],
+   "moraleja": "Abraza a tu familia y diles cuánto los quieres (Génesis 46:28–30)"
+  },
+  {
+   "id": "biblia-los-pastores-se-quedan-en-gosen",
+   "idea": "cue-biblia",
+   "titulo": "Los hermanos pastores ante el faraón",
+   "tema": "la familia de Jacob vive en Gosén",
+   "descripcion": "José presenta a cinco hermanos al faraón; dicen con verdad que son pastores, reciben la tierra de Gosén y José alimenta a todos",
+   "claves": "josé hermanos faraón pastores oficio verdad gosén tierra buena ganado pan para los niños familia trabajo honrado génesis shepherds in goshen bible story",
+   "paleta": "selva",
+   "musica": "calma",
+   "partes": [
+    [
+     "José les dijo a sus hermanos: «Cuando el faraón les pregunte en qué trabajan, díganle que son pastores, como sus padres».",
+     "papel"
+    ],
+    [
+     "Luego eligió a cinco de sus hermanos y los presentó ante el faraón.",
+     "muneco"
+    ],
+    [
+     "Ellos dijeron: «Somos pastores de ovejas. En Canaán no hay pasto. Déjanos vivir en Gosén».",
+     "bosque"
+    ],
+    [
+     "El faraón respondió: «Que vivan en lo mejor de la tierra. Y si hay hombres capaces entre ellos, que cuiden mi ganado».",
+     "rayos"
+    ],
+    [
+     "José alimentaba con pan a su padre, a sus hermanos y a toda la familia, según los niños que había en cada casa.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "No te avergüences del trabajo honrado (Génesis 46:31–47:6; Génesis 47:11–12)"
+  },
+  {
+   "id": "biblia-jacob-bendice-al-faraon",
+   "idea": "cue-biblia",
+   "titulo": "El anciano Jacob bendice al faraón",
+   "tema": "un pastor bendice a un rey",
+   "descripcion": "José presenta a su padre ante el faraón; el anciano pastor bendice al rey, le cuenta que tiene ciento treinta años y lo vuelve a bendecir",
+   "claves": "jacob israel faraón rey bendición anciano ciento treinta años peregrinación respeto a los mayores abuelo josé egipto génesis jacob blesses pharaoh bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "José llevó a su padre Jacob ante el faraón, el rey de Egipto.",
+     "ciudad"
+    ],
+    [
+     "Y el anciano pastor bendijo al gran rey.",
+     "rayos"
+    ],
+    [
+     "El faraón le preguntó: «¿Cuántos años tienes?».",
+     "carita"
+    ],
+    [
+     "Jacob respondió: «Ciento treinta años ha durado mi peregrinación. Han sido pocos y difíciles, menos que los de mis padres».",
+     "reloj"
+    ],
+    [
+     "Antes de salir, Jacob volvió a bendecir al faraón.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Respeta a los ancianos: su bendición vale mucho (Génesis 47:7–10)"
+  },
+  {
+   "id": "biblia-el-abuelo-jacob-abraza-a-sus-nietos",
+   "idea": "cue-biblia",
+   "titulo": "El abuelo Jacob abraza a sus nietos",
+   "tema": "Manasés y Efraín visitan a su abuelo",
+   "descripcion": "Jacob está enfermo; José lo visita con Manasés y Efraín, y el abuelo, que casi no ve, los besa, los abraza y da gracias a Dios",
+   "claves": "jacob israel abuelo nietos manasés efraín josé visita enfermo abrazo besos casi no veía gratitud familia génesis grandfather jacob hugs grandsons bible story",
+   "paleta": "dulce",
+   "musica": "calma",
+   "partes": [
+    [
+     "Le avisaron a José: «Tu padre está enfermo». José fue a verlo con sus dos hijos, Manasés y Efraín.",
+     "mapa"
+    ],
+    [
+     "Jacob hizo un esfuerzo y se sentó en la cama.",
+     "muneco"
+    ],
+    [
+     "Ya casi no veía. Preguntó: «¿Quiénes son estos?». José respondió: «Son mis hijos, que Dios me ha dado aquí».",
+     "carita"
+    ],
+    [
+     "Jacob los hizo acercarse, los besó y los abrazó.",
+     "corazones"
+    ],
+    [
+     "Y le dijo a José: «No pensaba volver a ver tu rostro, ¡y Dios me ha dejado ver también a tus hijos!».",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Visita a tus abuelos y llénalos de abrazos (Génesis 48:1–2; Génesis 48:8–12)"
+  },
+  {
+   "id": "biblia-las-manos-cruzadas-de-jacob",
+   "idea": "cue-biblia",
+   "titulo": "Las manos cruzadas de Jacob",
+   "tema": "Jacob bendice a Efraín y a Manasés",
+   "descripcion": "Jacob cruza a propósito las manos para bendecir a sus nietos; José quiere cambiarlas, pero Jacob dice: lo sé, hijo mío, lo sé",
+   "claves": "jacob israel manos cruzadas bendición efraín manasés mayor menor josé lo sé hijo mío el ángel que me libra nietos génesis crossed hands blessing bible story",
+   "paleta": "pastel",
+   "musica": "coral",
+   "partes": [
+    [
+     "José puso a Manasés, el mayor, junto a la mano derecha de Jacob, y a Efraín, el menor, junto a la izquierda.",
+     "muneco"
+    ],
+    [
+     "Pero Jacob cruzó las manos a propósito: puso la derecha sobre Efraín y la izquierda sobre Manasés.",
+     "carita"
+    ],
+    [
+     "Y los bendijo: «El Dios que me ha sostenido toda mi vida, el Ángel que me ha librado de todo mal, bendiga a estos muchachos».",
+     "rayos"
+    ],
+    [
+     "José quiso cambiarle las manos: «Así no, padre, este es el mayor». Jacob dijo: «Lo sé, hijo mío, lo sé».",
+     "papel"
+    ],
+    [
+     "«Los dos serán grandes». Desde entonces se bendecía diciendo: «Que Dios te haga como a Efraín y a Manasés».",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios tiene una bendición para cada uno, mayor o menor (Génesis 48:13–20)"
+  },
+  {
+   "id": "biblia-jacob-bendice-a-sus-doce-hijos",
+   "idea": "cue-biblia",
+   "titulo": "Jacob reúne a sus doce hijos",
+   "tema": "las bendiciones de Jacob",
+   "descripcion": "Jacob junta a sus doce hijos: Judá es un cachorro de león, Zabulón vivirá junto al mar y José es una rama con fruto junto a una fuente",
+   "claves": "jacob israel doce hijos tribus bendiciones judá león zabulón puertos isacar aser pan josé rama fuente jesús león de judá génesis twelve sons blessed bible story",
+   "paleta": "selva",
+   "musica": "coral",
+   "partes": [
+    [
+     "Jacob llamó a sus hijos: «Júntense y escuchen a su padre Israel».",
+     "muneco"
+    ],
+    [
+     "A Judá le dijo: «Eres como un cachorro de león». De la familia de Judá nacería, mucho después, Jesús, el León de Judá.",
+     "rayos"
+    ],
+    [
+     "Zabulón viviría junto a puertos del mar, donde llegan los barcos. E Isacar sería fuerte como un burro de carga.",
+     "mar"
+    ],
+    [
+     "El pan de Aser sería sabroso, y daría delicias al rey.",
+     "particulas"
+    ],
+    [
+     "A José lo llamó rama llena de fruto junto a una fuente, cuyas ramas pasan por encima del muro.",
+     "bosque"
+    ],
+    [
+     "Así bendijo Jacob a cada uno de sus doce hijos, con la bendición que le correspondía.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Eres único: Dios conoce lo especial de cada uno (Génesis 49:1–28; Apocalipsis 5:5)"
+  },
+  {
+   "id": "biblia-jose-consuela-a-sus-hermanos",
+   "idea": "cue-biblia",
+   "titulo": "José consuela a sus hermanos asustados",
+   "tema": "Dios lo encaminó a bien",
+   "descripcion": "Jacob descansa y los hermanos temen que José se vengue; José llora, los consuela y les dice: ustedes pensaron mal, pero Dios lo encaminó a bien",
+   "claves": "josé hermanos miedo perdón consuelo dios lo encaminó a bien mal en bien no tengan miedo cuidar a sus hijos jacob descansó génesis joseph comforts his brothers bible story",
+   "paleta": "pastel",
+   "musica": "calma",
+   "partes": [
+    [
+     "Jacob descansó, ya muy anciano. Entonces los hermanos de José tuvieron miedo.",
+     "lluvia"
+    ],
+    [
+     "Pensaron: «Quizá ahora José nos devuelva todo el mal que le hicimos».",
+     "carita"
+    ],
+    [
+     "Le mandaron a decir: «Por favor, perdona nuestro pecado». Y José lloró al oírlos.",
+     "lluvia"
+    ],
+    [
+     "José les dijo: «No tengan miedo. Ustedes pensaron hacerme mal, pero Dios lo encaminó a bien, para salvar la vida de mucha gente».",
+     "rayos"
+    ],
+    [
+     "«Yo los cuidaré a ustedes y a sus hijos». Así los consoló y les habló al corazón.",
+     "corazones"
+    ]
+   ],
+   "moraleja": "Dios puede sacar algo bueno aun de lo malo que te pasa (Génesis 50:15–21)"
+  },
+  {
+   "id": "biblia-dios-ciertamente-los-visitara",
+   "idea": "cue-biblia",
+   "titulo": "José promete: «Dios los visitará»",
+   "tema": "la fe de José hasta el final",
+   "descripcion": "José ve crecer a sus bisnietos y, ya anciano, dice a sus hermanos que Dios los llevará a la tierra prometida; descansa a los ciento diez años",
+   "claves": "josé ancianidad bisnietos rodillas promesa dios los visitará tierra prometida abraham isaac jacob ciento diez años fe esperanza génesis god will surely visit you bible story",
+   "paleta": "oro",
+   "musica": "coral",
+   "partes": [
+    [
+     "José vivió en Egipto con toda la familia de su padre.",
+     "ciudad"
+    ],
+    [
+     "Llegó a conocer a los bisnietos de Efraín, y tuvo sobre sus rodillas a los nietos de Manasés.",
+     "corazones"
+    ],
+    [
+     "Ya muy anciano, dijo a sus hermanos: «Dios ciertamente los visitará y los llevará a la tierra que prometió a Abraham, a Isaac y a Jacob».",
+     "mapa"
+    ],
+    [
+     "Les pidió que, cuando salieran de Egipto, llevaran sus restos con ellos a esa tierra.",
+     "papel"
+    ],
+    [
+     "José descansó a los ciento diez años, confiando en que Dios cumpliría su promesa.",
+     "estrellas"
+    ]
+   ],
+   "moraleja": "Confía en las promesas de Dios hasta el final (Génesis 50:22–26; Hebreos 11:22)"
+  }
+ ]
+}

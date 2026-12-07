@@ -1,0 +1,110 @@
+name: estudio-local
+version: "1.0"
+description: >
+  Backlot Local: el pedido se resuelve con reglas y embeddings locales contra
+  un catálogo de 100 ideas (tutoriales, mímicas, canciones, novelas, renders 3D,
+  promos, quiz…). Guion, storyboard, música y render salen en esta máquina con
+  GSAP + p5 + three.js copiados en la plantilla; no se llama a ningún modelo de
+  pago. La voz es opcional: Piper (local) o Gemini TTS gratis en un solo pedido.
+category: animation
+stability: beta
+
+default_checkpoint_policy: guided
+
+extensions:
+  custom_scripts: false
+  custom_playbooks: false
+  custom_skills: false
+  custom_tools: false
+
+required_skills:
+  - pipelines/estudio-local/estudio-local
+
+orchestration:
+  mode: executive-producer
+  skill: pipelines/estudio-local/estudio-local
+  budget_default_usd: 0.0
+  max_revisions_per_stage: 3
+  max_send_backs: 2
+  max_wall_time_minutes: 20
+
+stages:
+  - name: idea
+    skill: pipelines/estudio-local/estudio-local
+    produces:
+      - brief
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - La idea elegida del catálogo encaja con el pedido (puntaje y reglas a la vista)
+    success_criteria:
+      - brief válido con la idea, el formato y la duración
+
+  - name: script
+    skill: pipelines/estudio-local/estudio-local
+    required_artifacts_in:
+      - brief
+    produces:
+      - script
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Textos cortos que caben en pantalla; la persona puede editarlos antes del render
+    success_criteria:
+      - script válido con una sección por escena
+
+  - name: scene_plan
+    skill: pipelines/estudio-local/estudio-local
+    required_artifacts_in:
+      - script
+    produces:
+      - scene_plan
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Cada escena nombra su visual p5 o three.js
+    success_criteria:
+      - scene_plan válido
+
+  - name: assets
+    skill: pipelines/estudio-local/estudio-local
+    required_artifacts_in:
+      - scene_plan
+    produces:
+      - asset_manifest
+    required_tools: []
+    optional_tools: []
+    tools_available: []
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - Música sintetizada en local y voz (si se pidió) con su motor anotado
+    success_criteria:
+      - asset_manifest con index.html, música y voces
+
+  - name: compose
+    skill: pipelines/estudio-local/estudio-local
+    required_artifacts_in:
+      - asset_manifest
+    produces:
+      - render_report
+    required_tools:
+      - hyperframes_compose
+    optional_tools: []
+    tools_available:
+      - hyperframes_compose
+    checkpoint_required: true
+    human_approval_default: false
+    review_focus:
+      - El MP4 existe y dura lo que dice el plan
+    success_criteria:
+      - render_report con el MP4 en renders/

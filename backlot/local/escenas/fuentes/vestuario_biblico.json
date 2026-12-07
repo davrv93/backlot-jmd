@@ -1,0 +1,2921 @@
+{
+ "version": 1,
+ "fecha": "2026-11-22",
+ "guia": "backlot/local/escenas/fuentes/VESTUARIO_EPOCA_BIBLICA.md",
+ "reglas_de_la_serie": {
+  "joyas": "nunca, salvo que el relato lo pida (corona de rey, lámina del sumo sacerdote, Gn 24:22)",
+  "terror": "nada de terror ni espíritus",
+  "cerdo": "nunca",
+  "cara_de_mujer": "siempre visible",
+  "jesus": "sin aureola; aspecto de judío galileo del s. I"
+ },
+ "medidas": {
+  "largos_altura_relativa": {
+   "sobre_rodilla": 0.31,
+   "rodilla": 0.27,
+   "bajo_rodilla": 0.22,
+   "media_pantorrilla": 0.16,
+   "tobillo": 0.05,
+   "suelo": 0.015
+  },
+  "nota_largos": "altura del borde de la túnica sobre el suelo / estatura",
+  "mangas_fraccion_brazo": {
+   "sin_mangas": 0.0,
+   "corta": 0.3,
+   "codo": 0.5,
+   "tres_cuartos": 0.75,
+   "muneca": 1.0
+  },
+  "nota_mangas": "0 = hombro, 1 = muñeca"
+ },
+ "epocas": {
+  "patriarcas": {
+   "nombre": "Patriarcas (Bronce Medio)",
+   "fechas": "c. 2000-1550 a. C.",
+   "libros": [
+    "Génesis 12-50",
+    "Job (ambientación)"
+   ],
+   "por_extension": [
+    "Éxodo y desierto: misma ropa nómada, con egipcios de lino blanco"
+   ],
+   "fuente_visual": "beni_hasan_met",
+   "rasgos": "lana de colores con dibujos (rayas, zigzag, puntos), prendas de un hombro, flecos; barba sin bigote; tiendas de pelo de cabra; asnos"
+  },
+  "reino": {
+   "nombre": "Reino de Israel (Hierro II)",
+   "fechas": "c. 1000-586 a. C.",
+   "libros": [
+    "1-2 Samuel",
+    "1-2 Reyes",
+    "Profetas preexílicos",
+    "Rut y Jueces (Hierro I, aproximación)"
+   ],
+   "fuente_visual": "laquis_bm",
+   "rasgos": "túnica larga ceñida, manto (simlah/me'il), pelo corto rizado y barba corta; mujeres con manto largo sobre la cabeza; casa de cuatro espacios"
+  },
+  "siglo_i": {
+   "nombre": "Siglo I (Judea y Galilea romanas)",
+   "fechas": "c. 63 a. C.-70 d. C.",
+   "libros": [
+    "Evangelios",
+    "Hechos"
+   ],
+   "fuente_visual": "taylor_ane",
+   "rasgos": "túnica de dos lienzos con clavi, manto rectangular con borlas, cabeza descubierta (hombres), manto sobre la cabeza (mujeres); soldados auxiliares romanos"
+  },
+  "variante_persa": {
+   "nombre": "Periodo persa (Ester, Daniel en la corte, Esdras-Nehemías)",
+   "fechas": "539-332 a. C.",
+   "nota": "En la corte persa, túnica de manga larga, pantalones, botas blandas y gorro (como en Dura-Europos); los judíos del pueblo, como en «reino».",
+   "fuente_visual": "dura_yale"
+  }
+ },
+ "colores": {
+  "lana_cruda": {
+   "hex": "#e6dcc6",
+   "fibra": "lana",
+   "tinte": null,
+   "coste": 1,
+   "uso": "Lo más común: túnicas y mantos de hombre (s. I: mantos sin teñir)."
+  },
+  "lana_cruda_sucia": {
+   "hex": "#cdbf9f",
+   "fibra": "lana",
+   "tinte": null,
+   "coste": 1,
+   "uso": "La misma lana con uso: pastores, trabajadores."
+  },
+  "lana_parda": {
+   "hex": "#8a6e52",
+   "fibra": "lana",
+   "tinte": null,
+   "coste": 1,
+   "uso": "Oveja parda o mezcla; mantos de trabajo."
+  },
+  "pelo_camello": {
+   "hex": "#a8875f",
+   "fibra": "pelo de camello",
+   "tinte": null,
+   "coste": 1,
+   "uso": "Juan el Bautista (Mt 3:4)."
+  },
+  "pelo_cabra_negro": {
+   "hex": "#231e1b",
+   "fibra": "pelo de cabra",
+   "tinte": null,
+   "coste": 1,
+   "uso": "Tiendas, sacos, cilicio; mantos gruesos."
+  },
+  "gris_mezcla": {
+   "hex": "#6e655c",
+   "fibra": "lana",
+   "tinte": null,
+   "coste": 1,
+   "uso": "Lana mezclada de oveja y cabra."
+  },
+  "lino_natural": {
+   "hex": "#cfc3a6",
+   "fibra": "lino",
+   "tinte": null,
+   "coste": 2,
+   "uso": "Túnica interior, ropa de verano."
+  },
+  "lino_blanco": {
+   "hex": "#eee9dc",
+   "fibra": "lino",
+   "tinte": "blanqueado al sol",
+   "coste": 3,
+   "uso": "Sacerdotes (Éx 28:39), ropa de fiesta."
+  },
+  "rubia_rojo": {
+   "hex": "#a5452f",
+   "fibra": "lana",
+   "tinte": "rubia (Rubia tinctorum)",
+   "coste": 2,
+   "uso": "Rojo común: bandas, clavi, fajas, vestidos de mujer."
+  },
+  "rubia_rosado": {
+   "hex": "#c98a74",
+   "fibra": "lana",
+   "tinte": "rubia diluida",
+   "coste": 2,
+   "uso": "Mantos de mujer, niñas."
+  },
+  "quermes_carmesi": {
+   "hex": "#a3202c",
+   "fibra": "lana",
+   "tinte": "quermes (tola'at shani)",
+   "coste": 4,
+   "uso": "Escarlata del tabernáculo (Éx 26:1), ropa de ricos (2 S 1:24)."
+  },
+  "anil_oscuro": {
+   "hex": "#35496b",
+   "fibra": "lana o lino",
+   "tinte": "índigo / glasto",
+   "coste": 3,
+   "uso": "Bandas azules, mantos de mujer."
+  },
+  "anil_claro": {
+   "hex": "#8fa4b8",
+   "fibra": "lana",
+   "tinte": "índigo poco cargado",
+   "coste": 2,
+   "uso": "Rayas y bordes."
+  },
+  "azafran_amarillo": {
+   "hex": "#d6a83e",
+   "fibra": "lana",
+   "tinte": "azafrán / alazor",
+   "coste": 3,
+   "uso": "Bandas, vestidos de mujer, niñas (poco)."
+  },
+  "verde_mezcla": {
+   "hex": "#5f6b3f",
+   "fibra": "lana",
+   "tinte": "índigo + amarillo",
+   "coste": 3,
+   "uso": "Raro; bandas finas."
+  },
+  "pardo_nogal": {
+   "hex": "#5c4330",
+   "fibra": "lana",
+   "tinte": "taninos (nogal, granada)",
+   "coste": 2,
+   "uso": "Ropa de trabajo, ancianos."
+  },
+  "purpura_real": {
+   "hex": "#5b2a4e",
+   "fibra": "lana",
+   "tinte": "múrex (argaman)",
+   "coste": 5,
+   "uso": "SÓLO realeza (Jue 8:26; Est 8:15; Mc 15:17 como burla)."
+  },
+  "tekhelet": {
+   "hex": "#3e4f87",
+   "fibra": "lana",
+   "tinte": "múrex (tekhelet)",
+   "coste": 5,
+   "uso": "Manto del sumo sacerdote (Éx 28:31) y el hilo de las borlas (Nm 15:38)."
+  },
+  "cuero": {
+   "hex": "#6e4a2e",
+   "fibra": "cuero",
+   "tinte": null,
+   "coste": 2,
+   "uso": "Sandalias, cinturones, zurrones."
+  },
+  "cuero_suela": {
+   "hex": "#3c2a1c",
+   "fibra": "cuero",
+   "tinte": null,
+   "coste": 2,
+   "uso": "Suela."
+  },
+  "oro_corona": {
+   "hex": "#c9a04a",
+   "fibra": "metal",
+   "tinte": null,
+   "coste": 5,
+   "uso": "Sólo corona del rey o lámina del sumo sacerdote (Éx 28:36)."
+  }
+ },
+ "paletas": {
+  "pobre": {
+   "tunica": [
+    "lana_cruda_sucia",
+    "lana_parda",
+    "gris_mezcla",
+    "lino_natural"
+   ],
+   "manto": [
+    "lana_parda",
+    "pelo_cabra_negro",
+    "gris_mezcla",
+    "lana_cruda_sucia"
+   ],
+   "bandas": [
+    "pardo_nogal",
+    "rubia_rojo"
+   ]
+  },
+  "comun": {
+   "tunica": [
+    "lana_cruda",
+    "lino_natural",
+    "lana_parda",
+    "lana_cruda_sucia"
+   ],
+   "manto": [
+    "lana_cruda",
+    "lana_parda",
+    "gris_mezcla",
+    "pardo_nogal"
+   ],
+   "bandas": [
+    "rubia_rojo",
+    "anil_oscuro",
+    "anil_claro"
+   ]
+  },
+  "mujer": {
+   "tunica": [
+    "lana_cruda",
+    "rubia_rosado",
+    "anil_claro",
+    "lino_natural",
+    "rubia_rojo"
+   ],
+   "manto": [
+    "anil_oscuro",
+    "rubia_rojo",
+    "lana_parda",
+    "rubia_rosado",
+    "pardo_nogal",
+    "azafran_amarillo"
+   ],
+   "bandas": [
+    "rubia_rojo",
+    "anil_oscuro",
+    "azafran_amarillo"
+   ]
+  },
+  "rico": {
+   "tunica": [
+    "lino_blanco",
+    "lana_cruda",
+    "anil_claro"
+   ],
+   "manto": [
+    "quermes_carmesi",
+    "anil_oscuro",
+    "rubia_rojo"
+   ],
+   "bandas": [
+    "quermes_carmesi",
+    "anil_oscuro",
+    "azafran_amarillo"
+   ]
+  },
+  "real": {
+   "tunica": [
+    "lino_blanco",
+    "lana_cruda"
+   ],
+   "manto": [
+    "purpura_real",
+    "quermes_carmesi"
+   ],
+   "bandas": [
+    "purpura_real",
+    "quermes_carmesi",
+    "oro_corona"
+   ]
+  },
+  "sacerdote": {
+   "tunica": [
+    "lino_blanco"
+   ],
+   "manto": [],
+   "bandas": [
+    "anil_oscuro",
+    "quermes_carmesi",
+    "purpura_real"
+   ]
+  },
+  "beni_hasan": {
+   "tunica": [
+    "lana_cruda",
+    "rubia_rojo",
+    "anil_claro"
+   ],
+   "manto": [
+    "rubia_rojo",
+    "anil_oscuro",
+    "lana_cruda"
+   ],
+   "bandas": [
+    "rubia_rojo",
+    "anil_oscuro",
+    "lana_cruda"
+   ]
+  }
+ },
+ "patrones": {
+  "beni_hasan": {
+   "epoca": "patriarcas",
+   "descripcion": "franjas horizontales y verticales en rojo, azul y blanco; zigzag, chevrón, meandro y puntos; flecos en el borde",
+   "colores": [
+    "rubia_rojo",
+    "anil_oscuro",
+    "lana_cruda",
+    "anil_claro"
+   ],
+   "ancho_franja_cm": [
+    2,
+    6
+   ],
+   "fuentes": [
+    "kamrin_2009",
+    "beni_hasan_met"
+   ]
+  },
+  "rayas_timna": {
+   "epoca": "reino",
+   "descripcion": "bandas rojas (rubia) y azules (índigo) sobre lana o lino natural",
+   "colores": [
+    "rubia_rojo",
+    "anil_oscuro"
+   ],
+   "fuentes": [
+    "timna_plos"
+   ]
+  },
+  "clavi": {
+   "epoca": "siglo_i",
+   "descripcion": "dos franjas verticales del hombro al borde, delante y detrás, a ambos lados del cuello",
+   "ancho_cm": [
+    2,
+    8
+   ],
+   "colores": [
+    "rubia_rojo",
+    "anil_oscuro",
+    "pardo_nogal"
+   ],
+   "fuentes": [
+    "magness_jwa",
+    "taylor_ane"
+   ]
+  },
+  "gamma": {
+   "epoca": "siglo_i",
+   "descripcion": "motivos en forma de Γ (o banda con muesca) tejidos cerca de las esquinas del manto",
+   "colores": [
+    "anil_oscuro",
+    "rubia_rojo",
+    "pardo_nogal"
+   ],
+   "fuentes": [
+    "magness_jwa"
+   ]
+  },
+  "tzitzit": {
+   "epoca": "siglo_i",
+   "descripcion": "borla anudada en cada una de las cuatro esquinas del manto de los hombres, de lana cruda con un hilo azul; cuelga 15-25 cm",
+   "colores": [
+    "lana_cruda",
+    "tekhelet"
+   ],
+   "fuentes": [
+    "tzitzit_wiki",
+    "taylor_ane"
+   ]
+  }
+ },
+ "roles": {
+  "patriarcas": {
+   "nino": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "beni_hasan"
+    },
+    "cinturon": {
+     "tipo": "cordon",
+     "color": "rubia_rojo"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "botines_o_descalzo",
+    "barba": "ninguna",
+    "pelo": "corto_oscuro",
+    "joyas": false,
+    "notas": "En Beni Hasan los niños pequeños van en alforjas sobre el asno; el que camina lleva botines rojo oscuro. Túnica de una pieza, colores de la familia.",
+    "fuentes": [
+     "kamrin_2009",
+     "beni_hasan_commons"
+    ],
+    "confianza": "media"
+   },
+   "nina": {
+    "tunica": {
+     "largo": "media_pantorrilla",
+     "mangas": "corta",
+     "paleta": "beni_hasan"
+    },
+    "cinturon": {
+     "tipo": "cordon",
+     "color": "rubia_rojo"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "cinta",
+     "color": "lana_cruda"
+    },
+    "calzado": "botines",
+    "barba": "ninguna",
+    "pelo": "largo_oscuro_con_cinta",
+    "joyas": false,
+    "notas": "Vestido de lana con dibujo como el de las mujeres, más corto. Pelo largo sujeto con cinta, sin velo [inferencia].",
+    "fuentes": [
+     "kamrin_2009"
+    ],
+    "confianza": "baja"
+   },
+   "joven": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "beni_hasan"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "rubia_rojo"
+    },
+    "manto": {
+     "tipo": "envoltura_de_lana",
+     "porte": "un_hombro",
+     "paleta": "beni_hasan",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "incipiente",
+    "pelo": "abundante_hasta_nuca",
+    "joyas": false,
+    "notas": "José (Gn 37:3): su túnica especial (ketonet passim, «de colores» o «de mangas largas», debatido) se distingue con mangas a la muñeca y más largo.",
+    "fuentes": [
+     "byers_abr",
+     "kamrin_2009"
+    ],
+    "confianza": "media"
+   },
+   "adulto": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "beni_hasan"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "rubia_rojo"
+    },
+    "manto": {
+     "tipo": "envoltura_de_lana",
+     "porte": "un_hombro",
+     "paleta": "beni_hasan",
+     "borlas_tzitzit": false,
+     "fleco": true
+    },
+    "tocado": {
+     "tipo": "ninguno_o_cinta"
+    },
+    "calzado": "sandalias",
+    "barba": "completa_sin_bigote",
+    "pelo": "abundante_hasta_nuca",
+    "joyas": false,
+    "notas": "Beni Hasan: túnica hasta la rodilla o faldellín de colores (rojo, blanco, azul) con rayas, zigzag o puntos; muchas prendas de un solo hombro; flecos en el borde. Para niños pequeños del público, la versión con mangas cortas y la envoltura cruzada encima.",
+    "fuentes": [
+     "byers_abr",
+     "kamrin_2009",
+     "beni_hasan_met"
+    ],
+    "confianza": "alta"
+   },
+   "mujer": {
+    "tunica": {
+     "largo": "media_pantorrilla",
+     "mangas": "corta",
+     "paleta": "beni_hasan"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "anil_oscuro"
+    },
+    "manto": {
+     "tipo": "chal_de_lana",
+     "porte": "cabeza_y_hombros",
+     "paleta": "mujer",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true
+    },
+    "calzado": "botines",
+    "barba": "ninguna",
+    "pelo": "largo_oscuro_con_cinta",
+    "joyas": false,
+    "notas": "Beni Hasan: vestidos de un hombro hasta media espinilla con galones azules y puntos rojos, pelo largo con cinta y botines. La cabeza cubierta con el chal es una decisión de la serie (Rebeca se cubre en Gn 24:65); en Beni Hasan no la llevan. Largo hasta el tobillo aceptable.",
+    "fuentes": [
+     "kamrin_2009",
+     "beni_hasan_commons"
+    ],
+    "confianza": "media"
+   },
+   "anciano": {
+    "tunica": {
+     "largo": "media_pantorrilla",
+     "mangas": "codo",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "pardo_nogal"
+    },
+    "manto": {
+     "tipo": "envoltura_de_lana",
+     "porte": "ambos_hombros",
+     "paleta": "comun",
+     "borlas_tzitzit": false,
+     "fleco": true
+    },
+    "tocado": {
+     "tipo": "cinta_o_ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "larga_canosa",
+    "pelo": "canoso_largo",
+    "joyas": false,
+    "notas": "Abraham, Isaac, Jacob ancianos: más largo y más abrigado [inferencia]; Abisha, el jefe de Beni Hasan, lleva la prenda más rica y con flecos.",
+    "fuentes": [
+     "kamrin_2009"
+    ],
+    "confianza": "baja",
+    "utensilios": [
+     "cayado"
+    ]
+   },
+   "anciana": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "codo",
+     "paleta": "mujer"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "pardo_nogal"
+    },
+    "manto": {
+     "tipo": "chal_de_lana",
+     "porte": "cabeza_y_hombros",
+     "paleta": "comun",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true
+    },
+    "calzado": "botines_o_sandalias",
+    "barba": "ninguna",
+    "pelo": "canoso_cubierto",
+    "joyas": false,
+    "notas": "Sara anciana: colores más apagados (pardo, rubia desvaída).",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "pastor": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "pobre"
+    },
+    "cinturon": {
+     "tipo": "correa",
+     "color": "cuero"
+    },
+    "manto": {
+     "tipo": "capa_de_lana_o_piel",
+     "porte": "ambos_hombros",
+     "paleta": "pobre",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "ninguno_o_cinta"
+    },
+    "calzado": "sandalias",
+    "barba": "completa_sin_bigote",
+    "pelo": "abundante_hasta_nuca",
+    "joyas": false,
+    "notas": "Jacob y Raquel (Gn 29:9) pastorean; Raquel = mujer pastora con vestido más corto ceñido. El músico de Beni Hasan lleva un odre a la espalda.",
+    "fuentes": [
+     "kamrin_2009"
+    ],
+    "confianza": "media",
+    "utensilios": [
+     "cayado",
+     "honda",
+     "zurron",
+     "odre"
+    ]
+   },
+   "rey": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "codo",
+     "paleta": "rico"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "quermes_carmesi"
+    },
+    "manto": {
+     "tipo": "envoltura_de_lana",
+     "porte": "un_hombro",
+     "paleta": "rico",
+     "borlas_tzitzit": false,
+     "fleco": true
+    },
+    "tocado": {
+     "tipo": "cinta"
+    },
+    "calzado": "sandalias",
+    "barba": "completa",
+    "pelo": "abundante",
+    "joyas": false,
+    "notas": "Reyes cananeos (Melquisedec, Abimelec): no hay corona documentada; prenda rica con flecos y cinta. El faraón y los egipcios visten distinto (ver «egipcio»).",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "reina": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "codo",
+     "paleta": "rico"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "anil_oscuro"
+    },
+    "manto": {
+     "tipo": "chal_de_lana",
+     "porte": "cabeza_y_hombros",
+     "paleta": "rico",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true
+    },
+    "calzado": "botines",
+    "barba": "ninguna",
+    "pelo": "largo_oscuro",
+    "joyas": false,
+    "notas": "",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "sacerdote": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "codo",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "envoltura_de_lana",
+     "porte": "ambos_hombros",
+     "paleta": "comun",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "completa",
+    "pelo": "abundante",
+    "joyas": false,
+    "notas": "No hay sacerdocio levítico todavía. Melquisedec (Gn 14:18): como un anciano principal, sin vestiduras de Éxodo 28.",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "egipcio": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "sin_mangas",
+     "paleta": "sacerdote",
+     "tipo": "faldellin_de_lino_blanco"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "lino_blanco"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "peluca_o_rapado"
+    },
+    "calzado": "descalzo_o_sandalias",
+    "barba": "afeitado",
+    "pelo": "rapado_o_peluca_negra",
+    "joyas": false,
+    "notas": "José en Egipto: «vestiduras de lino fino» (Gn 41:42). Los egipcios van afeitados (Gn 41:14) y de lino blanco; los asiáticos, de lana de colores.",
+    "fuentes": [
+     "byers_abr"
+    ],
+    "confianza": "alta"
+   }
+  },
+  "reino": {
+   "nino": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "cordon"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "descalzo_o_sandalias",
+    "barba": "ninguna",
+    "pelo": "corto_rizado_oscuro",
+    "joyas": false,
+    "notas": "Samuel niño con su «efod de lino» y su pequeño manto (1 S 2:18-19): túnica blanca de lino y manto pequeño. En Laquis los niños van con sus madres, a pie.",
+    "fuentes": [
+     "laquis_tyndale"
+    ],
+    "confianza": "media"
+   },
+   "nina": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "codo",
+     "paleta": "mujer"
+    },
+    "cinturon": {
+     "tipo": "cordon"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "ninguno_o_panuelo"
+    },
+    "calzado": "descalzo_o_sandalias",
+    "barba": "ninguna",
+    "pelo": "largo_trenzado",
+    "joyas": false,
+    "notas": "Sin velo de niña [inferencia]; pelo trenzado.",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "joven": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "simlah",
+     "porte": "ambos_hombros",
+     "paleta": "comun",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "incipiente",
+    "pelo": "corto_rizado_oscuro",
+    "joyas": false,
+    "notas": "David joven: «rubio» (admoni, 1 S 16:12 — rojizo/de buen color; no rubio europeo).",
+    "fuentes": [],
+    "confianza": "media"
+   },
+   "adulto": {
+    "tunica": {
+     "largo": "bajo_rodilla",
+     "mangas": "codo",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "faja_o_correa",
+     "color": "cuero"
+    },
+    "manto": {
+     "tipo": "simlah",
+     "porte": "ambos_hombros_o_envuelto",
+     "paleta": "comun",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "ninguno_o_pano_envuelto",
+     "variante_norte": "gorro_blando_caido"
+    },
+    "calzado": "sandalias",
+    "barba": "corta_completa",
+    "pelo": "corto_rizado_oscuro",
+    "joyas": false,
+    "notas": "Laquis (701 a. C.): pelo corto rizado, barba corta, túnica larga ceñida, cabeza descubierta o paño enrollado con un extremo colgante. Obelisco Negro (841 a. C., Reino del Norte): gorro blando que cae hacia atrás, túnica larga con flecos y manto con borlas. Para trabajar, túnica a la rodilla.",
+    "fuentes": [
+     "laquis_tyndale",
+     "laquis_commons",
+     "obelisco_commons",
+     "posen"
+    ],
+    "confianza": "alta"
+   },
+   "mujer": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "mujer"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "manto_largo",
+     "porte": "cabeza_hombros_y_espalda_hasta_pantorrilla",
+     "paleta": "mujer",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true
+    },
+    "calzado": "sandalias",
+    "barba": "ninguna",
+    "pelo": "largo_cubierto",
+    "joyas": false,
+    "notas": "Laquis: un manto largo cubre la cabeza y cae por la espalda hasta las pantorrillas o el suelo; la cara queda a la vista.",
+    "fuentes": [
+     "laquis_tyndale",
+     "laquis_commons",
+     "posen"
+    ],
+    "confianza": "alta"
+   },
+   "anciano": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "meil",
+     "porte": "envuelto",
+     "paleta": "comun",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza_o_ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "larga_canosa",
+    "pelo": "canoso",
+    "joyas": false,
+    "notas": "Samuel: «un anciano envuelto en un manto» (me'il, 1 S 28:14). Profetas: manto de pelo (Elías, 2 R 1:8; Zac 13:4) en pardo o negro de cabra.",
+    "fuentes": [],
+    "confianza": "media",
+    "utensilios": [
+     "baston"
+    ]
+   },
+   "anciana": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "manto_largo",
+     "porte": "cabeza_y_hombros",
+     "paleta": "comun",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true
+    },
+    "calzado": "sandalias",
+    "barba": "ninguna",
+    "pelo": "canoso_cubierto",
+    "joyas": false,
+    "notas": "",
+    "fuentes": [],
+    "confianza": "media"
+   },
+   "pastor": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "pobre"
+    },
+    "cinturon": {
+     "tipo": "correa",
+     "color": "cuero"
+    },
+    "manto": {
+     "tipo": "simlah_gruesa_o_piel",
+     "porte": "ambos_hombros",
+     "paleta": "pobre",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "incipiente_o_corta",
+    "pelo": "corto_rizado_oscuro",
+    "joyas": false,
+    "notas": "David: cayado, cinco piedras lisas del arroyo en la bolsa de pastor y la honda en la mano (1 S 17:40); tocaba el kinnor con la mano (1 S 16:23). Sal 23:4: «tu vara y tu cayado».",
+    "fuentes": [],
+    "confianza": "media",
+    "utensilios": [
+     "cayado",
+     "vara_corta",
+     "honda",
+     "zurron",
+     "kinnor_opcional"
+    ]
+   },
+   "rey": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "real"
+    },
+    "cinturon": {
+     "tipo": "faja",
+     "color": "quermes_carmesi"
+    },
+    "manto": {
+     "tipo": "meil_real",
+     "porte": "ambos_hombros",
+     "paleta": "real",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "corona_simple",
+     "color": "oro_corona"
+    },
+    "calzado": "sandalias",
+    "barba": "completa",
+    "pelo": "corto_rizado_oscuro",
+    "joyas": false,
+    "notas": "Corona y brazalete de Saúl (2 S 1:10): el brazalete sólo si el relato lo pide. Púrpura sólo para reyes (Jue 8:26). Púrpura real ya en Timna, s. XI-X a. C.",
+    "fuentes": [
+     "timna_plos"
+    ],
+    "confianza": "media"
+   },
+   "reina": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "real"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "manto_largo",
+     "porte": "cabeza_y_hombros",
+     "paleta": "real",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza_con_diadema",
+     "cara_visible": true
+    },
+    "calzado": "sandalias",
+    "barba": "ninguna",
+    "pelo": "largo_cubierto",
+    "joyas": false,
+    "notas": "Sin aretes, collares ni maquillaje recargado. Ester es periodo persa (traje persa de corte, ver Dura).",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "sacerdote": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "sacerdote"
+    },
+    "cinturon": {
+     "tipo": "faja_bordada",
+     "colores": [
+      "lino_blanco",
+      "anil_oscuro",
+      "purpura_real",
+      "quermes_carmesi"
+     ]
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "gorro_de_lino"
+    },
+    "calzado": "descalzo",
+    "barba": "completa",
+    "pelo": "corto_cubierto",
+    "joyas": false,
+    "notas": "Sacerdotes comunes: túnica, faja y gorro de lino (Éx 28:40), calzones de lino (Éx 28:42). Descalzos en el santuario es tradición [inferencia: el texto no nombra calzado].",
+    "fuentes": [],
+    "confianza": "alta",
+    "sumo_sacerdote": {
+     "tunica": "lino_blanco_a_cuadros (Éx 28:39)",
+     "manto": "meil azul (tekhelet) con granadas y campanillas en el borde (Éx 28:31-35)",
+     "efod": "oro, azul, púrpura, carmesí y lino (Éx 28:6)",
+     "pectoral": "12 piedras en 4 filas (Éx 28:17-21)",
+     "tocado": "turbante (mitznefet) con lámina de oro «Santidad a Jehová» (Éx 28:36)"
+    }
+   },
+   "soldado": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "corta",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "correa",
+     "color": "cuero"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "casco_o_ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "corta_completa",
+    "pelo": "corto_rizado_oscuro",
+    "joyas": false,
+    "notas": "Defensores de Laquis con escudos redondos y lanzas; los honderos del ejército asirio con piedras de sílex. No se usó en esta guía como rol principal.",
+    "fuentes": [
+     "laquis_tyndale"
+    ],
+    "confianza": "baja"
+   }
+  },
+  "siglo_i": {
+   "nino": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "codo",
+     "paleta": "comun",
+     "clavi": true
+    },
+    "cinturon": {
+     "tipo": "cordon"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "descalzo_o_sandalias",
+    "barba": "ninguna",
+    "pelo": "corto_oscuro",
+    "joyas": false,
+    "notas": "Cueva de las Cartas: túnica de muchacho de 0,90 × 0,65 m y una infantil de 0,38 × 0,45 m. El niño Jesús en el templo (Lc 2:42): túnica a la rodilla.",
+    "fuentes": [
+     "cueva_cartas_wiki"
+    ],
+    "confianza": "media"
+   },
+   "nina": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "codo",
+     "paleta": "mujer",
+     "clavi": true
+    },
+    "cinturon": {
+     "tipo": "cordon"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "ninguno_o_panuelo"
+    },
+    "calzado": "descalzo_o_sandalias",
+    "barba": "ninguna",
+    "pelo": "largo_trenzado",
+    "joyas": false,
+    "notas": "La hija de Jairo (Mc 5:42, 12 años): túnica larga, pelo trenzado [inferencia].",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "joven": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "codo",
+     "paleta": "comun",
+     "clavi": true
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "himation",
+     "porte": "hombro_izquierdo_envuelto",
+     "paleta": "comun",
+     "borlas_tzitzit": true
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "sandalias",
+    "barba": "incipiente",
+    "pelo": "corto_oscuro",
+    "joyas": false,
+    "notas": "Juan, el discípulo joven.",
+    "fuentes": [],
+    "confianza": "media"
+   },
+   "adulto": {
+    "tunica": {
+     "largo": "bajo_rodilla",
+     "mangas": "codo",
+     "paleta": "comun",
+     "clavi": true,
+     "corte": "dos_lienzos_cosidos_en_T"
+    },
+    "cinturon": {
+     "tipo": "faja_o_correa",
+     "color": "cuero"
+    },
+    "manto": {
+     "tipo": "himation_tallit",
+     "porte": "hombro_izquierdo_envuelto",
+     "paleta": "comun",
+     "borlas_tzitzit": true,
+     "color_preferido": "lana_cruda"
+    },
+    "tocado": {
+     "tipo": "ninguno",
+     "orar_o_sol": "manto_sobre_cabeza"
+    },
+    "calzado": "sandalias",
+    "barba": "corta_completa",
+    "pelo": "corto_oscuro",
+    "joyas": false,
+    "notas": "Túnica de dos lienzos rectangulares cosidos en los hombros, con dos franjas verticales (clavi) delante y detrás. Manto rectangular de lana sin teñir con borlas en las cuatro esquinas y un hilo azul. Cabeza descubierta; el manto sobre la cabeza al orar. Jesús: piel, ojos y pelo oscuros, pelo y barba más bien cortos (Taylor).",
+    "fuentes": [
+     "magness_jwa",
+     "taylor_ane",
+     "taylor_bbc",
+     "taylor_conv",
+     "tzitzit_wiki"
+    ],
+    "confianza": "alta"
+   },
+   "mujer": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "mujer",
+     "clavi": true
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "palla_manto",
+     "porte": "cabeza_y_hombros",
+     "paleta": "mujer",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true,
+     "debajo": "redecilla_o_panuelo"
+    },
+    "calzado": "sandalias",
+    "barba": "ninguna",
+    "pelo": "largo_recogido_cubierto",
+    "joyas": false,
+    "notas": "Túnica más larga y más ancha que la del hombre; mantos teñidos (azul, rojo de rubia, amarillo) asociados a las mujeres; redecillas para el pelo halladas en la Cueva de las Cartas.",
+    "fuentes": [
+     "magness_jwa",
+     "taylor_conv",
+     "cueva_cartas_wiki"
+    ],
+    "confianza": "alta"
+   },
+   "anciano": {
+    "tunica": {
+     "largo": "media_pantorrilla",
+     "mangas": "codo",
+     "paleta": "comun",
+     "clavi": true
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "himation_tallit",
+     "porte": "envuelto_ambos_hombros",
+     "paleta": "comun",
+     "borlas_tzitzit": true
+    },
+    "tocado": {
+     "tipo": "ninguno_o_manto"
+    },
+    "calzado": "sandalias",
+    "barba": "larga_canosa",
+    "pelo": "canoso",
+    "joyas": false,
+    "notas": "Simeón (Lc 2:25), Nicodemo. Sólo los muy ricos y los escribas llevan túnica larga (stolai, Mc 12:38).",
+    "fuentes": [
+     "taylor_conv"
+    ],
+    "confianza": "media",
+    "utensilios": [
+     "baston"
+    ]
+   },
+   "anciana": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "comun"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "palla_manto",
+     "porte": "cabeza_y_hombros",
+     "paleta": "comun",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true
+    },
+    "calzado": "sandalias",
+    "barba": "ninguna",
+    "pelo": "canoso_cubierto",
+    "joyas": false,
+    "notas": "Ana la profetisa (Lc 2:36), Isabel: tonos pardos y añil apagado.",
+    "fuentes": [],
+    "confianza": "media"
+   },
+   "pastor": {
+    "tunica": {
+     "largo": "rodilla",
+     "mangas": "codo",
+     "paleta": "pobre",
+     "clavi": false
+    },
+    "cinturon": {
+     "tipo": "correa",
+     "color": "cuero"
+    },
+    "manto": {
+     "tipo": "manto_grueso_de_lana_o_piel",
+     "porte": "ambos_hombros",
+     "paleta": "pobre",
+     "borlas_tzitzit": true
+    },
+    "tocado": {
+     "tipo": "ninguno_o_manto"
+    },
+    "calzado": "sandalias",
+    "barba": "corta_completa",
+    "pelo": "corto_oscuro",
+    "joyas": false,
+    "notas": "Pastores de Belén de noche (Lc 2:8): manto grueso, fogata.",
+    "fuentes": [],
+    "confianza": "media",
+    "utensilios": [
+     "cayado",
+     "honda",
+     "zurron",
+     "odre"
+    ]
+   },
+   "pescador": {
+    "tunica": {
+     "largo": "sobre_rodilla",
+     "mangas": "corta",
+     "paleta": "pobre",
+     "clavi": false,
+     "remangada": true
+    },
+    "cinturon": {
+     "tipo": "cordon_o_correa"
+    },
+    "manto": {
+     "tipo": "himation",
+     "porte": "dejado_en_la_orilla",
+     "paleta": "comun",
+     "borlas_tzitzit": true
+    },
+    "tocado": {
+     "tipo": "ninguno"
+    },
+    "calzado": "descalzo_en_la_barca",
+    "barba": "corta_completa",
+    "pelo": "corto_oscuro",
+    "joyas": false,
+    "notas": "Pedro en Jn 21:7 «estaba desnudo»: trabajaba sólo con la túnica corta, sin el manto; se ciñe la ropa para ir a Jesús. La barca de Galilea (Ginosar) mide 8,2 m. Mostrar SIEMPRE la túnica corta ceñida (decoro).",
+    "fuentes": [],
+    "confianza": "media",
+    "utensilios": [
+     "red_atarraya",
+     "red_de_arrastre",
+     "cesta"
+    ]
+   },
+   "sacerdote": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "sacerdote"
+    },
+    "cinturon": {
+     "tipo": "faja_bordada"
+    },
+    "manto": {
+     "tipo": "ninguno"
+    },
+    "tocado": {
+     "tipo": "turbante_de_lino"
+    },
+    "calzado": "descalzo_en_el_templo",
+    "barba": "completa",
+    "pelo": "corto_cubierto",
+    "joyas": false,
+    "notas": "Zacarías en el templo (Lc 1:9): todo de lino blanco.",
+    "fuentes": [],
+    "confianza": "media",
+    "fuera_del_templo": "ropa de adulto rico con manto de lana fina",
+    "sumo_sacerdote": "como en Éxodo 28 cuando oficia; Caifás en el juicio: túnica larga y manto rico, se rasga las vestiduras (Mt 26:65)"
+   },
+   "rey": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "real"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "manto_real",
+     "porte": "un_hombro_prendido",
+     "paleta": "real",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "diadema_de_tela"
+    },
+    "calzado": "sandalias_ricas",
+    "barba": "corta_o_afeitado",
+    "pelo": "corto",
+    "joyas": false,
+    "notas": "Herodes: corte helenístico-romana; manto púrpura; diadema (cinta), no corona medieval. Herodes Agripa, «vestido de ropas reales» (Hch 12:21).",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "reina": {
+    "tunica": {
+     "largo": "tobillo",
+     "mangas": "muneca",
+     "paleta": "real"
+    },
+    "cinturon": {
+     "tipo": "faja"
+    },
+    "manto": {
+     "tipo": "palla_manto",
+     "porte": "cabeza_y_hombros",
+     "paleta": "real",
+     "borlas_tzitzit": false
+    },
+    "tocado": {
+     "tipo": "manto_sobre_cabeza",
+     "cara_visible": true
+    },
+    "calzado": "sandalias_ricas",
+    "barba": "ninguna",
+    "pelo": "recogido",
+    "joyas": false,
+    "notas": "Herodías, Berenice (Hch 25:23). Sin joyas por regla de la serie.",
+    "fuentes": [],
+    "confianza": "baja"
+   },
+   "soldado_romano": {
+    "tunica": {
+     "largo": "sobre_rodilla",
+     "mangas": "corta",
+     "colores": [
+      "#9b3b2e",
+      "#d9cfbd"
+     ],
+     "nota_color": "roja o blanquecina: debatido"
+    },
+    "armadura": {
+     "auxiliar_judea": "cota de malla (lorica hamata) hasta medio muslo, con hombreras",
+     "legionario": "placas (lorica segmentata) desde c. 20 d. C.; es la del modelo soldado_romano_tpose.glb"
+    },
+    "escudo": {
+     "auxiliar_judea": "oval y plano",
+     "legionario": "rectangular curvo (scutum)"
+    },
+    "casco": "de hierro o bronce con guardanucas y carrilleras; centurión con cresta transversal y vara de vid",
+    "cinturon": "cingulum con placas y faldón de tiras de cuero",
+    "armas": [
+     "gladius",
+     "lanza o pilum"
+    ],
+    "calzado": "caligae (sandalias-bota con clavos)",
+    "cuello": "pañuelo (focale)",
+    "barba": "afeitado",
+    "pelo": "corto",
+    "manto": "sagum de lana (rojo pardo o crudo) en frío",
+    "joyas": false,
+    "notas": "Judea no tenía legión antes del 66 d. C.: un ala y cinco cohortes de auxiliares (de Sebaste y Cesarea) bajo el prefecto; las legiones estaban en Siria. Los romanos iban afeitados hasta Adriano.",
+    "fuentes": [
+     "ejercito_byu",
+     "romanos_vroma"
+    ],
+    "confianza": "media"
+   }
+  }
+ },
+ "selector": [
+  {
+   "si": {
+    "rol": "soldado_romano"
+   },
+   "clave": "soldado_romano"
+  },
+  {
+   "si": {
+    "rol": "rey",
+    "genero": "f"
+   },
+   "clave": "reina"
+  },
+  {
+   "si": {
+    "ropa": "tunica_real",
+    "genero": "f"
+   },
+   "clave": "reina"
+  },
+  {
+   "si": {
+    "rol": "rey"
+   },
+   "clave": "rey"
+  },
+  {
+   "si": {
+    "ropa": "tunica_real"
+   },
+   "clave": "rey"
+  },
+  {
+   "si": {
+    "rol": "sacerdote"
+   },
+   "clave": "sacerdote"
+  },
+  {
+   "si": {
+    "rol": "pastor"
+   },
+   "clave": "pastor"
+  },
+  {
+   "si": {
+    "rol": "pescador"
+   },
+   "clave": "pescador"
+  },
+  {
+   "si": {
+    "rol": "profeta"
+   },
+   "clave": "anciano",
+   "ajustes": {
+    "manto": "de_pelo_pardo_sobre_cabeza",
+    "utensilios": [
+     "baston"
+    ]
+   }
+  },
+  {
+   "si": {
+    "edad": "nino",
+    "genero": "f"
+   },
+   "clave": "nina"
+  },
+  {
+   "si": {
+    "edad": "nino"
+   },
+   "clave": "nino"
+  },
+  {
+   "si": {
+    "edad": "joven",
+    "genero": "f"
+   },
+   "clave": "mujer"
+  },
+  {
+   "si": {
+    "edad": "joven"
+   },
+   "clave": "joven"
+  },
+  {
+   "si": {
+    "edad": "mayor",
+    "genero": "f"
+   },
+   "clave": "anciana"
+  },
+  {
+   "si": {
+    "edad": "mayor"
+   },
+   "clave": "anciano"
+  },
+  {
+   "si": {
+    "genero": "f"
+   },
+   "clave": "mujer"
+  },
+  {
+   "si": {},
+   "clave": "adulto"
+  }
+ ],
+ "piel_y_pelo": {
+  "piel": [
+   "#b98863",
+   "#a8774f",
+   "#c89a73",
+   "#8e6243"
+  ],
+  "pelo": [
+   "#1c1612",
+   "#2a1f17",
+   "#3a2a1e"
+  ],
+  "canas": [
+   "#9a948c",
+   "#c9c4bc"
+  ],
+  "nota": "levantinos: piel aceitunada a morena, ojos oscuros; nada de rubios europeos"
+ },
+ "utensilios": {
+  "cayado": {
+   "largo_m": [
+    1.6,
+    1.9
+   ],
+   "forma": "vara de madera de olivo, roble o almendro, recta o con la punta apenas curvada; nada de gancho de caramelo amarillo",
+   "color": "#6b5038",
+   "fuentes": [
+    "Sal 23:4"
+   ],
+   "confianza": "media [la forma exacta es inferencia]"
+  },
+  "vara_corta": {
+   "largo_m": [
+    0.6,
+    0.8
+   ],
+   "forma": "porra corta con cabeza más gruesa, colgada de la faja (shevet: defensa contra fieras, 1 S 17:35)",
+   "color": "#5a4030",
+   "confianza": "baja"
+  },
+  "honda": {
+   "forma": "dos cuerdas trenzadas de lana o lino (≈ 50-60 cm cada una) unidas a una bolsa de cuero o tejido; una cuerda con lazo para el dedo. SIN horquilla ni goma",
+   "piedras": "lisas del arroyo (1 S 17:40); las de Laquis eran de sílex del tamaño de una pelota de tenis",
+   "color_cuerda": "#b9a27c",
+   "color_bolsa": "#6e4a2e",
+   "fuentes": [
+    "honda_wiki",
+    "laquis_tyndale"
+   ]
+  },
+  "zurron": {
+   "forma": "bolsa de cuero (yalqut) con correa en bandolera, ≈ 30 × 25 cm",
+   "color": "#6e4a2e",
+   "fuentes": [
+    "1 S 17:40"
+   ]
+  },
+  "odre": {
+   "forma": "piel de cabra entera cosida, a la espalda o al hombro",
+   "color": "#4a3526",
+   "fuentes": [
+    "kamrin_2009",
+    "Jos 9:4"
+   ]
+  },
+  "cantaro": {
+   "alto_m": [
+    0.4,
+    0.5
+   ],
+   "forma": "jarra de barro sin vidriar, cuello estrecho, dos asas pequeñas o ninguna; se lleva al hombro (Gn 24:15, 45) o sobre la cabeza",
+   "color": "#b9875c",
+   "tinajas_almacen": "50-60 cm de alto en el Hierro II, algunas con cuatro asas (lmlk)",
+   "modelo_3d": "utensilios/cantaro.glb y utensilios/vasijas_barro.glb"
+  },
+  "kinnor": {
+   "tipo": "lira de caja pequeña y portátil",
+   "alto_m": [
+    0.5,
+    0.65
+   ],
+   "caja": "rectangular o trapezoidal, ≈ 25 × 18 × 6 cm",
+   "brazos": "dos brazos de distinta longitud (p. ej. 45 y 55 cm) o paralelos con el yugo inclinado 15-20°: la silueta es ASIMÉTRICA",
+   "cuerdas": {
+    "recomendado": 9,
+    "rango": [
+     7,
+     10
+    ],
+    "nota": "Josefo: 10 cuerdas con plectro; tradición rabínica: 7; marfil de Megiddo: 9; Britannica: 3-12. Debatido."
+   },
+   "material": "madera (almug en tiempos de Salomón, 1 R 10:12), cuerdas de tripa",
+   "como_se_toca": "inclinada hacia afuera, bajo el brazo o sostenida en horizontal; con plectro o con los dedos (1 S 16:23 «con su mano»)",
+   "colores": {
+    "madera": "#7a5636",
+    "cuerdas": "#e3d6b4"
+   },
+   "evitar": "lira griega simétrica de caparazón de tortuga, arpa de pie, adornos dorados",
+   "fuentes": [
+    "kinnor_chs",
+    "megiddo_kinnor",
+    "kinnor_wiki",
+    "beni_hasan_commons"
+   ]
+  },
+  "red_atarraya": {
+   "forma": "red circular con plomos en el borde, ≈ 3-4 m de diámetro abierta (Mt 4:18)",
+   "color": "#c9b994"
+  },
+  "lampara": {
+   "forma": "Hierro II: cuenco de barro con un pellizco para la mecha; s. I: lámpara cerrada de barro (herodiana, pico en espátula)",
+   "modelo_3d": "utensilios/lampara_aceite_s1.glb (tipo romano decorado)"
+  }
+ },
+ "entorno": {
+  "flora_permitida": [
+   {
+    "id": "olivo",
+    "nombre": "olivo",
+    "cientifico": "Olea europaea",
+    "donde": "colinas de Judea, Samaria y Galilea; Monte de los Olivos",
+    "modelo_3d": "flora/olivo.glb"
+   },
+   {
+    "id": "higuera",
+    "nombre": "higuera",
+    "cientifico": "Ficus carica",
+    "donde": "junto a casas y viñas (Mi 4:4)",
+    "modelo_3d": "flora/rama_higuera.glb (primer plano)"
+   },
+   {
+    "id": "palmera",
+    "nombre": "palmera datilera",
+    "cientifico": "Phoenix dactylifera",
+    "donde": "oasis, Jericó, valle del Jordán, Elim; NO en las colinas frías",
+    "modelo_3d": "flora/palmera_datilera.glb"
+   },
+   {
+    "id": "vid",
+    "nombre": "vid",
+    "cientifico": "Vitis vinifera",
+    "donde": "viñas en terrazas con muro y torre (Is 5:2)",
+    "modelo_3d": "flora/vid_joven.glb"
+   },
+   {
+    "id": "granado",
+    "nombre": "granado",
+    "cientifico": "Punica granatum",
+    "donde": "huertos (Nm 13:23)"
+   },
+   {
+    "id": "acacia",
+    "nombre": "acacia (shittim)",
+    "cientifico": "Vachellia tortilis / raddiana",
+    "donde": "desiertos del Sinaí, Néguev y Arabá, Mar Muerto",
+    "modelo_3d": "flora/acacia.glb"
+   },
+   {
+    "id": "tamarisco",
+    "nombre": "tamarisco",
+    "cientifico": "Tamarix aphylla",
+    "donde": "Beerseba (Gn 21:33), 1 S 22:6"
+   },
+   {
+    "id": "terebinto",
+    "nombre": "terebinto",
+    "cientifico": "Pistacia atlantica / palaestina",
+    "donde": "valle de Ela (1 S 17:2), Siquem",
+    "modelo_3d": "flora/encina_terebinto.glb"
+   },
+   {
+    "id": "encina",
+    "nombre": "encina / roble",
+    "cientifico": "Quercus calliprinos / ithaburensis",
+    "donde": "Mamré (Gn 18:1), Basán, Galilea",
+    "modelo_3d": "flora/encina_terebinto.glb"
+   },
+   {
+    "id": "cedro",
+    "nombre": "cedro del Líbano",
+    "cientifico": "Cedrus libani",
+    "donde": "montes del Líbano; en Israel sólo como madera (1 R 5:6)",
+    "modelo_3d": "flora/cedro_libano.glb"
+   },
+   {
+    "id": "sicomoro",
+    "nombre": "sicómoro",
+    "cientifico": "Ficus sycomorus",
+    "donde": "Sefela, Jericó (Lc 19:4), Amós 7:14"
+   },
+   {
+    "id": "algarrobo",
+    "nombre": "algarrobo",
+    "cientifico": "Ceratonia siliqua",
+    "donde": "colinas (Lc 15:16)"
+   },
+   {
+    "id": "almendro",
+    "nombre": "almendro",
+    "cientifico": "Prunus dulcis",
+    "donde": "colinas; la vara de Aarón (Nm 17:8)"
+   },
+   {
+    "id": "retama",
+    "nombre": "retama («enebro» en RVR1960)",
+    "cientifico": "Retama raetam",
+    "donde": "desierto; Elías (1 R 19:4)",
+    "modelo_3d": "flora/matorral_seco.glb (masa genérica)"
+   },
+   {
+    "id": "trigo_cebada",
+    "nombre": "trigo y cebada",
+    "cientifico": "Triticum / Hordeum",
+    "donde": "campos de Belén (Rut 2)"
+   },
+   {
+    "id": "lino_planta",
+    "nombre": "lino",
+    "cientifico": "Linum usitatissimum",
+    "donde": "secado en el techo (Jos 2:6)"
+   },
+   {
+    "id": "anemona",
+    "nombre": "anémona («lirios del campo»)",
+    "cientifico": "Anemone coronaria",
+    "donde": "campos en primavera (Mt 6:28)"
+   },
+   {
+    "id": "mostaza",
+    "nombre": "mostaza",
+    "cientifico": "Brassica nigra",
+    "donde": "huertos (Mt 13:31)"
+   },
+   {
+    "id": "hisopo",
+    "nombre": "hisopo",
+    "cientifico": "Origanum syriacum",
+    "donde": "muros y rocas (1 R 4:33)"
+   }
+  ],
+  "flora_prohibida": [
+   {
+    "id": "cactus",
+    "nombre": "cactus, nopal, tuna",
+    "cientifico": "Opuntia y toda Cactaceae",
+    "por_que": "americanos; llegaron al Mediterráneo tras 1492",
+    "patron": "cactus|nopal|tuna|opuntia|saguaro|cact[aá]ce"
+   },
+   {
+    "id": "agave",
+    "nombre": "agave, maguey, pita",
+    "cientifico": "Agave",
+    "por_que": "americano",
+    "patron": "agave|maguey|pita"
+   },
+   {
+    "id": "eucalipto",
+    "nombre": "eucalipto",
+    "cientifico": "Eucalyptus",
+    "por_que": "australiano; plantado en Palestina desde fines del s. XIX",
+    "patron": "eucalipt"
+   },
+   {
+    "id": "maiz",
+    "nombre": "maíz",
+    "cientifico": "Zea mays",
+    "por_que": "americano",
+    "patron": "ma[ií]z|choclo|mazorca"
+   },
+   {
+    "id": "papa",
+    "nombre": "papa",
+    "cientifico": "Solanum tuberosum",
+    "por_que": "americana",
+    "patron": "papa(s)?\\b|patata"
+   },
+   {
+    "id": "tomate",
+    "nombre": "tomate",
+    "cientifico": "Solanum lycopersicum",
+    "por_que": "americano",
+    "patron": "tomate"
+   },
+   {
+    "id": "aji",
+    "nombre": "ají, pimiento",
+    "cientifico": "Capsicum",
+    "por_que": "americano",
+    "patron": "aj[ií]\\b|pimiento|chile"
+   },
+   {
+    "id": "girasol",
+    "nombre": "girasol",
+    "cientifico": "Helianthus annuus",
+    "por_que": "americano",
+    "patron": "girasol"
+   },
+   {
+    "id": "cacao_tabaco",
+    "nombre": "cacao, tabaco",
+    "cientifico": "Theobroma, Nicotiana",
+    "por_que": "americanos",
+    "patron": "cacao|tabaco"
+   },
+   {
+    "id": "pimentero_falso",
+    "nombre": "molle (pimentero falso)",
+    "cientifico": "Schinus molle",
+    "por_que": "sudamericano; hoy muy común en Israel",
+    "patron": "molle|schinus"
+   },
+   {
+    "id": "jacaranda_buganvilla",
+    "nombre": "jacarandá, buganvilla",
+    "cientifico": "Jacaranda, Bougainvillea",
+    "por_que": "sudamericanas",
+    "patron": "jacarand|buganvill|bugambil"
+   },
+   {
+    "id": "washingtonia",
+    "nombre": "palmera de abanico",
+    "cientifico": "Washingtonia",
+    "por_que": "norteamericana; usar palmera datilera",
+    "patron": "washingtonia|palmera de abanico"
+   },
+   {
+    "id": "naranja",
+    "nombre": "naranja dulce",
+    "cientifico": "Citrus × sinensis",
+    "por_que": "llega en el s. XV; la cidra sólo desde el periodo persa",
+    "patron": "naranj"
+   },
+   {
+    "id": "cesped",
+    "nombre": "césped verde cortado",
+    "cientifico": "—",
+    "por_que": "paisaje moderno; usar pasto seco, piedras, matorral",
+    "patron": "c[eé]sped"
+   }
+  ],
+  "casa": {
+   "tipo": "casa de cuatro espacios (Hierro) / casa de patio (s. I)",
+   "planta": "rectangular, una sola entrada; sala ancha al fondo y tres franjas delante separadas por pilares; animales en una sala lateral con pesebres",
+   "medidas_m": "10-12 × 8-10",
+   "materiales": {
+    "cimientos": "piedra de campo (textura muro_piedra)",
+    "muros": "adobe revocado con barro o cal (adobe_ladrillo, revoque_barro)",
+    "techo": "plano: vigas, ramas o cañas y barro apisonado con rodillo de piedra",
+    "region": "Galilea del s. I (Cafarnaúm): basalto gris oscuro; Judea: caliza clara"
+   },
+   "techo": {
+    "plano": true,
+    "parapeto": "obligatorio (Dt 22:8), ≈ 0,6-1 m",
+    "acceso": "escalera exterior de piedra o escalera de mano"
+   },
+   "puertas": {
+    "forma": "rectangular con dintel de madera o piedra",
+    "hoja": "madera que gira sobre un quicio de piedra; umbral de piedra",
+    "prohibido": "arco apuntado o de medio punto con puerta de tablones medieval; los arcos sólo en puertas de ciudad"
+   },
+   "ventanas": "pocas, altas y pequeñas, con celosía (Jue 5:28); sin vidrio",
+   "colores": [
+    "#c9b89a",
+    "#b9a585",
+    "#d9cdb4",
+    "#8d8173"
+   ],
+   "modelo_3d": "construcciones/casa_israelita_s1.glb",
+   "fuentes": [
+    "casa_wiki",
+    "casa_bas",
+    "puertas_abr"
+   ]
+  },
+  "tienda": {
+   "tipo": "tienda negra de pelo de cabra (beit sha'ar)",
+   "forma": "larga, baja y rectangular, techo casi plano que cae por los lados; NUNCA cónica",
+   "medidas_m": {
+    "largo": [
+     8,
+     15
+    ],
+    "fondo": [
+     3,
+     4
+    ],
+    "alto_centro": [
+     1.8,
+     2.2
+    ]
+   },
+   "estructura": "fila de postes (3 a 9) a lo largo, cuerdas tensas con estacas (Is 54:2; Jue 4:21); paños de 60-70 cm cosidos a lo largo",
+   "division": "cortina que separa el lado de los hombres del de las mujeres (Gn 18:9-10: Sara escucha desde la entrada)",
+   "colores": {
+    "tela": "#231e1b",
+    "rayas_ocasionales": "#5a5048",
+    "cuerdas": "#b9a27c",
+    "postes": "#6b5038"
+   },
+   "textura": "texturas/arpillera_pelo_cabra (detalle × #231e1b)",
+   "modelo_3d": "construcciones/tienda_base.glb (teñir)",
+   "fuentes": [
+    "tienda_isbe",
+    "Cnt 1:5"
+   ],
+   "confianza": "media [la tienda beduina moderna es analogía etnográfica]"
+  },
+  "animales": {
+   "oveja": {
+    "raza": "Awassi o similar, de cola gruesa",
+    "aspecto": "cuerpo blanco crudo (#e3d8c3) con vellón largo, cabeza y patas pardas o negras (#4a3426), orejas largas caídas, perfil de nariz romana, cola grasa ancha que cuelga hasta el corvejón; las hembras sin cuernos, el carnero con cuernos en espiral",
+    "biblia": "Éx 29:22, Lv 3:9 (la cola gorda)",
+    "fuentes": [
+     "ovejas_fao",
+     "awassi_wiki"
+    ],
+    "nota": "No hay modelo libre realista: ajustar el procedural de animales-3d.js."
+   },
+   "cabra": {
+    "raza": "cabra negra de pelo largo (tipo siria / mamber)",
+    "aspecto": "negra (#1f1b19) o parda, pelo largo y lacio, orejas largas caídas, cuernos curvados hacia atrás, barba",
+    "biblia": "Cnt 4:1, Gn 30:32",
+    "nota": "Sin modelo libre realista."
+   },
+   "asno": {
+    "aspecto": "gris pardo (#7d7468), hocico, ojeras y vientre claros (#d8d0c2), raya dorsal y cruz oscuras en la cruz; ≈ 1,2 m a la cruz",
+    "montura": "manta de lana doblada, sin estribos",
+    "modelo_3d": "animales/asno.glb (teñir)",
+    "nota": "El animal de carga y de montar de la gente común (Zac 9:9)."
+   },
+   "camello": {
+    "tipo": "dromedario (una joroba)",
+    "nota": "Domesticados en el Levante sur en número desde el último tercio del s. X a. C.: en Génesis, pocos y como riqueza de caravana (Gn 24); preferir asnos.",
+    "modelo_3d": "animales/camello.glb",
+    "fuentes": [
+     "camellos_tau",
+     "camellos_denver"
+    ],
+    "confianza": "debatido"
+   },
+   "otros": [
+    "bueyes para arar y para carros (Laquis)",
+    "caballos sólo con reyes, carros y romanos (Dt 17:16)",
+    "perros de rebaño",
+    "palomas, gorriones (Mt 10:29)",
+    "íbices en En-Gedi",
+    "leones y lobos sólo a distancia, sin escenas de miedo"
+   ],
+   "prohibidos": [
+    "cerdo (regla de la serie; Lv 11:7)",
+    "razas modernas: merino blanco de cara blanca, ovejas de lana rizada europeas, vacas holstein"
+   ]
+  },
+  "agua": {
+   "pozo": "boca baja de piedra con tapa de piedra (Gn 29:2-3), abrevadero de piedra (Gn 24:20); SIN techo de madera ni manivela",
+   "cisterna": "excavada en la roca, enlucida, boca tapada",
+   "cantaro": "al hombro o en la cabeza; las mujeres sacan agua al atardecer (Gn 24:11)"
+  }
+ },
+ "anacronismos": [
+  {
+   "evitar": "Camisa abotonada, remangada, con cuello",
+   "en_su_lugar": "Túnica en T de dos lienzos, sin botones, cuello redondo; se cierra con el cinturón",
+   "fuente": "magness_jwa"
+  },
+  {
+   "evitar": "Sudadera o camiseta con estampado",
+   "en_su_lugar": "Túnica lisa de lana o lino; color sólo en bandas tejidas (clavi) o rayas",
+   "fuente": "taylor_ane"
+  },
+  {
+   "evitar": "Faldón rígido sobre pantalón",
+   "en_su_lugar": "Una sola túnica desde los hombros, de tela blanda con pliegues verticales y caída",
+   "fuente": "magness_jwa"
+  },
+  {
+   "evitar": "Pantalón o jean",
+   "en_su_lugar": "Piernas desnudas bajo la túnica; el pantalón es traje persa (Dura), no israelita",
+   "fuente": "dura_yale"
+  },
+  {
+   "evitar": "Kufiya blanca con agal negro de doble aro",
+   "en_su_lugar": "Cabeza descubierta, paño simple enrollado o el manto sobre la cabeza",
+   "fuente": "agal_risd"
+  },
+  {
+   "evitar": "Tienda cónica tipo tipi, de color amarillo",
+   "en_su_lugar": "Tienda negra de pelo de cabra, larga, baja y rectangular, con postes y vientos",
+   "fuente": "tienda_isbe"
+  },
+  {
+   "evitar": "Puerta de arco con tablones de aspecto medieval",
+   "en_su_lugar": "Puerta rectangular con dintel de madera, hoja sobre quicio de piedra",
+   "fuente": "puertas_abr"
+  },
+  {
+   "evitar": "Cactus, nopal o agave en el desierto",
+   "en_su_lugar": "Acacia, retama, tamarisco, matorral bajo y piedras",
+   "fuente": "botanica_isbe"
+  },
+  {
+   "evitar": "Oveja genérica europea, blanca y de cara blanca",
+   "en_su_lugar": "Oveja de cola gruesa con cabeza parda y orejas caídas; cabras negras",
+   "fuente": "ovejas_fao"
+  },
+  {
+   "evitar": "Zapatillas o zapatos cerrados modernos",
+   "en_su_lugar": "Sandalias de suela de cuero con correas (botines sólo para mujeres y niños de Beni Hasan)",
+   "fuente": "sandalia_imj"
+  },
+  {
+   "evitar": "Aretes, collares, anillos en todos",
+   "en_su_lugar": "Sin joyas; sólo si el relato lo pide (Gn 24:22, la corona de un rey)",
+   "fuente": null
+  },
+  {
+   "evitar": "Personajes rubios de ojos claros",
+   "en_su_lugar": "Piel aceitunada o morena, ojos y pelo oscuros",
+   "fuente": "taylor_ane"
+  },
+  {
+   "evitar": "Aureola en Jesús o los santos",
+   "en_su_lugar": "Ninguna (el nimbo cristiano aparece en el s. IV)",
+   "fuente": null
+  },
+  {
+   "evitar": "Romanos con barba en el siglo I",
+   "en_su_lugar": "Afeitados (hasta Adriano)",
+   "fuente": "romanos_vroma"
+  },
+  {
+   "evitar": "Toga romana en judíos",
+   "en_su_lugar": "Manto rectangular (himation/tallit) con borlas",
+   "fuente": "taylor_bbc"
+  },
+  {
+   "evitar": "Todos los hombres con túnica hasta el suelo",
+   "en_su_lugar": "Hombre común: túnica a la rodilla o algo más abajo; larga, sólo mujeres, ancianos, ricos y sacerdotes",
+   "fuente": "taylor_conv"
+  },
+  {
+   "evitar": "Púrpura o azul intenso en la gente común",
+   "en_su_lugar": "Lana sin teñir, parda, rubia o añil suave; púrpura sólo reyes",
+   "fuente": "timna_plos"
+  },
+  {
+   "evitar": "Monedas en escenas de patriarcas o de David",
+   "en_su_lugar": "Plata pesada en siclos; la moneda llega con los persas (c. 350 a. C.)",
+   "fuente": null
+  },
+  {
+   "evitar": "Estribos y sillas de montar",
+   "en_su_lugar": "Manta sobre el asno; sin estribos (llegan en el s. IV-VII d. C.)",
+   "fuente": null
+  },
+  {
+   "evitar": "Gente común a caballo",
+   "en_su_lugar": "Asno; el caballo es de carros, reyes y romanos",
+   "fuente": null
+  },
+  {
+   "evitar": "Caravanas de muchos camellos en Génesis",
+   "en_su_lugar": "Pocos camellos y muchos asnos [debatido]",
+   "fuente": "camellos_tau"
+  },
+  {
+   "evitar": "Ventanas de vidrio",
+   "en_su_lugar": "Ventanas pequeñas y altas con celosía",
+   "fuente": null
+  },
+  {
+   "evitar": "Pozo con techo de madera y manivela",
+   "en_su_lugar": "Brocal bajo de piedra con tapa de piedra y abrevadero",
+   "fuente": null
+  },
+  {
+   "evitar": "Tirachinas de horquilla con goma",
+   "en_su_lugar": "Honda de dos cuerdas con bolsa",
+   "fuente": "honda_wiki"
+  },
+  {
+   "evitar": "Lira griega simétrica o arpa de pie para David",
+   "en_su_lugar": "Kinnor de caja pequeña y brazos asimétricos",
+   "fuente": "kinnor_chs"
+  },
+  {
+   "evitar": "Naranjas, tomates, maíz, papas en la mesa",
+   "en_su_lugar": "Pan, higos, uvas, dátiles, aceitunas, granadas, lentejas, pescado; nunca cerdo",
+   "fuente": "citricos_tau"
+  },
+  {
+   "evitar": "Eucalipto, molle, jacarandá o buganvilla",
+   "en_su_lugar": "Olivo, higuera, terebinto, encina, acacia, palmera",
+   "fuente": "botanica_isbe"
+  },
+  {
+   "evitar": "Velo que tapa la cara (burka, niqab)",
+   "en_su_lugar": "Manto sobre cabeza y hombros con la cara visible (salvo Rebeca, Gn 24:65)",
+   "fuente": "laquis_tyndale"
+  },
+  {
+   "evitar": "Ropa blanca impecable para todos (pesebre navideño)",
+   "en_su_lugar": "Lana cruda, parda, gris; polvo y uso en pastores y pescadores",
+   "fuente": "taylor_conv"
+  },
+  {
+   "evitar": "Hebilla metálica moderna en el cinturón",
+   "en_su_lugar": "Faja de tela anudada o correa de cuero atada",
+   "fuente": null
+  },
+  {
+   "evitar": "Barriles de madera de duelas",
+   "en_su_lugar": "Tinajas y jarras de barro, odres",
+   "fuente": null
+  },
+  {
+   "evitar": "Ladrillo rojo cocido y tejas",
+   "en_su_lugar": "Adobe sin cocer, piedra y techo plano de barro (Lc 5:19 «por el tejado»: debatido)",
+   "fuente": "casa_wiki"
+  },
+  {
+   "evitar": "Farolas o linternas de vidrio",
+   "en_su_lugar": "Lámpara de aceite de barro, antorchas",
+   "fuente": null
+  }
+ ],
+ "recursos_3d": [
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/olivo.glb",
+   "nombre": "Olivo viejo (Olea europaea)",
+   "licencia": "CC BY 4.0",
+   "autor": "massive-graphisme (@greg-l)",
+   "fuente_url": "https://sketchfab.com/3d-models/old-olive-tree-6328df8a0f214143a880a72b86db2ab4",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/palmera_datilera.glb",
+   "nombre": "Palmera datilera (Phoenix dactylifera)",
+   "licencia": "CC BY 4.0",
+   "autor": "evolveduk (@evolveduk)",
+   "fuente_url": "https://sketchfab.com/3d-models/date-palm-11acf710e6c149daa8d6fb8cdc5d087f",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Tronco algo delgado; en planos cercanos conviene escalar 1,3-1,8 (palmeras adultas 10-20 m)."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/acacia.glb",
+   "nombre": "Acacia (shittim)",
+   "licencia": "CC BY 4.0",
+   "autor": "evolveduk (@evolveduk)",
+   "fuente_url": "https://sketchfab.com/3d-models/acacia-tree-bb14c2bb679b4d0bb1c578a27e2ddabf",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/encina_terebinto.glb",
+   "nombre": "Encina o terebinto (allon / elah)",
+   "licencia": "CC BY 4.0",
+   "autor": "evolveduk (@evolveduk)",
+   "fuente_url": "https://sketchfab.com/3d-models/oak-tree-6468dd4d3eb240ef902b9057d9913606",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Modelo genérico de roble («Oak tree»); como terebinto, bajarle la saturación del follaje."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/arbol_seco.glb",
+   "nombre": "Árbol seco",
+   "licencia": "CC BY 4.0",
+   "autor": "evolveduk (@evolveduk)",
+   "fuente_url": "https://sketchfab.com/3d-models/old-tree-3cb4d59eb4844dc4802480e9ee53785e",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/cedro_libano.glb",
+   "nombre": "Cedro del Líbano (Cedrus libani)",
+   "licencia": "CC BY 4.0",
+   "autor": "Valery.Li (@Valery.Li)",
+   "fuente_url": "https://sketchfab.com/3d-models/cedar-of-lebanon-6bf28d5c230a4dbcbc350ab7e4964a89",
+   "epocas": [
+    "reino"
+   ],
+   "notas": "Pesado (206 k triángulos, 9,1 MB): sólo para fondos o planos del Líbano."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/vid_joven.glb",
+   "nombre": "Vid joven (escaneo)",
+   "licencia": "CC BY 4.0",
+   "autor": "Emm (@edemaistre)",
+   "fuente_url": "https://sketchfab.com/3d-models/day-219-grapevine-plant-1scanaday-f59fa3cd369941af8bab9716aac768e2",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Trae grava suelta al pie; en una viña antigua la cepa va baja, sobre el suelo o en un muro de piedra."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/rama_higuera.glb",
+   "nombre": "Higuera joven con brevas (escaneo)",
+   "licencia": "CC BY 4.0",
+   "autor": "alban (@alban)",
+   "fuente_url": "https://sketchfab.com/3d-models/fig-tree-858a939b35ca49db81e5fd824e245e25",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "No es un árbol adulto: para la higuera grande, el olivo o el terebinto con hojas anchas."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/flora/matorral_seco.glb",
+   "nombre": "Matorral seco",
+   "licencia": "CC0 1.0",
+   "autor": "James Ray Cock, Jenelle van Heerden (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/wild_rooibos_bush",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Especie sudafricana; sólo como masa de matorral genérico, nunca en primer plano rotulado."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/rocas/rocas_caliza_monton.glb",
+   "nombre": "Montón de rocas calizas (escaneo)",
+   "licencia": "CC BY 4.0",
+   "autor": "Graphic solutions (@hermes3)",
+   "fuente_url": "https://sketchfab.com/3d-models/rocks-3d-scan-b9220720cec942fd870fd9c8af9c1494",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/rocas/roca_caliza_plana.glb",
+   "nombre": "Roca clara y plana",
+   "licencia": "CC0 1.0",
+   "autor": "Jenelle van Heerden, Dario Barresi (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/namaqualand_boulder_05",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Escaneo de granito de Namaqualand; el color pasa por caliza."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/rocas/roca_arenisca.glb",
+   "nombre": "Roca arenisca ocre",
+   "licencia": "CC0 1.0",
+   "autor": "Jenelle van Heerden, Dario Barresi (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/namaqualand_boulder_03",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/rocas/piedras_suelo.glb",
+   "nombre": "Piedras sueltas en arena",
+   "licencia": "CC0 1.0",
+   "autor": "Rob Tuytel, Rico Cilliers (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/sand_rocks_small_01",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/construcciones/casa_israelita_s1.glb",
+   "nombre": "Casa israelita del siglo I",
+   "licencia": "CC BY 4.0",
+   "autor": "jamethy (@jamethy)",
+   "fuente_url": "https://sketchfab.com/3d-models/1st-century-israelite-house-72c347217c8a4f38872252dcab6d1784",
+   "epocas": [
+    "siglo_i",
+    "reino"
+   ],
+   "notas": "Estilo más dibujado que el resto (colores lisos). Lleva un barril de madera junto a la escalera: ocultarlo o cambiarlo por una tinaja."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/construcciones/tienda_base.glb",
+   "nombre": "Tienda de toldo largo (base para teñir)",
+   "licencia": "CC BY 4.0",
+   "autor": "omarme37 (@omarme37)",
+   "fuente_url": "https://sketchfab.com/3d-models/tent-arab-f3bb254a2fbe449e9450fe999a538d0a",
+   "epocas": [
+    "patriarcas"
+   ],
+   "notas": "Viene blanca y con cojines modernos: teñir la tela de pelo de cabra (#231e1b) con la textura arpillera_pelo_cabra y ocultar los cojines."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/construcciones/hogar_piedras.glb",
+   "nombre": "Hogar de piedras",
+   "licencia": "CC0 1.0",
+   "autor": "Sebastian Platen (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/stone_fire_pit",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/utensilios/vasijas_barro.glb",
+   "nombre": "Vasijas de barro (4 piezas)",
+   "licencia": "CC BY 4.0",
+   "autor": "Kigha (@Kigha)",
+   "fuente_url": "https://sketchfab.com/3d-models/assorted-old-pots-7795c6a5fa144bfcb1c33041c71eab00",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/utensilios/cantaro.glb",
+   "nombre": "Cántaro (kad)",
+   "licencia": "CC BY 4.0",
+   "autor": "Draft_Mach (@Draft_Mach)",
+   "fuente_url": "https://sketchfab.com/3d-models/terracotta-pot-3495b88f605a46c18d3edbfa802fe2a8",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Brillo algo verdoso: bajar la rugosidad a mate y aclarar hacia #b9875c."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/utensilios/lampara_aceite_s1.glb",
+   "nombre": "Lámpara de aceite romana",
+   "licencia": "CC BY 4.0",
+   "autor": "Opus Poly (@OpusPoly)",
+   "fuente_url": "https://sketchfab.com/3d-models/roman-oil-lamp-45636e55ecc842bd8b107ad7b284d428",
+   "epocas": [
+    "siglo_i"
+   ],
+   "notas": "Tipo romano de disco decorado; la lámpara judía «herodiana» era lisa, de pico en espátula."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/utensilios/cuenco_madera.glb",
+   "nombre": "Cuenco de madera",
+   "licencia": "CC0 1.0",
+   "autor": "Oliver Harries (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/wooden_bowl_01",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/utensilios/lena.glb",
+   "nombre": "Leña (ramas secas)",
+   "licencia": "CC0 1.0",
+   "autor": "Rico Cilliers (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/dry_branches_medium_01",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/animales/camello.glb",
+   "nombre": "Camello dromedario",
+   "licencia": "CC BY 4.0",
+   "autor": "omarme37 (@omarme37)",
+   "fuente_url": "https://sketchfab.com/3d-models/camel-44ef2ea4b50a49e395e5e3ebbdc99f98",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Estático (sin esqueleto). Manta con borlas: plausible. En escenas de patriarcas, pocos camellos (ver la nota histórica)."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/animales/asno.glb",
+   "nombre": "Asno",
+   "licencia": "CC BY 4.0",
+   "autor": "Talha Riaz (@triaz686)",
+   "fuente_url": "https://sketchfab.com/3d-models/donkey-3d-7730e7c08e7043b787647ba37519d9b9",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "Estático y negro liso: teñir el cuerpo de pardo grisáceo (#7d7468) con hocico y vientre claros (#d8d0c2)."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/personajes/soldado_romano_tpose.glb",
+   "nombre": "Soldado romano (legionario, pose en T)",
+   "licencia": "CC BY 4.0",
+   "autor": "Andy Woodhead (@Andywoodhead)",
+   "fuente_url": "https://sketchfab.com/3d-models/roman-soldier-t-pose-free-download-61cd5cae148042c38048bff2bd206af3",
+   "epocas": [
+    "siglo_i"
+   ],
+   "notas": "Sin esqueleto (pose en T, piezas separadas: casco, coraza, túnica, escudo, espada). Equipo de legionario; en Judea servían sobre todo auxiliares con cota de malla y escudo oval."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/lana_tejida/",
+   "nombre": "lana tejida",
+   "licencia": "CC0 1.0",
+   "autor": "Lennart Demes (ambientCG)",
+   "fuente_url": "https://ambientcg.com/view?id=Carpet016",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/lino_rustico/",
+   "nombre": "lino rustico",
+   "licencia": "CC0 1.0",
+   "autor": "Lennart Demes (ambientCG)",
+   "fuente_url": "https://ambientcg.com/view?id=Fabric045",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/lino_fino/",
+   "nombre": "lino fino",
+   "licencia": "CC0 1.0",
+   "autor": "colormass, Rico Cilliers (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/rough_linen",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": "El color.jpg original es azulado: usar detalle.jpg + tinte."
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/arpillera_pelo_cabra/",
+   "nombre": "arpillera pelo cabra",
+   "licencia": "CC0 1.0",
+   "autor": "colormass, Rico Cilliers (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/hessian_380",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/cuero/",
+   "nombre": "cuero",
+   "licencia": "CC0 1.0",
+   "autor": "Rob Tuytel (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/brown_leather",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/revoque_barro/",
+   "nombre": "revoque barro",
+   "licencia": "CC0 1.0",
+   "autor": "Amal Kumar (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/clay_plaster",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/adobe_ladrillo/",
+   "nombre": "adobe ladrillo",
+   "licencia": "CC0 1.0",
+   "autor": "Amal Kumar (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/clay_block_wall",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/muro_piedra/",
+   "nombre": "muro piedra",
+   "licencia": "CC0 1.0",
+   "autor": "Dimitrios Savva (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/rustic_stone_wall",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/caliza_roca/",
+   "nombre": "caliza roca",
+   "licencia": "CC0 1.0",
+   "autor": "Dimitrios Savva, Rico Cilliers (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/rock_boulder_dry",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/suelo_pedregoso/",
+   "nombre": "suelo pedregoso",
+   "licencia": "CC0 1.0",
+   "autor": "Rob Tuytel (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/dry_ground_rocks",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  },
+  {
+   "archivo": "assets/modelos/epoca-biblica/texturas/barro_agrietado/",
+   "nombre": "barro agrietado",
+   "licencia": "CC0 1.0",
+   "autor": "Dario Barresi, Dimitrios Savva (Poly Haven)",
+   "fuente_url": "https://polyhaven.com/a/mud_cracked_dry_03",
+   "epocas": [
+    "patriarcas",
+    "reino",
+    "siglo_i"
+   ],
+   "notas": ""
+  }
+ ],
+ "fuentes": {
+  "beni_hasan_met": {
+   "titulo": "Leaders of the Aamu of Shu (facsímil de N. de Garis Davies, 1931), Met 33.8.17",
+   "url": "https://www.metmuseum.org/art/collection/search/544548",
+   "muestra": "Abisha y su grupo de asiáticos (c. 1890 a. C.): ropa de lana de colores con dibujos, barba sin bigote, sandalias, asnos"
+  },
+  "beni_hasan_commons": {
+   "titulo": "Procesión de los aamu, tumba de Khnumhotep II (composición)",
+   "url": "https://en.wikipedia.org/wiki/File:Procession_of_the_Aamu,_Tomb_of_Khnumhotep_II_(composite).jpg",
+   "muestra": "Procesión completa: 15 figuras, mujeres con vestidos de dibujos y botines, niños en alforjas sobre un asno, un hombre tocando una lira asimétrica"
+  },
+  "kamrin_2009": {
+   "titulo": "J. Kamrin, «The Aamu of Shu in the Tomb of Khnumhotep II at Beni Hassan», JAEI 1(3)",
+   "url": "https://doi.org/10.2458/azu_jaei_v01i3_kamrin",
+   "muestra": "Descripción prenda por prenda, colores y calzado de cada figura"
+  },
+  "byers_abr": {
+   "titulo": "B. Byers, «The Beni Hasan Asiatics and the Biblical Patriarchs» (ABR)",
+   "url": "https://biblearchaeology.org/research-articles/the-beni-hasan-asiatics-and-the-biblical-patriarchs/",
+   "muestra": "Túnicas hasta la rodilla y faldellines, prendas de un hombro, flecos, barba sin bigote"
+  },
+  "laquis_bm": {
+   "titulo": "British Museum, Sala 10b «Assyria: Siege of Lachish»",
+   "url": "https://www.britishmuseum.org/explore/galleries/middle_east/room_10b_assyria_siege_of_la.aspx",
+   "muestra": "Relieves de Senaquerib (700-681 a. C.) con el sitio de Laquis del 701 a. C."
+  },
+  "laquis_bm_panel": {
+   "titulo": "British Museum, panel de Laquis (registro 1856,0909.14)",
+   "url": "https://www.britishmuseum.org/collection/object/W_1856-0909-14_1",
+   "muestra": "Ficha de un panel de los relieves"
+  },
+  "laquis_tyndale": {
+   "titulo": "Tyndale House, «The Lachish Reliefs» (2022), fotos CC BY-NC-SA",
+   "url": "https://tyndalehouse.com/2022/09/01/the-lachish-reliefs/",
+   "muestra": "Familias judaítas deportadas, carros de bueyes, piedras de honda de sílex del tamaño de una pelota de tenis"
+  },
+  "laquis_commons": {
+   "titulo": "Wikimedia Commons, categoría Lachish Reliefs",
+   "url": "https://commons.wikimedia.org/wiki/Category:Lachish_Reliefs",
+   "muestra": "Imágenes de los paneles"
+  },
+  "laquis_wiki": {
+   "titulo": "Wikipedia, Lachish reliefs",
+   "url": "https://en.wikipedia.org/wiki/Lachish_reliefs",
+   "muestra": "Contexto, fechas, paisaje con vides e higueras"
+  },
+  "posen": {
+   "titulo": "Posen Library, «Ancient Israelite Dress and Adornment»",
+   "url": "https://www.posenlibrary.com/guide/ancient-israelite-dress-and-adornment",
+   "muestra": "La ropa cambia de un panel a otro en Laquis; vestido israelita en general"
+  },
+  "cueva_cartas_wiki": {
+   "titulo": "Wikipedia, Cave of Letters",
+   "url": "https://en.wikipedia.org/wiki/Cave_of_Letters",
+   "muestra": "Hallazgos de Yadin 1960-61: mantos, túnica infantil, lana teñida"
+  },
+  "magness_jwa": {
+   "titulo": "J. Magness, «Women at Masada», Jewish Women's Archive",
+   "url": "https://jwa.org/encyclopedia/article/women-at-masada",
+   "muestra": "Túnicas de dos lienzos con clavi; hombres más corta, mujeres más larga; motivos en gamma; la toga era de ciudadanos romanos"
+  },
+  "ane_tintes": {
+   "titulo": "ANE Today, «Fake clothing dyes» (púrpura imitada)",
+   "url": "https://anetoday.org/fake-clothing-dyes-roman/",
+   "muestra": "Los «púrpuras» de la Cueva de las Cartas, Masada y Murabba'at son mezclas de rubia/quermes con índigo, no múrex"
+  },
+  "taylor_ane": {
+   "titulo": "J. E. Taylor, «What did Jesus look like?» (ANE Today)",
+   "url": "https://anetoday.org/what-did-jesus-look-like/",
+   "muestra": "Túnica con clavi, manto de lana cruda con borlas, lana azul para tzitzit en la Cueva de las Cartas"
+  },
+  "taylor_bbc": {
+   "titulo": "J. E. Taylor en BBC News, «What did Jesus really look like?»",
+   "url": "https://www.bbc.com/news/magazine-35120965",
+   "muestra": "Himation rectangular (la toga era semicircular); hombres con túnica hasta la rodilla; mantos teñidos asociados a mujeres"
+  },
+  "taylor_conv": {
+   "titulo": "J. E. Taylor, «What did Jesus wear?», The Conversation",
+   "url": "https://theconversation.com/what-did-jesus-wear-90783",
+   "muestra": "Largo de las túnicas y colores por sexo y clase"
+  },
+  "dura_yale": {
+   "titulo": "Yale University Art Gallery, Dura-Europos: Synagogue",
+   "url": "https://duraeuropos.artgallery.yale.edu/Synagogue",
+   "muestra": "Pinturas de 244/245 d. C. (hoy en Damasco): Moisés, Esdras y Abraham a la griega; el resto con traje persa"
+  },
+  "dura_wiki": {
+   "titulo": "Wikipedia, Dura-Europos synagogue",
+   "url": "https://en.wikipedia.org/wiki/Dura-Europos_synagogue",
+   "muestra": "Ciclo de pinturas; Aarón al estilo persa"
+  },
+  "dura_commons": {
+   "titulo": "Wikimedia Commons, categoría Dura-Europos synagogue",
+   "url": "https://commons.wikimedia.org/wiki/Category:Dura-Europos_synagogue",
+   "muestra": "Imágenes de las pinturas"
+  },
+  "obelisco_bm": {
+   "titulo": "British Museum, Obelisco Negro de Salmanasar III (1848,1104.1)",
+   "url": "https://www.britishmuseum.org/collection/object/W_1848-1104-1",
+   "muestra": "Tributo de «Jehú hijo de Omri» (841 a. C.)"
+  },
+  "obelisco_oracc": {
+   "titulo": "ORACC (Univ. de Pensilvania), The Black Obelisk",
+   "url": "https://oracc.museum.upenn.edu/nimrud/livesofobjects/blackobelisk/",
+   "muestra": "13 portadores israelitas; fecha 825 a. C."
+  },
+  "obelisco_commons": {
+   "titulo": "Wikimedia Commons, portadores israelitas del Obelisco Negro",
+   "url": "https://commons.wikimedia.org/wiki/File:Black_Obelisk-_Israelite_tribute_bearers.jpg",
+   "muestra": "Gorros blandos caídos atrás, túnicas largas con flecos, mantos con borlas"
+  },
+  "megiddo_kinnor": {
+   "titulo": "Wikimedia Commons, marfil de Megiddo (lira ante un rey)",
+   "url": "https://commons.wikimedia.org/wiki/File:Kinnor_played_before_a_king.jpg",
+   "muestra": "Lira asimétrica de 9 cuerdas, c. 1180 a. C."
+  },
+  "kinnor_chs": {
+   "titulo": "Harvard CHS, «The knr» (J. C. Franklin)",
+   "url": "https://chs.harvard.edu/chapter/3-the-knr",
+   "muestra": "Josefo, Ant. 7.306: kinyra de 10 cuerdas con plectro, nabla de 12 notas con los dedos; tradición rabínica de 7 cuerdas"
+  },
+  "kinnor_wiki": {
+   "titulo": "Wikipedia, Kinnor",
+   "url": "https://en.wikipedia.org/wiki/Kinnor",
+   "muestra": "Forma y número de cuerdas"
+  },
+  "timna_plos": {
+   "titulo": "N. Sukenik et al., «Early evidence of royal purple dyed textile from Timna Valley», PLOS ONE 2021",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245897",
+   "muestra": "Lana teñida con múrex de fines del s. XI-inicios del X a. C."
+  },
+  "timna_tau": {
+   "titulo": "Universidad de Tel Aviv, «Royal purple»",
+   "url": "https://english.tau.ac.il/news/royal-purple",
+   "muestra": "Resumen del hallazgo de Timna"
+  },
+  "casa_wiki": {
+   "titulo": "Wikipedia, Four-room house",
+   "url": "https://en.wikipedia.org/wiki/Four-room_house",
+   "muestra": "Planta, materiales y uso de la casa israelita del Hierro"
+  },
+  "casa_bas": {
+   "titulo": "BAS Library, «How to identify an ancient Israelite house»",
+   "url": "https://library.biblicalarchaeology.org/sidebar/how-to-identify-an-ancient-israelite-house/",
+   "muestra": "Planta de cuatro espacios, pilares"
+  },
+  "puertas_abr": {
+   "titulo": "ABR, «Coming and going: doors and doorways in the biblical world»",
+   "url": "https://biblearchaeology.org/research-articles/coming-and-going-doors-and-doorways-in-the-biblical-world",
+   "muestra": "Puerta de madera sobre quicio de piedra, umbral de piedra"
+  },
+  "tienda_isbe": {
+   "titulo": "International Standard Bible Encyclopedia, «Tent»",
+   "url": "https://www.internationalstandardbible.com/T/tent.html",
+   "muestra": "Tiendas de pelo de cabra negro, postes, cuerdas y estacas"
+  },
+  "botanica_isbe": {
+   "titulo": "International Standard Bible Encyclopedia, «Botany»",
+   "url": "https://www.internationalstandardbible.com/B/botany.html",
+   "muestra": "Nopal y agave son americanos; flora bíblica"
+  },
+  "opuntia_wiki": {
+   "titulo": "Wikipedia, Opuntia ficus-indica",
+   "url": "https://en.wikipedia.org/wiki/Opuntia_ficus-indica",
+   "muestra": "Domesticada en México; llegó al Mediterráneo tras 1492"
+  },
+  "citricos_tau": {
+   "titulo": "D. Langgut, «The citrus route revealed» (TAU)",
+   "url": "https://cris.tau.ac.il/en/publications/the-citrus-route-revealed-from-southeast-asia-into-the-mediterran/",
+   "muestra": "Cidra en el periodo persa; limón en época romana; naranja dulce en el s. XV"
+  },
+  "ovejas_fao": {
+   "titulo": "FAO, razas de ovejas de cola gruesa del Cercano Oriente",
+   "url": "https://www.fao.org/4/aj003e/aj003e04.htm",
+   "muestra": "Ovejas de cola gruesa en la región desde hace milenios; raza Awassi"
+  },
+  "awassi_wiki": {
+   "titulo": "Wikipedia, Awassi",
+   "url": "https://en.wikipedia.org/wiki/Awassi",
+   "muestra": "Aspecto: cuerpo blanco, cabeza parda, orejas caídas, cola gruesa"
+  },
+  "camellos_tau": {
+   "titulo": "L. Sapir-Hen y E. Ben-Yosef, «The introduction of domestic camels to the southern Levant», Tel Aviv 40 (2013)",
+   "url": "https://www.tandfonline.com/doi/abs/10.1179/033443513X13753505864089",
+   "muestra": "Camellos domésticos en el Arabá desde el último tercio del s. X a. C."
+  },
+  "camellos_denver": {
+   "titulo": "Denver Journal, «Camels in the biblical world»",
+   "url": "https://denverjournal.denverseminary.edu/the-denver-journal-article/camels-in-the-biblical-world",
+   "muestra": "Respuesta: uso temprano en pequeño número"
+  },
+  "agal_risd": {
+   "titulo": "RISD Museum, cordón de cabeza (agal)",
+   "url": "https://risdmuseum.org/art-design/collection/mans-head-rope-agal-69138f",
+   "muestra": "La kufiya con agal se generalizó en el s. XIX"
+  },
+  "romanos_vroma": {
+   "titulo": "VRoma, Roman clothing",
+   "url": "https://vroma.org/vromans/bmcmanus/clothing.html",
+   "muestra": "Ropa romana; afeitado hasta Adriano"
+  },
+  "ejercito_byu": {
+   "titulo": "BYU Studies, «The Roman army in the first century»",
+   "url": "https://byustudies.byu.edu/article/the-roman-army-in-the-first-century",
+   "muestra": "Auxiliares con cota de malla y escudo oval; segmentata de legionario; túnica blanca o rojiza"
+  },
+  "honda_wiki": {
+   "titulo": "Wikipedia, Sling (weapon)",
+   "url": "https://en.wikipedia.org/wiki/Sling_(weapon)",
+   "muestra": "Dos cuerdas y una bolsa, sin horquilla"
+  },
+  "tzitzit_wiki": {
+   "titulo": "Wikipedia, Tzitzit",
+   "url": "https://en.wikipedia.org/wiki/Tzitzit",
+   "muestra": "Borlas en las cuatro esquinas, hilo azul (Nm 15:38)"
+  },
+  "sandalia_imj": {
+   "titulo": "Museo de Israel, sandalias de Masada",
+   "url": "https://www.imj.org.il/en/collections/549807-0",
+   "muestra": "Sandalias de cuero del s. I"
+  }
+ },
+ "selector_nota": "Recorrer en orden y quedarse con la primera regla que cumpla todo lo de «si» (rasgos de escenas/rasgos.py: edad nino|joven|adulto|mayor, genero m|f, rol, ropa). Si la clave no existe en esa época (p. ej. «pescador» en «patriarcas»), usar «adulto» o «mujer» de la misma época."
+}

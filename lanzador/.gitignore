@@ -1,0 +1,6 @@
+proyectos/
+__pycache__/
+*.log
+.DS_Store
+*/ejemplo/proyecto/
+*/ejemplo-agua-viva/

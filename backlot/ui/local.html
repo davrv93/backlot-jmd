@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Backlot · Crear un video</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230a84ff%27/%3E%3Cpath d=%27M12 9l12 7-12 7z%27 fill=%27white%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/ui/local.css">
+</head>
+<body>
+<header class="nav">
+  <a class="nav-marca" href="/local">Backlot</a>
+  <ol class="pasos-nav" id="pasos-nav" aria-label="Pasos">
+    <li><a href="#paso-tipo" data-paso="1" aria-current="step"><span class="num" aria-hidden="true">1</span><span class="txt">Qué quieres contar</span></a></li>
+    <li><a href="#estudio" data-paso="2" aria-disabled="true"><span class="num" aria-hidden="true">2</span><span class="txt">Cómo se ve</span></a></li>
+    <li><a href="#revisar" data-paso="3" aria-disabled="true"><span class="num" aria-hidden="true">3</span><span class="txt">Revisar y crear</span></a></li>
+  </ol>
+  <nav class="nav-extra" aria-label="Secciones">
+    <a href="#mis-videos" id="nav-videos" hidden>Tus videos</a>
+    <a href="https://jmd-learn.online/estudio/" title="Mímicas o karaoke con tu canción: lo hace la computadora del profe">Video de canción</a>
+    <a href="/">Estudio</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 1 · Qué quieres contar: el tipo (opcional) y el tema en un solo campo. -->
+  <section class="paso" id="paso-tipo" aria-labelledby="t-tipo">
+    <p class="pedido-resumen" id="pedido-resumen" hidden><span id="pedido-texto"></span><button type="button" class="enlace" id="pedido-cambiar">Cambiar</button></p>
+    <h1 id="t-tipo">¿Qué quieres contar?</h1>
+    <p class="bajada">Elige un tipo de video, o escríbelo con tus palabras.</p>
+    <div class="fichas" id="fichas" role="group" aria-label="Tipo de video"></div>
+    <form class="campo grande" id="form-tema">
+      <label class="oculto" for="tema">De qué trata tu video</label>
+      <textarea id="tema" rows="1" maxlength="4000" autocomplete="off" placeholder="Un tutorial de ceviche en cinco pasos, con voz"></textarea>
+      <button type="button" class="dictar" data-para="tema" aria-label="Dictar" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <button type="submit" class="enviar" aria-label="Continuar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button>
+    </form>
+    <p class="ayuda-tema" id="ayuda-tema">Sin tipo, se elige solo según lo que escribas.</p>
+    <div class="ejemplos" id="ejemplos" aria-label="Ejemplos"></div>
+    <p class="atajos">
+      <button type="button" class="enlace" id="empresa-inicio" hidden>Usar los datos de mi negocio</button>
+      <button type="button" class="enlace" id="biblia-desde-cuento" hidden>Elegir una historia de la Biblia</button>
+      <button type="button" class="enlace" id="ver-ideas" aria-expanded="false" aria-controls="todas">Ver las 100 ideas</button>
+    </p>
+    <div class="todas" id="todas" hidden>
+      <div class="filtro" role="tablist" aria-label="Tipo de video" id="filtro"></div>
+      <ul class="rejilla" id="rejilla"></ul>
+    </div>
+  </section>
+
+  <!-- 2 · Cómo se ve y 3 · Revisar y crear: la vista previa a la izquierda, las decisiones a la derecha. -->
+  <section class="paso estudio" id="estudio" hidden aria-labelledby="t-estudio">
+    <div class="configurador">
+      <div class="cabecera">
+        <h2 id="t-estudio">Así se verá</h2>
+        <p class="bajada" id="resumen"></p>
+        <p class="rasgos" id="rasgos" hidden></p>
+        <p class="aviso" id="duda" hidden></p>
+        <div id="avisos"></div>
+      </div>
+
+      <div class="vitrina">
+        <figure class="cuadro" id="cuadro" aria-label="Vista previa">
+          <div class="poster" id="poster"><span class="poster-antes" id="poster-antes"></span><span class="poster-titulo" id="poster-titulo"></span></div>
+          <iframe id="vista" class="vista" title="Vista previa animada" aria-hidden="true" tabindex="-1"></iframe>
+          <p class="vista-cargando" id="vista-cargando" role="status" hidden><span class="vista-cargando-punto" aria-hidden="true"></span><span id="vista-cargando-texto">Cargando el 3D…</span></p>
+          <video id="video" controls playsinline hidden></video>
+        </figure>
+      </div>
+
+      <div class="panel">
+        <div id="elegir">
+          <section class="grupo-panel" id="como" aria-labelledby="t-como">
+            <h3 class="titulo-grupo" id="t-como">Cómo se ve</h3>
+
+            <div id="bloque-estilos" data-no-editorial>
+              <h4 class="pregunta" id="l-estilo">Estilo de animación</h4>
+              <div class="estilos" id="estilos" role="radiogroup" aria-labelledby="l-estilo" aria-describedby="estilo-uso"></div>
+              <p class="nota-fila" id="estilo-uso" aria-live="polite"></p>
+            </div>
+
+            <h4 class="pregunta" id="l-versiones">Versión</h4>
+            <div class="versiones" id="versiones" role="radiogroup" aria-labelledby="l-versiones"></div>
+            <div class="empresa-versiones" id="empresa-versiones" hidden>
+              <button type="button" class="boton secundario" id="empresa-otra">Otra versión</button>
+              <button type="button" class="enlace" id="empresa-anterior" hidden>Volver a la anterior</button>
+            </div>
+            <p class="nota-fila" id="empresa-nota" aria-live="polite"></p>
+            <button type="button" class="enlace escribir-ia" id="escribir-deepseek" hidden>Escribir otra versión con DeepSeek</button>
+            <p class="nota-fila" id="nota-escribir" aria-live="polite"></p>
+
+            <div class="fila-simple" data-no-editorial>
+              <span class="pregunta" id="l-formato">Formato</span>
+              <div class="segmentos" role="radiogroup" aria-labelledby="l-formato" id="formato">
+                <button type="button" role="radio" data-valor="vertical">Vertical</button>
+                <button type="button" role="radio" data-valor="horizontal">Horizontal</button>
+                <button type="button" role="radio" data-valor="cuadrado">Cuadrado</button>
+              </div>
+            </div>
+
+            <div id="bloque-color" data-no-editorial>
+              <h4 class="pregunta" id="l-color">Colores</h4>
+              <div class="colores" role="radiogroup" aria-labelledby="l-color" id="colores"></div>
+            </div>
+
+            <section class="fotos-editorial solo-local" id="fotos-editorial" hidden aria-labelledby="l-fotos">
+              <h4 class="pregunta" id="l-producto">Producto</h4>
+              <select id="producto-kit" aria-labelledby="l-producto"></select>
+              <p class="nota-fila">Marcas de ejemplo con el producto modelado en 3D y fondos en sus colores.</p>
+              <h4 class="pregunta" id="l-fotos">Fotos del producto</h4>
+              <p class="nota-fila">Sube una foto parecida a la original: el producto de pie, en el mismo lugar. Se recorta y se separa en capas en esta máquina.</p>
+              <ol class="fotos-lista" id="fotos-lista"></ol>
+            </section>
+          </section>
+
+          <section class="grupo-panel" id="revisar" aria-labelledby="t-revisar">
+            <h3 class="titulo-grupo" id="t-revisar">Revisar y crear</h3>
+            <div class="filas">
+              <div class="fila">
+                <span class="fila-nombre">Guion y narración</span>
+                <div class="fila-valor"><span class="secundario" id="guion-resumen"></span><button type="button" class="enlace" id="editar">Editar</button></div>
+              </div>
+              <!-- «Tu negocio»: solo en anuncios. Los datos viven en este navegador (localStorage) y el logo, en este equipo. -->
+              <div class="fila fila-empresa" id="bloque-empresa" hidden>
+                <div id="empresa-vacia" class="empresa-vacia">
+                  <span class="fila-nombre">Tu negocio</span>
+                  <button type="button" class="enlace" id="empresa-agregar">Agregar mis datos</button>
+                </div>
+                <div id="empresa-con" class="empresa-tarjeta" hidden>
+                  <span class="empresa-mini" id="empresa-mini" aria-hidden="true"></span>
+                  <span class="empresa-quien"><strong id="empresa-nombre"></strong><span id="empresa-rubro"></span></span>
+                  <button type="button" class="enlace" id="empresa-editar">Editar</button>
+                  <label class="oculto" for="empresa-usar">Usar mis datos en este anuncio</label>
+                  <input type="checkbox" class="interruptor" id="empresa-usar" role="switch" title="Usar mis datos en este anuncio">
+                </div>
+              </div>
+              <div class="fila" id="fila-biblia" hidden>
+                <span class="fila-nombre">Historia</span>
+                <button type="button" class="enlace" id="biblia-otra">Elegir otra</button>
+              </div>
+              <div class="fila">
+                <span class="fila-nombre">Tipo de video</span>
+                <div class="fila-valor"><span class="secundario recorta" id="idea-nombre"></span><button type="button" class="enlace" id="otras-abrir" aria-expanded="false" aria-controls="otras">Cambiar</button></div>
+              </div>
+              <ul class="otras" id="otras" hidden></ul>
+              <div class="fila" data-no-editorial>
+                <label class="fila-nombre" for="voz">Narración</label>
+                <input type="checkbox" class="interruptor" id="voz" role="switch">
+              </div>
+              <div class="fila sub" id="voz-rapida" hidden>
+                <div class="segmentos" role="radiogroup" aria-label="Voz" id="genero-rapido">
+                  <button type="button" role="radio" data-valor="mujer">Femenina</button>
+                  <button type="button" role="radio" data-valor="hombre">Masculina</button>
+                </div>
+                <button type="button" class="enlace" id="escuchar-rapido">Escuchar</button>
+              </div>
+              <div class="fila">
+                <label class="fila-nombre" for="musica">Música</label>
+                <input type="checkbox" class="interruptor" id="musica" role="switch">
+              </div>
+              <div class="fila sub" id="fila-mood" data-no-editorial>
+                <label class="fila-nombre secundario" for="mood">Estilo de música</label>
+                <select id="mood"></select>
+              </div>
+            </div>
+
+            <p class="nota-fila cupo-alumno" id="cupo-alumno" aria-live="polite" hidden></p>
+            <button type="button" class="boton principal" id="crear">Crear video</button>
+            <p class="nota-fila espera" id="espera-crear" aria-live="polite"></p>
+
+            <details class="grandes" id="grandes">
+              <summary>Más opciones</summary>
+              <div class="filas">
+                <div class="fila solo-local" id="fila-calidad" data-no-editorial>
+                  <span class="fila-nombre" id="l-calidad">Calidad del 3D</span>
+                  <div class="segmentos" role="radiogroup" aria-labelledby="l-calidad" aria-describedby="nota-calidad" id="calidad">
+                    <button type="button" role="radio" data-valor="normal">Normal</button>
+                    <button type="button" role="radio" data-valor="alta">Alta</button>
+                  </div>
+                  <p class="fila-nota" id="nota-calidad">Alta: movimiento más natural y bordes más limpios; tarda varias veces más.</p>
+                </div>
+                <div class="fila" data-no-editorial>
+                  <label class="fila-nombre" for="motor">Motor de voz</label>
+                  <select id="motor">
+                    <option value="auto">Automático</option>
+                    <option value="gemini">Gemini, gratis</option>
+                    <option value="piper">Piper, sin internet</option>
+                    <option value="say">Voz del Mac</option>
+                  </select>
+                </div>
+                <div class="fila" data-no-editorial data-no-empresa>
+                  <label class="fila-nombre" for="marca">Firma al final</label>
+                  <input type="text" id="marca" maxlength="40" placeholder="Opcional">
+                </div>
+                <div class="fila" id="fila-deepseek">
+                  <label class="fila-nombre" for="clave-deepseek">Clave de DeepSeek</label>
+                  <div class="fila-valor" id="deepseek-sin">
+                    <input type="password" id="clave-deepseek" placeholder="Opcional, sk-…" autocomplete="off" spellcheck="false">
+                    <button type="button" class="enlace" id="guardar-deepseek">Guardar</button>
+                  </div>
+                  <div class="fila-valor" id="deepseek-con" hidden>
+                    <span class="secundario" id="deepseek-final"></span>
+                    <button type="button" class="enlace" id="probar-deepseek">Probar</button>
+                    <button type="button" class="enlace" id="quitar-deepseek">Quitar</button>
+                  </div>
+                  <p class="fila-nota" id="estado-deepseek">Solo escribe el guion, en una llamada. Todo lo demás se hace en esta máquina.</p>
+                </div>
+                <!-- Versión alumno: la voz de Gemini con la clave propia del alumno (backlot/local/alumno.py). -->
+                <div class="fila" id="fila-gemini" hidden>
+                  <label class="fila-nombre" for="clave-gemini">Voz de Gemini</label>
+                  <div class="fila-valor" id="gemini-sin">
+                    <input type="password" id="clave-gemini" placeholder="Tu clave, AIza…" autocomplete="off" spellcheck="false">
+                    <button type="button" class="enlace" id="guardar-gemini">Guardar</button>
+                  </div>
+                  <div class="fila-valor" id="gemini-con" hidden>
+                    <span class="secundario" id="gemini-final"></span>
+                    <button type="button" class="enlace" id="probar-gemini">Probar</button>
+                    <button type="button" class="enlace" id="quitar-gemini">Quitar</button>
+                  </div>
+                  <p class="fila-nota" id="estado-gemini"></p>
+                </div>
+                <div class="fila solo-local" id="fila-abrir" hidden>
+                  <span class="fila-nombre">Producción</span>
+                  <a class="enlace" id="abrir">Ver en el estudio</a>
+                </div>
+              </div>
+              <p class="pie" id="pie"></p>
+            </details>
+          </section>
+        </div>
+
+        <div class="avance" id="avance" hidden aria-live="polite">
+          <ol class="etapas" id="etapas">
+            <li data-fase="voz">Narración</li>
+            <li data-fase="musica">Música</li>
+            <li data-fase="armado">Escenas</li>
+            <li data-fase="render">Render</li>
+          </ol>
+          <div class="avance-barra"><span id="avance-relleno"></span></div>
+          <p id="avance-texto"></p>
+          <p class="pie" id="avance-espera"></p>
+          <button type="button" class="boton" id="reintentar" hidden>Intentar de nuevo</button>
+        </div>
+
+        <div class="hecho" id="hecho" hidden>
+          <div class="hecho-botones">
+            <a class="boton principal" id="descargar" download>Descargar</a>
+            <button type="button" class="boton secundario" id="otro">Crear otro</button>
+          </div>
+          <button type="button" class="enlace" id="otra-version">Ajustar y volver a crear</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mis-videos" id="mis-videos" hidden aria-labelledby="t-videos">
+    <h2 id="t-videos">Tus videos</h2>
+    <ul class="galeria" id="galeria"></ul>
+    <button type="button" class="enlace centrado" id="galeria-todos" aria-expanded="false" aria-controls="galeria" hidden></button>
+  </section>
+</main>
+
+<dialog class="hoja" id="hoja" aria-labelledby="hoja-titulo">
+  <header class="hoja-cabeza">
+    <h2 id="hoja-titulo">Guion</h2>
+    <button type="button" class="enlace fuerte" id="hoja-listo">Listo</button>
+  </header>
+  <p class="hoja-nota">Cambia lo que quieras. Lo que dice «Escribe aquí» quedó como plantilla. Entre *asteriscos* va el texto que sale resaltado.</p>
+  <div id="hoja-escenas"></div>
+</dialog>
+
+<!-- «Tu empresa»: el formulario. Obligatorio solo el nombre y lo que vende; lo demás dice «Opcional». -->
+<dialog class="hoja empresa" id="empresa" aria-labelledby="empresa-titulo">
+  <form id="form-empresa" novalidate>
+    <header class="hoja-cabeza">
+      <h2 id="empresa-titulo">Tu negocio</h2>
+      <button type="button" class="enlace" id="empresa-cancelar">Cancelar</button>
+    </header>
+    <p class="hoja-nota">El anuncio se arma solo con lo que escribas aquí: no inventamos precios, premios ni opiniones. Lo que dice «Opcional» puedes dejarlo en blanco y no aparece en el video.</p>
+    <div class="empresa-cuerpo">
+      <h3 class="grupo-nombre">Tu negocio</h3>
+      <div class="grupo">
+        <div class="campo-guion"><label><span class="rotulo"><span>Nombre de la empresa</span></span>
+          <input type="text" name="nombre" maxlength="40" autocomplete="organization" required></label><p class="error-campo" data-error="nombre" hidden></p></div>
+        <div class="campo-guion"><label><span class="rotulo"><span>Rubro</span><span class="opcional">Opcional</span></span>
+          <input type="text" name="rubro" maxlength="40" placeholder="Panadería, clínica dental, ferretería…"></label></div>
+        <div class="campo-guion"><label><span class="rotulo"><span>Qué vendes</span></span>
+          <input type="text" name="producto" maxlength="60" placeholder="Tu producto o servicio principal" required></label><p class="error-campo" data-error="producto" hidden></p></div>
+        <div class="campo-guion"><label><span class="rotulo"><span>Oferta o precio</span><span class="opcional">Opcional</span></span>
+          <input type="text" name="oferta" maxlength="70" placeholder="Por ejemplo: 2x1 los domingos, o S/ 25 la docena"></label></div>
+        <div class="campo-guion"><label><span class="rotulo"><span>A quién le hablas</span><span class="opcional">Opcional</span></span>
+          <input type="text" name="publico" maxlength="60" placeholder="Familias del barrio, oficinas, estudiantes…"></label></div>
+      </div>
+
+      <h3 class="grupo-nombre">Beneficios <span class="opcional">Opcional, hasta 3</span></h3>
+      <div class="grupo">
+        <div class="campo-guion"><label><span class="oculto">Beneficio 1</span><input type="text" name="beneficio" maxlength="60" placeholder="Algo que tu cliente gana contigo"></label></div>
+        <div class="campo-guion"><label><span class="oculto">Beneficio 2</span><input type="text" name="beneficio" maxlength="60" placeholder="Otro beneficio"></label></div>
+        <div class="campo-guion"><label><span class="oculto">Beneficio 3</span><input type="text" name="beneficio" maxlength="60" placeholder="Otro beneficio"></label></div>
+      </div>
+
+      <h3 class="grupo-nombre">Contacto <span class="opcional">Opcional</span></h3>
+      <div class="grupo">
+        <div class="campo-guion"><label><span class="rotulo"><span>WhatsApp</span><span class="opcional">El QR del cierre abre este chat</span></span>
+          <input type="tel" name="whatsapp" maxlength="20" inputmode="tel" autocomplete="tel" placeholder="987 654 321"></label><p class="error-campo" data-error="whatsapp" hidden></p></div>
+        <div class="campo-guion"><label><span class="rotulo"><span>Web</span></span>
+          <input type="text" name="web" maxlength="120" inputmode="url" autocomplete="url" spellcheck="false" placeholder="minegocio.pe"></label><p class="error-campo" data-error="web" hidden></p></div>
+        <div class="campo-guion"><label><span class="rotulo"><span>Dirección</span></span>
+          <input type="text" name="direccion" maxlength="80" autocomplete="street-address" placeholder="Av. Principal 123, distrito"></label></div>
+      </div>
+
+      <h3 class="grupo-nombre">Logo y colores</h3>
+      <div class="grupo">
+        <div class="campo-guion logo-campo">
+          <span class="logo-vista" id="logo-vista"><span>Sin logo</span></span>
+          <span class="logo-texto">
+            <span class="rotulo"><span>Logo</span><span class="opcional">Opcional · PNG, JPG o SVG</span></span>
+            <span class="logo-botones">
+              <button type="button" class="enlace" id="logo-subir">Subir logo</button>
+              <button type="button" class="enlace" id="logo-quitar" hidden>Quitar</button>
+            </span>
+            <span class="logo-estado" id="logo-estado" aria-live="polite"></span>
+          </span>
+          <input type="file" id="logo-archivo" accept="image/png,image/jpeg,image/svg+xml,.svg" hidden>
+        </div>
+        <div class="campo-guion colores-marca">
+          <span class="rotulo"><span>Colores de tu marca</span><span class="opcional" id="colores-origen"></span></span>
+          <span class="colores-fila">
+            <label class="color-marca"><input type="color" name="color1" value="#1f5fbf"><span>Principal <b id="hex1">#1f5fbf</b></span></label>
+            <label class="color-marca"><input type="color" name="color2" value="#f0a830"><span>Secundario <b id="hex2">#f0a830</b></span></label>
+            <button type="button" class="enlace" id="colores-logo" hidden>Usar los del logo</button>
+          </span>
+        </div>
+      </div>
+
+      <h3 class="grupo-nombre">Cómo le hablas</h3>
+      <div class="grupo">
+        <div class="campo-guion tono-campo">
+          <span class="rotulo" id="l-tono"><span>Tono</span></span>
+          <div class="segmentos" role="radiogroup" aria-labelledby="l-tono" id="tono">
+            <button type="button" role="radio" data-valor="cercano">Cercano</button>
+            <button type="button" role="radio" data-valor="serio">Serio</button>
+            <button type="button" role="radio" data-valor="premium">Premium</button>
+            <button type="button" role="radio" data-valor="divertido">Divertido</button>
+          </div>
+        </div>
+        <div class="campo-guion"><label><span class="rotulo"><span>Llamada a la acción</span><span class="opcional">Opcional</span></span>
+          <input type="text" name="cta" maxlength="40" id="cta"></label></div>
+      </div>
+      <p class="nota-fila empresa-privado">Tus datos se guardan solo en este navegador. El logo queda en este equipo, dentro del proyecto.</p>
+      <p class="aviso" id="empresa-avisos" hidden></p>
+      <div class="empresa-acciones">
+        <button type="submit" class="boton principal" id="empresa-guardar">Usar estos datos</button>
+        <button type="button" class="enlace peligro" id="empresa-borrar">Borrar mis datos</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="sala" id="sala" aria-labelledby="sala-titulo">
+  <header class="hoja-cabeza">
+    <h2 id="sala-titulo"></h2>
+    <button type="button" class="enlace fuerte" id="sala-cerrar">Cerrar</button>
+  </header>
+  <video id="sala-video" controls playsinline></video>
+  <p class="sala-acciones"><a class="boton principal" id="sala-guardar" download>Descargar</a></p>
+</dialog>
+
+<!-- Selector de historias bíblicas: por testamento y sección, o buscando por nombre, lugar o cita. -->
+<dialog class="hoja biblia" id="biblia" aria-labelledby="biblia-titulo">
+  <div class="biblia-arriba">
+    <header class="hoja-cabeza">
+      <div>
+        <h2 id="biblia-titulo">Historias de la Biblia</h2>
+        <p class="biblia-total" id="biblia-total"></p>
+      </div>
+      <button type="button" class="enlace fuerte" id="biblia-cerrar">Cerrar</button>
+    </header>
+    <div class="biblia-filtros">
+      <label class="oculto" for="biblia-buscar">Buscar una historia</label>
+      <input type="search" id="biblia-buscar" placeholder="Busca: Noé, Zaqueo, Salmos 23, sábado…" autocomplete="off" enterkeyhint="search">
+      <div class="segmentos" role="radiogroup" aria-label="Testamento" id="biblia-testamento">
+        <button type="button" role="radio" data-valor="antiguo">Antiguo Testamento</button>
+        <button type="button" role="radio" data-valor="nuevo">Nuevo Testamento</button>
+      </div>
+      <nav class="biblia-secciones" id="biblia-secciones" aria-label="Ir a una sección"></nav>
+    </div>
+  </div>
+  <div class="biblia-lista" id="biblia-lista"></div>
+</dialog>
+
+<script type="module" src="/ui/local.js"></script>
+</body>
+</html>

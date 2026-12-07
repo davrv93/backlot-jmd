@@ -1,0 +1,3707 @@
+{
+ "categoria": "cancion",
+ "semillas": [
+  {
+   "id": "cumple-de-mama",
+   "idea": "can-cumple",
+   "titulo": "Canción de cumpleaños para mamá",
+   "tema": "cumpleaños de mamá",
+   "descripcion": "Canción original para cantarle a mamá en su cumpleaños, agradeciendo su cariño y sus cuidados",
+   "claves": "cumpleaños mamá madre saludo canción feliz cumple torta velas mami regalo birthday mom",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Hoy amanece más bonito",
+     "porque es tu día, mamá,",
+     "tu risa llena la casa",
+     "y nos enseña a soñar."
+    ],
+    [
+     "Gracias por tus manos tibias,",
+     "por tu abrazo y tu cantar,",
+     "por las noches de desvelo",
+     "y tu forma de cuidar."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, mamá querida,",
+    "eres la luz que alumbra mi vida!"
+   ]
+  },
+  {
+   "id": "cumple-de-papa",
+   "idea": "can-cumple",
+   "titulo": "Canción de cumpleaños para papá",
+   "tema": "cumpleaños de papá",
+   "descripcion": "Canción para celebrar el cumpleaños de papá y agradecer su ejemplo de trabajo y paciencia",
+   "claves": "cumpleaños papá padre saludo canción feliz cumple viejo papi torta birthday dad",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Con tus manos de trabajo",
+     "me enseñaste a caminar,",
+     "con tu ejemplo y tu paciencia",
+     "a nunca dejar de luchar."
+    ],
+    [
+     "Hoy la mesa está servida,",
+     "la familia en su lugar,",
+     "y levantamos la voz",
+     "para tu día celebrar."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, papá,",
+    "que Dios te llene de paz!"
+   ]
+  },
+  {
+   "id": "cumple-del-abuelo",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños del abuelo",
+   "tema": "cumpleaños del abuelo",
+   "descripcion": "Canción tierna para el cumpleaños del abuelo, con sus cuentos, su pueblo y su sabiduría",
+   "claves": "cumpleaños abuelo abuelito tata adulto mayor saludo canción familia nietos grandpa",
+   "paleta": "dulce",
+   "musica": "andino",
+   "estrofas": [
+    [
+     "Abuelito de mil cuentos,",
+     "de sombrero y de bastón,",
+     "cada arruga de tu rostro",
+     "guarda un trozo de canción."
+    ],
+    [
+     "Nos contaste de tu pueblo,",
+     "del arado y la cosecha,",
+     "y en tus ojos todavía",
+     "brilla aquella misma estrella."
+    ]
+   ],
+   "coro": [
+    "¡Que vivan tus años, abuelo querido,",
+    "gracias por todo lo que has vivido!"
+   ]
+  },
+  {
+   "id": "cumple-de-la-abuela",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de la abuelita",
+   "tema": "cumpleaños de la abuela",
+   "descripcion": "Canción de cumpleaños para la abuela: su cocina, sus consejos y su cariño de siempre",
+   "claves": "cumpleaños abuela abuelita mamita adulta mayor saludo canción nietos familia grandma",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Abuelita de las sopas",
+     "y del té con canela,",
+     "tu cocina huele a fiesta",
+     "y tu voz a primavera."
+    ],
+    [
+     "Tus consejos son tesoros",
+     "que guardamos con amor,",
+     "y tus manos al tejer",
+     "nos protegen del temor."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, abuelita bella,",
+    "en nuestro cielo eres la estrella!"
+   ]
+  },
+  {
+   "id": "cumple-de-un-amigo",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de mi mejor amigo",
+   "tema": "cumpleaños de un amigo",
+   "descripcion": "Canción para el cumpleaños de un amigo de aventuras, partidos y risas compartidas",
+   "claves": "cumpleaños amigo pata compañero mejor amigo saludo canción fiesta brindis friend",
+   "paleta": "dulce",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Compañero de aventuras,",
+     "de partidos y de risas,",
+     "hoy celebro tu cumpleaños",
+     "con la música y sin prisas."
+    ],
+    [
+     "Si algún día tropezaste",
+     "ahí estuve yo a tu lado,",
+     "y tú siempre me tendiste",
+     "una mano y un abrazo."
+    ]
+   ],
+   "coro": [
+    "¡Salud por tus años, amigo del alma,",
+    "que nunca te falte la fuerza y la calma!"
+   ]
+  },
+  {
+   "id": "cumple-de-una-amiga",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de una amiga especial",
+   "tema": "cumpleaños de una amiga",
+   "descripcion": "Canción de cumpleaños para una amiga sincera, de cafés, confidencias y apoyo",
+   "claves": "cumpleaños amiga mejor amiga saludo canción fiesta cariño sincera best friend",
+   "paleta": "dulce",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Amiga de las mañanas,",
+     "del café y la confidencia,",
+     "tu cariño me acompaña",
+     "en la risa y la paciencia."
+    ],
+    [
+     "Que tus sueños se hagan grandes,",
+     "que te sobre la ilusión,",
+     "y que siempre tengas cerca",
+     "a quien quiere tu corazón."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, amiga sincera,",
+    "que cada año sea primavera!"
+   ]
+  },
+  {
+   "id": "cumple-de-mi-hermano",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de mi hermano",
+   "tema": "cumpleaños del hermano",
+   "descripcion": "Canción divertida para el cumpleaños de un hermano, entre peleas por el control y complicidad",
+   "claves": "cumpleaños hermano bro saludo canción familia fiesta divertido brother",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Peleamos por el control,",
+     "compartimos habitación,",
+     "hoy te canto, hermano mío,",
+     "con el alma y con razón."
+    ],
+    [
+     "Si me pierdo, tú me encuentras,",
+     "si me caigo, estás ahí,",
+     "y aunque a veces nos peleemos,",
+     "yo daría todo por ti."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, hermano,",
+    "siempre juntos, mano a mano!"
+   ]
+  },
+  {
+   "id": "cumple-de-mi-hermana",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de mi hermana",
+   "tema": "cumpleaños de la hermana",
+   "descripcion": "Canción para el cumpleaños de una hermana, cómplice de secretos y juegos",
+   "claves": "cumpleaños hermana hermanita saludo canción familia fiesta cariño sister",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Hermanita, cómplice mía,",
+     "de secretos y de juegos,",
+     "tu sonrisa es la ventana",
+     "por donde se asoma el cielo."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, hermana,",
+    "que te sonría cada mañana!"
+   ]
+  },
+  {
+   "id": "cumple-de-mi-hijo",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de mi hijo",
+   "tema": "cumpleaños del hijo",
+   "descripcion": "Canción de una madre o un padre para el cumpleaños de su hijo que va creciendo",
+   "claves": "cumpleaños hijo niño saludo canción papás familia crecer orgullo son birthday",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Ayer cabías en mis brazos,",
+     "hoy te veo crecer y andar,",
+     "cada vela que se prende",
+     "es un sueño por lograr."
+    ],
+    [
+     "Que te guíen la nobleza,",
+     "la alegría y el valor,",
+     "y que nunca se te olvide",
+     "que eres nuestro gran amor."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, hijo querido,",
+    "eres el sueño más bello cumplido!"
+   ]
+  },
+  {
+   "id": "cumple-de-mi-hija",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de mi hija",
+   "tema": "cumpleaños de la hija",
+   "descripcion": "Canción de cumpleaños para una hija, llena de colores, risa y cariño de sus papás",
+   "claves": "cumpleaños hija niña saludo canción papás familia princesa daughter birthday",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Pequeña de risa clara,",
+     "de colores y canción,",
+     "hoy celebro tu llegada",
+     "con todito el corazón."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, hija adorada,",
+    "eres mi estrella más iluminada!"
+   ]
+  },
+  {
+   "id": "cumple-de-mi-pareja",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de mi amor",
+   "tema": "cumpleaños de la pareja",
+   "descripcion": "Canción romántica de cumpleaños para el esposo, la esposa o la pareja",
+   "claves": "cumpleaños pareja esposo esposa enamorado enamorada amor saludo canción romántico",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Otro año a tu lado",
+     "y te miro como ayer,",
+     "con la misma mariposa",
+     "que me hiciste conocer."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, mi amor,",
+    "contigo todo es mejor!"
+   ]
+  },
+  {
+   "id": "cumple-de-un-colega",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños en la oficina",
+   "tema": "cumpleaños de un compañero de trabajo",
+   "descripcion": "Canción para celebrar el cumpleaños de un compañero de trabajo en la oficina",
+   "claves": "cumpleaños oficina compañero de trabajo colega jefe equipo saludo canción empresa coworker",
+   "paleta": "limon",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Entre informes y reuniones",
+     "hoy paramos un momento,",
+     "que en la oficina se celebra",
+     "a un colega de talento."
+    ],
+    [
+     "Gracias por tu buena onda,",
+     "por tu ayuda sin medida,",
+     "que este año que comienza",
+     "te dé éxitos en la vida."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, colega,",
+    "la torta ya llega, la fiesta ya llega!"
+   ]
+  },
+  {
+   "id": "cumple-del-profesor",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños del profe",
+   "tema": "cumpleaños del profesor",
+   "descripcion": "Canción de los alumnos para el cumpleaños de su profesor o profesora",
+   "claves": "cumpleaños profesor profesora maestro miss docente alumnos salón saludo canción teacher",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Con la tiza y la paciencia",
+     "nos abriste un mundo nuevo,",
+     "cada clase fue una puerta",
+     "y cada duda, un juego."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, profe querido,",
+    "todo lo bueno lo hemos aprendido!"
+   ]
+  },
+  {
+   "id": "cumple-primer-anito",
+   "idea": "can-cumple",
+   "titulo": "Mi primer añito",
+   "tema": "primer cumpleaños del bebé",
+   "descripcion": "Canción tierna para el primer año de un bebé, con globos, torta y familia",
+   "claves": "primer año añito bebé cumpleaños uno primer cumple globos familia baby first birthday",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Un añito ya cumpliste,",
+     "pequeñito corazón,",
+     "con tus primeros pasitos",
+     "eres la más dulce canción."
+    ],
+    [
+     "Una vela en la torta,",
+     "globos de todo color,",
+     "la familia entera canta",
+     "para ti con mucho amor."
+    ]
+   ],
+   "coro": [
+    "¡Un añito, un añito, qué alegría,",
+    "eres la luz de nuestro día!"
+   ]
+  },
+  {
+   "id": "cumple-quince-anos",
+   "idea": "can-cumple",
+   "titulo": "Canción para mis quince",
+   "tema": "fiesta de quince años",
+   "descripcion": "Canción original para la fiesta de quince años: sueños, fe y una nueva etapa",
+   "claves": "quince años quinceañero quinceañera fiesta cumpleaños vals sueños etapa canción quince",
+   "paleta": "oro",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Quince velas en la mesa,",
+     "quince sueños por cumplir,",
+     "hoy se abre una ventana",
+     "y un camino por seguir."
+    ],
+    [
+     "Que tu paso sea firme,",
+     "que tu risa sea canción,",
+     "que la fe te dé sus alas",
+     "y la luz tu corazón."
+    ]
+   ],
+   "coro": [
+    "¡Feliz quince, flor naciente,",
+    "brilla siempre, brilla de frente!"
+   ]
+  },
+  {
+   "id": "cumple-de-la-tia",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños de la tía",
+   "tema": "cumpleaños de la tía",
+   "descripcion": "Canción para la tía engreidora de los paseos, los cuentos y las travesuras",
+   "claves": "cumpleaños tía tío sobrinos familia saludo canción fiesta engreír aunt",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Tía de las travesuras",
+     "y de los cuentos de noche,",
+     "hoy te canto este saludo",
+     "con cariño y sin reproche."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños, tía querida,",
+    "tú le pones color a la vida!"
+   ]
+  },
+  {
+   "id": "cumple-fiesta-sorpresa",
+   "idea": "can-cumple",
+   "titulo": "Fiesta sorpresa de cumpleaños",
+   "tema": "fiesta sorpresa",
+   "descripcion": "Canción divertida para el momento de la fiesta sorpresa de cumpleaños",
+   "claves": "fiesta sorpresa cumpleaños sorpresa luces apagadas globos torta grito celebrar surprise party",
+   "paleta": "neon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Apaguen todas las luces,",
+     "que ya viene por ahí,",
+     "escóndanse tras la puerta",
+     "y a la cuenta de tres: ¡sí!"
+    ],
+    [
+     "¡Sorpresa! grita la sala,",
+     "vuelan globos de papel,",
+     "y la torta de tres pisos",
+     "lleva tu nombre en el pastel."
+    ]
+   ],
+   "coro": [
+    "¡Sorpresa, sorpresa, feliz cumpleaños,",
+    "que sigas cumpliendo muchísimos años!"
+   ]
+  },
+  {
+   "id": "cumple-a-la-distancia",
+   "idea": "can-cumple",
+   "titulo": "Cumpleaños a la distancia",
+   "tema": "cumpleaños a distancia",
+   "descripcion": "Canción para saludar a alguien que cumple años lejos, en otra ciudad o país",
+   "claves": "cumpleaños distancia lejos extranjero videollamada saludo canción familia extrañar abrazo",
+   "paleta": "dulce",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Aunque estés al otro lado",
+     "de la sierra y de la mar,",
+     "este canto viaja lejos",
+     "y te viene a saludar."
+    ],
+    [
+     "Te mando una torta en fotos",
+     "y un abrazo por mensaje,",
+     "cuando vuelvas, lo celebramos",
+     "con la familia y el paisaje."
+    ]
+   ],
+   "coro": [
+    "¡Feliz cumpleaños aunque estés lejos,",
+    "te llevo en el alma, salud y festejos!"
+   ]
+  },
+  {
+   "id": "infantil-animales-de-la-chacra",
+   "idea": "can-infantil",
+   "titulo": "Animalitos de la chacra",
+   "tema": "animales de la chacra",
+   "descripcion": "Canción infantil con los sonidos de los animales de la chacra: pato, oveja, caballo, gallina y cuy",
+   "claves": "animales granja chacra pato oveja caballo gallina cuy sonidos niños canción inicial farm animals",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Por la chacra va el patito,",
+     "cua, cua, cua, al caminar,",
+     "y la oveja muy contenta",
+     "bee, bee, bee, se pone a hablar."
+    ],
+    [
+     "El caballo da un brinquito,",
+     "la gallina pone un huevo,",
+     "y el cuy desde su rincón",
+     "pide pasto, pasto nuevo."
+    ]
+   ],
+   "coro": [
+    "¡Animalitos de la chacra, vengan ya,",
+    "que la fiesta empieza acá!"
+   ]
+  },
+  {
+   "id": "infantil-lavarse-las-manos",
+   "idea": "can-infantil",
+   "titulo": "Canción para lavarse las manos",
+   "tema": "lavarse las manos",
+   "descripcion": "Canción infantil que enseña a lavarse bien las manos con agua y jabón",
+   "claves": "lavarse las manos higiene jabón agua niños canción hábito limpieza inicial handwashing",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Agua fresca, un chorrito,",
+     "y el jabón a trabajar,",
+     "froto, froto las palmitas",
+     "y los dedos al pasar."
+    ],
+    [
+     "Por detrás y por delante,",
+     "entre dedo y dedo igual,",
+     "enjuago y seco despacio",
+     "¡y ya puedo ir a jugar!"
+    ]
+   ],
+   "coro": [
+    "¡Manitos limpias, qué bien se ven,",
+    "lavarlas siempre nos hace bien!"
+   ]
+  },
+  {
+   "id": "infantil-cepillarse-los-dientes",
+   "idea": "can-infantil",
+   "titulo": "Cepillito de colores",
+   "tema": "cepillarse los dientes",
+   "descripcion": "Canción infantil para el hábito de cepillarse los dientes en la mañana y en la noche",
+   "claves": "cepillarse dientes cepillo higiene bucal niños canción hábito muelas sonrisa toothbrush",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Con mi cepillo de colores",
+     "cepillo arriba y abajo,",
+     "y las muelitas del fondo",
+     "brillan después del trabajo."
+    ],
+    [
+     "Por la mañana y la noche",
+     "nunca me olvido, ¡jamás!,",
+     "y mi sonrisa reluce",
+     "como estrella y mucho más."
+    ]
+   ],
+   "coro": [
+    "¡Chiqui, chiqui, cepillito,",
+    "dientes limpios, qué bonito!"
+   ]
+  },
+  {
+   "id": "infantil-a-guardar-los-juguetes",
+   "idea": "can-infantil",
+   "titulo": "A guardar los juguetes",
+   "tema": "ordenar los juguetes",
+   "descripcion": "Canción infantil para ordenar y guardar los juguetes después de jugar",
+   "claves": "ordenar juguetes guardar recoger orden niños canción hábito casa aula cleanup song",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Ya jugamos un montón,",
+     "cada cosa a su rincón,",
+     "los carritos en la caja,",
+     "las muñecas al cajón."
+    ]
+   ],
+   "coro": [
+    "¡A guardar, a guardar,",
+    "todo queda en su lugar!"
+   ]
+  },
+  {
+   "id": "infantil-la-lluvia-canta",
+   "idea": "can-infantil",
+   "titulo": "La lluvia canta plic plac",
+   "tema": "la lluvia",
+   "descripcion": "Canción infantil sobre la lluvia, los charcos, las botas y el arcoíris",
+   "claves": "lluvia gotas charcos botas arcoíris niños canción clima invierno plantas rain",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Plic, plic, plac, cae la lluvia,",
+     "me pongo mi impermeable,",
+     "salto charcos con mis botas",
+     "y me río, ¡qué agradable!"
+    ],
+    [
+     "Las plantitas tienen sed",
+     "y la tierra se refresca,",
+     "el arcoíris aparece",
+     "cuando el sol vuelve a la fiesta."
+    ]
+   ],
+   "coro": [
+    "¡Plic, plic, plac, la lluvia canta,",
+    "y las flores se levantan!"
+   ]
+  },
+  {
+   "id": "infantil-buenos-dias-sol",
+   "idea": "can-infantil",
+   "titulo": "Buenos días, sol brillante",
+   "tema": "los buenos días",
+   "descripcion": "Canción infantil para despertar y empezar el día con alegría",
+   "claves": "buenos días despertar mañana sol rutina niños canción saludo desayuno good morning",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Buenos días, sol brillante,",
+     "ya me pongo a despertar,",
+     "me estiro como un gatito",
+     "y me voy a desayunar."
+    ]
+   ],
+   "coro": [
+    "¡Buenos días, buenos días,",
+    "hoy será un día de alegrías!"
+   ]
+  },
+  {
+   "id": "infantil-el-trencito-de-la-sierra",
+   "idea": "can-infantil",
+   "titulo": "El trencito de la sierra",
+   "tema": "el tren",
+   "descripcion": "Canción infantil de un trencito que recorre cerros y quebradas con animales andinos",
+   "claves": "tren trencito vagones viaje sierra llama vicuña niños canción juego chucu chucu train",
+   "paleta": "pastel",
+   "musica": "andino",
+   "estrofas": [
+    [
+     "Chucu chucu, viene el tren,",
+     "sube, sube, ven también,",
+     "por los cerros y quebradas",
+     "lleva amigos más de cien."
+    ],
+    [
+     "En el primer vagón, la llama,",
+     "en el segundo, el zorzal,",
+     "en el último, la vicuña",
+     "que saluda sin parar."
+    ]
+   ],
+   "coro": [
+    "¡Chucu chucu, pita el tren,",
+    "todos a bordo, agárrense bien!"
+   ]
+  },
+  {
+   "id": "infantil-la-llamita",
+   "idea": "can-infantil",
+   "titulo": "La llamita de la puna",
+   "tema": "la llama",
+   "descripcion": "Canción infantil sobre una llamita que vive en la puna y camina por las alturas",
+   "claves": "llama llamita alpaca puna sierra andes animales niños canción ichu cerro",
+   "paleta": "pastel",
+   "musica": "andino",
+   "estrofas": [
+    [
+     "La llamita de la puna",
+     "tiene un poncho natural,",
+     "camina por las alturas",
+     "con su paso muy formal."
+    ],
+    [
+     "Come ichu en la pradera",
+     "y bebe del manantial,",
+     "y te mira de reojo",
+     "con un gesto muy jovial."
+    ]
+   ],
+   "coro": [
+    "¡Llamita, llamita, sube el cerro,",
+    "saluda al cóndor y al viento entero!"
+   ]
+  },
+  {
+   "id": "infantil-mi-familia",
+   "idea": "can-infantil",
+   "titulo": "Mi familia es mi alegría",
+   "tema": "la familia",
+   "descripcion": "Canción infantil que presenta a cada miembro de la familia y lo que hace con el niño",
+   "claves": "familia mamá papá abuelos niños canción hogar cariño inicial family song",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Mamá me da su abrazo,",
+     "papá me lleva a pasear,",
+     "el abuelo cuenta historias",
+     "y la abuela me hace jugar."
+    ]
+   ],
+   "coro": [
+    "¡Mi familia, mi familia,",
+    "es mi casa y mi alegría!"
+   ]
+  },
+  {
+   "id": "infantil-hora-del-bano",
+   "idea": "can-infantil",
+   "titulo": "La hora del baño",
+   "tema": "la hora del baño",
+   "descripcion": "Canción infantil para bañarse jugando con burbujas, patito y esponja",
+   "claves": "baño bañarse burbujas tina patito esponja higiene niños canción bath time",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Burbujitas en la tina,",
+     "un patito a navegar,",
+     "con la esponja y el champú",
+     "me lavo de par en par."
+    ]
+   ],
+   "coro": [
+    "¡Splash, splash, a bañarme voy,",
+    "limpiecito y feliz estoy!"
+   ]
+  },
+  {
+   "id": "infantil-hola-companeros",
+   "idea": "can-infantil",
+   "titulo": "Hola, compañeros",
+   "tema": "bienvenida a clase",
+   "descripcion": "Canción infantil de saludo para empezar la clase en el nido o el jardín",
+   "claves": "saludo bienvenida clase inicial nido jardín compañeros niños canción hola aula hello song",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Hola, hola, compañeros,",
+     "qué bonito es llegar,",
+     "con la mochila en la espalda",
+     "y las ganas de jugar."
+    ]
+   ],
+   "coro": [
+    "¡Hola, hola, cómo estás,",
+    "hoy aprendemos un poco más!"
+   ]
+  },
+  {
+   "id": "infantil-chau-hasta-manana",
+   "idea": "can-infantil",
+   "titulo": "Chau, hasta mañana",
+   "tema": "despedida de clase",
+   "descripcion": "Canción infantil para despedirse al terminar la clase y guardar las cosas",
+   "claves": "despedida chau adiós fin de clase inicial nido niños canción guardar goodbye song",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Ya terminó nuestra clase,",
+     "guardo todo en mi lugar,",
+     "me despido de mi amigo",
+     "y mañana a regresar."
+    ]
+   ],
+   "coro": [
+    "¡Chau, chau, hasta mañana,",
+    "nos vemos con muchas ganas!"
+   ]
+  },
+  {
+   "id": "infantil-el-dinosaurio-bueno",
+   "idea": "can-infantil",
+   "titulo": "El dinosaurio grandote",
+   "tema": "dinosaurios",
+   "descripcion": "Canción infantil divertida sobre un dinosaurio grande y bueno que quiere jugar",
+   "claves": "dinosaurio dino grande pisotón niños canción divertida juego barrio dinosaur",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Un dinosaurio grandote",
+     "pisa fuerte, pum, pum, pum,",
+     "tiene dientes de serrucho",
+     "pero es bueno, ¡como tú!"
+    ]
+   ],
+   "coro": [
+    "¡Dino, dino, dinosaurio,",
+    "ven a jugar a mi barrio!"
+   ]
+  },
+  {
+   "id": "infantil-mariposa-de-colores",
+   "idea": "can-infantil",
+   "titulo": "Mariposa de colores",
+   "tema": "la mariposa",
+   "descripcion": "Canción infantil sobre una mariposa que vuela de flor en flor por el jardín",
+   "claves": "mariposa colores jardín flores volar insectos niños canción primavera butterfly",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Mariposa de colores,",
+     "vuela, vuela sin parar,",
+     "de la rosa al girasol",
+     "y del jardín al maizal."
+    ]
+   ],
+   "coro": [
+    "¡Mariposa, mariposita,",
+    "llévame en tu alita!"
+   ]
+  },
+  {
+   "id": "infantil-lo-que-siento",
+   "idea": "can-infantil",
+   "titulo": "Lo que siento tiene nombre",
+   "tema": "las emociones",
+   "descripcion": "Canción infantil para reconocer emociones: alegría, tristeza y enojo, y cómo calmarse",
+   "claves": "emociones sentimientos alegría tristeza enojo calma respirar niños canción feelings",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Cuando estoy feliz yo salto,",
+     "cuando estoy triste, lloro,",
+     "si me enojo, yo respiro",
+     "y me calmo poco a poco."
+    ]
+   ],
+   "coro": [
+    "¡Lo que siento tiene nombre,",
+    "lo digo y nadie se esconde!"
+   ]
+  },
+  {
+   "id": "educativa-las-vocales",
+   "idea": "can-educativa",
+   "titulo": "La canción de las vocales",
+   "tema": "las vocales",
+   "descripcion": "Canción educativa para aprender las cinco vocales con un dibujo para cada una",
+   "claves": "vocales a e i o u abecedario letras lectura inicial niños canción educativa vowels",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "La A de abeja que vuela,",
+     "la E de estrella en el mar,",
+     "la I de iguana que duerme,",
+     "la O de oso al despertar."
+    ],
+    [
+     "Y la U de uva dulce",
+     "cierra la ronda al final,",
+     "cinco vocales amigas",
+     "que nos enseñan a hablar."
+    ]
+   ],
+   "coro": [
+    "¡A, E, I, O, U,",
+    "cinco vocales bajo el cielo azul!"
+   ]
+  },
+  {
+   "id": "educativa-numeros-del-1-al-10",
+   "idea": "can-educativa",
+   "titulo": "Los números del uno al diez",
+   "tema": "los números del 1 al 10",
+   "descripcion": "Canción educativa para contar del uno al diez con ejemplos de la vida diaria",
+   "claves": "números contar uno al diez matemática inicial niños canción educativa counting numbers",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Uno, el sol que nos alumbra,",
+     "dos, los ojos para ver,",
+     "tres, las hojas de un trébol,",
+     "cuatro, patas de un corcel."
+    ],
+    [
+     "Cinco, dedos de mi mano,",
+     "seis, las patas del bichito,",
+     "siete, notas musicales,",
+     "ocho, brazos del pulpito."
+    ]
+   ],
+   "coro": [
+    "¡Nueve, diez, ya terminé,",
+    "del uno al diez yo ya lo sé!"
+   ]
+  },
+  {
+   "id": "educativa-tabla-del-2",
+   "idea": "can-educativa",
+   "titulo": "Canción de la tabla del 2",
+   "tema": "la tabla del 2",
+   "descripcion": "Canción educativa para memorizar la tabla de multiplicar del 2",
+   "claves": "tabla del 2 dos multiplicar multiplicación matemática primaria niños canción times tables",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Dos por uno, dos, ¡ajá!,",
+     "dos por dos son cuatro ya,",
+     "dos por tres son seis, ¡qué bien!,",
+     "dos por cuatro, ocho también."
+    ],
+    [
+     "Dos por cinco, diez, ¡qué tal!,",
+     "dos por seis son doce igual,",
+     "dos por siete, catorce son,",
+     "dos por ocho, dieciséis, ¡campeón!"
+    ]
+   ],
+   "coro": [
+    "¡Dos por nueve, dieciocho, sí,",
+    "dos por diez son veinte, lo aprendí!"
+   ]
+  },
+  {
+   "id": "educativa-tabla-del-3",
+   "idea": "can-educativa",
+   "titulo": "Canción de la tabla del 3",
+   "tema": "la tabla del 3",
+   "descripcion": "Canción educativa para memorizar la tabla de multiplicar del 3",
+   "claves": "tabla del 3 tres multiplicar multiplicación matemática primaria niños canción times tables",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Tres por uno, tres, comienzo,",
+     "tres por dos son seis, contento,",
+     "tres por tres son nueve, sigo,",
+     "tres por cuatro, doce, atento."
+    ],
+    [
+     "Tres por cinco, quince, ¡vamos!,",
+     "tres por seis, dieciocho, ¡bravo!,",
+     "tres por siete, veintiuno,",
+     "tres por ocho, veinticuatro."
+    ]
+   ],
+   "coro": [
+    "¡Tres por nueve, veintisiete,",
+    "tres por diez, treinta, ¡y se siente!"
+   ]
+  },
+  {
+   "id": "educativa-tabla-del-5",
+   "idea": "can-educativa",
+   "titulo": "Canción de la tabla del 5",
+   "tema": "la tabla del 5",
+   "descripcion": "Canción educativa para memorizar la tabla de multiplicar del 5",
+   "claves": "tabla del 5 cinco multiplicar multiplicación matemática primaria niños canción times tables",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Cinco por uno, cinco,",
+     "cinco por dos son diez,",
+     "cinco por tres, quince,",
+     "cinco por cuatro, veinte, ¡otra vez!"
+    ],
+    [
+     "Cinco por cinco, veinticinco,",
+     "cinco por seis, treinta son,",
+     "cinco por siete, treinta y cinco,",
+     "cinco por ocho, cuarenta, ¡campeón!"
+    ]
+   ],
+   "coro": [
+    "¡Cinco por nueve, cuarenta y cinco,",
+    "cinco por diez, cincuenta, y doy un brinco!"
+   ]
+  },
+  {
+   "id": "educativa-los-colores",
+   "idea": "can-educativa",
+   "titulo": "La canción de los colores",
+   "tema": "los colores",
+   "descripcion": "Canción educativa para aprender los colores con frutas y cosas del Perú",
+   "claves": "colores rojo amarillo azul verde naranja morado blanco marrón niños canción educativa colors",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Rojo como la fresa,",
+     "amarillo como el sol,",
+     "azul como el cielo limpio,",
+     "verde como la col."
+    ],
+    [
+     "Naranja la mandarina,",
+     "blanca la nube al pasar,",
+     "morado el maíz de la sierra,",
+     "marrón la tierra al sembrar."
+    ]
+   ],
+   "coro": [
+    "¡Colores, colores por aquí y allá,",
+    "pinto el mundo y vuelvo a empezar!"
+   ]
+  },
+  {
+   "id": "educativa-los-planetas",
+   "idea": "can-educativa",
+   "titulo": "La canción de los planetas",
+   "tema": "los planetas del sistema solar",
+   "descripcion": "Canción educativa con los ocho planetas del sistema solar en orden desde el Sol",
+   "claves": "planetas sistema solar mercurio venus tierra marte júpiter saturno urano neptuno espacio canción planets",
+   "paleta": "noche",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Mercurio va primerito,",
+     "pegadito junto al sol,",
+     "luego Venus, luego Tierra,",
+     "y Marte, rojo farol."
+    ],
+    [
+     "Júpiter, el más grandote,",
+     "Saturno con sus anillos,",
+     "Urano rueda acostado",
+     "y Neptuno, azul tranquilo."
+    ]
+   ],
+   "coro": [
+    "¡Ocho planetas en su danza van,",
+    "dando vueltas al sol sin descansar!"
+   ]
+  },
+  {
+   "id": "educativa-dias-de-la-semana",
+   "idea": "can-educativa",
+   "titulo": "Los días de la semana",
+   "tema": "los días de la semana",
+   "descripcion": "Canción educativa para aprender los siete días de la semana en orden",
+   "claves": "días de la semana lunes martes miércoles jueves viernes sábado domingo niños canción days of the week",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Lunes empieza la semana,",
+     "martes sigo con valor,",
+     "miércoles ya voy a mitad,",
+     "jueves, todo va mejor."
+    ],
+    [
+     "Viernes cierra la jornada,",
+     "sábado es para descansar,",
+     "domingo junto a la familia",
+     "y otra vez a comenzar."
+    ]
+   ],
+   "coro": [
+    "¡Siete días tiene la semana,",
+    "los canto todos con muchas ganas!"
+   ]
+  },
+  {
+   "id": "educativa-meses-del-ano",
+   "idea": "can-educativa",
+   "titulo": "Los doce meses del año",
+   "tema": "los meses del año",
+   "descripcion": "Canción educativa para aprender los doce meses del año con el clima y la vida escolar del Perú",
+   "claves": "meses del año enero febrero marzo abril calendario niños canción educativa months",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Enero abre la puerta,",
+     "febrero trae calor,",
+     "marzo vuelve al colegio,",
+     "abril cambia de color."
+    ],
+    [
+     "Mayo, junio y julio,",
+     "agosto con su ventarrón,",
+     "setiembre, octubre, noviembre,",
+     "y diciembre, ¡celebración!"
+    ]
+   ],
+   "coro": [
+    "¡Doce meses tiene el año,",
+    "los aprendo sin engaño!"
+   ]
+  },
+  {
+   "id": "educativa-partes-del-cuerpo",
+   "idea": "can-educativa",
+   "titulo": "Las partes de mi cuerpo",
+   "tema": "las partes del cuerpo",
+   "descripcion": "Canción educativa para nombrar las partes del cuerpo y para qué sirve cada una",
+   "claves": "partes del cuerpo cabeza ojos nariz boca manos pies niños canción educativa body parts",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Cabeza para pensar,",
+     "ojos para mirar,",
+     "nariz para oler las flores,",
+     "boca para conversar."
+    ],
+    [
+     "Manos para saludar,",
+     "brazos para dar abrazos,",
+     "piernas para correr",
+     "y pies para dar pasos."
+    ]
+   ],
+   "coro": [
+    "¡Mi cuerpo es mi tesoro,",
+    "lo cuido y lo valoro!"
+   ]
+  },
+  {
+   "id": "educativa-ciclo-del-agua",
+   "idea": "can-educativa",
+   "titulo": "El viaje del agua",
+   "tema": "el ciclo del agua",
+   "descripcion": "Canción educativa que explica el ciclo del agua: evaporación, nubes, lluvia y ríos",
+   "claves": "ciclo del agua evaporación condensación lluvia nube río mar ciencia canción water cycle",
+   "paleta": "mar",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "El sol calienta el mar",
+     "y el agua sube a volar,",
+     "se convierte en una nube",
+     "que se pone a viajar."
+    ],
+    [
+     "Arriba se enfría el vapor",
+     "y la nube engorda más,",
+     "cae la lluvia en la sierra",
+     "y los ríos vuelven al mar."
+    ]
+   ],
+   "coro": [
+    "¡Sube, baja, vuelve a empezar,",
+    "el agua nunca deja de viajar!"
+   ]
+  },
+  {
+   "id": "educativa-regiones-del-peru",
+   "idea": "can-educativa",
+   "titulo": "Costa, sierra y selva",
+   "tema": "las regiones del Perú",
+   "descripcion": "Canción educativa sobre la costa, la sierra y la selva del Perú y lo que tiene cada una",
+   "claves": "regiones del perú costa sierra selva geografía ciencias sociales niños canción educativa peru",
+   "paleta": "limon",
+   "musica": "andino",
+   "estrofas": [
+    [
+     "La costa tiene desierto,",
+     "playa, valle y mucho sol,",
+     "la sierra, cerros y nieve,",
+     "y la selva, mucho verdor."
+    ],
+    [
+     "En la costa, ceviche fresco,",
+     "en la sierra, papa y maíz,",
+     "en la selva, frutas dulces,",
+     "y mi Perú, ¡qué feliz!"
+    ]
+   ],
+   "coro": [
+    "¡Costa, sierra y selva, qué variedad,",
+    "mi Perú es tesoro de verdad!"
+   ]
+  },
+  {
+   "id": "educativa-figuras-geometricas",
+   "idea": "can-educativa",
+   "titulo": "Las figuras geométricas",
+   "tema": "las figuras geométricas",
+   "descripcion": "Canción educativa para reconocer círculo, triángulo, cuadrado, rectángulo y rombo",
+   "claves": "figuras geométricas círculo triángulo cuadrado rectángulo rombo formas matemática canción shapes",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "El círculo es redondito,",
+     "no tiene esquina ni lado,",
+     "el triángulo tiene tres,",
+     "y cuatro iguales el cuadrado."
+    ],
+    [
+     "El rectángulo es alargado,",
+     "con sus lados dos y dos,",
+     "y el rombo, como cometa,",
+     "vuela alto con mi voz."
+    ]
+   ],
+   "coro": [
+    "¡Figuras, figuras, en todo lugar,",
+    "las busco y las vuelvo a encontrar!"
+   ]
+  },
+  {
+   "id": "educativa-los-cinco-sentidos",
+   "idea": "can-educativa",
+   "titulo": "Los cinco sentidos",
+   "tema": "los cinco sentidos",
+   "descripcion": "Canción educativa sobre la vista, el olfato, el gusto, el oído y el tacto",
+   "claves": "cinco sentidos vista oído olfato gusto tacto cuerpo ciencia niños canción senses",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Con los ojos miro el cielo,",
+     "con la nariz huelo el pan,",
+     "con la lengua pruebo el mango,",
+     "con los oídos, el tan tan."
+    ],
+    [
+     "Y la piel, que es muy sensible,",
+     "siente el frío y el calor,",
+     "cinco sentidos me ayudan",
+     "a descubrir lo mejor."
+    ]
+   ],
+   "coro": [
+    "¡Vista, oído, olfato, gusto y tacto,",
+    "cinco sentidos y todos intactos!"
+   ]
+  },
+  {
+   "id": "educativa-reciclar-en-casa",
+   "idea": "can-educativa",
+   "titulo": "Reduce, reusa y recicla",
+   "tema": "el reciclaje",
+   "descripcion": "Canción educativa sobre separar la basura, hacer abono y cuidar el planeta",
+   "claves": "reciclaje reciclar reducir reusar basura medio ambiente planeta abono niños canción recycling",
+   "paleta": "selva",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Separo bien la basura,",
+     "lo que sirve va aparte,",
+     "la botella, el papel",
+     "y la lata, con arte."
+    ],
+    [
+     "Con las cáscaras de fruta",
+     "hago abono en el jardín,",
+     "lo que reúso y reciclo",
+     "tiene una vida sin fin."
+    ]
+   ],
+   "coro": [
+    "¡Reduce, reusa y recicla,",
+    "y la Tierra se ilumina!"
+   ]
+  },
+  {
+   "id": "educativa-las-estaciones",
+   "idea": "can-educativa",
+   "titulo": "Las cuatro estaciones",
+   "tema": "las estaciones del año",
+   "descripcion": "Canción educativa sobre verano, otoño, invierno y primavera con el clima peruano",
+   "claves": "estaciones verano otoño invierno primavera clima año ciencia niños canción seasons",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "En verano, playa y sol,",
+     "helado y mucho calor,",
+     "en otoño caen las hojas",
+     "de amarillo y de marrón."
+    ],
+    [
+     "En invierno, frío y neblina,",
+     "chompa, bufanda y un té,",
+     "en primavera las flores",
+     "se abren todas, ¡ya lo ves!"
+    ]
+   ],
+   "coro": [
+    "¡Cuatro estaciones tiene el año,",
+    "y cada una trae su regalo!"
+   ]
+  },
+  {
+   "id": "educativa-aprendo-a-sumar",
+   "idea": "can-educativa",
+   "titulo": "Aprendo a sumar",
+   "tema": "sumas sencillas",
+   "descripcion": "Canción educativa para aprender a sumar contando manzanas y pajaritos con los dedos",
+   "claves": "sumar suma adición contar dedos matemática inicial primaria niños canción addition",
+   "paleta": "limon",
+   "musica": "infantil",
+   "estrofas": [
+    [
+     "Tengo dos manzanas rojas,",
+     "me regalan tres más,",
+     "las cuento con mis deditos:",
+     "¡cinco tengo, ya verás!"
+    ],
+    [
+     "Cuatro pajaritos vuelan,",
+     "llegan cuatro más allá,",
+     "cuento todos en el cable:",
+     "¡ocho son y cantan ya!"
+    ]
+   ],
+   "coro": [
+    "¡Sumar es juntar, juntar es sumar,",
+    "cuento, cuento y vuelvo a contar!"
+   ]
+  },
+  {
+   "id": "cuna-la-luna-te-miro",
+   "idea": "can-cuna",
+   "titulo": "Duerme, que la luna te miró",
+   "tema": "la luna",
+   "descripcion": "Canción de cuna suave con la luna, una estrella y las ovejas que se van a dormir",
+   "claves": "canción de cuna nana arrullo dormir bebé luna estrella noche calma lullaby",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "Duerme, mi pequeño, duerme,",
+     "que la luna te miró,",
+     "y una estrella de puntitas",
+     "a tu cuarto se asomó."
+    ],
+    [
+     "Las ovejas en el cerro",
+     "ya se fueron a acostar,",
+     "y el silencio de la noche",
+     "te comienza a acariciar."
+    ]
+   ],
+   "coro": [
+    "Sh, sh, mi cielo, a dormir,",
+    "que mañana hay mucho por vivir."
+   ]
+  },
+  {
+   "id": "cuna-las-olas-del-mar",
+   "idea": "can-cuna",
+   "titulo": "Nana de las olas",
+   "tema": "el mar",
+   "descripcion": "Canción de cuna que mece al bebé como las olas del mar en la orilla",
+   "claves": "canción de cuna nana mar olas orilla dormir bebé arrullo calma ocean lullaby",
+   "paleta": "mar",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "Las olas cantan bajito,",
+     "vienen, vienen y se van,",
+     "meciendo a los barquitos",
+     "en la orilla del mar."
+    ],
+    [
+     "La gaviota se ha dormido,",
+     "duerme el pez en su coral,",
+     "y tú, mi tesoro pequeño,",
+     "cierra los ojos al final."
+    ]
+   ],
+   "coro": [
+    "Mece, mece, ola serena,",
+    "duerme, mi niño, sin pena."
+   ]
+  },
+  {
+   "id": "cuna-wawita-del-ande",
+   "idea": "can-cuna",
+   "titulo": "Duerme, wawita del Ande",
+   "tema": "la sierra de noche",
+   "descripcion": "Canción de cuna andina para dormir a la wawa con la llama, el fogón y las estrellas de la puna",
+   "claves": "canción de cuna andina wawa bebé sierra puna llama fogón dormir nana quechua",
+   "paleta": "noche",
+   "musica": "andino",
+   "estrofas": [
+    [
+     "Duerme, wawita del Ande,",
+     "que el viento ya se calmó,",
+     "la llamita está en su corral",
+     "y el fogón se apagó."
+    ],
+    [
+     "Mamita te cubre con lana,",
+     "papito cuida el portón,",
+     "las estrellas de la puna",
+     "te cantan esta canción."
+    ]
+   ],
+   "coro": [
+    "Duerme, duerme, wawita,",
+    "la noche es suave y bonita."
+   ]
+  },
+  {
+   "id": "cuna-papa-te-canta",
+   "idea": "can-cuna",
+   "titulo": "Papá te canta",
+   "tema": "papá arrulla al bebé",
+   "descripcion": "Canción de cuna para que papá duerma a su bebé entre sus brazos",
+   "claves": "canción de cuna papá padre arrullo dormir bebé brazos nana calma dad lullaby",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "Papá te canta despacio",
+     "con su voz de algodón,",
+     "y te mece entre sus brazos",
+     "al compás del corazón."
+    ]
+   ],
+   "coro": [
+    "Duerme, que papá te cuida,",
+    "duerme, luz de mi vida."
+   ]
+  },
+  {
+   "id": "cuna-la-abuela-teje",
+   "idea": "can-cuna",
+   "titulo": "Nana de la abuela que teje",
+   "tema": "la abuela",
+   "descripcion": "Canción de cuna con la abuela tejiendo junto a la cuna y el tic tac del reloj",
+   "claves": "canción de cuna abuela nieto tejer reloj dormir bebé nana arrullo grandma lullaby",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "La abuela teje en la silla,",
+     "tic, tac, suena el reloj,",
+     "y en tu cuna de madera",
+     "llega el sueño, muy veloz."
+    ]
+   ],
+   "coro": [
+    "Duerme, nietito querido,",
+    "abrigadito en tu nido."
+   ]
+  },
+  {
+   "id": "cuna-lluvia-en-el-tejado",
+   "idea": "can-cuna",
+   "titulo": "Nana de la lluvia",
+   "tema": "la lluvia de noche",
+   "descripcion": "Canción de cuna con el sonido suave de la lluvia en el tejado",
+   "claves": "canción de cuna lluvia tejado gotas dormir bebé nana arrullo calma rain lullaby",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "Llueve suave en el tejado,",
+     "tiqui, tiqui, tiqui, tan,",
+     "las gotitas son canciones",
+     "que a dormir te llevarán."
+    ]
+   ],
+   "coro": [
+    "Duerme, duerme con la lluvia,",
+    "que la noche ya te arrulla."
+   ]
+  },
+  {
+   "id": "cuna-cuento-estrellas",
+   "idea": "can-cuna",
+   "titulo": "Cuento estrellas para ti",
+   "tema": "contar estrellas",
+   "descripcion": "Canción de cuna para contar estrellas hasta diez mientras el bebé cierra los ojos",
+   "claves": "canción de cuna estrellas contar dormir bebé noche almohada nana arrullo stars lullaby",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "Una estrella, dos estrellas,",
+     "cuento hasta llegar a diez,",
+     "y tus ojos se van cerrando",
+     "lentamente, ya lo ves."
+    ],
+    [
+     "Mañana habrá más juegos,",
+     "más abrazos y más sol,",
+     "pero ahora la almohada",
+     "te espera con su calor."
+    ]
+   ],
+   "coro": [
+    "Cuento estrellas para ti,",
+    "duerme, duerme, mi colibrí."
+   ]
+  },
+  {
+   "id": "cuna-noche-en-la-selva",
+   "idea": "can-cuna",
+   "titulo": "Nana de la selva",
+   "tema": "la selva de noche",
+   "descripcion": "Canción de cuna amazónica con el río, el mono dormido y la noche de la selva",
+   "claves": "canción de cuna selva amazonía río mono noche dormir bebé nana arrullo jungle lullaby",
+   "paleta": "selva",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "En la selva todo calla,",
+     "duerme el mono en su rama,",
+     "el río canta despacio",
+     "como abrazo de mamá."
+    ]
+   ],
+   "coro": [
+    "Duerme, duerme, mi semilla,",
+    "que la noche es tu orillita."
+   ]
+  },
+  {
+   "id": "cuna-un-angel-te-cuida",
+   "idea": "can-cuna",
+   "titulo": "Un ángel cuida tu cuna",
+   "tema": "oración para dormir",
+   "descripcion": "Canción de cuna con fe: un ángel y Dios cuidan el sueño del bebé",
+   "claves": "canción de cuna oración fe dios ángel dormir bebé nana cristiana bendición lullaby prayer",
+   "paleta": "noche",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "Un ángel cuida tu cuna,",
+     "Dios te guarda con amor,",
+     "cierra tus ojitos, cielo,",
+     "y descansa sin temor."
+    ]
+   ],
+   "coro": [
+    "Duerme en paz, mi pequeñito,",
+    "te cuida el Dios bendito."
+   ]
+  },
+  {
+   "id": "cuna-mama-apaga-la-luz",
+   "idea": "can-cuna",
+   "titulo": "Mamá apaga la lucecita",
+   "tema": "mamá arrulla al bebé",
+   "descripcion": "Canción de cuna en la que mamá apaga la luz, arropa al bebé y le da un beso",
+   "claves": "canción de cuna mamá madre arropar beso dormir bebé nana arrullo luz mom lullaby",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "Mamá apaga la lucecita",
+     "y te besa la nariz,",
+     "te arropa con su frazada",
+     "y te dice: «sé feliz»."
+    ]
+   ],
+   "coro": [
+    "Duerme, duerme, corazón,",
+    "sueña bonito con esta canción."
+   ]
+  },
+  {
+   "id": "cuna-todos-duermen",
+   "idea": "can-cuna",
+   "titulo": "Todos duermen, duerme tú",
+   "tema": "los animales duermen",
+   "descripcion": "Canción de cuna en la que el gatito, el perrito, la gallina y el caballo se van a dormir",
+   "claves": "canción de cuna animales gatito perrito gallina caballo dormir bebé nana arrullo",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "El gatito ya se duerme",
+     "enrollado en su cojín,",
+     "el perrito sueña huesos",
+     "en la puerta del jardín."
+    ],
+    [
+     "La gallina en su palito,",
+     "el caballo en su corral,",
+     "y tú en tu cunita blanca",
+     "duermes como los demás."
+    ]
+   ],
+   "coro": [
+    "Todos duermen, duerme tú,",
+    "bajo el manto del cielo azul."
+   ]
+  },
+  {
+   "id": "cuna-barco-de-suenos",
+   "idea": "can-cuna",
+   "titulo": "El barco de los sueños",
+   "tema": "un viaje en sueños",
+   "descripcion": "Canción de cuna imaginativa: el bebé navega en un barco de sueños hacia el mar de las nubes",
+   "claves": "canción de cuna sueños barco navegar mar nubes dormir bebé nana fantasía dream lullaby",
+   "paleta": "noche",
+   "musica": "cuna",
+   "estrofas": [
+    [
+     "Sube a tu barco de sueño,",
+     "rema despacio hasta el mar,",
+     "donde las nubes son de leche",
+     "y los peces saben cantar."
+    ]
+   ],
+   "coro": [
+    "Navega, navega, mi marinero,",
+    "hasta la orilla del lucero."
+   ]
+  },
+  {
+   "id": "coro-gracias-por-la-vida",
+   "idea": "can-coro",
+   "titulo": "Gracias por la vida",
+   "tema": "gratitud a Dios",
+   "descripcion": "Canto de gratitud a Dios por la luz, el pan, el hogar y la fe de cada día",
+   "claves": "gratitud gracias dios alabanza canto iglesia culto agradecimiento vida fe coro himno",
+   "paleta": "oro",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "Gracias por la luz del día,",
+     "gracias por el pan y el sol,",
+     "por el aire que respiro",
+     "y la vida, mi Señor."
+    ],
+    [
+     "Gracias por la mano amiga,",
+     "por la mesa y el hogar,",
+     "por la fuerza en el camino",
+     "y la fe para avanzar."
+    ]
+   ],
+   "coro": [
+    "Gracias, gracias, mi Dios,",
+    "te canto con el corazón."
+   ]
+  },
+  {
+   "id": "coro-alabanza-de-la-creacion",
+   "idea": "can-coro",
+   "titulo": "Alabanza de la creación",
+   "tema": "la creación alaba a Dios",
+   "descripcion": "Alabanza en la que montes, mar, aves y flores cantan la gloria del Creador",
+   "claves": "alabanza creación creador naturaleza montes mar aves dios canto coral iglesia himno praise",
+   "paleta": "oro",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "Los montes cantan tu nombre,",
+     "el mar repite tu voz,",
+     "las aves dicen tu gloria",
+     "y la flor muestra tu amor."
+    ],
+    [
+     "Del desierto a la montaña,",
+     "de la selva al ancho mar,",
+     "toda la tierra se alegra",
+     "y se pone a alabar."
+    ]
+   ],
+   "coro": [
+    "¡Santo y grande, Creador,",
+    "todo lo creado te da loor!"
+   ]
+  },
+  {
+   "id": "coro-bendice-esta-mesa",
+   "idea": "can-coro",
+   "titulo": "Bendice esta mesa",
+   "tema": "oración antes de comer",
+   "descripcion": "Canto breve para bendecir los alimentos y recordar a quien no tiene",
+   "claves": "bendecir alimentos oración comida mesa gracias familia canto cristiano grace before meals",
+   "paleta": "oro",
+   "musica": "calma",
+   "estrofas": [
+    [
+     "Por el pan de cada día",
+     "y las manos que lo hacen,",
+     "por la tierra y por la lluvia",
+     "que los frutos nos traen."
+    ]
+   ],
+   "coro": [
+    "Bendice, Señor, esta mesa,",
+    "y a quien no tiene, dale su cena."
+   ]
+  },
+  {
+   "id": "coro-himno-del-colegio",
+   "idea": "can-coro",
+   "titulo": "Himno de nuestro colegio",
+   "tema": "himno escolar",
+   "descripcion": "Himno escolar original para un colegio: estudio, amistad, maestros y orgullo de su nombre",
+   "claves": "himno colegio escuela institución educativa alumnos maestros orgullo coro canto escolar school anthem",
+   "paleta": "oro",
+   "musica": "epico",
+   "estrofas": [
+    [
+     "Somos hijos de estas aulas,",
+     "de la ciencia y la verdad,",
+     "con el libro como escudo",
+     "y el valor de la amistad."
+    ],
+    [
+     "Nuestros maestros nos guían",
+     "con paciencia y con amor,",
+     "y en el patio y en la clase",
+     "va creciendo lo mejor."
+    ]
+   ],
+   "coro": [
+    "¡Colegio querido, tu nombre llevamos,",
+    "con orgullo y honor siempre te cantamos!"
+   ]
+  },
+  {
+   "id": "coro-himno-de-la-empresa",
+   "idea": "can-coro",
+   "titulo": "Himno de nuestro equipo",
+   "tema": "himno de empresa",
+   "descripcion": "Himno institucional original para una empresa o equipo de trabajo: unión, servicio y honradez",
+   "claves": "himno empresa institucional equipo trabajo aniversario corporativo canto coro unión anthem company",
+   "paleta": "oro",
+   "musica": "epico",
+   "estrofas": [
+    [
+     "Somos un equipo unido,",
+     "con un sueño en el andar,",
+     "cada mano suma fuerza",
+     "y nos hace prosperar."
+    ],
+    [
+     "Con respeto y compromiso",
+     "servimos con dedicación,",
+     "cada día es la ocasión",
+     "de poner el corazón."
+    ]
+   ],
+   "coro": [
+    "¡Juntos crecemos, juntos ganamos,",
+    "con la honradez como bandera vamos!"
+   ]
+  },
+  {
+   "id": "coro-bienvenida-a-la-iglesia",
+   "idea": "can-coro",
+   "titulo": "Bienvenido a esta casa",
+   "tema": "bienvenida en la iglesia",
+   "descripcion": "Canto de bienvenida para recibir a los visitantes en la iglesia o en un grupo de oración",
+   "claves": "bienvenida iglesia visitantes culto canto coro hermanos casa de oración welcome song church",
+   "paleta": "oro",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "Bienvenido, hermano mío,",
+     "a esta casa de oración,",
+     "aquí hay sitio para todos",
+     "y un abrazo de corazón."
+    ]
+   ],
+   "coro": [
+    "¡Bienvenidos, bienvenidos,",
+    "en su amor somos unidos!"
+   ]
+  },
+  {
+   "id": "coro-hay-esperanza",
+   "idea": "can-coro",
+   "titulo": "Hay esperanza",
+   "tema": "esperanza en Dios",
+   "descripcion": "Canto de esperanza para tiempos difíciles: Dios no se olvida y su promesa sostiene",
+   "claves": "esperanza fe dios promesa alabanza canto coro tiempos difíciles consuelo hope",
+   "paleta": "oro",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "Aunque la noche sea larga",
+     "y no asome el amanecer,",
+     "hay un Dios que no se olvida",
+     "de quien lo quiere conocer."
+    ],
+    [
+     "Él sostiene mi camino,",
+     "me levanta si caí,",
+     "su promesa no se mueve",
+     "y por eso canto así."
+    ]
+   ],
+   "coro": [
+    "Hay esperanza, hay un nuevo día,",
+    "Dios es mi fuerza y mi alegría."
+   ]
+  },
+  {
+   "id": "coro-dia-de-reposo",
+   "idea": "can-coro",
+   "titulo": "Canto del día de reposo",
+   "tema": "el día de reposo",
+   "descripcion": "Canto para recibir el día de reposo en familia: descanso, Palabra y paz",
+   "claves": "día de reposo sábado descanso familia culto canto coro paz palabra de dios adoración sabbath",
+   "paleta": "oro",
+   "musica": "calma",
+   "estrofas": [
+    [
+     "Ya terminó la semana,",
+     "guardo el trabajo y el afán,",
+     "llega el día del reposo",
+     "y en mi casa reina la paz."
+    ],
+    [
+     "Descansamos en familia,",
+     "abrimos tu Palabra fiel,",
+     "y el alma encuentra su fuente",
+     "como la abeja su miel."
+    ]
+   ],
+   "coro": [
+    "Día santo, día de paz,",
+    "en tu presencia quiero descansar."
+   ]
+  },
+  {
+   "id": "coro-navidad-en-el-pesebre",
+   "idea": "can-coro",
+   "titulo": "Canto del pesebre",
+   "tema": "Navidad",
+   "descripcion": "Canto navideño original sobre el nacimiento de Jesús en el pesebre, los pastores y la estrella",
+   "claves": "navidad villancico pesebre nacimiento niño jesús pastores estrella belén coro canto christmas carol",
+   "paleta": "noche",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "En un pesebre sencillo,",
+     "bajo un cielo de cristal,",
+     "nació el Niño que nos trae",
+     "un amor universal."
+    ],
+    [
+     "Los pastores se acercaron",
+     "con sus ovejas y su fe,",
+     "y una estrella en el camino",
+     "los guiaba hasta Belén."
+    ]
+   ],
+   "coro": [
+    "¡Gloria, gloria en las alturas,",
+    "paz y amor a las criaturas!"
+   ]
+  },
+  {
+   "id": "coro-canto-de-graduacion",
+   "idea": "can-coro",
+   "titulo": "Canto de graduación",
+   "tema": "graduación",
+   "descripcion": "Canto coral para la ceremonia de graduación, agradeciendo a padres y maestros",
+   "claves": "graduación egresados promoción ceremonia canto coro padres maestros gratitud graduation song",
+   "paleta": "oro",
+   "musica": "epico",
+   "estrofas": [
+    [
+     "Hoy cerramos un camino,",
+     "otro empieza a amanecer,",
+     "gracias a los que creyeron",
+     "que podíamos vencer."
+    ],
+    [
+     "Gracias, padres, por su esfuerzo,",
+     "gracias, maestros, por su luz,",
+     "llevaremos su enseñanza",
+     "como faro en la quietud."
+    ]
+   ],
+   "coro": [
+    "¡Volaremos alto, volaremos lejos,",
+    "llevando en el alma sus buenos consejos!"
+   ]
+  },
+  {
+   "id": "coro-hasta-pronto-amigos",
+   "idea": "can-coro",
+   "titulo": "Hasta pronto, amigos",
+   "tema": "despedida",
+   "descripcion": "Canto de despedida para cerrar un encuentro, un retiro o una etapa con amigos",
+   "claves": "despedida adiós hasta pronto amigos retiro campamento canto coro cierre farewell song",
+   "paleta": "oro",
+   "musica": "calma",
+   "estrofas": [
+    [
+     "Nos despedimos con un abrazo,",
+     "la vida nos volverá a juntar,",
+     "lo que vivimos se queda en el pecho",
+     "como una luz que no se apagará."
+    ]
+   ],
+   "coro": [
+    "Hasta pronto, amigos del alma,",
+    "que Dios los guarde en su calma."
+   ]
+  },
+  {
+   "id": "coro-paz-en-el-hogar",
+   "idea": "can-coro",
+   "titulo": "Paz en tu hogar",
+   "tema": "paz en la familia",
+   "descripcion": "Canto que desea paz, perdón y bondad para cada casa y cada familia",
+   "claves": "paz hogar familia perdón bondad canto coro oración bendición casa peace",
+   "paleta": "oro",
+   "musica": "calma",
+   "estrofas": [
+    [
+     "Que la paz llegue a tu puerta",
+     "y se siente en tu hogar,",
+     "que en la mesa haya perdón",
+     "y palabras de bondad."
+    ]
+   ],
+   "coro": [
+    "Paz en la tierra, paz en el alma,",
+    "paz que nos une, paz que nos salva."
+   ]
+  },
+  {
+   "id": "coro-mi-fuerza-eres-tu",
+   "idea": "can-coro",
+   "titulo": "Mi fuerza eres tú",
+   "tema": "Dios es mi fortaleza",
+   "descripcion": "Alabanza que compara las pruebas con una tormenta en el mar y a Dios con la roca y el puerto",
+   "claves": "alabanza fortaleza dios refugio tormenta fe canto coro iglesia confianza strength worship",
+   "paleta": "oro",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "Cuando el viento sopla fuerte",
+     "y se mueve el ancho mar,",
+     "tú eres roca, tú eres puerto,",
+     "tú me enseñas a remar."
+    ],
+    [
+     "No me suelto de tu mano,",
+     "no me rindo en el temporal,",
+     "porque sé que me sostienes",
+     "con tu brazo celestial."
+    ]
+   ],
+   "coro": [
+    "Mi fuerza eres tú, Señor,",
+    "mi refugio y mi canción."
+   ]
+  },
+  {
+   "id": "coro-canto-para-la-boda",
+   "idea": "can-coro",
+   "titulo": "Canto para los novios",
+   "tema": "boda",
+   "descripcion": "Canto coral para una boda: dos caminos que se unen bajo la bendición de Dios",
+   "claves": "boda matrimonio novios ceremonia iglesia canto coro bendición hogar wedding song",
+   "paleta": "oro",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Dos caminos se encontraron",
+     "bajo el cielo del Señor,",
+     "y hoy se vuelven uno solo",
+     "con promesa y con amor."
+    ]
+   ],
+   "coro": [
+    "Bendice, Dios, este hogar,",
+    "que su amor sepa durar."
+   ]
+  },
+  {
+   "id": "coro-gracias-madre",
+   "idea": "can-coro",
+   "titulo": "Canto para las madres",
+   "tema": "homenaje a las madres",
+   "descripcion": "Canto coral para homenajear a las madres en su día, en la escuela o en la iglesia",
+   "claves": "día de la madre homenaje madres mamá canto coro escuela actuación gratitud mothers day",
+   "paleta": "dulce",
+   "musica": "coral",
+   "estrofas": [
+    [
+     "Madre buena, madre fiel,",
+     "tu cariño es como el pan,",
+     "que se parte y se reparte",
+     "y no deja de alcanzar."
+    ]
+   ],
+   "coro": [
+    "Gracias, madre, por tu amor,",
+    "te cantamos con fervor."
+   ]
+  },
+  {
+   "id": "romantica-feliz-aniversario",
+   "idea": "can-romantica",
+   "titulo": "Un año más de tu mano",
+   "tema": "aniversario de pareja",
+   "descripcion": "Canción romántica original para celebrar un aniversario de pareja",
+   "claves": "aniversario pareja amor canción romántica esposos enamorados dedicatoria anniversary love song",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Un año más de tu mano,",
+     "un año más de canción,",
+     "cada día que pasamos",
+     "lo guarda mi corazón."
+    ],
+    [
+     "Hemos reído y llorado,",
+     "hemos sabido esperar,",
+     "y en la tormenta aprendimos",
+     "a nunca dejar de remar."
+    ]
+   ],
+   "coro": [
+    "Feliz aniversario, mi amor,",
+    "contigo el tiempo tiene otro color."
+   ]
+  },
+  {
+   "id": "romantica-serenata",
+   "idea": "can-romantica",
+   "titulo": "Serenata bajo tu ventana",
+   "tema": "serenata",
+   "descripcion": "Canción de serenata para cantar bajo la ventana con guitarra y luna",
+   "claves": "serenata ventana guitarra luna canción romántica dedicatoria enamorar noche serenade",
+   "paleta": "noche",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Bajo tu ventana canto",
+     "con la guitarra y la luna,",
+     "que se enteren las estrellas",
+     "que quererte es mi fortuna."
+    ],
+    [
+     "Asómate un momentito,",
+     "regálame una sonrisa,",
+     "que mi pecho se desarma",
+     "como flor bajo la brisa."
+    ]
+   ],
+   "coro": [
+    "Esta serenata es para ti,",
+    "desde el día en que te conocí."
+   ]
+  },
+  {
+   "id": "romantica-declaracion",
+   "idea": "can-romantica",
+   "titulo": "Canción para declararme",
+   "tema": "declaración de amor",
+   "descripcion": "Canción tímida y sincera para declararse a la persona que te gusta",
+   "claves": "declaración de amor declararse pedir ser enamorados canción romántica tímido me gustas confession",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "No sé cómo decirlo,",
+     "me tiembla hasta la voz,",
+     "pero desde que te vi",
+     "pienso en nosotros dos."
+    ]
+   ],
+   "coro": [
+    "¿Quieres caminar conmigo,",
+    "ser la luz de mi camino?"
+   ]
+  },
+  {
+   "id": "romantica-amor-a-distancia",
+   "idea": "can-romantica",
+   "titulo": "Amor a la distancia",
+   "tema": "amor a distancia",
+   "descripcion": "Canción romántica para una pareja separada por la distancia que se sigue queriendo",
+   "claves": "amor a distancia lejos extrañar pareja videollamada canción romántica long distance love",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Me separan de tus ojos",
+     "mil kilómetros de mar,",
+     "pero cada noche hablamos",
+     "y te vuelvo a encontrar."
+    ],
+    [
+     "Cuento días en la agenda,",
+     "miro y miro mi reloj,",
+     "y la luna que yo veo",
+     "es la misma de los dos."
+    ]
+   ],
+   "coro": [
+    "Lejos y cerca, así es nuestro amor,",
+    "la distancia no apaga este calor."
+   ]
+  },
+  {
+   "id": "romantica-el-dia-de-la-boda",
+   "idea": "can-romantica",
+   "titulo": "Te espero en el altar",
+   "tema": "boda",
+   "descripcion": "Canción romántica para la boda o el primer baile de los novios",
+   "claves": "boda matrimonio primer baile novios promesa altar canción romántica wedding first dance",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Hoy te espero en el altar",
+     "con el alma de par en par,",
+     "y prometo cada día",
+     "elegirte una vez más."
+    ],
+    [
+     "En la salud y en el cansancio,",
+     "en la risa y el dolor,",
+     "que tu mano y mi mano",
+     "sean casa del amor."
+    ]
+   ],
+   "coro": [
+    "Para siempre, hasta el final,",
+    "mi promesa es de verdad."
+   ]
+  },
+  {
+   "id": "romantica-amor-de-abuelos",
+   "idea": "can-romantica",
+   "titulo": "Cincuenta años de mañanas",
+   "tema": "amor de toda la vida",
+   "descripcion": "Canción romántica para una pareja de abuelos que lleva toda una vida junta",
+   "claves": "bodas de oro abuelos amor de toda la vida aniversario cincuenta años pareja canción romántica",
+   "paleta": "oro",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Cincuenta años de mañanas,",
+     "de café y conversación,",
+     "tus cabellos son de plata",
+     "y sigue joven mi canción."
+    ],
+    [
+     "Tu bastón y mi sombrero",
+     "van juntitos al jardín,",
+     "y aunque el paso sea lento,",
+     "el amor no tiene fin."
+    ]
+   ],
+   "coro": [
+    "Viejito mío, viejita mía,",
+    "tú sigues siendo mi alegría."
+   ]
+  },
+  {
+   "id": "romantica-te-extrano",
+   "idea": "can-romantica",
+   "titulo": "Vuelve pronto, corazón",
+   "tema": "extrañar a la pareja",
+   "descripcion": "Canción romántica sobre extrañar a la pareja cuando no está en casa",
+   "claves": "te extraño extrañar vuelve pronto pareja amor nostalgia canción romántica miss you",
+   "paleta": "noche",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "La casa suena vacía",
+     "cuando tú no estás aquí,",
+     "hasta el café de la tarde",
+     "se pregunta por ti."
+    ]
+   ],
+   "coro": [
+    "Vuelve pronto, corazón,",
+    "que sin ti no hay canción."
+   ]
+  },
+  {
+   "id": "romantica-gracias-por-estar",
+   "idea": "can-romantica",
+   "titulo": "Gracias por quedarte",
+   "tema": "gratitud a la pareja",
+   "descripcion": "Canción romántica para agradecer a la pareja que acompaña en los días difíciles",
+   "claves": "gracias pareja amor apoyo compañía canción romántica dedicatoria gratitud thank you love",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Cuando todo se nublaba",
+     "tú encendiste un farol,",
+     "me tomaste de la mano",
+     "y me devolviste el sol."
+    ],
+    [
+     "No hacen falta grandes cosas,",
+     "me basta tu forma de mirar,",
+     "un mensaje a mediodía,",
+     "una sopa al regresar."
+    ]
+   ],
+   "coro": [
+    "Gracias por estar, gracias por quedarte,",
+    "mi vida es mejor desde que puedo amarte."
+   ]
+  },
+  {
+   "id": "romantica-primera-cita",
+   "idea": "can-romantica",
+   "titulo": "Nervios de primera cita",
+   "tema": "primera cita",
+   "descripcion": "Canción romántica y divertida sobre los nervios antes de la primera cita",
+   "claves": "primera cita nervios salir enamorarse flores canción romántica divertida first date",
+   "paleta": "dulce",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Me peiné como diez veces,",
+     "me cambié la camisa tres,",
+     "y al verte llegar sonriendo",
+     "se me olvidó hasta el estrés."
+    ]
+   ],
+   "coro": [
+    "Primera cita, nervios y flores,",
+    "el cielo se pinta de mil colores."
+   ]
+  },
+  {
+   "id": "romantica-pedida-de-mano",
+   "idea": "can-romantica",
+   "titulo": "¿Te casarías conmigo?",
+   "tema": "pedida de mano",
+   "descripcion": "Canción romántica para pedir matrimonio con un anillo y mucha emoción",
+   "claves": "pedida de mano propuesta matrimonio anillo casarse compromiso canción romántica proposal",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Tengo un anillo en el bolsillo",
+     "y un temblor en el corazón,",
+     "me arrodillo aquí en la arena",
+     "con la voz y la emoción."
+    ]
+   ],
+   "coro": [
+    "¿Te casarías conmigo,",
+    "mi lucero y mi abrigo?"
+   ]
+  },
+  {
+   "id": "romantica-perdoname",
+   "idea": "can-romantica",
+   "titulo": "Volvamos a intentar",
+   "tema": "reconciliación",
+   "descripcion": "Canción romántica para pedir perdón a la pareja y volver a empezar",
+   "claves": "perdón perdóname reconciliación pareja volver intentar canción romántica sorry",
+   "paleta": "noche",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Sé que fallé y lo siento,",
+     "no sé ni cómo empezar,",
+     "pero te traigo mis manos",
+     "y las ganas de cambiar."
+    ]
+   ],
+   "coro": [
+    "Perdóname, amor, volvamos a intentar,",
+    "lo nuestro vale más que cualquier pesar."
+   ]
+  },
+  {
+   "id": "romantica-amor-de-cada-dia",
+   "idea": "can-romantica",
+   "titulo": "Amor de todos los días",
+   "tema": "el amor cotidiano",
+   "descripcion": "Canción romántica sobre los pequeños gestos del amor en la vida diaria",
+   "claves": "amor cotidiano pareja día a día gestos casa canción romántica esposos everyday love",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Me enamoras en la cocina",
+     "cuando cantas sin querer,",
+     "cuando ordenas tus papeles",
+     "y me miras al volver."
+    ]
+   ],
+   "coro": [
+    "Amor de todos los días,",
+    "tú eres mi mejor poesía."
+   ]
+  },
+  {
+   "id": "romantica-dia-del-amor",
+   "idea": "can-romantica",
+   "titulo": "Mi regalo es mi corazón",
+   "tema": "día del amor y la amistad",
+   "descripcion": "Canción para el día del amor y la amistad con una rosa y un poema",
+   "claves": "día del amor y la amistad enamorados rosa poema regalo canción romántica valentine",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Te regalo una rosa",
+     "y un poema en papel,",
+     "y aunque soy algo torpe",
+     "mi cariño es muy fiel."
+    ]
+   ],
+   "coro": [
+    "Hoy es el día del amor,",
+    "y mi regalo es mi corazón."
+   ]
+  },
+  {
+   "id": "romantica-viajar-contigo",
+   "idea": "can-romantica",
+   "titulo": "A tu lado, cualquier lugar",
+   "tema": "viajar en pareja",
+   "descripcion": "Canción romántica de viaje en pareja por carretera, con mochila y risas",
+   "claves": "viaje en pareja carretera mochila aventura amor canción romántica road trip",
+   "paleta": "mar",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Con mochila y carretera,",
+     "con tu risa en el timón,",
+     "cada curva del camino",
+     "es un verso de esta canción."
+    ]
+   ],
+   "coro": [
+    "A tu lado, cualquier lugar",
+    "se convierte en mi hogar."
+   ]
+  },
+  {
+   "id": "jingle-panaderia-del-barrio",
+   "idea": "can-jingle",
+   "titulo": "Jingle para panadería",
+   "tema": "panadería",
+   "descripcion": "Jingle pegajoso para una panadería de barrio: pan calientito para el desayuno y el lonche",
+   "claves": "jingle panadería pan desayuno lonche horno negocio publicidad radio anuncio bakery",
+   "paleta": "limon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Pan calientito al amanecer,",
+     "crocante afuera, suave al morder,",
+     "para el desayuno y para el lonche,",
+     "pásate temprano o por la noche."
+    ]
+   ],
+   "coro": [
+    "¡Panadería del barrio, qué rico olor,",
+    "el pan de siempre, con todo el sabor!"
+   ]
+  },
+  {
+   "id": "jingle-botica-de-confianza",
+   "idea": "can-jingle",
+   "titulo": "Jingle para botica",
+   "tema": "botica",
+   "descripcion": "Jingle para una botica o farmacia de barrio con atención cercana y orientación responsable",
+   "claves": "jingle botica farmacia salud medicamentos barrio negocio publicidad anuncio pharmacy",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Si te duele la cabeza",
+     "o te agarra el resfrío,",
+     "en la botica de tu barrio",
+     "te atendemos con cariño."
+    ],
+    [
+     "Pregúntale al farmacéutico,",
+     "que te orienta con razón,",
+     "y si el malestar no pasa,",
+     "ve al médico sin dilación."
+    ]
+   ],
+   "coro": [
+    "¡Tu botica de confianza,",
+    "salud cerquita y sin tardanza!"
+   ]
+  },
+  {
+   "id": "jingle-taller-mecanico",
+   "idea": "can-jingle",
+   "titulo": "Jingle para taller mecánico",
+   "tema": "taller mecánico",
+   "descripcion": "Jingle para un taller mecánico: frenos, aceite, afinamiento y buena atención",
+   "claves": "jingle taller mecánico autos carro frenos aceite afinamiento negocio publicidad mechanic",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Si tu carro hace ruidito",
+     "o no quiere arrancar,",
+     "tráelo al taller del barrio",
+     "que lo vamos a arreglar."
+    ],
+    [
+     "Frenos, aceite y afinamiento,",
+     "llantas y suspensión,",
+     "con repuestos de confianza",
+     "y una buena atención."
+    ]
+   ],
+   "coro": [
+    "¡Taller del barrio, mano experta,",
+    "tu carro sale como nuevo por la puerta!"
+   ]
+  },
+  {
+   "id": "jingle-bodega-de-la-esquina",
+   "idea": "can-jingle",
+   "titulo": "Jingle para bodega",
+   "tema": "bodega",
+   "descripcion": "Jingle para la bodega de la esquina que tiene de todo para la casa",
+   "claves": "jingle bodega tienda abarrotes esquina barrio negocio publicidad anuncio grocery store",
+   "paleta": "limon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Arroz, azúcar y fideos,",
+     "leche, huevos y algo más,",
+     "en la bodega de la esquina",
+     "encuentras todo, ¡ya verás!"
+    ]
+   ],
+   "coro": [
+    "¡La bodega de tu esquina,",
+    "cerquita y siempre a la fija!"
+   ]
+  },
+  {
+   "id": "jingle-cevicheria",
+   "idea": "can-jingle",
+   "titulo": "Jingle para cevichería",
+   "tema": "cevichería",
+   "descripcion": "Jingle para una cevichería con pescado fresco del día y sabor a mar",
+   "claves": "jingle cevichería ceviche pescado marisco restaurante negocio publicidad anuncio seafood",
+   "paleta": "mar",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Pescado fresco del día,",
+     "limón recién exprimido,",
+     "ají limo y cebollita",
+     "y el sabor más pedido."
+    ]
+   ],
+   "coro": [
+    "¡Cevichería del puerto, ven a probar,",
+    "el sabor fresquito que sabe a mar!"
+   ]
+  },
+  {
+   "id": "jingle-polleria",
+   "idea": "can-jingle",
+   "titulo": "Jingle para pollería",
+   "tema": "pollería",
+   "descripcion": "Jingle para una pollería a la brasa con papas, ensalada y cremas",
+   "claves": "jingle pollería pollo a la brasa papas fritas restaurante negocio publicidad anuncio",
+   "paleta": "oro",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Pollo dorado a la brasa,",
+     "papas fritas, ¡qué sabor!,",
+     "ensalada y sus cremitas",
+     "para toda la reunión."
+    ]
+   ],
+   "coro": [
+    "¡Pollería del barrio, al carbón y al leño,",
+    "el pollo más rico, del grande al pequeño!"
+   ]
+  },
+  {
+   "id": "jingle-salon-de-belleza",
+   "idea": "can-jingle",
+   "titulo": "Jingle para salón de belleza",
+   "tema": "salón de belleza",
+   "descripcion": "Jingle para un salón de belleza: corte, peinado y color para brillar",
+   "claves": "jingle salón de belleza peluquería corte peinado tinte uñas negocio publicidad beauty salon",
+   "paleta": "dulce",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Un corte nuevo, un peinado,",
+     "un color para brillar,",
+     "en el salón te consentimos",
+     "y te vas lista a triunfar."
+    ]
+   ],
+   "coro": [
+    "¡Salón de belleza, tu momento,",
+    "te vas brillando y con talento!"
+   ]
+  },
+  {
+   "id": "jingle-barberia",
+   "idea": "can-jingle",
+   "titulo": "Jingle para barbería",
+   "tema": "barbería",
+   "descripcion": "Jingle para una barbería de barrio: degradado, barba y buen humor",
+   "claves": "jingle barbería barbero corte degradado barba negocio publicidad anuncio barber shop",
+   "paleta": "neon",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Degradado, barba y estilo,",
+     "navaja fina y buen humor,",
+     "en la barbería del barrio",
+     "sales hecho todo un señor."
+    ]
+   ],
+   "coro": [
+    "¡Siéntate, relájate, ponte al día,",
+    "pasa por tu barbería!"
+   ]
+  },
+  {
+   "id": "jingle-lavanderia",
+   "idea": "can-jingle",
+   "titulo": "Jingle para lavandería",
+   "tema": "lavandería",
+   "descripcion": "Jingle para una lavandería que lava, plancha y entrega la ropa como nueva",
+   "claves": "jingle lavandería lavado planchado ropa negocio publicidad anuncio laundry",
+   "paleta": "mar",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Ropa sucia, no te preocupes,",
+     "tráela sin pensar,",
+     "la lavamos, la planchamos",
+     "y te la vamos a entregar."
+    ]
+   ],
+   "coro": [
+    "¡Lavandería, limpio y fragante,",
+    "tu ropa como nueva al instante!"
+   ]
+  },
+  {
+   "id": "jingle-ferreteria",
+   "idea": "can-jingle",
+   "titulo": "Jingle para ferretería",
+   "tema": "ferretería",
+   "descripcion": "Jingle para una ferretería con todo para la obra y la casa",
+   "claves": "jingle ferretería herramientas construcción clavos pintura cemento negocio publicidad hardware store",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Clavos, tornillos y pintura,",
+     "tubos, llaves y cemento,",
+     "en la ferretería encuentras",
+     "lo que buscas al momento."
+    ]
+   ],
+   "coro": [
+    "¡Ferretería de confianza, ven,",
+    "para tu casa y tu obra también!"
+   ]
+  },
+  {
+   "id": "jingle-libreria-escolar",
+   "idea": "can-jingle",
+   "titulo": "Jingle de vuelta al cole",
+   "tema": "librería escolar",
+   "descripcion": "Jingle para una librería con útiles escolares para el regreso a clases",
+   "claves": "jingle librería útiles escolares cuadernos lista colegio vuelta a clases negocio back to school",
+   "paleta": "pastel",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Cuadernos, lápices, colores,",
+     "forros, plumones y papel,",
+     "y la lista del colegio",
+     "te la armamos de una vez."
+    ]
+   ],
+   "coro": [
+    "¡Vuelta al cole con alegría,",
+    "todo en tu librería!"
+   ]
+  },
+  {
+   "id": "jingle-veterinaria",
+   "idea": "can-jingle",
+   "titulo": "Jingle para veterinaria",
+   "tema": "veterinaria",
+   "descripcion": "Jingle para una veterinaria de barrio: vacunas, baños y consultas para mascotas",
+   "claves": "jingle veterinaria mascotas perro gato vacunas baño consulta negocio publicidad vet",
+   "paleta": "selva",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Tu perrito y tu gatito",
+     "merecen lo mejor,",
+     "vacunas, baños y consultas",
+     "con cariño y con amor."
+    ]
+   ],
+   "coro": [
+    "¡Veterinaria del barrio, patita y corazón,",
+    "tu mascota sana es nuestra misión!"
+   ]
+  },
+  {
+   "id": "jingle-gimnasio",
+   "idea": "can-jingle",
+   "titulo": "Jingle para gimnasio",
+   "tema": "gimnasio",
+   "descripcion": "Jingle con energía para un gimnasio: pesas, cardio y entrenadores",
+   "claves": "jingle gimnasio gym entrenamiento pesas cardio salud negocio publicidad fitness",
+   "paleta": "neon",
+   "musica": "epico",
+   "estrofas": [
+    [
+     "Pesas, cardio y mucho ritmo,",
+     "entrenadores de verdad,",
+     "ponte en forma a tu manera",
+     "y gana salud y vitalidad."
+    ]
+   ],
+   "coro": [
+    "¡Muévete, suda, siéntete bien,",
+    "tu gimnasio te espera también!"
+   ]
+  },
+  {
+   "id": "jingle-academia",
+   "idea": "can-jingle",
+   "titulo": "Jingle para academia",
+   "tema": "academia de cursos",
+   "descripcion": "Jingle para una academia de cursos: inglés, computación, matemática y redacción",
+   "claves": "jingle academia cursos clases inglés computación matemática estudiar negocio publicidad",
+   "paleta": "tecno",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Aprende inglés o computación,",
+     "matemática y redacción,",
+     "con profesores que te explican",
+     "con paciencia y dedicación."
+    ]
+   ],
+   "coro": [
+    "¡Tu academia, tu futuro,",
+    "aprende hoy, avanza seguro!"
+   ]
+  },
+  {
+   "id": "jingle-cafeteria",
+   "idea": "can-jingle",
+   "titulo": "Jingle para cafetería",
+   "tema": "cafetería",
+   "descripcion": "Jingle cálido para una cafetería de esquina con café pasado y pan con queso",
+   "claves": "jingle cafetería café desayuno pan esquina negocio publicidad anuncio coffee shop",
+   "paleta": "papel",
+   "musica": "calma",
+   "estrofas": [
+    [
+     "Un cafecito bien pasado,",
+     "un pan con queso, por favor,",
+     "en la cafetería de la esquina",
+     "la mañana es mejor."
+    ]
+   ],
+   "coro": [
+    "¡Cafetería, aroma y calor,",
+    "cada taza con amor!"
+   ]
+  },
+  {
+   "id": "jingle-jugueria",
+   "idea": "can-jingle",
+   "titulo": "Jingle para juguería",
+   "tema": "juguería",
+   "descripcion": "Jingle para una juguería de mercado con jugos naturales de frutas",
+   "claves": "jingle juguería jugos frutas papaya piña mango maracuyá mercado negocio publicidad juice bar",
+   "paleta": "limon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Papaya, piña y plátano,",
+     "fresa, mango y maracuyá,",
+     "en la juguería del mercado",
+     "tu jugo listo ya está."
+    ]
+   ],
+   "coro": [
+    "¡Juguería, juguito natural,",
+    "rico, fresco y tropical!"
+   ]
+  },
+  {
+   "id": "jingle-delivery",
+   "idea": "can-jingle",
+   "titulo": "Jingle para delivery",
+   "tema": "comida a domicilio",
+   "descripcion": "Jingle para un servicio de comida a domicilio que llega rápido y calientito",
+   "claves": "jingle delivery comida a domicilio pedido reparto rápido negocio publicidad food delivery",
+   "paleta": "neon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "No salgas de tu casa,",
+     "no te preocupes por cocinar,",
+     "pide por teléfono",
+     "y en minutos va a llegar."
+    ]
+   ],
+   "coro": [
+    "¡Toc, toc, ya llegó tu pedido,",
+    "calientito y bien servido!"
+   ]
+  },
+  {
+   "id": "jingle-tienda-de-ropa",
+   "idea": "can-jingle",
+   "titulo": "Jingle para tienda de ropa",
+   "tema": "tienda de ropa",
+   "descripcion": "Jingle para una tienda de ropa con moda a buen precio",
+   "claves": "jingle tienda de ropa moda polos casacas vestidos negocio publicidad clothing store",
+   "paleta": "dulce",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Polos, casacas y pantalones,",
+     "vestidos para salir,",
+     "en la tienda de la avenida",
+     "tu estilo vas a lucir."
+    ]
+   ],
+   "coro": [
+    "¡Moda a tu medida, precio a tu favor,",
+    "vístete bonito, vístete mejor!"
+   ]
+  },
+  {
+   "id": "jingle-carpinteria",
+   "idea": "can-jingle",
+   "titulo": "Jingle para carpintería",
+   "tema": "carpintería",
+   "descripcion": "Jingle para una carpintería que hace muebles a medida que duran toda la vida",
+   "claves": "jingle carpintería muebles madera mesas sillas roperos a medida negocio publicidad carpenter",
+   "paleta": "papel",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Mesas, sillas y roperos,",
+     "puertas a la medida,",
+     "madera bien trabajada",
+     "que te dura toda la vida."
+    ]
+   ],
+   "coro": [
+    "¡Carpintería, martillo y cepillo,",
+    "muebles que duran, trabajo sencillo!"
+   ]
+  },
+  {
+   "id": "rap-de-superacion",
+   "idea": "can-rap",
+   "titulo": "Rap de superación",
+   "tema": "superación personal",
+   "descripcion": "Rap original de superación: convertir cada «no» en motor y avanzar con disciplina",
+   "claves": "rap superación motivación levantarse disciplina sueños hip hop urbano freestyle comeback",
+   "paleta": "neon",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Me dijeron que no iba a llegar,",
+     "que mejor me quedara en mi lugar,",
+     "pero cada «no» me dio más motor,",
+     "hoy convierto mi caída en valor."
+    ],
+    [
+     "Me levanto temprano, sin excusa,",
+     "la disciplina es mi mejor musa,",
+     "si el camino se vuelve pesado,",
+     "miro atrás y veo lo que he avanzado."
+    ]
+   ],
+   "coro": [
+    "Paso a paso, ladrillo a ladrillo,",
+    "construyo mi sueño, sencillo y con brillo."
+   ]
+  },
+  {
+   "id": "rap-del-estudio",
+   "idea": "can-rap",
+   "titulo": "Rap para estudiar",
+   "tema": "estudiar",
+   "descripcion": "Rap original para motivar a estudiar con constancia y llegar tranquilo al examen",
+   "claves": "rap estudio estudiar examen colegio universidad motivación pomodoro hip hop study",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Abro el cuaderno, empieza la misión,",
+     "fórmulas, mapas y concentración,",
+     "no es aburrido si le pongo flow,",
+     "cada página es un nuevo show."
+    ],
+    [
+     "Pomodoro, veinticinco y descanso,",
+     "repaso a diario y no me canso,",
+     "el examen llega, yo no me asusto,",
+     "me preparé con tiempo y con gusto."
+    ]
+   ],
+   "coro": [
+    "Estudio, estudio, rima y razón,",
+    "el conocimiento es mi pasión."
+   ]
+  },
+  {
+   "id": "rap-del-emprendedor",
+   "idea": "can-rap",
+   "titulo": "Rap del emprendedor",
+   "tema": "emprender un negocio",
+   "descripcion": "Rap original sobre empezar un negocio desde la puerta de la casa y hacerlo crecer",
+   "claves": "rap emprendedor emprender negocio ventas esfuerzo hip hop urbano motivación entrepreneur",
+   "paleta": "oro",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Empecé en la puerta con una mesita,",
+     "vendiendo empanadas, sumando moneditas,",
+     "hoy tengo mi local y mi propia marca,",
+     "nadie me regaló, yo armé mi barca."
+    ],
+    [
+     "Cuentas claras, cliente contento,",
+     "cada sol que entra lo invierto al momento,",
+     "si me equivoco, aprendo y sigo,",
+     "el miedo no manda, el trabajo es mi testigo."
+    ]
+   ],
+   "coro": [
+    "Emprende, emprende, no hay que esperar,",
+    "el que trabaja duro va a llegar."
+   ]
+  },
+  {
+   "id": "rap-de-mi-barrio",
+   "idea": "can-rap",
+   "titulo": "Rap de mi barrio",
+   "tema": "el barrio",
+   "descripcion": "Rap original de orgullo por el barrio: la esquina, los vecinos y compartir",
+   "claves": "rap barrio vecinos esquina orgullo comunidad hip hop urbano calle neighborhood",
+   "paleta": "neon",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Desde mi barrio, con su losa y su esquina,",
+     "con el pan de la mañana y la vecina,",
+     "aquí aprendí a compartir el plato,",
+     "a cuidar al de al lado y a ser sensato."
+    ]
+   ],
+   "coro": [
+    "Mi barrio, mi gente, mi primer escenario,",
+    "aquí empezó mi rima y mi diario."
+   ]
+  },
+  {
+   "id": "rap-de-la-cancha",
+   "idea": "can-rap",
+   "titulo": "Rap de la cancha",
+   "tema": "el fútbol",
+   "descripcion": "Rap original sobre el deporte en equipo, el entrenamiento y el juego limpio",
+   "claves": "rap fútbol deporte cancha equipo entrenamiento juego limpio hip hop sports",
+   "paleta": "neon",
+   "musica": "epico",
+   "estrofas": [
+    [
+     "Pito inicial, la cancha se prende,",
+     "el que entrena a diario es el que sorprende,",
+     "pase corto, cabeza arriba, mirada al arco,",
+     "el equipo unido avanza como un barco."
+    ]
+   ],
+   "coro": [
+    "Juega limpio, deja todo en la cancha,",
+    "el que se esfuerza siempre avanza."
+   ]
+  },
+  {
+   "id": "rap-del-respeto",
+   "idea": "can-rap",
+   "titulo": "Rap contra el acoso escolar",
+   "tema": "respeto en el colegio",
+   "descripcion": "Rap original contra el acoso escolar: no quedarse callado y elegir palabras que suman",
+   "claves": "rap acoso escolar bullying respeto colegio compañeros convivencia hip hop anti bullying",
+   "paleta": "neon",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "En el salón no hay nadie de más,",
+     "cada uno tiene algo que dar,",
+     "si ves que molestan, no te quedes callado,",
+     "levanta la voz y ponte a su lado."
+    ],
+    [
+     "La burla duele aunque parezca juego,",
+     "una palabra puede ser como fuego,",
+     "elige la que suma, la que construye,",
+     "el respeto es la base, nadie lo destruye."
+    ]
+   ],
+   "coro": [
+    "Respeto, respeto, en el cole y afuera,",
+    "trata a los demás como quieres que te quieran."
+   ]
+  },
+  {
+   "id": "rap-del-ahorro",
+   "idea": "can-rap",
+   "titulo": "Rap del ahorro",
+   "tema": "ahorrar dinero",
+   "descripcion": "Rap original sobre finanzas personales: separar primero, anotar gastos y ahorrar",
+   "claves": "rap ahorro dinero finanzas sueldo gastos presupuesto hip hop educación financiera savings",
+   "paleta": "oro",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Cobré mi sueldo y no lo gasto al toque,",
+     "primero separo, que el gasto no me choque,",
+     "anoto lo que entra, anoto lo que sale,",
+     "el que lleva cuentas, al final sobresale."
+    ]
+   ],
+   "coro": [
+    "Ahorra, ahorra, sol tras sol,",
+    "tu futuro brilla como el arrebol."
+   ]
+  },
+  {
+   "id": "rap-pedir-ayuda",
+   "idea": "can-rap",
+   "titulo": "Rap para los días grises",
+   "tema": "salud emocional",
+   "descripcion": "Rap original sobre los días difíciles y la valentía de hablar con alguien y pedir ayuda",
+   "claves": "rap salud emocional ánimo tristeza pedir ayuda hablar apoyo hip hop mental health",
+   "paleta": "noche",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Hay días grises que pesan en el pecho,",
+     "me cuesta salir, me quedo mirando el techo,",
+     "pero hablo con alguien, pido una mano,",
+     "pedir ayuda es de valientes, hermano."
+    ]
+   ],
+   "coro": [
+    "No estás solo, hay salida,",
+    "un paso a la vez se recupera la vida."
+   ]
+  },
+  {
+   "id": "rap-para-mama",
+   "idea": "can-rap",
+   "titulo": "Rap para mi vieja",
+   "tema": "gratitud a mamá",
+   "descripcion": "Rap original de gratitud a mamá por su esfuerzo de cada día",
+   "claves": "rap mamá madre gratitud dedicatoria día de la madre esfuerzo hip hop mom",
+   "paleta": "dulce",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Mi vieja se levantaba antes del sol,",
+     "me dejaba el desayuno y salía con valor,",
+     "lavaba, cocinaba y aún sonreía,",
+     "hoy le dedico esta rima, la rima mía."
+    ]
+   ],
+   "coro": [
+    "Para ti, mamá, mi primer verso,",
+    "tu amor es más grande que el universo."
+   ]
+  },
+  {
+   "id": "rap-del-programador",
+   "idea": "can-rap",
+   "titulo": "Rap del programador",
+   "tema": "programar",
+   "descripcion": "Rap original sobre aprender a programar, leer errores con calma y arreglar bugs",
+   "claves": "rap programación programar código bug terminal tecnología hip hop developer coding",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Abro la terminal, empiezo a teclear,",
+     "una función pequeña que pueda probar,",
+     "si sale un error, lo leo con calma,",
+     "cada bug que arreglo me sube el alma."
+    ]
+   ],
+   "coro": [
+    "Código y flow, línea por línea,",
+    "de cero a la cima, mi lógica brilla."
+   ]
+  },
+  {
+   "id": "rap-cuida-el-planeta",
+   "idea": "can-rap",
+   "titulo": "Rap del planeta",
+   "tema": "cuidar el medio ambiente",
+   "descripcion": "Rap original sobre el plástico, el reciclaje y cuidar el planeta",
+   "claves": "rap medio ambiente planeta reciclaje plástico ecología cuidar tierra hip hop environment",
+   "paleta": "selva",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "La botella que tiras no se va a ningún lado,",
+     "termina en el mar o en el río contaminado,",
+     "separa, reutiliza, piensa antes de comprar,",
+     "el planeta es tu casa, no lo dejes de cuidar."
+    ]
+   ],
+   "coro": [
+    "Verde, verde, cuida el planeta,",
+    "que no hay repuesto ni otra receta."
+   ]
+  },
+  {
+   "id": "rap-de-la-sierra-a-la-ciudad",
+   "idea": "can-rap",
+   "titulo": "Rap de la sierra a la ciudad",
+   "tema": "migrar a la ciudad",
+   "descripcion": "Rap original de quien llegó de su pueblo a la ciudad, trabajó, estudió y no olvidó su raíz",
+   "claves": "rap migrante provincia pueblo ciudad raíz esfuerzo trabajo estudio identidad hip hop",
+   "paleta": "neon",
+   "musica": "urbano",
+   "estrofas": [
+    [
+     "Llegué a la ciudad con una maleta,",
+     "con el olor de la chacra y una meta,",
+     "trabajé de día, estudié de noche,",
+     "sin queja en la boca y sin un reproche."
+    ],
+    [
+     "No olvido mi pueblo, mi lengua, mi raíz,",
+     "de allá traigo fuerza, aquí soy feliz,",
+     "y cuando regreso a la plaza y al río",
+     "saludo a mi gente con orgullo y con brío."
+    ]
+   ],
+   "coro": [
+    "De la sierra a la ciudad, sin olvidar,",
+    "con raíz bien firme yo voy a triunfar."
+   ]
+  },
+  {
+   "id": "letra-ciudad-de-mil-caminos",
+   "idea": "can-letra",
+   "titulo": "Ciudad de mil caminos",
+   "tema": "la ciudad",
+   "descripcion": "Canción con letra en pantalla sobre la ciudad gris de neblina, el malecón y las gaviotas",
+   "claves": "canción ciudad lima neblina garúa malecón gaviotas urbano letra lyric video city song",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "La ciudad despierta gris,",
+     "con neblina y con garúa,",
+     "pero el pan de la esquina",
+     "y la risa la saludan."
+    ],
+    [
+     "Por la tarde el malecón",
+     "se pinta de naranja y mar,",
+     "y las gaviotas me enseñan",
+     "que también se puede volar."
+    ]
+   ],
+   "coro": [
+    "Ciudad de mil caminos,",
+    "aquí se cruzan los destinos."
+   ]
+  },
+  {
+   "id": "letra-mar-de-mi-tierra",
+   "idea": "can-letra",
+   "titulo": "Mar de mi tierra",
+   "tema": "el mar",
+   "descripcion": "Canción con letra sobre el mar peruano, las olas que calman y los pescadores al alba",
+   "claves": "canción mar playa olas pescadores costa peruana letra lyric video sea song",
+   "paleta": "mar",
+   "musica": "calma",
+   "estrofas": [
+    [
+     "Ir al mar es mi costumbre",
+     "cuando el pecho pide paz,",
+     "las olas borran mis dudas",
+     "y me dejan respirar."
+    ],
+    [
+     "Los pescadores al alba",
+     "van saliendo en su bote,",
+     "y regresan con el sol",
+     "y la red llena hasta el tope."
+    ]
+   ],
+   "coro": [
+    "Mar de mi tierra, mar de mi canción,",
+    "llevas mi nombre en tu corazón."
+   ]
+  },
+  {
+   "id": "letra-sierra-querida",
+   "idea": "can-letra",
+   "titulo": "Sierra querida",
+   "tema": "la sierra",
+   "descripcion": "Canción con letra sobre la sierra: cerros, quebradas, la chacra del abuelo y la llama",
+   "claves": "canción sierra andes cerros quebradas chacra maíz llama andina letra lyric video mountains",
+   "paleta": "selva",
+   "musica": "andino",
+   "estrofas": [
+    [
+     "Entre cerros y quebradas",
+     "suena el río al bajar,",
+     "y en la chacra de mi abuelo",
+     "el maíz empieza a brotar."
+    ],
+    [
+     "La neblina en la mañana",
+     "se despide del corral,",
+     "y la llama me saluda",
+     "con su paso señorial."
+    ]
+   ],
+   "coro": [
+    "Sierra querida, cielo de cristal,",
+    "tu aire limpio no tiene igual."
+   ]
+  },
+  {
+   "id": "letra-selva-viva",
+   "idea": "can-letra",
+   "titulo": "Selva viva",
+   "tema": "la selva",
+   "descripcion": "Canción con letra sobre la Amazonía: el río, el delfín rosado y las luciérnagas",
+   "claves": "canción selva amazonía río delfín rosado luciérnagas naturaleza letra lyric video jungle",
+   "paleta": "selva",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Verde que canta en el río,",
+     "verde que llueve en la piel,",
+     "en la selva todo vive",
+     "con un ritmo de miel."
+    ],
+    [
+     "El paucar teje su nido,",
+     "el delfín rosado nada,",
+     "y en la noche las luciérnagas",
+     "encienden la madrugada."
+    ]
+   ],
+   "coro": [
+    "Selva viva, selva mía,",
+    "tu verde es mi alegría."
+   ]
+  },
+  {
+   "id": "letra-amigos-de-verdad",
+   "idea": "can-letra",
+   "titulo": "Amigos de verdad",
+   "tema": "la amistad",
+   "descripcion": "Canción con letra sobre la amistad que no se pierde con el tiempo",
+   "claves": "canción amistad amigos lealtad compañeros recuerdos letra lyric video friendship song",
+   "paleta": "neon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Hay amigos que no fallan",
+     "aunque pase mucho tiempo,",
+     "con un mensaje ya basta",
+     "para volver al momento."
+    ],
+    [
+     "Compartimos la merienda,",
+     "el examen y el dolor,",
+     "y en la fiesta y en la pena",
+     "siempre estuvo tu calor."
+    ]
+   ],
+   "coro": [
+    "Amigo, amigo, de verdad,",
+    "lo nuestro es pura lealtad."
+   ]
+  },
+  {
+   "id": "letra-orgullo-de-trabajar",
+   "idea": "can-letra",
+   "titulo": "Cada día es una siembra",
+   "tema": "el trabajo",
+   "descripcion": "Canción con letra sobre el orgullo del trabajo honrado y construir el porvenir",
+   "claves": "canción trabajo esfuerzo trabajador orgullo honradez porvenir letra lyric video work song",
+   "paleta": "oro",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Salgo temprano a la calle",
+     "con mi mochila y mi fe,",
+     "cada día es una siembra",
+     "que mañana cosecharé."
+    ],
+    [
+     "Con las manos y la mente",
+     "construyo mi porvenir,",
+     "el trabajo honrado es fuerza",
+     "y razón para vivir."
+    ]
+   ],
+   "coro": [
+    "Con esfuerzo y con cariño,",
+    "cada día gano un camino."
+   ]
+  },
+  {
+   "id": "letra-promocion",
+   "idea": "can-letra",
+   "titulo": "Canción de la promoción",
+   "tema": "fin del colegio",
+   "descripcion": "Canción con letra para los egresados del colegio: uniforme, recreo, casacas y despedida",
+   "claves": "canción promoción egresados quinto de secundaria colegio despedida amigos letra lyric video graduation",
+   "paleta": "neon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Cinco años de uniforme,",
+     "de recreo y de pizarra,",
+     "de amistades que se quedan",
+     "aunque suene la campana."
+    ],
+    [
+     "Hoy firmamos las casacas,",
+     "lloramos en el portón,",
+     "cada uno a su camino,",
+     "pero juntos en la canción."
+    ]
+   ],
+   "coro": [
+    "¡Promoción, promoción, nunca te olvidaré,",
+    "lo que vivimos aquí siempre lo guardaré!"
+   ]
+  },
+  {
+   "id": "letra-la-mesa-del-domingo",
+   "idea": "can-letra",
+   "titulo": "La mesa del domingo",
+   "tema": "la familia",
+   "descripcion": "Canción con letra sobre la familia reunida en la mesa del domingo",
+   "claves": "canción familia almuerzo mesa domingo reunión hogar cariño letra lyric video family song",
+   "paleta": "papel",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "La mesa del domingo",
+     "tiene sillas de más,",
+     "porque siempre llega alguien",
+     "y nadie se queda atrás."
+    ],
+    [
+     "Entre risas y discusiones,",
+     "entre el arroz y el ají,",
+     "aprendimos que el cariño",
+     "se cocina siempre así."
+    ]
+   ],
+   "coro": [
+    "Familia, raíz y abrazo,",
+    "mi refugio paso a paso."
+   ]
+  },
+  {
+   "id": "letra-carretera-y-horizonte",
+   "idea": "can-letra",
+   "titulo": "Carretera y horizonte",
+   "tema": "viajar por el Perú",
+   "descripcion": "Canción con letra sobre un viaje por carretera de la costa a la sierra",
+   "claves": "canción viaje carretera ruta paisaje pueblos costa sierra aventura letra lyric video road trip",
+   "paleta": "mar",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Carretera y horizonte,",
+     "la ventana y el paisaje,",
+     "cada pueblo que saluda",
+     "es un sello en mi viaje."
+    ],
+    [
+     "Bajo el sol de la costa",
+     "o en la curva de la sierra,",
+     "voy cantando con el viento",
+     "lo que me enseña la tierra."
+    ]
+   ],
+   "coro": [
+    "Vámonos lejos, vámonos ya,",
+    "que el camino nos enseñará."
+   ]
+  },
+  {
+   "id": "letra-lluvia-en-la-ventana",
+   "idea": "can-letra",
+   "titulo": "Lluvia en la ventana",
+   "tema": "la lluvia",
+   "descripcion": "Canción con letra, tranquila, sobre la lluvia que cae en la ventana y devuelve la calma",
+   "claves": "canción lluvia ventana calma melancolía tranquila letra lyric video rain song",
+   "paleta": "noche",
+   "musica": "calma",
+   "estrofas": [
+    [
+     "Cae la lluvia en la ventana",
+     "como un piano sin pianista,",
+     "y la calle se hace espejo",
+     "de los sueños a la vista."
+    ]
+   ],
+   "coro": [
+    "Lluvia, lluvia, lávame el alma,",
+    "y devuélveme la calma."
+   ]
+  },
+  {
+   "id": "letra-todavia-hay-luz",
+   "idea": "can-letra",
+   "titulo": "Todavía hay luz",
+   "tema": "la esperanza",
+   "descripcion": "Canción con letra sobre la esperanza: la puerta que se cierra deja otra ventana abierta",
+   "claves": "canción esperanza ánimo optimismo nuevo comienzo levantarse letra lyric video hope song",
+   "paleta": "oro",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Si hoy el cielo está nublado",
+     "y no encuentras la razón,",
+     "guarda un poco de esperanza",
+     "en el fondo del cajón."
+    ],
+    [
+     "Que mañana el sol se asoma",
+     "y la vida da otra vuelta,",
+     "y la puerta que hoy se cierra",
+     "deja otra ventana abierta."
+    ]
+   ],
+   "coro": [
+    "Todavía hay tiempo, todavía hay luz,",
+    "el mañana te espera, levántate tú."
+   ]
+  },
+  {
+   "id": "letra-sabor-del-peru",
+   "idea": "can-letra",
+   "titulo": "Sabor del Perú",
+   "tema": "la cocina peruana",
+   "descripcion": "Canción con letra sobre la cocina peruana: ají, arroz graneado, causa, anticucho y tamal",
+   "claves": "canción cocina peruana comida sazón ají causa anticucho tamal gastronomía letra lyric video food",
+   "paleta": "limon",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Ají amarillo y ajo dorado,",
+     "la olla canta su canción,",
+     "el arroz graneadito",
+     "y el aroma del fogón."
+    ],
+    [
+     "Lomo, causa y anticucho,",
+     "chupe, seco y un tamal,",
+     "en la mesa de mi casa",
+     "el sabor es sin igual."
+    ]
+   ],
+   "coro": [
+    "Sabor del Perú, sazón de mamá,",
+    "en cada cuchara se siente el hogar."
+   ]
+  },
+  {
+   "id": "letra-casera-del-mercado",
+   "idea": "can-letra",
+   "titulo": "Casera del mercado",
+   "tema": "el mercado",
+   "descripcion": "Canción con letra sobre el mercado de barrio, las caseras y el regateo con buen humor",
+   "claves": "canción mercado casera casero compras frutas verduras regateo barrio letra lyric video market",
+   "paleta": "limon",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Casera, ¿cuánto la palta?,",
+     "casero, ¿a cómo el limón?,",
+     "en el mercado de mi barrio",
+     "se regatea con canción."
+    ]
+   ],
+   "coro": [
+    "Mercado, mercado, color y sabor,",
+    "aquí se compra con buen humor."
+   ]
+  },
+  {
+   "id": "letra-verano-ven-a-jugar",
+   "idea": "can-letra",
+   "titulo": "Verano, ven a jugar",
+   "tema": "el verano",
+   "descripcion": "Canción con letra sobre el verano en la playa: sombrilla, helado, castillos de arena y vóley",
+   "claves": "canción verano playa sol helado arena vóley vacaciones letra lyric video summer song",
+   "paleta": "mar",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Sombrilla, toalla y bloqueador,",
+     "un helado y una canción,",
+     "el verano llega fuerte",
+     "con su fiesta y su calor."
+    ],
+    [
+     "Castillos en la arena,",
+     "vóley en la orilla,",
+     "y la tarde se despide",
+     "como fruta amarilla."
+    ]
+   ],
+   "coro": [
+    "Verano, verano, ven a jugar,",
+    "que el sol y la playa nos van a esperar."
+   ]
+  },
+  {
+   "id": "karaoke-cumbia-de-la-alegria",
+   "idea": "can-karaoke",
+   "titulo": "Cumbia de la alegría",
+   "tema": "cumbia para bailar",
+   "descripcion": "Cumbia original para karaoke en una fiesta familiar donde nadie se queda sentado",
+   "claves": "karaoke cumbia fiesta bailar familia tíos primos pista alegría cantar party",
+   "paleta": "neon",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Que suene la cumbia, que suene ya,",
+     "que nadie se quede sentado allá,",
+     "mueve los hombros, mueve los pies,",
+     "la fiesta comienza otra vez."
+    ],
+    [
+     "La tía en la pista, el tío también,",
+     "los primos bailando, todo va bien,",
+     "si no sabes el paso, no hay problema,",
+     "aquí se aprende, ese es el lema."
+    ]
+   ],
+   "coro": [
+    "¡Alegría, alegría, que dure la noche,",
+    "que nadie se vaya, que siga el derroche!"
+   ]
+  },
+  {
+   "id": "karaoke-vals-de-mi-barrio",
+   "idea": "can-karaoke",
+   "titulo": "Vals de mi barrio",
+   "tema": "vals criollo",
+   "descripcion": "Vals criollo original para karaoke sobre la calle antigua del barrio y sus guitarras",
+   "claves": "karaoke vals criollo música criolla barrio balcones guitarra cajón jarana nostalgia",
+   "paleta": "teatro",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Calle antigua de mi barrio,",
+     "de balcones de madera,",
+     "todavía tu recuerdo",
+     "me acompaña donde quiera."
+    ],
+    [
+     "Las guitarras en la noche,",
+     "el cajón y la jarana,",
+     "y la voz de los mayores",
+     "cantando hasta la mañana."
+    ]
+   ],
+   "coro": [
+    "Ay, mi barrio, mi barrio querido,",
+    "tu canción nunca se ha ido."
+   ]
+  },
+  {
+   "id": "karaoke-huayno-de-mi-pueblo",
+   "idea": "can-karaoke",
+   "titulo": "Huayno de mi pueblo",
+   "tema": "huayno",
+   "descripcion": "Huayno original para karaoke sobre la fiesta del pueblo con charango, quena y zapateo",
+   "claves": "karaoke huayno andino sierra fiesta pueblo charango quena zapateo cantar folklore",
+   "paleta": "selva",
+   "musica": "andino",
+   "estrofas": [
+    [
+     "Por el cerro va mi canto,",
+     "por el río va mi voz,",
+     "y en la fiesta de mi pueblo",
+     "bailamos de dos en dos."
+    ],
+    [
+     "Charango que suena alegre,",
+     "quena que llora de amor,",
+     "zapateo en la plaza",
+     "con la banda y el tambor."
+    ]
+   ],
+   "coro": [
+    "¡Huayno, huaynito, de mi tierra natal,",
+    "te canto con el alma y no hay otro igual!"
+   ]
+  },
+  {
+   "id": "karaoke-balada-del-recuerdo",
+   "idea": "can-karaoke",
+   "titulo": "Balada para cantar fuerte",
+   "tema": "balada de recuerdos",
+   "descripcion": "Balada original para karaoke sobre un recuerdo guardado y seguir adelante",
+   "claves": "karaoke balada recuerdo nostalgia cantar fuerte desamor seguir adelante ballad",
+   "paleta": "noche",
+   "musica": "drama",
+   "estrofas": [
+    [
+     "Guardé tu foto en un cajón,",
+     "pero no en el olvido,",
+     "hay canciones que regresan",
+     "aunque el tiempo haya corrido."
+    ]
+   ],
+   "coro": [
+    "Y canto fuerte para no llorar,",
+    "que la vida sigue y hay que avanzar."
+   ]
+  },
+  {
+   "id": "karaoke-festejo-del-cajon",
+   "idea": "can-karaoke",
+   "titulo": "Festejo del cajón",
+   "tema": "festejo afroperuano",
+   "descripcion": "Festejo original para karaoke con cajón, quijada, palmas y zapateo",
+   "claves": "karaoke festejo afroperuano cajón quijada palmas bailar música negra peruana fiesta",
+   "paleta": "oro",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Suena el cajón, retumba la quijada,",
+     "las palmas sonando, la gente animada,",
+     "zapatea fuerte, que el piso te llama,",
+     "la fiesta del barrio ya te reclama."
+    ]
+   ],
+   "coro": [
+    "¡Festejo, festejo, qué rico es bailar,",
+    "al ritmo del cajón no puedes parar!"
+   ]
+  },
+  {
+   "id": "karaoke-reencuentro-de-promocion",
+   "idea": "can-karaoke",
+   "titulo": "Reencuentro de promoción",
+   "tema": "reencuentro de exalumnos",
+   "descripcion": "Canción para karaoke en el reencuentro de una promoción después de muchos años",
+   "claves": "karaoke reencuentro promoción exalumnos amigos del colegio brindis recuerdos reunión reunion",
+   "paleta": "noche",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Veinte años después nos vemos,",
+     "con canas y con más kilos,",
+     "pero al reír en la mesa",
+     "somos los mismos chiquillos."
+    ]
+   ],
+   "coro": [
+    "¡Brindemos por los de siempre,",
+    "la amistad nunca se pierde!"
+   ]
+  },
+  {
+   "id": "karaoke-fin-de-ano",
+   "idea": "can-karaoke",
+   "titulo": "Canción de fin de año",
+   "tema": "fiesta de año nuevo",
+   "descripcion": "Canción para karaoke en la fiesta de fin de año con abrazos, uvas y deseos",
+   "claves": "karaoke año nuevo fin de año fiesta uvas deseos brindis abrazos celebración new year",
+   "paleta": "oro",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Se va el año, llega otro,",
+     "con abrazos y deseos,",
+     "doce uvas en la mano",
+     "y en el pecho los anhelos."
+    ]
+   ],
+   "coro": [
+    "¡Feliz año, feliz año, que venga lo mejor,",
+    "salud, trabajo y mucho amor!"
+   ]
+  },
+  {
+   "id": "karaoke-fiesta-de-la-oficina",
+   "idea": "can-karaoke",
+   "titulo": "Del escritorio a la pista",
+   "tema": "fiesta de la oficina",
+   "descripcion": "Canción para karaoke en la fiesta de la oficina, cuando se apagan las computadoras",
+   "claves": "karaoke fiesta oficina trabajo compañeros fin de año empresa bailar office party",
+   "paleta": "neon",
+   "musica": "pop",
+   "estrofas": [
+    [
+     "Se acabaron los correos,",
+     "se apagó la computadora,",
+     "hoy la oficina se transforma",
+     "en una pista bailadora."
+    ]
+   ],
+   "coro": [
+    "¡Del escritorio a la pista,",
+    "esta noche nadie se resista!"
+   ]
+  },
+  {
+   "id": "karaoke-canta-conmigo",
+   "idea": "can-karaoke",
+   "titulo": "Canta conmigo, mi amor",
+   "tema": "pop romántico",
+   "descripcion": "Canción pop romántica para cantar a dúo en karaoke",
+   "claves": "karaoke pop romántico dúo pareja canta conmigo amor melodía duet",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "estrofas": [
+    [
+     "Cada vez que sopla el viento",
+     "me parece oír tu voz,",
+     "y aunque estemos separados",
+     "esta canción es de los dos."
+    ]
+   ],
+   "coro": [
+    "Canta conmigo, canta, mi amor,",
+    "que esta melodía cura el dolor."
+   ]
+  },
+  {
+   "id": "karaoke-de-paseo",
+   "idea": "can-karaoke",
+   "titulo": "De paseo, todos a cantar",
+   "tema": "paseo en grupo",
+   "descripcion": "Canción para cantar en grupo dentro del bus durante un paseo o excursión",
+   "claves": "karaoke paseo excursión bus viaje grupo amigos guitarra cantar en grupo road trip",
+   "paleta": "mar",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Todos arriba del bus,",
+     "la guitarra y el tambor,",
+     "que empiece la paseada",
+     "con risas y con calor."
+    ]
+   ],
+   "coro": [
+    "¡De paseo, de paseo, todos a cantar,",
+    "que el viaje es más bonito si vamos a la par!"
+   ]
+  },
+  {
+   "id": "karaoke-salsa-del-barrio",
+   "idea": "can-karaoke",
+   "titulo": "Salsa del barrio",
+   "tema": "salsa para bailar",
+   "descripcion": "Salsa original para karaoke con trombón, timbal y vueltas en la pista",
+   "claves": "karaoke salsa bailar trombón timbal pista sabor fiesta barrio dance",
+   "paleta": "teatro",
+   "musica": "alegre",
+   "estrofas": [
+    [
+     "Que suene el trombón, que suene el timbal,",
+     "la noche está lista, la pista total,",
+     "dame la mano, vamos a girar,",
+     "la salsa del barrio no puede parar."
+    ]
+   ],
+   "coro": [
+    "¡Salsa, salsa, sabor y calor,",
+    "bailando contigo todo es mejor!"
+   ]
+  }
+ ]
+}

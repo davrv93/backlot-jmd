@@ -1,0 +1,680 @@
+{"texto": "mi abuelita camina despacito por la plaza de armas en la mañana", "actor": "persona", "accion": "caminar", "lugar": "plaza", "momento": "dia", "camara": null}
+{"texto": "un señor caminando x la playa al atardecer", "actor": "persona", "accion": "caminar", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "kiero ver a una señora q camina por el centro de lima de noche", "actor": "persona", "accion": "caminar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "una chica paseando por el malecon con audifonos", "actor": "persona", "accion": "caminar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "Un turista sube caminando el cerro mientras cae la neblina", "actor": "persona", "accion": "caminar", "lugar": "montana", "momento": "niebla", "camara": null}
+{"texto": "la gente camina apurada bajo la garua por la av principal", "actor": "persona", "accion": "caminar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "un hombre camina solo en medio del desierto, visto desde arriba", "actor": "persona", "accion": "caminar", "lugar": "desierto", "momento": null, "camara": "cenital"}
+{"texto": "una señora sale a correr al parque cuando recien sale el sol", "actor": "persona", "accion": "correr", "lugar": "parque", "momento": "amanecer", "camara": null}
+{"texto": "un pata corriendo maraton por la panamericana sur", "actor": "persona", "accion": "correr", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "un deportista trotando en la pista atletica de noche, camara siguiendolo", "actor": "persona", "accion": "correr", "lugar": "estadio", "momento": "noche", "camara": "persecucion"}
+{"texto": "Una joven corre por la orilla con mucho viento", "actor": "persona", "accion": "correr", "lugar": "playa", "momento": "viento", "camara": null}
+{"texto": "hazme una escena donde un señor baila huayno en la plaza del pueblo", "actor": "persona", "accion": "bailar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "una pareja bailando marinera con pañuelo, toma de 360", "actor": "persona", "accion": "bailar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "mi tia bailando cumbia en el parque", "actor": "persona", "accion": "bailar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una señora saluda con la mano desde la vereda", "actor": "persona", "accion": "saludar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un campesino se saca el sombrero y saluda en la chacra al amanecer", "actor": "persona", "accion": "saludar", "lugar": "campo", "momento": "amanecer", "camara": null}
+{"texto": "el señor del quiosco saluda a la camara", "actor": "persona", "accion": "saludar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una persona esperando el bus en el paradero mientras llueve", "actor": "persona", "accion": "esperar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "un hombre parado esperando en la esquina de noche", "actor": "persona", "accion": "esperar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "un señor se echo a dormir bajo un arbol en el campo", "actor": "persona", "accion": "dormir", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un joven duerme en su hamaca en la selva mientras llueve", "actor": "persona", "accion": "dormir", "lugar": "selva", "momento": "lluvia", "camara": null}
+{"texto": "mi papá esta jato en la arena de la playa", "actor": "persona", "accion": "dormir", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una familia almuerza en el parque un dia soleado", "actor": "persona", "accion": "comer", "lugar": "parque", "momento": "dia", "camara": null}
+{"texto": "un señor come choclo sentado en una banca de la plaza", "actor": "persona", "accion": "comer", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un señor nada en el mar al amanecer", "actor": "persona", "accion": "nadar", "lugar": "mar", "momento": "amanecer", "camara": null}
+{"texto": "una señora nadando en la laguna, de lejos", "actor": "persona", "accion": "nadar", "lugar": "lago", "momento": null, "camara": "general"}
+{"texto": "un hombre cruza la pista corriendo", "actor": "persona", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "la gente cruza la plaza de armas de un lado a otro con neblina", "actor": "persona", "accion": "cruzar", "lugar": "plaza", "momento": "niebla", "camara": null}
+{"texto": "una señora llega a la plaza con sus bolsas", "actor": "persona", "accion": "llegar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un viajero llega caminando al pueblo", "actor": "persona", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un señor se aleja por la carretera de tierra al caer la tarde", "actor": "persona", "accion": "irse", "lugar": "carretera", "momento": "atardecer", "camara": null}
+{"texto": "la señora se fue del parque cuando empezo a llover", "actor": "persona", "accion": "irse", "lugar": "parque", "momento": "lluvia", "camara": null}
+{"texto": "un muchacho da vueltas sobre si mismo en la cancha", "actor": "persona", "accion": "girar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un señor de casaca roja gira lentito, camara de frente", "actor": "persona", "accion": "girar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "Un hombre salta en la nieve feliz", "actor": "persona", "accion": "saltar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "una chica salta la soga en el parque", "actor": "persona", "accion": "saltar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un señor nada en el rio mantaro", "actor": "persona", "accion": "nadar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "personas caminando en la puna con poncho bajo la nevada", "actor": "persona", "accion": "caminar", "lugar": "montana", "momento": "nevando", "camara": null}
+{"texto": "una mujer espera sentada en una banca del parque al atardecer", "actor": "persona", "accion": "esperar", "lugar": "parque", "momento": "atardecer", "camara": null}
+{"texto": "señor en terno caminando apurado x el jiron de la union", "actor": "persona", "accion": "caminar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un anciano camina con su baston por la plaza", "actor": "persona", "accion": "caminar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "quiero una escena de un hombre corriendo por las dunas de huacachina con el sol cayendo", "actor": "persona", "accion": "correr", "lugar": "desierto", "momento": "atardecer", "camara": null}
+{"texto": "una mujer baila sola en la playa bajo la luna", "actor": "persona", "accion": "bailar", "lugar": "playa", "momento": "noche", "camara": null}
+{"texto": "una persona salta de alegria en la cima del nevado", "actor": "persona", "accion": "saltar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "un señor comiendo su arroz con pollo en la tribuna del estadio", "actor": "persona", "accion": "comer", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "señora dormida en la banca del parque, vista de lado", "actor": "persona", "accion": "dormir", "lugar": "parque", "momento": null, "camara": "lateral"}
+{"texto": "turistas caminando por la selva entre la neblina", "actor": "persona", "accion": "caminar", "lugar": "selva", "momento": "niebla", "camara": null}
+{"texto": "Un hombre llega al campo de futbol", "actor": "persona", "accion": "llegar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un señor camina por la nieve contra el viento", "actor": "persona", "accion": "caminar", "lugar": "nieve", "momento": "viento", "camara": null}
+{"texto": "una señora saluda en la plaza, camara a lo lejos", "actor": "persona", "accion": "saludar", "lugar": "plaza", "momento": null, "camara": "general"}
+{"texto": "mi hijito corre feliz en el parque mientras llueve", "actor": "nino", "accion": "correr", "lugar": "parque", "momento": "lluvia", "camara": null}
+{"texto": "un niño corre detras de una pelota en la playa", "actor": "nino", "accion": "correr", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "unos chibolos corretean en la canchita", "actor": "nino", "accion": "correr", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "una niña camina de la mano de su mamá por el parque", "actor": "nino", "accion": "caminar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "el niño baila festejo en el patio del colegio", "actor": "nino", "accion": "bailar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una niñita bailando en la plaza con su vestido de colores, toma frontal", "actor": "nino", "accion": "bailar", "lugar": "plaza", "momento": null, "camara": "frente"}
+{"texto": "niño saltando en los charcos con lluvia", "actor": "nino", "accion": "saltar", "lugar": null, "momento": "lluvia", "camara": null}
+{"texto": "la niña salta sobre la arena de la playa en la tarde", "actor": "nino", "accion": "saltar", "lugar": "playa", "momento": "dia", "camara": null}
+{"texto": "un niño saluda con su manito en la puerta del colegio", "actor": "nino", "accion": "saludar", "lugar": null, "momento": null, "camara": null}
+{"texto": "mi hijita se quedo dormida en el pasto del parque", "actor": "nino", "accion": "dormir", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un niño duerme en la playa bajo la sombrilla al mediodia", "actor": "nino", "accion": "dormir", "lugar": "playa", "momento": "dia", "camara": null}
+{"texto": "un niño come un helado en la plaza", "actor": "nino", "accion": "comer", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "una niña come su lonchera en el patio, camara desde arriba", "actor": "nino", "accion": "comer", "lugar": null, "momento": null, "camara": "cenital"}
+{"texto": "unos niños nadan en un rio de la selva", "actor": "nino", "accion": "nadar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "una niña nada en el mar con su flotador al atardecer", "actor": "nino", "accion": "nadar", "lugar": "mar", "momento": "atardecer", "camara": null}
+{"texto": "un niño cruza la calle con su mochila", "actor": "nino", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "los escolares cruzan la pista en fila", "actor": "nino", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "una niña llega corriendo a la plaza", "actor": "nino", "accion": "llegar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "el niño se va del estadio con su papá en la noche", "actor": "nino", "accion": "irse", "lugar": "estadio", "momento": "noche", "camara": null}
+{"texto": "niño dando vueltas en el parque hasta marearse", "actor": "nino", "accion": "girar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un niño camina en la nieve con su chullo mientras nieva", "actor": "nino", "accion": "caminar", "lugar": "nieve", "momento": "nevando", "camara": null}
+{"texto": "Un niño corre x el campo con mucho viento", "actor": "nino", "accion": "correr", "lugar": "campo", "momento": "viento", "camara": null}
+{"texto": "una niña espera a su mamá en la puerta del colegio", "actor": "nino", "accion": "esperar", "lugar": null, "momento": null, "camara": null}
+{"texto": "niño esperando sentadito en la plaza de noche", "actor": "nino", "accion": "esperar", "lugar": "plaza", "momento": "noche", "camara": null}
+{"texto": "kiero ver un niño saltando en la cama elastica", "actor": "nino", "accion": "saltar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una niña camina por la selva con sus botas de jebe", "actor": "nino", "accion": "caminar", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "dos niñas bailan huaylas en el coliseo", "actor": "nino", "accion": "bailar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un niño corre por la duna, camara de lado", "actor": "nino", "accion": "correr", "lugar": "desierto", "momento": null, "camara": "lateral"}
+{"texto": "un niño sube el cerro caminando al amanecer", "actor": "nino", "accion": "caminar", "lugar": "montana", "momento": "amanecer", "camara": null}
+{"texto": "mi sobrino come canchita en la chacra del abuelo", "actor": "nino", "accion": "comer", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un robot camina por la luna", "actor": "robot", "accion": "caminar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "robot plateado caminando por una calle vacia de noche", "actor": "robot", "accion": "caminar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "haz una escena donde un robot baile en la plaza", "actor": "robot", "accion": "bailar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "el robot bailando breakdance en el escenario", "actor": "robot", "accion": "bailar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un robot saluda a los astronautas en marte", "actor": "robot", "accion": "saludar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "robot q gira despacio para mostrarse, camara orbitando", "actor": "robot", "accion": "girar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "un robot espera en el parque bajo la lluvia", "actor": "robot", "accion": "esperar", "lugar": "parque", "momento": "lluvia", "camara": null}
+{"texto": "un robot corre en el desierto con viento", "actor": "robot", "accion": "correr", "lugar": "desierto", "momento": "viento", "camara": null}
+{"texto": "el robot salta en la cancha", "actor": "robot", "accion": "saltar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un robot cruza la avenida de lado a lado", "actor": "robot", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un robotito llega a la plaza al atardecer", "actor": "robot", "accion": "llegar", "lugar": "plaza", "momento": "atardecer", "camara": null}
+{"texto": "el robot se aleja caminando por el campo nevado", "actor": "robot", "accion": "irse", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "un robot amarillo camina en la playa al amanecer, plano general", "actor": "robot", "accion": "caminar", "lugar": "playa", "momento": "amanecer", "camara": "general"}
+{"texto": "robot esperando quieto en la estacion espacial", "actor": "robot", "accion": "esperar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "mi perrito corre feliz en el parque mientras llueve", "actor": "perro", "accion": "correr", "lugar": "parque", "momento": "lluvia", "camara": null}
+{"texto": "un perro corriendo en la playa, camara siguiendolo", "actor": "perro", "accion": "correr", "lugar": "playa", "momento": null, "camara": "persecucion"}
+{"texto": "un firulais camina por la calle de noche", "actor": "perro", "accion": "caminar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "el perro calato pasea con su dueño por el malecon", "actor": "perro", "accion": "caminar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un perrito salta para atrapar una pelota", "actor": "perro", "accion": "saltar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un perro duerme en la puerta de la casa", "actor": "perro", "accion": "dormir", "lugar": null, "momento": null, "camara": null}
+{"texto": "mi perrita duerme echadita en el jardin", "actor": "perro", "accion": "dormir", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un perro come su comida en la chacra", "actor": "perro", "accion": "comer", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un perro nada en el lago para sacar un palo", "actor": "perro", "accion": "nadar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un perrito nadando en el mar", "actor": "perro", "accion": "nadar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "un perro cruza la pista con cuidado", "actor": "perro", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "el perro llega corriendo a la casa", "actor": "perro", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "el perro se va por la calle moviendo la cola", "actor": "perro", "accion": "irse", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un perro espera a su dueño en la plaza", "actor": "perro", "accion": "esperar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un perro persiguiendo su propia cola, dando vueltas", "actor": "perro", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un perro salta en la nieve", "actor": "perro", "accion": "saltar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "perro corre en el estadio en pleno partido", "actor": "perro", "accion": "correr", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un cachorro camina despacito por el pasto del campo en la mañana", "actor": "perro", "accion": "caminar", "lugar": "campo", "momento": "dia", "camara": null}
+{"texto": "un perro chusco espera en la esquina con la lluvia", "actor": "perro", "accion": "esperar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "un perro corre por los cerros con neblina", "actor": "perro", "accion": "correr", "lugar": "montana", "momento": "niebla", "camara": null}
+{"texto": "un gato camina por el techo de noche", "actor": "gato", "accion": "caminar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "mi michi duerme en la ventana mientras llueve", "actor": "gato", "accion": "dormir", "lugar": null, "momento": "lluvia", "camara": null}
+{"texto": "un gatito saltando en el jardin", "actor": "gato", "accion": "saltar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un gato negro cruza la calle", "actor": "gato", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un gato come en la plaza", "actor": "gato", "accion": "comer", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "gatito corriendo por el parque con viento", "actor": "gato", "accion": "correr", "lugar": "parque", "momento": "viento", "camara": null}
+{"texto": "un gato espera sentado en la vereda", "actor": "gato", "accion": "esperar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "el gato se va caminando por la calle", "actor": "gato", "accion": "irse", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un gato llega a la plaza al amanecer", "actor": "gato", "accion": "llegar", "lugar": "plaza", "momento": "amanecer", "camara": null}
+{"texto": "un gatito blanco dando vueltas en la nieve", "actor": "gato", "accion": "girar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "gato durmiendo en la chacra, plano cenital", "actor": "gato", "accion": "dormir", "lugar": "campo", "momento": null, "camara": "cenital"}
+{"texto": "un gato atigrado camina por el muro del parque", "actor": "gato", "accion": "caminar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una llama camina por la montaña", "actor": "llama", "accion": "caminar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "unas alpacas pastando en la puna al amanecer", "actor": "llama", "accion": "comer", "lugar": "montana", "momento": "amanecer", "camara": null}
+{"texto": "una llama con pompones cruza la carretera central", "actor": "llama", "accion": "cruzar", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "llamitas corriendo en la nieve", "actor": "llama", "accion": "correr", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "una llama duerme echada en el campo de noche", "actor": "llama", "accion": "dormir", "lugar": "campo", "momento": "noche", "camara": null}
+{"texto": "una llama en la plaza de armas del cusco esperando quieta", "actor": "llama", "accion": "esperar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "la alpaca salta en el pasto de la sierra", "actor": "llama", "accion": "saltar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "una llama se aleja por el cerro con neblina, de lejos", "actor": "llama", "accion": "irse", "lugar": "montana", "momento": "niebla", "camara": "general"}
+{"texto": "una llama llega a la chacra al atardecer", "actor": "llama", "accion": "llegar", "lugar": "campo", "momento": "atardecer", "camara": null}
+{"texto": "una alpaca gira, toma de costado", "actor": "llama", "accion": "girar", "lugar": null, "momento": null, "camara": "lateral"}
+{"texto": "una llama camina por las calles del cusco", "actor": "llama", "accion": "caminar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "una alpaca come pasto mientras nieva en la puna", "actor": "llama", "accion": "comer", "lugar": "montana", "momento": "nevando", "camara": null}
+{"texto": "una llama caminando por el nevado con viento", "actor": "llama", "accion": "caminar", "lugar": "nieve", "momento": "viento", "camara": null}
+{"texto": "un caballo galopa por la playa al atardecer", "actor": "caballo", "accion": "correr", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "un caballo de paso camina en la plaza", "actor": "caballo", "accion": "caminar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un caballo blanco corriendo en el desierto", "actor": "caballo", "accion": "correr", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "un caballo come pasto en el potrero", "actor": "caballo", "accion": "comer", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "una yegua duerme en el corral de la chacra", "actor": "caballo", "accion": "dormir", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un caballo salta una cerca en el campo", "actor": "caballo", "accion": "saltar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un caballo cruza la pampa", "actor": "caballo", "accion": "cruzar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "el caballo llega a la plaza de noche", "actor": "caballo", "accion": "llegar", "lugar": "plaza", "momento": "noche", "camara": null}
+{"texto": "un caballo se va trotando por la carretera", "actor": "caballo", "accion": "irse", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "un caballo espera amarrado en la plaza", "actor": "caballo", "accion": "esperar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "caballo galopando en la nieve, camara siguiendolo", "actor": "caballo", "accion": "correr", "lugar": "nieve", "momento": null, "camara": "persecucion"}
+{"texto": "un caballo marron camina por la sierra con lluvia", "actor": "caballo", "accion": "caminar", "lugar": "montana", "momento": "lluvia", "camara": null}
+{"texto": "un caballo gira en su sitio", "actor": "caballo", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una vaca pasta tranquila en la chacra", "actor": "vaca", "accion": "comer", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "unas vacas cruzan la carretera lentamente", "actor": "vaca", "accion": "cruzar", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "una vaca duerme en el pastizal de noche", "actor": "vaca", "accion": "dormir", "lugar": "campo", "momento": "noche", "camara": null}
+{"texto": "una vaca camina en el monte de la selva", "actor": "vaca", "accion": "caminar", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "la vaca espera en la granja bajo la lluvia", "actor": "vaca", "accion": "esperar", "lugar": "campo", "momento": "lluvia", "camara": null}
+{"texto": "una vaquita corre por el campo", "actor": "vaca", "accion": "correr", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "una vaca llega al corral al atardecer", "actor": "vaca", "accion": "llegar", "lugar": "campo", "momento": "atardecer", "camara": null}
+{"texto": "las vacas se van del potrero", "actor": "vaca", "accion": "irse", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "una vaca come en la ladera del cerro, de frente", "actor": "vaca", "accion": "comer", "lugar": "montana", "momento": null, "camara": "frente"}
+{"texto": "vaca dando vueltas", "actor": "vaca", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una vaca lechera camina por la carretera en la neblina", "actor": "vaca", "accion": "caminar", "lugar": "carretera", "momento": "niebla", "camara": null}
+{"texto": "un pajarito vuela encima del parque", "actor": "pajaro", "accion": "volar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una paloma vuela por la plaza de armas en la mañana", "actor": "paloma", "accion": "volar", "lugar": "plaza", "momento": "dia", "camara": null}
+{"texto": "gaviotas volando sobre el mar al atardecer", "actor": "pajaro", "accion": "volar", "lugar": "mar", "momento": "atardecer", "camara": null}
+{"texto": "un pajaro planea sobre el rio", "actor": "pajaro", "accion": "planear", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un colibri aterriza en una flor del jardin", "actor": "pajaro", "accion": "aterrizar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una paloma se posa en la pileta", "actor": "paloma", "accion": "aterrizar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "las palomas alzan vuelo en la plaza cuando pasa el bus", "actor": "paloma", "accion": "despegar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un pajaro despega de una rama en la selva al amanecer", "actor": "pajaro", "accion": "despegar", "lugar": "selva", "momento": "amanecer", "camara": null}
+{"texto": "un loro cruza volando la selva", "actor": "pajaro", "accion": "cruzar", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "un pajarito gira en su rama", "actor": "pajaro", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un pelicano planea sobre la orilla", "actor": "pajaro", "accion": "planear", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una garza vuela bajito sobre el lago con niebla", "actor": "pajaro", "accion": "volar", "lugar": "lago", "momento": "niebla", "camara": null}
+{"texto": "pajaritos volando en el cielo azul", "actor": "pajaro", "accion": "volar", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "una bandada de palomas cruza el cielo de lima", "actor": "paloma", "accion": "cruzar", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "un picaflor revolotea en el campo con viento", "actor": "pajaro", "accion": "volar", "lugar": "campo", "momento": "viento", "camara": null}
+{"texto": "una gaviota aterriza en la arena", "actor": "pajaro", "accion": "aterrizar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un pajaro volando bajo la lluvia, camara siguiendolo", "actor": "pajaro", "accion": "volar", "lugar": null, "momento": "lluvia", "camara": "persecucion"}
+{"texto": "un condor vuela sobre el cañon del colca", "actor": "condor", "accion": "volar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "el condor planea sobre la cordillera al amanecer", "actor": "condor", "accion": "planear", "lugar": "montana", "momento": "amanecer", "camara": null}
+{"texto": "un condor andino da vueltas en el cielo", "actor": "condor", "accion": "planear", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "un condor aterriza en una roca del cerro", "actor": "condor", "accion": "aterrizar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "el condor alza vuelo desde el nevado", "actor": "condor", "accion": "despegar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "un condor volando entre las nubes, plano general", "actor": "condor", "accion": "volar", "lugar": "cielo", "momento": null, "camara": "general"}
+{"texto": "un condor cruza el valle", "actor": "condor", "accion": "cruzar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "condor planeando sobre el desierto con viento", "actor": "condor", "accion": "planear", "lugar": "desierto", "momento": "viento", "camara": null}
+{"texto": "un condor girando, camara alrededor", "actor": "condor", "accion": "girar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "el cóndor vuela de noche bajo la luna", "actor": "condor", "accion": "volar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "una mariposa vuela entre las flores del parque", "actor": "mariposa", "accion": "volar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "mariposas amarillas volando en la selva", "actor": "mariposa", "accion": "volar", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "una mariposa se posa en una flor del campo", "actor": "mariposa", "accion": "aterrizar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "una mariposa alza vuelo de la flor en el jardin", "actor": "mariposa", "accion": "despegar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una mariposa cruza la plaza volando", "actor": "mariposa", "accion": "cruzar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "una mariposa azul revoloteando con la luz del amanecer", "actor": "mariposa", "accion": "volar", "lugar": null, "momento": "amanecer", "camara": null}
+{"texto": "una mariposa gira despacito", "actor": "mariposa", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "mariposa volando en la montaña con niebla", "actor": "mariposa", "accion": "volar", "lugar": "montana", "momento": "niebla", "camara": null}
+{"texto": "un pescadito nadando solito en el riito", "actor": "pez", "accion": "nadar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "unos pececitos de colores nadando en el mar", "actor": "pez", "accion": "nadar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "una trucha nada en el lago titicaca al amanecer", "actor": "pez", "accion": "nadar", "lugar": "lago", "momento": "amanecer", "camara": null}
+{"texto": "un pez dorado cruza el estanque", "actor": "pez", "accion": "cruzar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "pez nadando bajo el agua, toma de lado", "actor": "pez", "accion": "nadar", "lugar": null, "momento": null, "camara": "lateral"}
+{"texto": "un paiche nada en una cocha", "actor": "pez", "accion": "nadar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un pez gira en el agua", "actor": "pez", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un cardumen de anchovetas nadando en el mar de noche", "actor": "pez", "accion": "nadar", "lugar": "mar", "momento": "noche", "camara": null}
+{"texto": "un delfin nada en el mar", "actor": "delfin", "accion": "nadar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "delfines nadando juntos en el oceano al atardecer", "actor": "delfin", "accion": "nadar", "lugar": "mar", "momento": "atardecer", "camara": null}
+{"texto": "un bufeo rosado nada en el rio amazonas", "actor": "delfin", "accion": "nadar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un delfin cruza la bahia de paracas", "actor": "delfin", "accion": "cruzar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "delfin girando en el mar, camara orbital", "actor": "delfin", "accion": "girar", "lugar": "mar", "momento": null, "camara": "orbita"}
+{"texto": "un delfin nadando con lluvia en altamar", "actor": "delfin", "accion": "nadar", "lugar": "mar", "momento": "lluvia", "camara": null}
+{"texto": "una tortuga camina lento por la arena", "actor": "tortuga", "accion": "caminar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una tortuga marina nada en el mar", "actor": "tortuga", "accion": "nadar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "una tortuguita camina en el jardin", "actor": "tortuga", "accion": "caminar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una charapa nada en el rio", "actor": "tortuga", "accion": "nadar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "una tortuga cruza la playa hacia el mar", "actor": "tortuga", "accion": "cruzar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una tortuga da vueltas en su sitio", "actor": "tortuga", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una tortuga camina por la playa al amanecer, desde arriba", "actor": "tortuga", "accion": "caminar", "lugar": "playa", "momento": "amanecer", "camara": "cenital"}
+{"texto": "una pelota rebota en la cancha", "actor": "pelota", "accion": "rebotar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "una pelota de futbol rebota en la pista", "actor": "pelota", "accion": "rebotar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "la pelota cae del arbol al pasto del parque", "actor": "pelota", "accion": "caer", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un balon cae lentamente en la nieve", "actor": "pelota", "accion": "caer", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "una pelota de playa flota en el mar", "actor": "pelota", "accion": "flotar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "una pelota flotando en la laguna", "actor": "pelota", "accion": "flotar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "la pelota salta en la arena", "actor": "pelota", "accion": "saltar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una pelota cruza la cancha rodando", "actor": "pelota", "accion": "cruzar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "pelota girando sobre su eje, plano cenital", "actor": "pelota", "accion": "girar", "lugar": null, "momento": null, "camara": "cenital"}
+{"texto": "una pelota rebota por la calle bajo la lluvia", "actor": "pelota", "accion": "rebotar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "un balon de voley rebotando en la playa al atardecer", "actor": "pelota", "accion": "rebotar", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "una pelotita roja cae en la plaza", "actor": "pelota", "accion": "caer", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "una pelota rebota en el campo con viento", "actor": "pelota", "accion": "rebotar", "lugar": "campo", "momento": "viento", "camara": null}
+{"texto": "una pelota flota en el rio", "actor": "pelota", "accion": "flotar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "la pelota bota y bota en el patio", "actor": "pelota", "accion": "rebotar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una pelota cae despacito de noche", "actor": "pelota", "accion": "caer", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "un cohete despega en el desierto", "actor": "cohete", "accion": "despegar", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "el cohete despegando de noche", "actor": "cohete", "accion": "despegar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "un cohete aterriza en la luna", "actor": "cohete", "accion": "aterrizar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "una nave espacial aterriza en marte", "actor": "cohete", "accion": "aterrizar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "cohete girando en el espacio, camara orbitando", "actor": "cohete", "accion": "girar", "lugar": "espacio", "momento": null, "camara": "orbita"}
+{"texto": "un cohete despega al amanecer, visto de lejos", "actor": "cohete", "accion": "despegar", "lugar": null, "momento": "amanecer", "camara": "general"}
+{"texto": "un cohete aterrizando en el campo", "actor": "cohete", "accion": "aterrizar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "kiero un cohete despegando con mucha neblina", "actor": "cohete", "accion": "despegar", "lugar": null, "momento": "niebla", "camara": null}
+{"texto": "el cohete gira lentamente en el cielo nocturno", "actor": "cohete", "accion": "girar", "lugar": "cielo", "momento": "noche", "camara": null}
+{"texto": "un dron vuela sobre la playa", "actor": "dron", "accion": "volar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un dron sobrevuela el estadio de noche", "actor": "dron", "accion": "volar", "lugar": "estadio", "momento": "noche", "camara": null}
+{"texto": "un drone aterriza en el parque", "actor": "dron", "accion": "aterrizar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "el dron despega de la plaza", "actor": "dron", "accion": "despegar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un dron cruza el rio volando", "actor": "dron", "accion": "cruzar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un dron vuela por el espacio", "actor": "dron", "accion": "volar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un dron gira en el aire", "actor": "dron", "accion": "girar", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "un dron llega a la cancha", "actor": "dron", "accion": "llegar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un dron se aleja sobre el campo", "actor": "dron", "accion": "irse", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "dron volando sobre la selva con lluvia, toma desde arriba", "actor": "dron", "accion": "volar", "lugar": "selva", "momento": "lluvia", "camara": "cenital"}
+{"texto": "un dron vuela entre los cerros de huaraz con viento", "actor": "dron", "accion": "volar", "lugar": "montana", "momento": "viento", "camara": null}
+{"texto": "un avion vuela sobre el mar", "actor": "avion", "accion": "volar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "un avión aterriza al atardecer", "actor": "avion", "accion": "aterrizar", "lugar": null, "momento": "atardecer", "camara": null}
+{"texto": "un avion despegando en el desierto", "actor": "avion", "accion": "despegar", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "una avioneta vuela sobre las lineas de nazca", "actor": "avion", "accion": "volar", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "se ve un avion cruzando el cielo con sus lucecitas prendidas de noche", "actor": "avion", "accion": "cruzar", "lugar": "cielo", "momento": "noche", "camara": null}
+{"texto": "avion volando entre las nubes, camara detras", "actor": "avion", "accion": "volar", "lugar": "cielo", "momento": null, "camara": "persecucion"}
+{"texto": "un avion llega al aeropuerto", "actor": "avion", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un avion se va por encima de la selva", "actor": "avion", "accion": "irse", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "un avion vuela sobre los andes con niebla", "actor": "avion", "accion": "volar", "lugar": "montana", "momento": "niebla", "camara": null}
+{"texto": "un avioncito da una vuelta completa", "actor": "avion", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un helicoptero vuela sobre la ciudad", "actor": "helicoptero", "accion": "volar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un helicoptero aterriza en el estadio", "actor": "helicoptero", "accion": "aterrizar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un helicóptero despega del nevado", "actor": "helicoptero", "accion": "despegar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "helicoptero sobrevolando la selva", "actor": "helicoptero", "accion": "volar", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "un helicoptero llega a la playa", "actor": "helicoptero", "accion": "llegar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un helicoptero cruza el mar de noche", "actor": "helicoptero", "accion": "cruzar", "lugar": "mar", "momento": "noche", "camara": null}
+{"texto": "un helicoptero se aleja por los cerros", "actor": "helicoptero", "accion": "irse", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "un helicoptero gira en el aire", "actor": "helicoptero", "accion": "girar", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "el helicóptero aterrizando en el campo con viento, de costado", "actor": "helicoptero", "accion": "aterrizar", "lugar": "campo", "momento": "viento", "camara": "lateral"}
+{"texto": "un globo aerostatico flota sobre el valle", "actor": "globo", "accion": "flotar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un globo vuela sobre el desierto al amanecer", "actor": "globo", "accion": "volar", "lugar": "desierto", "momento": "amanecer", "camara": null}
+{"texto": "un globo de colores planea en el cielo", "actor": "globo", "accion": "planear", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "un globo aerostático aterriza en el campo", "actor": "globo", "accion": "aterrizar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un globo despega en la mañana del campo", "actor": "globo", "accion": "despegar", "lugar": "campo", "momento": "dia", "camara": null}
+{"texto": "un globo cruza el lago", "actor": "globo", "accion": "cruzar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "el globo se aleja sobre las montañas", "actor": "globo", "accion": "irse", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "un globo llega al desierto", "actor": "globo", "accion": "llegar", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "globo aerostático girando lento", "actor": "globo", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un globo flotando sobre la selva, plano general", "actor": "globo", "accion": "flotar", "lugar": "selva", "momento": null, "camara": "general"}
+{"texto": "un carro rojo pasa rapidito x la panamericana norte", "actor": "auto", "accion": "manejar", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "un taxi maneja por la avenida de noche", "actor": "auto", "accion": "manejar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "un auto se estaciona frente a la casa", "actor": "auto", "accion": "estacionar", "lugar": null, "momento": null, "camara": null}
+{"texto": "mi papa cuadra el carro en la esquina", "actor": "auto", "accion": "estacionar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un carro espera el semaforo en rojo", "actor": "auto", "accion": "esperar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un auto cruza la plaza despacio", "actor": "auto", "accion": "cruzar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un auto llega a la playa al atardecer", "actor": "auto", "accion": "llegar", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "el carro se va por la carretera, camara detras", "actor": "auto", "accion": "irse", "lugar": "carretera", "momento": null, "camara": "persecucion"}
+{"texto": "un auto deportivo girando en una vitrina", "actor": "auto", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un auto avanza por el desierto con viento", "actor": "auto", "accion": "manejar", "lugar": "desierto", "momento": "viento", "camara": null}
+{"texto": "una camioneta sube por la sierra con neblina", "actor": "auto", "accion": "manejar", "lugar": "montana", "momento": "niebla", "camara": null}
+{"texto": "un carro maneja por la nieve", "actor": "auto", "accion": "manejar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "un auto parquea en el estadio", "actor": "auto", "accion": "estacionar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "auto rojo manejando por la carretera de noche, vista de arriba", "actor": "auto", "accion": "manejar", "lugar": "carretera", "momento": "noche", "camara": "cenital"}
+{"texto": "una moto pasa por la avenida", "actor": "moto", "accion": "manejar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un motociclista va por las dunas", "actor": "moto", "accion": "manejar", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "una moto lineal se estaciona en la plaza", "actor": "moto", "accion": "estacionar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "una moto cruza la carretera", "actor": "moto", "accion": "cruzar", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "la moto llega al pueblo de noche", "actor": "moto", "accion": "llegar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "una moto se va rapido por la pista", "actor": "moto", "accion": "irse", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "una moto espera en el semaforo con lluvia", "actor": "moto", "accion": "esperar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "moto corriendo por la playa", "actor": "moto", "accion": "manejar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una moto girando, camara de frente", "actor": "moto", "accion": "girar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "un niño maneja bicicleta en el parque", "actor": "bicicleta", "accion": "manejar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una ciclista pedalea por la ciclovia al amanecer", "actor": "bicicleta", "accion": "manejar", "lugar": "calle", "momento": "amanecer", "camara": null}
+{"texto": "una bici estacionada en la plaza", "actor": "bicicleta", "accion": "estacionar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "una bicicleta cruza la calle", "actor": "bicicleta", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un ciclista baja el cerro rapidisimo", "actor": "bicicleta", "accion": "manejar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "un señor llega en bici a la chacra", "actor": "bicicleta", "accion": "llegar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "una bici se aleja por el malecon al atardecer", "actor": "bicicleta", "accion": "irse", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "un chico monta bici en la playa con viento, toma lateral", "actor": "bicicleta", "accion": "manejar", "lugar": "playa", "momento": "viento", "camara": "lateral"}
+{"texto": "una bicicleta espera apoyada en un poste", "actor": "bicicleta", "accion": "esperar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un mototaxi cruza la plaza de armas de tarapoto", "actor": "mototaxi", "accion": "cruzar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un mototaxi avanza por la selva con lluvia", "actor": "mototaxi", "accion": "manejar", "lugar": "selva", "momento": "lluvia", "camara": null}
+{"texto": "el mototaxi espera pasajeros en la esquina", "actor": "mototaxi", "accion": "esperar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un torito llega al paradero", "actor": "mototaxi", "accion": "llegar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un mototaxi se estaciona en el mercado", "actor": "mototaxi", "accion": "estacionar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un mototaxi se va del pueblo al atardecer", "actor": "mototaxi", "accion": "irse", "lugar": null, "momento": "atardecer", "camara": null}
+{"texto": "mototaxi girando", "actor": "mototaxi", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un mototaxi recorre las calles de iquitos de noche", "actor": "mototaxi", "accion": "manejar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "una combi pasa llena por la avenida", "actor": "bus", "accion": "manejar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "el micro llega al paradero y baja la gente", "actor": "bus", "accion": "llegar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un bus interprovincial viaja de noche por la panamericana", "actor": "bus", "accion": "manejar", "lugar": "carretera", "momento": "noche", "camara": null}
+{"texto": "un bus espera en la plaza", "actor": "bus", "accion": "esperar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un omnibus se estaciona en el estadio", "actor": "bus", "accion": "estacionar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "el bus se va de la ciudad al amanecer", "actor": "bus", "accion": "irse", "lugar": "calle", "momento": "amanecer", "camara": null}
+{"texto": "una combi cruza la avenida", "actor": "bus", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un bus sube por los cerros con nieve cayendo", "actor": "bus", "accion": "manejar", "lugar": "montana", "momento": "nevando", "camara": null}
+{"texto": "un bus turistico gira, plano orbital", "actor": "bus", "accion": "girar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "bus escolar llega al colegio", "actor": "bus", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un camion de carga va por la carretera central", "actor": "camion", "accion": "manejar", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "un camión cisterna pasa por el desierto", "actor": "camion", "accion": "manejar", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "un volquete se estaciona en la calle", "actor": "camion", "accion": "estacionar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un camion espera en la carretera de noche", "actor": "camion", "accion": "esperar", "lugar": "carretera", "momento": "noche", "camara": null}
+{"texto": "un camión cruza el puente", "actor": "camion", "accion": "cruzar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un trailer llega a la ciudad al atardecer", "actor": "camion", "accion": "llegar", "lugar": "calle", "momento": "atardecer", "camara": null}
+{"texto": "el camion se va por la selva", "actor": "camion", "accion": "irse", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "un camion cargado de fruta baja de la sierra con lluvia", "actor": "camion", "accion": "manejar", "lugar": "montana", "momento": "lluvia", "camara": null}
+{"texto": "un camioncito gira", "actor": "camion", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un tren pasa por la montaña", "actor": "tren", "accion": "manejar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "el tren a machu picchu avanza por la selva", "actor": "tren", "accion": "manejar", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "un tren cruza el campo al amanecer", "actor": "tren", "accion": "cruzar", "lugar": "campo", "momento": "amanecer", "camara": null}
+{"texto": "el tren llega a la estacion", "actor": "tren", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un tren se aleja por el desierto", "actor": "tren", "accion": "irse", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "el tren espera en la estacion con nieve cayendo", "actor": "tren", "accion": "esperar", "lugar": null, "momento": "nevando", "camara": null}
+{"texto": "un tren pasa entre la neblina por los andes, de costado", "actor": "tren", "accion": "manejar", "lugar": "montana", "momento": "niebla", "camara": "lateral"}
+{"texto": "un trencito girando", "actor": "tren", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un barco navega en el mar", "actor": "barco", "accion": "navegar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "un barco pesquero navega mar adentro al amanecer", "actor": "barco", "accion": "navegar", "lugar": "mar", "momento": "amanecer", "camara": null}
+{"texto": "un velero flota en la bahia", "actor": "barco", "accion": "flotar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "un barco cruza el lago titicaca", "actor": "barco", "accion": "cruzar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un barco llega al puerto al atardecer", "actor": "barco", "accion": "llegar", "lugar": null, "momento": "atardecer", "camara": null}
+{"texto": "el barco se aleja por el rio amazonas", "actor": "barco", "accion": "irse", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un barco navega por el rio con neblina", "actor": "barco", "accion": "navegar", "lugar": "rio", "momento": "niebla", "camara": null}
+{"texto": "un barco flotando de noche en el lago", "actor": "barco", "accion": "flotar", "lugar": "lago", "momento": "noche", "camara": null}
+{"texto": "un buque navega en el oceano con mucho viento, plano general", "actor": "barco", "accion": "navegar", "lugar": "mar", "momento": "viento", "camara": "general"}
+{"texto": "un yate girando en el mar", "actor": "barco", "accion": "girar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "una lancha navega rapido por el lago", "actor": "barco", "accion": "navegar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un señor rema en su canoa por el rio", "actor": "canoa", "accion": "remar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "dos amigos remando en un bote en la laguna", "actor": "canoa", "accion": "remar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "una canoa flota en la cocha", "actor": "canoa", "accion": "flotar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un caballito de totora flota en el mar de huanchaco", "actor": "canoa", "accion": "flotar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "una canoa cruza el rio", "actor": "canoa", "accion": "cruzar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un pescador rema al amanecer en el lago", "actor": "canoa", "accion": "remar", "lugar": "lago", "momento": "amanecer", "camara": null}
+{"texto": "un bote llega a la orilla del lago", "actor": "canoa", "accion": "llegar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "una canoa se va rio abajo", "actor": "canoa", "accion": "irse", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un kayak navega en el rio con lluvia", "actor": "canoa", "accion": "navegar", "lugar": "rio", "momento": "lluvia", "camara": null}
+{"texto": "un peque peque navega por el ucayali", "actor": "canoa", "accion": "navegar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "una balsa a la deriva en el lago", "actor": "canoa", "accion": "flotar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "una canoa girando en el agua", "actor": "canoa", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "remando en canoa en el titicaca al atardecer, desde arriba", "actor": "canoa", "accion": "remar", "lugar": "lago", "momento": "atardecer", "camara": "cenital"}
+{"texto": "perro durmiendo", "actor": "perro", "accion": "dormir", "lugar": null, "momento": null, "camara": null}
+{"texto": "avion despegando", "actor": "avion", "accion": "despegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "gato saltando", "actor": "gato", "accion": "saltar", "lugar": null, "momento": null, "camara": null}
+{"texto": "llama caminando x la puna", "actor": "llama", "accion": "caminar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "niña bailando", "actor": "nino", "accion": "bailar", "lugar": null, "momento": null, "camara": null}
+{"texto": "condor volando", "actor": "condor", "accion": "volar", "lugar": null, "momento": null, "camara": null}
+{"texto": "barco navegando de noche", "actor": "barco", "accion": "navegar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "pelota rebotando", "actor": "pelota", "accion": "rebotar", "lugar": null, "momento": null, "camara": null}
+{"texto": "robot saludando", "actor": "robot", "accion": "saludar", "lugar": null, "momento": null, "camara": null}
+{"texto": "cohete despegando", "actor": "cohete", "accion": "despegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un tren en la nieve avanzando lento", "actor": "tren", "accion": "manejar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "vaca comiendo", "actor": "vaca", "accion": "comer", "lugar": null, "momento": null, "camara": null}
+{"texto": "dron aterrizando", "actor": "dron", "accion": "aterrizar", "lugar": null, "momento": null, "camara": null}
+{"texto": "delfin nadando", "actor": "delfin", "accion": "nadar", "lugar": null, "momento": null, "camara": null}
+{"texto": "señor esperando", "actor": "persona", "accion": "esperar", "lugar": null, "momento": null, "camara": null}
+{"texto": "combi pasando x la av abancay", "actor": "bus", "accion": "manejar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "era de noche y en la plaza del pueblo una señora bailaba marinera mientras todos aplaudian", "actor": "persona", "accion": "bailar", "lugar": "plaza", "momento": "noche", "camara": null}
+{"texto": "al atardecer el cielo se pone naranja y un condor planea solito sobre el cañon", "actor": "condor", "accion": "planear", "lugar": "montana", "momento": "atardecer", "camara": null}
+{"texto": "ayer vi un perrito chusco que cruzaba la avenida con mucho cuidado", "actor": "perro", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "mi gato se sube a la ventana y se queda dormido viendo la lluvia", "actor": "gato", "accion": "dormir", "lugar": null, "momento": "lluvia", "camara": null}
+{"texto": "en la playa de mancora un caballo corre por la orilla mientras el sol se esconde", "actor": "caballo", "accion": "correr", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "la combi llega al paradero llenecita de gente en hora punta", "actor": "bus", "accion": "llegar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "porfa haz un video de un tren llegando a la estacion de noche", "actor": "tren", "accion": "llegar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "quiero q un helicoptero aterrice en la cima de un cerro con neblina", "actor": "helicoptero", "accion": "aterrizar", "lugar": "montana", "momento": "niebla", "camara": null}
+{"texto": "hazme una escena: un globo de colores despegando en el desierto de ica al amanecer", "actor": "globo", "accion": "despegar", "lugar": "desierto", "momento": "amanecer", "camara": null}
+{"texto": "Una canoa con dos pescadores flota tranquila en el lago, todo muy calmado y sin viento", "actor": "canoa", "accion": "flotar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "una niña con su chompa roja camina por la nieve del huascaran y le cae nieve encima", "actor": "nino", "accion": "caminar", "lugar": "nieve", "momento": "nevando", "camara": null}
+{"texto": "el bus sube serpenteando por las curvas del cerro", "actor": "bus", "accion": "manejar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "un auto avanzando despacito en la neblina por la carretera", "actor": "auto", "accion": "manejar", "lugar": "carretera", "momento": "niebla", "camara": null}
+{"texto": "una mototaxi espera en la esquina a que suba la señora", "actor": "mototaxi", "accion": "esperar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un cohete en el espacio girando sobre si mismo, toma de 360", "actor": "cohete", "accion": "girar", "lugar": "espacio", "momento": null, "camara": "orbita"}
+{"texto": "drone volando sobre la plaza de armas de arequipa al atardecer, plano cenital", "actor": "dron", "accion": "volar", "lugar": "plaza", "momento": "atardecer", "camara": "cenital"}
+{"texto": "un perro se baña en el rio", "actor": "perro", "accion": "nadar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un chico se da un chapuzon en el mar", "actor": "persona", "accion": "nadar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "un niño se zambulle en la laguna", "actor": "nino", "accion": "nadar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "q un avion pase x encima de las nubes", "actor": "avion", "accion": "volar", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "una paloma blanca baja a la plaza", "actor": "paloma", "accion": "aterrizar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un gallinazo planea sobre el arenal", "actor": "pajaro", "accion": "planear", "lugar": "desierto", "momento": null, "camara": null}
+{"texto": "un picaflor se posa en una flor de la plaza", "actor": "pajaro", "accion": "aterrizar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un auto antiguo da vueltas en una tornamesa", "actor": "auto", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "muestrame una pelota cayendo en camara lenta", "actor": "pelota", "accion": "caer", "lugar": null, "momento": null, "camara": null}
+{"texto": "un balon rebota en la loza del barrio", "actor": "pelota", "accion": "rebotar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "la pelota se cae del techo con el viento", "actor": "pelota", "accion": "caer", "lugar": null, "momento": "viento", "camara": null}
+{"texto": "un robot camina sobre la arena roja de marte", "actor": "robot", "accion": "caminar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un robot cruza el estadio vacio de noche", "actor": "robot", "accion": "cruzar", "lugar": "estadio", "momento": "noche", "camara": null}
+{"texto": "el robot gira sobre su eje mostrando sus luces", "actor": "robot", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un señor maneja su carro por la carretera central al amanecer", "actor": "auto", "accion": "manejar", "lugar": "carretera", "momento": "amanecer", "camara": null}
+{"texto": "un camionero maneja toda la noche por la panamericana", "actor": "camion", "accion": "manejar", "lugar": "carretera", "momento": "noche", "camara": null}
+{"texto": "una señora estaciona su auto en el estacionamiento del centro comercial", "actor": "auto", "accion": "estacionar", "lugar": null, "momento": null, "camara": null}
+{"texto": "el chofer cuadra la combi en la plaza", "actor": "bus", "accion": "estacionar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "vi una llama con pompones de colores que dormia en la puna", "actor": "llama", "accion": "dormir", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "una alpaca bebe corre detras de su mama en la sierra", "actor": "llama", "accion": "correr", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "caballos corriendo libres por la pampa con el viento", "actor": "caballo", "accion": "correr", "lugar": "campo", "momento": "viento", "camara": null}
+{"texto": "una vaca y su ternero caminan por el campo", "actor": "vaca", "accion": "caminar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un condor gigante aterrizando en la nieve", "actor": "condor", "accion": "aterrizar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "mariposas de colores revoloteando en el jardin botanico", "actor": "mariposa", "accion": "volar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "una mariposa sale volando de la flor", "actor": "mariposa", "accion": "despegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "pececitos nadando en la pecera", "actor": "pez", "accion": "nadar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un pez cruza el riachuelo", "actor": "pez", "accion": "cruzar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "delfines en la bahia de paracas nadando al amanecer", "actor": "delfin", "accion": "nadar", "lugar": "mar", "momento": "amanecer", "camara": null}
+{"texto": "tortuga caminando por la orilla de noche", "actor": "tortuga", "accion": "caminar", "lugar": "playa", "momento": "noche", "camara": null}
+{"texto": "una tortuga cruzando la pista despacito", "actor": "tortuga", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "una tortuga nadando en la laguna con lluvia", "actor": "tortuga", "accion": "nadar", "lugar": "lago", "momento": "lluvia", "camara": null}
+{"texto": "un gato negro saltando de techo en techo en la noche", "actor": "gato", "accion": "saltar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "michi comiendo su comida en la cocina", "actor": "gato", "accion": "comer", "lugar": null, "momento": null, "camara": null}
+{"texto": "un gato se aleja por el jardin", "actor": "gato", "accion": "irse", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "el perro llega a la playa feliz al amanecer", "actor": "perro", "accion": "llegar", "lugar": "playa", "momento": "amanecer", "camara": null}
+{"texto": "perrito con su chompita caminando en la nieve mientras nieva", "actor": "perro", "accion": "caminar", "lugar": "nieve", "momento": "nevando", "camara": null}
+{"texto": "un perro esperando a su dueño en la puerta del mercado bajo la garua", "actor": "perro", "accion": "esperar", "lugar": null, "momento": "lluvia", "camara": null}
+{"texto": "un perro calato durmiendo en la plaza al mediodia", "actor": "perro", "accion": "dormir", "lugar": "plaza", "momento": "dia", "camara": null}
+{"texto": "un señor durmiendo la siesta en su hamaca en la playa", "actor": "persona", "accion": "dormir", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "unos jovenes bailan en la arena de noche alrededor de una fogata", "actor": "persona", "accion": "bailar", "lugar": "playa", "momento": "noche", "camara": null}
+{"texto": "una profesora saluda a sus alumnos en el patio", "actor": "persona", "accion": "saludar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una señora se despide con la mano desde la ventana del bus", "actor": "persona", "accion": "saludar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un joven espera el tren en la estacion con neblina", "actor": "persona", "accion": "esperar", "lugar": null, "momento": "niebla", "camara": null}
+{"texto": "un señor llega caminando a la chacra al amanecer", "actor": "persona", "accion": "llegar", "lugar": "campo", "momento": "amanecer", "camara": null}
+{"texto": "una chica se va del parque corriendo", "actor": "persona", "accion": "irse", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un señor gira para que lo vean de todos lados", "actor": "persona", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "una niña gira con su vestido en la plaza bajo la lluvia", "actor": "nino", "accion": "girar", "lugar": "plaza", "momento": "lluvia", "camara": null}
+{"texto": "niños saltando soga en la canchita al atardecer", "actor": "nino", "accion": "saltar", "lugar": "estadio", "momento": "atardecer", "camara": null}
+{"texto": "un niño come una tuna en el cerro", "actor": "nino", "accion": "comer", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "una señora come mango en la plaza", "actor": "persona", "accion": "comer", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un perro come un hueso en la arena", "actor": "perro", "accion": "comer", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una vaca rumia echada en el potrero al atardecer", "actor": "vaca", "accion": "comer", "lugar": "campo", "momento": "atardecer", "camara": null}
+{"texto": "un potrillo salta feliz en la pradera", "actor": "caballo", "accion": "saltar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un caballo se va galopando hacia el horizonte", "actor": "caballo", "accion": "irse", "lugar": null, "momento": null, "camara": null}
+{"texto": "una llama llega al pueblo con su carga", "actor": "llama", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "haz una escena con un carro que se estaciona en la playa al atardecer", "actor": "auto", "accion": "estacionar", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "una moto estacionada en la vereda bajo la lluvia", "actor": "moto", "accion": "estacionar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "un bus parado en la carretera esperando", "actor": "bus", "accion": "esperar", "lugar": "carretera", "momento": null, "camara": null}
+{"texto": "un camion detenido en la berma con neblina", "actor": "camion", "accion": "esperar", "lugar": "carretera", "momento": "niebla", "camara": null}
+{"texto": "el tren esta detenido en medio del campo", "actor": "tren", "accion": "esperar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "una bici quieta apoyada en la pared del parque", "actor": "bicicleta", "accion": "esperar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "el barco llega al muelle de chimbote", "actor": "barco", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "el yate se aleja mar adentro al atardecer", "actor": "barco", "accion": "irse", "lugar": "mar", "momento": "atardecer", "camara": null}
+{"texto": "una canoa llega a la orilla del rio al atardecer", "actor": "canoa", "accion": "llegar", "lugar": "rio", "momento": "atardecer", "camara": null}
+{"texto": "un bote se va hacia el centro del lago", "actor": "canoa", "accion": "irse", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un avion aterriza en la pista de noche", "actor": "avion", "accion": "aterrizar", "lugar": null, "momento": "noche", "camara": null}
+{"texto": "un avion llega a lima", "actor": "avion", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un helicoptero llega al estadio", "actor": "helicoptero", "accion": "llegar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "el dron se va volando sobre la playa", "actor": "dron", "accion": "irse", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un globo llega volando a la plaza", "actor": "globo", "accion": "llegar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un globo se va con el viento", "actor": "globo", "accion": "irse", "lugar": null, "momento": "viento", "camara": null}
+{"texto": "nave espacial aterrizando en un planeta", "actor": "cohete", "accion": "aterrizar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un cohete despegando cerca de la playa", "actor": "cohete", "accion": "despegar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un cohete gira lentamente, camara de lado", "actor": "cohete", "accion": "girar", "lugar": null, "momento": null, "camara": "lateral"}
+{"texto": "tren cruzando el puente", "actor": "tren", "accion": "cruzar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un tren lleno de turistas avanza por el valle", "actor": "tren", "accion": "manejar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "un bus se va de la plaza de noche", "actor": "bus", "accion": "irse", "lugar": "plaza", "momento": "noche", "camara": null}
+{"texto": "un camion se estaciona en la chacra", "actor": "camion", "accion": "estacionar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "una bicicleta se estaciona en la playa", "actor": "bicicleta", "accion": "estacionar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un mototaxi llega a la playa", "actor": "mototaxi", "accion": "llegar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un auto se va del estacionamiento", "actor": "auto", "accion": "irse", "lugar": null, "momento": null, "camara": null}
+{"texto": "un carro cruza el desierto de noche", "actor": "auto", "accion": "cruzar", "lugar": "desierto", "momento": "noche", "camara": null}
+{"texto": "una moto cruza la plaza con neblina", "actor": "moto", "accion": "cruzar", "lugar": "plaza", "momento": "niebla", "camara": null}
+{"texto": "moto lineal manejando en la nieve", "actor": "moto", "accion": "manejar", "lugar": "nieve", "momento": null, "camara": null}
+{"texto": "un bus avanza por la selva con lluvia, desde atras", "actor": "bus", "accion": "manejar", "lugar": "selva", "momento": "lluvia", "camara": "persecucion"}
+{"texto": "una combi gira", "actor": "bus", "accion": "girar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un camion gira en la plaza", "actor": "camion", "accion": "girar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "un barco gira en el lago", "actor": "barco", "accion": "girar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un perro corre por la playa visto desde arriba", "actor": "perro", "accion": "correr", "lugar": "playa", "momento": null, "camara": "cenital"}
+{"texto": "una llama caminando, camara de frente", "actor": "llama", "accion": "caminar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "un auto pasando de costado por la carretera", "actor": "auto", "accion": "manejar", "lugar": "carretera", "momento": null, "camara": "lateral"}
+{"texto": "un niño corre en el parque y la camara lo sigue", "actor": "nino", "accion": "correr", "lugar": "parque", "momento": null, "camara": "persecucion"}
+{"texto": "el tren se ve a lo lejos cruzando el campo", "actor": "tren", "accion": "cruzar", "lugar": "campo", "momento": null, "camara": "general"}
+{"texto": "la camara da vueltas alrededor del robot que baila", "actor": "robot", "accion": "bailar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "desde arriba se ve un bus que cruza la plaza", "actor": "bus", "accion": "cruzar", "lugar": "plaza", "momento": null, "camara": "cenital"}
+{"texto": "de frente viene un caballo galopando por la playa", "actor": "caballo", "accion": "correr", "lugar": "playa", "momento": null, "camara": "frente"}
+{"texto": "un avion visto de perfil volando sobre el mar", "actor": "avion", "accion": "volar", "lugar": "mar", "momento": null, "camara": "lateral"}
+{"texto": "a lo lejos un barco navega en el mar al atardecer", "actor": "barco", "accion": "navegar", "lugar": "mar", "momento": "atardecer", "camara": "general"}
+{"texto": "sigue con la camara a la moto que va por la carretera", "actor": "moto", "accion": "manejar", "lugar": "carretera", "momento": null, "camara": "persecucion"}
+{"texto": "toma cenital de una canoa remando en el rio", "actor": "canoa", "accion": "remar", "lugar": "rio", "momento": null, "camara": "cenital"}
+{"texto": "plano general de unas vacas pastando en la sierra", "actor": "vaca", "accion": "comer", "lugar": "montana", "momento": null, "camara": "general"}
+{"texto": "un condor volando y la camara girando alrededor de el", "actor": "condor", "accion": "volar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "vista frontal de un gato que espera sentado", "actor": "gato", "accion": "esperar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "un ciclista pedaleando por el parque, toma de lado", "actor": "bicicleta", "accion": "manejar", "lugar": "parque", "momento": null, "camara": "lateral"}
+{"texto": "una pelota rebotando vista desde arriba en la cancha", "actor": "pelota", "accion": "rebotar", "lugar": "estadio", "momento": null, "camara": "cenital"}
+{"texto": "persiguiendo con la camara a un perro que corre en la nieve", "actor": "perro", "accion": "correr", "lugar": "nieve", "momento": null, "camara": "persecucion"}
+{"texto": "un globo flotando en el cielo, de lejos", "actor": "globo", "accion": "flotar", "lugar": "cielo", "momento": null, "camara": "general"}
+{"texto": "un delfin nadando de frente a la camara", "actor": "delfin", "accion": "nadar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "una alpaca parada en la puna con la camara orbitando alrededor", "actor": "llama", "accion": "esperar", "lugar": "montana", "momento": null, "camara": "orbita"}
+{"texto": "un helicoptero visto de costado sobrevolando la ciudad", "actor": "helicoptero", "accion": "volar", "lugar": "calle", "momento": null, "camara": "lateral"}
+{"texto": "de lado: una señora caminando por la avenida", "actor": "persona", "accion": "caminar", "lugar": "calle", "momento": null, "camara": "lateral"}
+{"texto": "un mototaxi pasando por la calle, vista cenital", "actor": "mototaxi", "accion": "manejar", "lugar": "calle", "momento": null, "camara": "cenital"}
+{"texto": "siguiendo al bus por la carretera de noche", "actor": "bus", "accion": "manejar", "lugar": "carretera", "momento": "noche", "camara": "persecucion"}
+{"texto": "plano abierto de un tren cruzando el desierto", "actor": "tren", "accion": "cruzar", "lugar": "desierto", "momento": null, "camara": "general"}
+{"texto": "toma frontal de un niño saludando", "actor": "nino", "accion": "saludar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "una tortuga nadando y la camara la rodea", "actor": "tortuga", "accion": "nadar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "un pez nadando visto desde arriba en el estanque", "actor": "pez", "accion": "nadar", "lugar": "lago", "momento": null, "camara": "cenital"}
+{"texto": "un camion pasando por la carretera, visto de lado", "actor": "camion", "accion": "manejar", "lugar": "carretera", "momento": null, "camara": "lateral"}
+{"texto": "una mariposa vista de frente aterrizando en una flor", "actor": "mariposa", "accion": "aterrizar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "un cohete despegando y la camara detras siguiendolo", "actor": "cohete", "accion": "despegar", "lugar": null, "momento": null, "camara": "persecucion"}
+{"texto": "una pareja bailando, camara alrededor dando vueltas", "actor": "persona", "accion": "bailar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "un globo aterrizando en el campo, camara desde arriba", "actor": "globo", "accion": "aterrizar", "lugar": "campo", "momento": null, "camara": "cenital"}
+{"texto": "barco cruzando de lado a lado", "actor": "barco", "accion": "cruzar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un caballo cruza de un lado a otro el potrero", "actor": "caballo", "accion": "cruzar", "lugar": "campo", "momento": null, "camara": null}
+{"texto": "visto a lo lejos, un condor planea sobre la puna", "actor": "condor", "accion": "planear", "lugar": "montana", "momento": null, "camara": "general"}
+{"texto": "una vaca vista de costado comiendo pasto", "actor": "vaca", "accion": "comer", "lugar": null, "momento": null, "camara": "lateral"}
+{"texto": "siguiendo a un perro que se va por el malecon", "actor": "perro", "accion": "irse", "lugar": "playa", "momento": null, "camara": "persecucion"}
+{"texto": "un auto girando en una plataforma con la camara alrededor", "actor": "auto", "accion": "girar", "lugar": null, "momento": null, "camara": "orbita"}
+{"texto": "toma de lejos de una canoa flotando en el lago al amanecer", "actor": "canoa", "accion": "flotar", "lugar": "lago", "momento": "amanecer", "camara": "general"}
+{"texto": "un pajarito volando de frente hacia la camara", "actor": "pajaro", "accion": "volar", "lugar": null, "momento": null, "camara": "frente"}
+{"texto": "vista de perfil de un tren pasando por la sierra", "actor": "tren", "accion": "manejar", "lugar": "montana", "momento": null, "camara": "lateral"}
+{"texto": "un perro corre en la playa con un ventarron fuerte", "actor": "perro", "accion": "correr", "lugar": "playa", "momento": "viento", "camara": null}
+{"texto": "llamas caminando contra el viento en el abra", "actor": "llama", "accion": "caminar", "lugar": "montana", "momento": "viento", "camara": null}
+{"texto": "un barco navega con viento fuerte y olas grandes en el mar", "actor": "barco", "accion": "navegar", "lugar": "mar", "momento": "viento", "camara": null}
+{"texto": "el globo planea con brisa sobre el valle", "actor": "globo", "accion": "planear", "lugar": "campo", "momento": "viento", "camara": null}
+{"texto": "una mariposa vuela con el viento en el parque", "actor": "mariposa", "accion": "volar", "lugar": "parque", "momento": "viento", "camara": null}
+{"texto": "un dron despega con mucho viento en la playa", "actor": "dron", "accion": "despegar", "lugar": "playa", "momento": "viento", "camara": null}
+{"texto": "la combi espera en el paradero con un vientazo", "actor": "bus", "accion": "esperar", "lugar": "calle", "momento": "viento", "camara": null}
+{"texto": "nieva y un niño saluda desde la cima del cerro", "actor": "nino", "accion": "saludar", "lugar": "montana", "momento": "nevando", "camara": null}
+{"texto": "cae nieve sobre la plaza y un señor cruza despacio", "actor": "persona", "accion": "cruzar", "lugar": "plaza", "momento": "nevando", "camara": null}
+{"texto": "un tren avanza por la cordillera mientras cae nieve", "actor": "tren", "accion": "manejar", "lugar": "montana", "momento": "nevando", "camara": null}
+{"texto": "una alpaca duerme mientras nieva en el campo", "actor": "llama", "accion": "dormir", "lugar": "campo", "momento": "nevando", "camara": null}
+{"texto": "un perro salta feliz en plena nevada", "actor": "perro", "accion": "saltar", "lugar": null, "momento": "nevando", "camara": null}
+{"texto": "un camion baja del nevado bajo una nevada", "actor": "camion", "accion": "manejar", "lugar": "nieve", "momento": "nevando", "camara": null}
+{"texto": "el condor planea sobre los nevados mientras nieva", "actor": "condor", "accion": "planear", "lugar": "nieve", "momento": "nevando", "camara": null}
+{"texto": "un auto estacionado en la calle mientras cae nieve", "actor": "auto", "accion": "estacionar", "lugar": "calle", "momento": "nevando", "camara": null}
+{"texto": "una pelota cae en la nieve mientras nieva", "actor": "pelota", "accion": "caer", "lugar": "nieve", "momento": "nevando", "camara": null}
+{"texto": "neblina espesa en la carretera y un bus pasa lento", "actor": "bus", "accion": "manejar", "lugar": "carretera", "momento": "niebla", "camara": null}
+{"texto": "un barco aparece entre la neblina en el rio", "actor": "barco", "accion": "llegar", "lugar": "rio", "momento": "niebla", "camara": null}
+{"texto": "una señora camina en la neblina de la mañana por el malecon", "actor": "persona", "accion": "caminar", "lugar": "playa", "momento": "niebla", "camara": null}
+{"texto": "caballo esperando en la niebla", "actor": "caballo", "accion": "esperar", "lugar": null, "momento": "niebla", "camara": null}
+{"texto": "un avion aterriza con neblina en el desierto", "actor": "avion", "accion": "aterrizar", "lugar": "desierto", "momento": "niebla", "camara": null}
+{"texto": "un gato cruza el parque entre la bruma", "actor": "gato", "accion": "cruzar", "lugar": "parque", "momento": "niebla", "camara": null}
+{"texto": "el sol esta saliendo y un pescador rema en su bote en el mar", "actor": "canoa", "accion": "remar", "lugar": "mar", "momento": "amanecer", "camara": null}
+{"texto": "amanece en la selva y un loro despega de un arbol", "actor": "pajaro", "accion": "despegar", "lugar": "selva", "momento": "amanecer", "camara": null}
+{"texto": "al alba una vaca camina por el campo", "actor": "vaca", "accion": "caminar", "lugar": "campo", "momento": "amanecer", "camara": null}
+{"texto": "un dron vuela al amanecer sobre el lago", "actor": "dron", "accion": "volar", "lugar": "lago", "momento": "amanecer", "camara": null}
+{"texto": "bien temprano un señor trota en el malecon", "actor": "persona", "accion": "correr", "lugar": "playa", "momento": "amanecer", "camara": null}
+{"texto": "con las primeras luces del dia un tren sale de la estacion", "actor": "tren", "accion": "irse", "lugar": null, "momento": "amanecer", "camara": null}
+{"texto": "atardeser en la playa con un perro corriendo", "actor": "perro", "accion": "correr", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "un bus llegando a la plaza cuando se esconde el sol", "actor": "bus", "accion": "llegar", "lugar": "plaza", "momento": "atardecer", "camara": null}
+{"texto": "una canoa navegando en el amazonas con el cielo anaranjado del atardecer", "actor": "canoa", "accion": "navegar", "lugar": "rio", "momento": "atardecer", "camara": null}
+{"texto": "un niño camina por la chacra en el sunset", "actor": "nino", "accion": "caminar", "lugar": "campo", "momento": "atardecer", "camara": null}
+{"texto": "una señora espera en la plaza a la caida del sol", "actor": "persona", "accion": "esperar", "lugar": "plaza", "momento": "atardecer", "camara": null}
+{"texto": "un avion cruza el cielo al atardecer, plano general", "actor": "avion", "accion": "cruzar", "lugar": "cielo", "momento": "atardecer", "camara": "general"}
+{"texto": "en la noche un robot camina solito por la calle", "actor": "robot", "accion": "caminar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "de noche un gato duerme en la plaza", "actor": "gato", "accion": "dormir", "lugar": "plaza", "momento": "noche", "camara": null}
+{"texto": "bajo la luna un caballo camina en el desierto", "actor": "caballo", "accion": "caminar", "lugar": "desierto", "momento": "noche", "camara": null}
+{"texto": "una lancha cruza el lago de noche", "actor": "barco", "accion": "cruzar", "lugar": "lago", "momento": "noche", "camara": null}
+{"texto": "un dron con luces vuela sobre el estadio en la noche", "actor": "dron", "accion": "volar", "lugar": "estadio", "momento": "noche", "camara": null}
+{"texto": "pelota rebotando en la pista de noche", "actor": "pelota", "accion": "rebotar", "lugar": "calle", "momento": "noche", "camara": null}
+{"texto": "bajo la lluvia una niña salta en los charcos del parque", "actor": "nino", "accion": "saltar", "lugar": "parque", "momento": "lluvia", "camara": null}
+{"texto": "un auto pasa por la avenida mojada mientras llueve", "actor": "auto", "accion": "manejar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "una vaca esperando bajo un aguacero en el campo", "actor": "vaca", "accion": "esperar", "lugar": "campo", "momento": "lluvia", "camara": null}
+{"texto": "un caballo corre en la lluvia por la playa", "actor": "caballo", "accion": "correr", "lugar": "playa", "momento": "lluvia", "camara": null}
+{"texto": "un barco flota en el mar con lluvia", "actor": "barco", "accion": "flotar", "lugar": "mar", "momento": "lluvia", "camara": null}
+{"texto": "mientras garua un señor camina por el jiron", "actor": "persona", "accion": "caminar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "con yuvia un perro espera en la puerta", "actor": "perro", "accion": "esperar", "lugar": null, "momento": "lluvia", "camara": null}
+{"texto": "un helicoptero vuela sobre la selva en un dia lluvioso", "actor": "helicoptero", "accion": "volar", "lugar": "selva", "momento": "lluvia", "camara": null}
+{"texto": "de dia un condor vuela sobre la cordillera", "actor": "condor", "accion": "volar", "lugar": "montana", "momento": "dia", "camara": null}
+{"texto": "a pleno sol una llama come en el campo", "actor": "llama", "accion": "comer", "lugar": "campo", "momento": "dia", "camara": null}
+{"texto": "justo al mediodia llego el bus de los hinchas al estadio", "actor": "bus", "accion": "llegar", "lugar": "estadio", "momento": "dia", "camara": null}
+{"texto": "en una mañana soleada un niño anda en bici por el parque", "actor": "bicicleta", "accion": "manejar", "lugar": "parque", "momento": "dia", "camara": null}
+{"texto": "con sol un barco navega en el lago titicaca", "actor": "barco", "accion": "navegar", "lugar": "lago", "momento": "dia", "camara": null}
+{"texto": "en la tarde una señora pasea por la plaza", "actor": "persona", "accion": "caminar", "lugar": "plaza", "momento": "dia", "camara": null}
+{"texto": "no quiero lluvia, solo un perrito corriendo en el parque de dia", "actor": "perro", "accion": "correr", "lugar": "parque", "momento": "dia", "camara": null}
+{"texto": "un video bonito de una mariposa en la selva volando de flor en flor", "actor": "mariposa", "accion": "volar", "lugar": "selva", "momento": null, "camara": null}
+{"texto": "mi abuelito, que ya esta mayorcito, camina todas las mañanas por el parque del barrio con su baston", "actor": "persona", "accion": "caminar", "lugar": "parque", "momento": "dia", "camara": null}
+{"texto": "imaginate un condor enorme que despega desde un cerro nevado al amanecer y se pierde entre las nubes", "actor": "condor", "accion": "despegar", "lugar": "nieve", "momento": "amanecer", "camara": null}
+{"texto": "quiero ver como un camion cargado de papas baja lento por la carretera central en una noche oscura", "actor": "camion", "accion": "manejar", "lugar": "carretera", "momento": "noche", "camara": null}
+{"texto": "el tren de la sierra pasa por el puente y sigue por los cerros", "actor": "tren", "accion": "manejar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "un bote pequeñito flota en el lago y alrededor todo es silencio", "actor": "canoa", "accion": "flotar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "Un auto rojo, un poco viejito, se estaciona frente a la bodega de la esquina", "actor": "auto", "accion": "estacionar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "dos llamas y una alpaca caminan juntas por la puna", "actor": "llama", "accion": "caminar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "una pelota de playa se va flotando mar adentro", "actor": "pelota", "accion": "flotar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "la pelota rueda y cruza toda la pista", "actor": "pelota", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "el barco llega al puerto de paita", "actor": "barco", "accion": "llegar", "lugar": null, "momento": null, "camara": null}
+{"texto": "unos jovenes caminan por el camino inca rumbo a machu picchu", "actor": "persona", "accion": "caminar", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "una pareja de turistas rema en kayak por el rio urubamba", "actor": "canoa", "accion": "remar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un pescador remando en su botecito al amanecer en el titicaca", "actor": "canoa", "accion": "remar", "lugar": "lago", "momento": "amanecer", "camara": null}
+{"texto": "rema rema la canoa por la cocha con neblina", "actor": "canoa", "accion": "remar", "lugar": "lago", "momento": "niebla", "camara": null}
+{"texto": "un señor mayor rema despacito en su bote de madera por el lago, visto de lado", "actor": "canoa", "accion": "remar", "lugar": "lago", "momento": null, "camara": "lateral"}
+{"texto": "q unos chicos remen en una balsa por el rio", "actor": "canoa", "accion": "remar", "lugar": "rio", "momento": null, "camara": null}
+{"texto": "un pescador de huanchaco rema en su caballito de totora mar adentro", "actor": "canoa", "accion": "remar", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "la canoa avanza a punta de remo por un rio de la amazonia en la noche", "actor": "canoa", "accion": "remar", "lugar": "rio", "momento": "noche", "camara": null}
+{"texto": "una señora remando su canoa con lluvia, camara siguiendola", "actor": "canoa", "accion": "remar", "lugar": null, "momento": "lluvia", "camara": "persecucion"}
+{"texto": "dos jovenes reman con fuerza en el mar contra el viento", "actor": "canoa", "accion": "remar", "lugar": "mar", "momento": "viento", "camara": null}
+{"texto": "remando en bote en la laguna de dia", "actor": "canoa", "accion": "remar", "lugar": "lago", "momento": "dia", "camara": null}
+{"texto": "una hoja... no, una pelota cae lentito desde el segundo piso", "actor": "pelota", "accion": "caer", "lugar": null, "momento": null, "camara": null}
+{"texto": "la pelotita cayo en el pasto del estadio", "actor": "pelota", "accion": "caer", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "un balon que cae desde el cielo en camara lenta en la playa", "actor": "pelota", "accion": "caer", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "una pelota cae en la arena mientras se oculta el sol", "actor": "pelota", "accion": "caer", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "pelota de futbol cayendo en la cancha, vista de frente", "actor": "pelota", "accion": "caer", "lugar": "estadio", "momento": null, "camara": "frente"}
+{"texto": "una pelota se cae de la mesa", "actor": "pelota", "accion": "caer", "lugar": null, "momento": null, "camara": null}
+{"texto": "la pelota rebota contra la pared en la calle", "actor": "pelota", "accion": "rebotar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "un balon rebota y rebota en la plaza", "actor": "pelota", "accion": "rebotar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "pelotita de colores rebotando en el parque al amanecer", "actor": "pelota", "accion": "rebotar", "lugar": "parque", "momento": "amanecer", "camara": null}
+{"texto": "la pelota pica en el gras de la cancha con lluvia", "actor": "pelota", "accion": "rebotar", "lugar": "estadio", "momento": "lluvia", "camara": null}
+{"texto": "un niño saluda a su abuela desde la ventana", "actor": "nino", "accion": "saludar", "lugar": null, "momento": null, "camara": null}
+{"texto": "un robot levanta el brazo y saluda en la plaza", "actor": "robot", "accion": "saludar", "lugar": "plaza", "momento": null, "camara": null}
+{"texto": "la señora de la tienda saluda a todos en la mañana", "actor": "persona", "accion": "saludar", "lugar": null, "momento": "dia", "camara": null}
+{"texto": "un joven hace adios desde la playa al atardecer", "actor": "persona", "accion": "saludar", "lugar": "playa", "momento": "atardecer", "camara": null}
+{"texto": "un niño saludando a la camara en la nieve mientras nieva", "actor": "nino", "accion": "saludar", "lugar": "nieve", "momento": "nevando", "camara": null}
+{"texto": "un robot saluda en el espacio con la tierra de fondo", "actor": "robot", "accion": "saludar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un campesino saluda alegre en la chacra, toma de frente", "actor": "persona", "accion": "saludar", "lugar": "campo", "momento": null, "camara": "frente"}
+{"texto": "una niña saluda con las dos manos en el parque", "actor": "nino", "accion": "saludar", "lugar": "parque", "momento": null, "camara": null}
+{"texto": "un condor planea en circulos sobre el valle del colca", "actor": "condor", "accion": "planear", "lugar": "montana", "momento": null, "camara": null}
+{"texto": "una gaviota planea quieta sobre las olas", "actor": "pajaro", "accion": "planear", "lugar": "mar", "momento": null, "camara": null}
+{"texto": "el globo planea suavecito sobre el desierto al atardecer", "actor": "globo", "accion": "planear", "lugar": "desierto", "momento": "atardecer", "camara": null}
+{"texto": "un pajaro planeando alto en el cielo, plano general", "actor": "pajaro", "accion": "planear", "lugar": "cielo", "momento": null, "camara": "general"}
+{"texto": "el cóndor se deja llevar por el viento sobre la cordillera", "actor": "condor", "accion": "planear", "lugar": "montana", "momento": "viento", "camara": null}
+{"texto": "un gallinazo dando vueltas sobre la playa", "actor": "pajaro", "accion": "planear", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un barco navega lento por el rio de noche", "actor": "barco", "accion": "navegar", "lugar": "rio", "momento": "noche", "camara": null}
+{"texto": "un velero navegando en la bahia con viento", "actor": "barco", "accion": "navegar", "lugar": "mar", "momento": "viento", "camara": null}
+{"texto": "un barco de turistas recorre el lago titicaca al amanecer", "actor": "barco", "accion": "navegar", "lugar": "lago", "momento": "amanecer", "camara": null}
+{"texto": "una lancha navega por el amazonas, camara siguiendola", "actor": "barco", "accion": "navegar", "lugar": "rio", "momento": null, "camara": "persecucion"}
+{"texto": "un barquito de papel navegando en el estanque", "actor": "barco", "accion": "navegar", "lugar": "lago", "momento": null, "camara": null}
+{"texto": "un barco navegando en el mar mientras nieva... no, mejor con niebla", "actor": "barco", "accion": "navegar", "lugar": "mar", "momento": "niebla", "camara": null}
+{"texto": "una señora bailando valsecito en la plaza al atardecer", "actor": "persona", "accion": "bailar", "lugar": "plaza", "momento": "atardecer", "camara": null}
+{"texto": "un niño baila en la playa con el sol en lo alto", "actor": "nino", "accion": "bailar", "lugar": "playa", "momento": "dia", "camara": null}
+{"texto": "unos jovenes bailan festejo en la calle de noche, camara alrededor", "actor": "persona", "accion": "bailar", "lugar": "calle", "momento": "noche", "camara": "orbita"}
+{"texto": "un robot bailando en la luna", "actor": "robot", "accion": "bailar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "bailarines de huaylas zapateando en el coliseo", "actor": "persona", "accion": "bailar", "lugar": "estadio", "momento": null, "camara": null}
+{"texto": "mi abuelo baila huayno en la chacra con viento", "actor": "persona", "accion": "bailar", "lugar": "campo", "momento": "viento", "camara": null}
+{"texto": "un globo aerostatico flota quieto en el cielo al amanecer", "actor": "globo", "accion": "flotar", "lugar": "cielo", "momento": "amanecer", "camara": null}
+{"texto": "un bote flota en el rio con lluvia", "actor": "canoa", "accion": "flotar", "lugar": "rio", "momento": "lluvia", "camara": null}
+{"texto": "un barquito flota en la laguna, camara de frente", "actor": "barco", "accion": "flotar", "lugar": "lago", "momento": null, "camara": "frente"}
+{"texto": "un globo flota sobre los cerros con niebla", "actor": "globo", "accion": "flotar", "lugar": "montana", "momento": "niebla", "camara": null}
+{"texto": "un carro se estaciona en la plaza de noche", "actor": "auto", "accion": "estacionar", "lugar": "plaza", "momento": "noche", "camara": null}
+{"texto": "el mototaxi se cuadra en la esquina con lluvia", "actor": "mototaxi", "accion": "estacionar", "lugar": "calle", "momento": "lluvia", "camara": null}
+{"texto": "el bus se estaciona en la carretera, de lejos", "actor": "bus", "accion": "estacionar", "lugar": "carretera", "momento": null, "camara": "general"}
+{"texto": "un señor parquea su moto en la playa", "actor": "moto", "accion": "estacionar", "lugar": "playa", "momento": null, "camara": null}
+{"texto": "un avion despega del aeropuerto con mucha lluvia", "actor": "avion", "accion": "despegar", "lugar": null, "momento": "lluvia", "camara": null}
+{"texto": "el helicoptero despega de la plaza, camara orbitando", "actor": "helicoptero", "accion": "despegar", "lugar": "plaza", "momento": null, "camara": "orbita"}
+{"texto": "un dron despega de la luna", "actor": "dron", "accion": "despegar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un dron flotando... no, girando quieto en el espacio", "actor": "dron", "accion": "girar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un cohete aterriza suavecito en la luna con la tierra de fondo", "actor": "cohete", "accion": "aterrizar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un robot espera parado en la luna mirando hacia la tierra", "actor": "robot", "accion": "esperar", "lugar": "espacio", "momento": null, "camara": null}
+{"texto": "un dron vuela en el cielo despejado de dia", "actor": "dron", "accion": "volar", "lugar": "cielo", "momento": "dia", "camara": null}
+{"texto": "un helicoptero cruza el cielo con nubes grises", "actor": "helicoptero", "accion": "cruzar", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "un globo despega... no, un globo vuela alto entre las nubes", "actor": "globo", "accion": "volar", "lugar": "cielo", "momento": null, "camara": null}
+{"texto": "pajaros volando por el cielo cuando amanece", "actor": "pajaro", "accion": "volar", "lugar": "cielo", "momento": "amanecer", "camara": null}
+{"texto": "un pez nada en el mar a plena luz del dia", "actor": "pez", "accion": "nadar", "lugar": "mar", "momento": "dia", "camara": null}
+{"texto": "un delfin nada en el rio amazonas al atardecer", "actor": "delfin", "accion": "nadar", "lugar": "rio", "momento": "atardecer", "camara": null}
+{"texto": "un delfin cruzando las olas, camara de lado", "actor": "delfin", "accion": "cruzar", "lugar": "mar", "momento": null, "camara": "lateral"}
+{"texto": "una tortuga nadando en el mar de dia, camara siguiendola", "actor": "tortuga", "accion": "nadar", "lugar": "mar", "momento": "dia", "camara": "persecucion"}
+{"texto": "un mototaxi pasando por la carretera con sol", "actor": "mototaxi", "accion": "manejar", "lugar": "carretera", "momento": "dia", "camara": null}
+{"texto": "un mototaxi cruza la pista en la selva", "actor": "mototaxi", "accion": "cruzar", "lugar": "calle", "momento": null, "camara": null}
+{"texto": "el mototaxi se va por el barrio, camara siguiendolo", "actor": "mototaxi", "accion": "irse", "lugar": "calle", "momento": null, "camara": "persecucion"}
+{"texto": "una llama camina por la nieve mientras nieva, de frente", "actor": "llama", "accion": "caminar", "lugar": "nieve", "momento": "nevando", "camara": "frente"}
+{"texto": "un auto maneja por la sierra mientras nieva", "actor": "auto", "accion": "manejar", "lugar": "montana", "momento": "nevando", "camara": null}
+{"texto": "un perro duerme en la arena de la playa con un solazo", "actor": "perro", "accion": "dormir", "lugar": "playa", "momento": "dia", "camara": null}
+{"texto": "un gato espera en el parque al mediodia", "actor": "gato", "accion": "esperar", "lugar": "parque", "momento": "dia", "camara": null}

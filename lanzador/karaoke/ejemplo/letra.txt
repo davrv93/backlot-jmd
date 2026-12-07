@@ -1,0 +1,10 @@
+# Ejemplo libre: música instrumental propia (Lyria) y letra original. Una línea por verso: m:ss texto
+# Una línea con solo el tiempo deja la pantalla sin letra desde ahí.
+0:02.5 Bajo el mar todo brilla
+0:06.5 Nadan peces de colores
+0:10.5 Las tortugas van despacio
+0:14.5 Y las olas cantan juntas
+0:18.5 Cada gota tiene vida
+0:22.5 Es el mar que nos abraza
+0:26.5 Gracias por el agua
+0:29.5

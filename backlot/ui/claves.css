@@ -1,0 +1,85 @@
+/* Claves y guía: una columna de lectura sobre los tokens del estudio (studio.css). */
+.claves-pagina { margin: 0; min-height: 100dvh; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.claves-barra { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 20px; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--studio-glass); backdrop-filter: blur(14px); z-index: 5; }
+.claves-volver { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border: 1px solid var(--border); border-radius: 10px; color: var(--text-2); }
+.claves-volver:hover { color: var(--text); border-color: var(--text-3); }
+.claves-barra h1 { flex: none; margin: 0; font: 600 18px/1.2 var(--sans); letter-spacing: -0.01em; text-transform: none; color: var(--text); }
+.claves-barra p { margin: 0; color: var(--text-2); font-size: 14px; min-width: 0; }
+.claves-cuerpo { max-width: 920px; margin: 0 auto; padding: 36px 20px 80px; display: grid; gap: 52px; }
+.claves-cuerpo h2 { margin: 0 0 8px; font: 600 24px/1.2 var(--sans); letter-spacing: -0.03em; text-transform: none; color: var(--text); }
+.claves-cuerpo section > p { margin: 0 0 18px; color: var(--text-2); max-width: 68ch; }
+.claves-cuerpo a:not(.claves-boton) { color: var(--blue); text-underline-offset: 3px; }
+
+.caminos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.camino { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 22px; background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--studio-radius); }
+.camino h3 { margin: 0; font: 600 17px/1.25 var(--sans); letter-spacing: -0.02em; color: var(--text); }
+.camino p { margin: 0 0 6px; color: var(--text-2); font-size: 14px; flex: 1; }
+.camino-clave, .forma-estado { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; border-radius: 99px; font-size: 12px; font-weight: 600; background: var(--surface-3); color: var(--text-2); white-space: nowrap; }
+.camino-clave::before, .forma-estado::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--text-3); }
+.camino-clave.libre, .camino-clave.puesta, .forma-estado.puesta { background: var(--green-dim); color: var(--green); }
+.camino-clave.libre::before, .camino-clave.puesta::before, .forma-estado.puesta::before { background: var(--green); }
+
+.claves-boton { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border: 1px solid transparent; border-radius: var(--studio-control-radius); background: var(--studio-accent); color: var(--studio-accent-ink); font: 600 14px/1 var(--sans); text-decoration: none; cursor: pointer; white-space: nowrap; }
+.claves-boton:hover { filter: brightness(1.08); }
+.claves-boton.secundario { background: var(--surface-2); color: var(--text); border-color: var(--border); }
+.claves-boton.texto { background: none; color: var(--text-2); padding: 0 8px; }
+.claves-boton.texto:hover { color: var(--red); }
+.claves-boton[disabled] { opacity: .55; cursor: progress; }
+
+.etapas-guia { margin: 14px 0 0; padding: 0; list-style: none; counter-reset: paso; display: grid; gap: 10px; max-width: 72ch; }
+.etapas-guia li { counter-increment: paso; position: relative; padding: 4px 0 4px 44px; min-height: 30px; color: var(--text-2); }
+.etapas-guia li::before { content: counter(paso); position: absolute; left: 0; top: 1px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--surface-3); color: var(--text); font-weight: 600; font-size: 13px; }
+.etapas-guia b { color: var(--text); font-weight: 600; }
+
+.claves-forma { padding: 26px; background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--studio-radius); scroll-margin-top: 84px; }
+.forma-cabeza { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.forma-cabeza h2 { margin: 0; }
+.claves-forma form { display: grid; gap: 12px; max-width: 620px; }
+.claves-forma label { font-size: 13px; font-weight: 600; color: var(--text); }
+.forma-fila { display: flex; gap: 10px; }
+.claves-forma input { flex: 1; min-width: 0; width: 100%; min-height: 44px; padding: 0 14px; border: 1px solid var(--border); border-radius: var(--studio-control-radius); background: var(--bg); color: var(--text); font: 14px/1 var(--mono); }
+.claves-forma input::placeholder { color: var(--text-3); }
+.forma-acciones { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.forma-aviso { margin: 0; min-height: 22px; font-size: 14px; color: var(--text-2); }
+.forma-aviso.bien { color: var(--green); }
+.forma-aviso.mal { color: var(--red); }
+.otro-proveedor { border-top: 1px solid var(--border-soft); padding-top: 12px; }
+.otro-proveedor summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--text-2); font-size: 14px; font-weight: 500; }
+.otro-proveedor summary:hover { color: var(--text); }
+.otro-proveedor p { margin: 4px 0 12px; font-size: 14px; color: var(--text-2); }
+.otro-proveedor label { display: block; margin-bottom: 6px; }
+
+.precios { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.precio-grupo { padding: 18px 20px; background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--studio-radius); min-width: 0; }
+.precio-grupo h3 { margin: 0 0 10px; font: 600 15px/1.2 var(--sans); color: var(--text); letter-spacing: -0.01em; }
+.precio-grupo ul { margin: 0; padding: 0; list-style: none; max-height: 264px; overflow: auto; }
+.precio-grupo li { display: flex; justify-content: space-between; gap: 14px; padding: 8px 0; border-top: 1px solid var(--border-soft); font-size: 13px; }
+.precio-grupo li:first-child { border-top: 0; }
+.precio-grupo li span:first-child { color: var(--text); min-width: 0; overflow-wrap: anywhere; }
+.precio-grupo li span:last-child { color: var(--text-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.precio-grupo li.elegido span:first-child::after { content: "en uso"; margin-left: 8px; padding: 1px 7px; border-radius: 99px; background: var(--studio-accent-soft); color: var(--studio-accent); font-size: 11px; font-weight: 600; }
+
+.tabla-envoltura { overflow-x: auto; border: 1px solid var(--border-soft); border-radius: var(--studio-radius); background: var(--surface); }
+.tabla-claves { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tabla-claves th, .tabla-claves td { text-align: left; padding: 13px 18px; border-top: 1px solid var(--border-soft); vertical-align: top; }
+.tabla-claves thead th { border-top: 0; font-size: 12px; font-weight: 600; color: var(--text-3); }
+.tabla-claves td:first-child { color: var(--text); }
+.tabla-claves td:last-child { color: var(--text-2); font-weight: 600; white-space: nowrap; }
+.claves-nota { margin: 14px 0 0 !important; font-size: 13px; color: var(--text-3) !important; max-width: 72ch; }
+
+/* Aviso en la biblioteca cuando falta alguna clave. */
+.aviso-claves { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 0 0 22px; padding: 16px 20px; background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--studio-radius); }
+.aviso-claves div { flex: 1; min-width: 240px; }
+.aviso-claves strong { display: block; font-size: 14px; font-weight: 600; color: var(--text); }
+.aviso-claves p { margin: 2px 0 0; font-size: 13px; color: var(--text-2); }
+.aviso-claves .cerrar { min-width: 44px; min-height: 44px; border: 0; background: none; color: var(--text-3); cursor: pointer; border-radius: 10px; font-size: 13px; }
+.aviso-claves .cerrar:hover { color: var(--text); background: var(--surface-2); }
+
+@media (max-width: 760px) {
+  .claves-barra p { display: none; }
+  .caminos, .precios { grid-template-columns: 1fr; }
+  .forma-fila { flex-direction: column; }
+  .claves-forma { padding: 20px 16px; }
+  .claves-cuerpo { padding: 24px 16px 64px; gap: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }

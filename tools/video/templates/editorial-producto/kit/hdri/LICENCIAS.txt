@@ -1,0 +1,12 @@
+HDRI de interiores para la luz y los reflejos de Backlot Local (luz-3d.js). Todos de Poly Haven, 1k (.hdr), licencia CC0 1.0
+(dominio público: https://polyhaven.com/license). Se usan sólo como luz y reflejo (nunca como fondo a la vista).
+
+archivo                 | página del recurso                          | autor             | licencia
+estudio_suave.hdr       | https://polyhaven.com/a/studio_small_08     | Sergej Majboroda  | CC0
+estudio_contraste.hdr   | https://polyhaven.com/a/studio_small_09     | Sergej Majboroda  | CC0
+aula_dia.hdr            | https://polyhaven.com/a/unfinished_office   | Sergej Majboroda  | CC0
+oficina.hdr             | https://polyhaven.com/a/poly_haven_studio   | Greg Zaal         | CC0
+sala_calida.hdr         | https://polyhaven.com/a/lythwood_room       | Greg Zaal         | CC0
+auditorio.hdr           | https://polyhaven.com/a/theater_01          | Oliksiy Yakovlyev | CC0
+
+Descarga: https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/<id>_1k.hdr (sin cambios; sólo se renombró el archivo).

@@ -1,0 +1,2445 @@
+{
+ "categoria": "frase",
+ "semillas": [
+  {
+   "id": "motivacion-empieza-con-miedo",
+   "idea": "fra-motivacional",
+   "titulo": "Empieza aunque tengas miedo",
+   "tema": "empezar con miedo",
+   "descripcion": "Frase motivacional para animarte a dar el primer paso aunque sientas miedo",
+   "claves": "empezar miedo valor primer paso atreverse motivación frase ánimo courage start",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Empieza aunque te tiemblen las manos:",
+    "el valor aparece en el camino, no antes."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-tu-unica-competencia",
+   "idea": "fra-motivacional",
+   "titulo": "Tu única competencia",
+   "tema": "superarte a ti mismo",
+   "descripcion": "Frase motivacional sobre compararte solo contigo mismo y mejorar cada día",
+   "claves": "competencia superación mejorar compararse crecimiento personal motivación frase self improvement",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "No compitas con nadie más",
+    "que con la persona que fuiste ayer."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-pasos-pequenos",
+   "idea": "fra-motivacional",
+   "titulo": "Pasos pequeños, camino largo",
+   "tema": "constancia diaria",
+   "descripcion": "Frase motivacional sobre el poder de los avances pequeños de cada día",
+   "claves": "pasos pequeños constancia avance diario progreso hábitos motivación frase small steps",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Un paso pequeño cada día",
+    "termina siendo un camino largo."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-levantate-otra-vez",
+   "idea": "fra-motivacional",
+   "titulo": "Levántate otra vez",
+   "tema": "levantarse después de caer",
+   "descripcion": "Frase motivacional para levantarte después de un tropiezo o un fracaso",
+   "claves": "levantarse caída fracaso resiliencia volver a intentar motivación frase get up again",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Caerse es parte del camino;",
+    "quedarse en el suelo es una decisión."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-disciplina",
+   "idea": "fra-motivacional",
+   "titulo": "La disciplina termina el trabajo",
+   "tema": "disciplina",
+   "descripcion": "Frase motivacional sobre la disciplina que se queda cuando las ganas se van",
+   "claves": "disciplina constancia ganas motivación hábito esfuerzo frase discipline",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Las ganas vienen y se van;",
+    "la disciplina se queda y termina el trabajo."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-suenos-sin-vencimiento",
+   "idea": "fra-motivacional",
+   "titulo": "Tus sueños no vencen",
+   "tema": "retomar los sueños",
+   "descripcion": "Frase motivacional para retomar un sueño postergado sin importar el tiempo pasado",
+   "claves": "sueños metas retomar nunca es tarde postergar volver a empezar motivación frase dreams",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Tus sueños no tienen fecha de vencimiento:",
+    "solo esperan que vuelvas por ellos."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-lo-que-nadie-ve",
+   "idea": "fra-motivacional",
+   "titulo": "Lo que nadie ve",
+   "tema": "el esfuerzo silencioso",
+   "descripcion": "Frase motivacional sobre el trabajo silencioso que sostiene los logros visibles",
+   "claves": "esfuerzo silencioso trabajo duro sacrificio logros aplausos motivación frase hard work",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "El trabajo que nadie ve",
+    "es el que sostiene lo que todos aplauden."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-el-momento-es-hoy",
+   "idea": "fra-motivacional",
+   "titulo": "El momento perfecto se construye",
+   "tema": "dejar de postergar",
+   "descripcion": "Frase motivacional para dejar de esperar el momento perfecto y empezar con lo que tienes",
+   "claves": "momento perfecto postergar procrastinar empezar hoy acción motivación frase procrastination",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "El momento perfecto no llega solo:",
+    "se construye empezando con lo que tienes."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-cada-pagina-cuenta",
+   "idea": "fra-motivacional",
+   "titulo": "Cada página cuenta",
+   "tema": "estudiar",
+   "descripcion": "Frase motivacional para estudiantes sobre el valor de cada página leída",
+   "claves": "estudiar estudiante lectura libros examen colegio universidad motivación frase study",
+   "paleta": "papel",
+   "musica": "calma",
+   "lineas": [
+    "Cada página que lees hoy",
+    "es una puerta que mañana se abre."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-para-emprendedores",
+   "idea": "fra-motivacional",
+   "titulo": "Para emprendedores",
+   "tema": "emprender",
+   "descripcion": "Frase motivacional para emprendedores sobre hacer crecer el negocio cliente a cliente",
+   "claves": "emprendedor emprender negocio clientes ventas pyme motivación frase entrepreneur",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Tu negocio empezó con una idea",
+    "y crece con cada cliente que atiendes bien."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-semana-nueva",
+   "idea": "fra-motivacional",
+   "titulo": "Semana nueva, hoja en blanco",
+   "tema": "empezar la semana",
+   "descripcion": "Frase motivacional para empezar la semana con ganas y propósito",
+   "claves": "semana nueva lunes empezar inicio propósito ganas motivación frase new week monday",
+   "paleta": "limon",
+   "musica": "epico",
+   "lineas": [
+    "Una semana nueva es una hoja en blanco:",
+    "escribe en ella algo de lo que te sientas orgulloso."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-termina-la-carrera",
+   "idea": "fra-motivacional",
+   "titulo": "Termina la carrera",
+   "tema": "deporte y esfuerzo",
+   "descripcion": "Frase motivacional deportiva sobre terminar lo que empiezas aunque cueste",
+   "claves": "deporte correr maratón carrera entrenamiento cansancio meta motivación frase sports",
+   "paleta": "neon",
+   "musica": "epico",
+   "lineas": [
+    "El cansancio pasa;",
+    "el orgullo de haber terminado se queda."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-crecer-en-silencio",
+   "idea": "fra-motivacional",
+   "titulo": "Crecer en silencio",
+   "tema": "paciencia",
+   "descripcion": "Frase motivacional sobre la paciencia: las raíces crecen antes de que se vea el árbol",
+   "claves": "paciencia crecer raíces proceso resultados tiempo motivación frase patience",
+   "paleta": "selva",
+   "musica": "calma",
+   "lineas": [
+    "Las raíces crecen en silencio",
+    "mucho antes de que el árbol se deje ver."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-errores-que-ensenan",
+   "idea": "fra-motivacional",
+   "titulo": "Errores que enseñan",
+   "tema": "aprender de los errores",
+   "descripcion": "Frase motivacional sobre aprender de los errores sin dejar que te definan",
+   "claves": "errores equivocarse aprender fracaso lección mejorar motivación frase mistakes",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Un error no te define:",
+    "te enseña por dónde no volver a pasar."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-no-te-detengas",
+   "idea": "fra-motivacional",
+   "titulo": "No te detengas",
+   "tema": "constancia",
+   "descripcion": "Frase motivacional sobre avanzar a tu ritmo sin detenerte",
+   "claves": "constancia no rendirse seguir avanzar ritmo perseverancia motivación frase keep going",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "No necesitas correr más rápido;",
+    "necesitas no detenerte."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-lo-que-no-se-ve-en-redes",
+   "idea": "fra-motivacional",
+   "titulo": "Lo que no se ve en redes",
+   "tema": "compararse en redes sociales",
+   "descripcion": "Frase motivacional para no compararte con lo que otros muestran en redes sociales",
+   "claves": "redes sociales compararse éxito ajeno esfuerzo madrugar motivación frase social media",
+   "paleta": "tecno",
+   "musica": "epico",
+   "lineas": [
+    "Las redes muestran la meta de otros,",
+    "no las madrugadas que les costó llegar."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-gratitud-que-impulsa",
+   "idea": "fra-motivacional",
+   "titulo": "Gratitud que impulsa",
+   "tema": "gratitud y ambición",
+   "descripcion": "Frase motivacional sobre agradecer lo que tienes sin dejar de crecer",
+   "claves": "gratitud agradecer crecer metas ambición sana motivación frase gratitude",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "La gratitud no te hace conformista:",
+    "te da fuerzas para seguir subiendo."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-para-mamas-que-luchan",
+   "idea": "fra-motivacional",
+   "titulo": "Para mamás que luchan",
+   "tema": "mamás trabajadoras",
+   "descripcion": "Frase motivacional para mamás que trabajan, estudian o emprenden",
+   "claves": "mamá madre trabajadora emprendedora hijos esfuerzo ejemplo motivación frase working mom",
+   "paleta": "dulce",
+   "musica": "epico",
+   "lineas": [
+    "Mamá que trabaja y sueña:",
+    "tu esfuerzo es la mejor lección para tus hijos."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-trabajo-en-equipo",
+   "idea": "fra-motivacional",
+   "titulo": "Un equipo que se cuida",
+   "tema": "trabajo en equipo",
+   "descripcion": "Frase motivacional sobre el trabajo en equipo y el cuidado entre compañeros",
+   "claves": "equipo trabajo en equipo compañeros colaboración empresa liderazgo motivación frase teamwork",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "lineas": [
+    "Un equipo no es gente junta:",
+    "es gente que se cuida mientras avanza."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-el-miedo-no-decide",
+   "idea": "fra-motivacional",
+   "titulo": "El miedo no decide",
+   "tema": "vencer el miedo",
+   "descripcion": "Frase motivacional para que el miedo no tenga la última palabra en tus decisiones",
+   "claves": "miedo temor decisiones valentía atreverse coraje motivación frase fear",
+   "paleta": "noche",
+   "musica": "epico",
+   "lineas": [
+    "El miedo habla fuerte,",
+    "pero no tiene la última palabra."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-ahorra-con-proposito",
+   "idea": "fra-motivacional",
+   "titulo": "Ahorra con propósito",
+   "tema": "ahorro",
+   "descripcion": "Frase motivacional sobre ahorrar hoy para tener tranquilidad mañana",
+   "claves": "ahorro ahorrar dinero finanzas futuro tranquilidad sueldo motivación frase savings",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Cada sol que ahorras hoy",
+    "es tranquilidad que te regalas mañana."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-descansar-es-avanzar",
+   "idea": "fra-motivacional",
+   "titulo": "Descansar también es avanzar",
+   "tema": "descanso",
+   "descripcion": "Frase sobre la importancia de descansar para rendir mejor y cuidar tu salud",
+   "claves": "descanso descansar dormir agotamiento salud bienestar autocuidado frase rest",
+   "paleta": "pastel",
+   "musica": "calma",
+   "lineas": [
+    "Descansar también es avanzar:",
+    "un cuerpo agotado no llega lejos."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-antes-del-examen",
+   "idea": "fra-motivacional",
+   "titulo": "Antes del examen",
+   "tema": "examen",
+   "descripcion": "Frase motivacional para calmar los nervios antes de un examen importante",
+   "claves": "examen nervios estudiante admisión prueba confianza calma motivación frase exam",
+   "paleta": "pastel",
+   "musica": "calma",
+   "lineas": [
+    "Ya estudiaste, ya practicaste:",
+    "ahora respira y confía en lo que sabes."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-aprender-a-cualquier-edad",
+   "idea": "fra-motivacional",
+   "titulo": "Aprender a cualquier edad",
+   "tema": "aprender de adulto",
+   "descripcion": "Frase motivacional para quienes empiezan a estudiar o cambian de carrera de adultos",
+   "claves": "aprender edad adulto estudiar cambiar de carrera curiosidad nunca es tarde frase lifelong learning",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Nunca es tarde para aprender algo nuevo:",
+    "la edad no apaga la curiosidad."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-atiende-bien",
+   "idea": "fra-motivacional",
+   "titulo": "Atiende bien y vuelven",
+   "tema": "atención al cliente",
+   "descripcion": "Frase motivacional para vendedores y negocios sobre la buena atención al cliente",
+   "claves": "atención al cliente ventas vendedor negocio servicio recomendación frase customer service",
+   "paleta": "limon",
+   "musica": "pop",
+   "lineas": [
+    "Un cliente bien atendido vuelve",
+    "y, además, trae a otro."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-lo-que-te-toca-hoy",
+   "idea": "fra-motivacional",
+   "titulo": "Lo que te toca hoy",
+   "tema": "enfocarse en el presente",
+   "descripcion": "Frase motivacional para bajar la presión y concentrarte en lo que te toca hacer hoy",
+   "claves": "hoy presente enfoque presión ansiedad tareas paso a paso motivación frase focus",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Hoy no tienes que ganarlo todo:",
+    "basta con hacer bien lo que te toca."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-despues-de-la-tormenta",
+   "idea": "fra-motivacional",
+   "titulo": "Después de la tormenta",
+   "tema": "tiempos difíciles",
+   "descripcion": "Frase motivacional sobre lo bueno que crece después de los tiempos difíciles",
+   "claves": "tormenta crisis tiempos difíciles esperanza crecer lluvia motivación frase after the storm",
+   "paleta": "mar",
+   "musica": "epico",
+   "lineas": [
+    "Las tormentas también riegan:",
+    "después de la lluvia, algo crece."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-lo-que-repites",
+   "idea": "fra-motivacional",
+   "titulo": "Lo que repites a diario",
+   "tema": "hábitos",
+   "descripcion": "Frase motivacional sobre cómo los hábitos diarios construyen quién eres",
+   "claves": "hábitos rutina repetir diario identidad carácter disciplina motivación frase habits",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Lo que repites a diario",
+    "termina construyendo quién eres."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-para-jovenes",
+   "idea": "fra-motivacional",
+   "titulo": "Para jóvenes que empiezan",
+   "tema": "jóvenes",
+   "descripcion": "Frase motivacional para jóvenes: equivocarse a tiempo también es aprender",
+   "claves": "jóvenes juventud adolescentes empezar equivocarse aprender futuro motivación frase youth",
+   "paleta": "neon",
+   "musica": "urbano",
+   "lineas": [
+    "Tu edad no es un límite:",
+    "es el mejor momento para equivocarte y aprender."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-trabajo-con-corazon",
+   "idea": "fra-motivacional",
+   "titulo": "Trabajo con corazón",
+   "tema": "dignidad del trabajo",
+   "descripcion": "Frase motivacional sobre la dignidad de todo trabajo hecho con dedicación",
+   "claves": "trabajo dignidad oficio dedicación corazón esfuerzo trabajador frase work",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "No hay trabajo pequeño",
+    "cuando se hace con el corazón grande."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-metas-con-plazo",
+   "idea": "fra-motivacional",
+   "titulo": "Metas con plazo",
+   "tema": "fijar metas",
+   "descripcion": "Frase motivacional para escribir tus metas, darles un plazo y trabajarlas cada día",
+   "claves": "metas objetivos plazo planificar propósitos año nuevo organización motivación frase goals",
+   "paleta": "limon",
+   "musica": "epico",
+   "lineas": [
+    "Escribe tu meta, ponle un plazo",
+    "y dale cada día un poco de tu tiempo."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "motivacion-pedir-ayuda",
+   "idea": "fra-motivacional",
+   "titulo": "Pedir ayuda es de valientes",
+   "tema": "pedir ayuda",
+   "descripcion": "Frase de ánimo sobre la valentía de pedir ayuda cuando algo pesa demasiado",
+   "claves": "pedir ayuda apoyo salud emocional valentía no estás solo ánimo frase ask for help",
+   "paleta": "pastel",
+   "musica": "calma",
+   "lineas": [
+    "Pedir ayuda no es rendirse:",
+    "es elegir no cargar solo lo que pesa."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-al-mar",
+   "idea": "fra-poema",
+   "titulo": "Poema al mar",
+   "tema": "el mar",
+   "descripcion": "Poema breve original sobre el mar que guarda secretos y penas",
+   "claves": "poema mar olas sal playa poesía versos recitar ocean poem",
+   "paleta": "mar",
+   "musica": "calma",
+   "lineas": [
+    "El mar me cuenta secretos",
+    "en idioma de espuma y sal,",
+    "y yo le dejo mis penas",
+    "para que las sepa guardar."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-mi-madre",
+   "idea": "fra-poema",
+   "titulo": "Poema a mi madre",
+   "tema": "la madre",
+   "descripcion": "Poema breve original para mamá: sus manos, la infancia y la alegría",
+   "claves": "poema mamá madre día de la madre poesía versos dedicatoria recitar mother poem",
+   "paleta": "dulce",
+   "musica": "calma",
+   "lineas": [
+    "Tus manos huelen a pan",
+    "y a jabón de mediodía,",
+    "en ellas cabe mi infancia",
+    "y toda mi alegría."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-la-lluvia",
+   "idea": "fra-poema",
+   "titulo": "Poema a la lluvia",
+   "tema": "la lluvia",
+   "descripcion": "Poema breve original sobre la lluvia que escribe versos en la calle",
+   "claves": "poema lluvia calle charcos cielo gris poesía versos recitar rain poem",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "La lluvia escribe en la calle",
+    "con tinta de cielo gris,",
+    "y cada charco es un verso",
+    "que nadie alcanza a decir."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-la-montana",
+   "idea": "fra-poema",
+   "titulo": "Poema a la montaña",
+   "tema": "la montaña andina",
+   "descripcion": "Poema breve original a la montaña nevada de los Andes y su silencio antiguo",
+   "claves": "poema montaña nevado andes sierra silencio tiempo poesía versos mountain poem",
+   "paleta": "sobrio",
+   "musica": "andino",
+   "lineas": [
+    "Montaña de nieve antigua,",
+    "abuela de piedra y viento,",
+    "en tu silencio se escucha",
+    "el corazón del tiempo."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-llegaste-como-la-manana",
+   "idea": "fra-poema",
+   "titulo": "Poema: llegaste como la mañana",
+   "tema": "el amor",
+   "descripcion": "Poema de amor breve y original sobre un amor que llegó sin hacer ruido",
+   "claves": "poema amor romántico pareja enamorados poesía versos dedicatoria love poem",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "lineas": [
+    "No te busqué y llegaste",
+    "como llega la mañana:",
+    "sin hacer ruido, despacio,",
+    "abriendo cada ventana."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-la-amistad",
+   "idea": "fra-poema",
+   "titulo": "Poema a la amistad",
+   "tema": "la amistad",
+   "descripcion": "Poema breve original sobre el amigo que es un faro en la oscuridad",
+   "claves": "poema amistad amigo faro compañía poesía versos dedicatoria friendship poem",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "Un amigo es un faro",
+    "que no pide ser mirado:",
+    "se enciende cuando oscurece",
+    "y se queda a tu lado."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-mi-padre",
+   "idea": "fra-poema",
+   "titulo": "Poema a mi padre",
+   "tema": "el padre",
+   "descripcion": "Poema breve original para papá: un amor que se mostró con ejemplo y madrugadas",
+   "claves": "poema papá padre día del padre ejemplo trabajo poesía versos dedicatoria father poem",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Mi padre no dijo mucho,",
+    "pero su ejemplo habló:",
+    "madrugadas de trabajo",
+    "fueron su forma de amor."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-la-noche",
+   "idea": "fra-poema",
+   "titulo": "Poema a la noche",
+   "tema": "la noche",
+   "descripcion": "Poema breve original sobre la noche que borda luceros sobre la ciudad",
+   "claves": "poema noche estrellas luceros ciudad faroles poesía versos night poem",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "La noche borda en el cielo",
+    "su manta de mil luceros,",
+    "y la ciudad se adormece",
+    "con sus faroles sinceros."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-mi-abuelo",
+   "idea": "fra-poema",
+   "titulo": "Poema a mi abuelo",
+   "tema": "el abuelo",
+   "descripcion": "Poema breve original al abuelo que sembraba historias como quien siembra maíz",
+   "claves": "poema abuelo abuelito memoria historias raíces familia poesía versos grandfather poem",
+   "paleta": "papel",
+   "musica": "andino",
+   "lineas": [
+    "Mi abuelo sembraba historias",
+    "como quien siembra maíz,",
+    "y aún brotan en mi memoria",
+    "con sabor a su raíz."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-la-selva",
+   "idea": "fra-poema",
+   "titulo": "Poema a la selva",
+   "tema": "la selva",
+   "descripcion": "Poema breve original sobre la selva y el río que camina sin apurarse",
+   "claves": "poema selva amazonía río verde naturaleza poesía versos jungle poem",
+   "paleta": "selva",
+   "musica": "calma",
+   "lineas": [
+    "Verde sobre verde, el río",
+    "camina sin apurarse,",
+    "la selva respira lento",
+    "y enseña a no cansarse."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-mi-colegio",
+   "idea": "fra-poema",
+   "titulo": "Poema a mi colegio",
+   "tema": "el colegio",
+   "descripcion": "Poema breve original de recuerdo del colegio, la carpeta y los recreos",
+   "claves": "poema colegio escuela recuerdos carpeta recreo promoción poesía versos school poem",
+   "paleta": "papel",
+   "musica": "calma",
+   "lineas": [
+    "En la carpeta de madera",
+    "dejé mi nombre escondido,",
+    "junto a sueños de recreo",
+    "que nunca se han ido."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-la-ciudad",
+   "idea": "fra-poema",
+   "titulo": "Poema a la ciudad",
+   "tema": "la ciudad de noche",
+   "descripcion": "Poema breve original sobre la ciudad que enciende sus ventanas al caer la tarde",
+   "claves": "poema ciudad ventanas noche historias urbano poesía versos city poem",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "La ciudad tiene mil ojos",
+    "que se encienden al caer el sol,",
+    "y en cada ventana un nombre,",
+    "una historia, una canción."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-el-abrazo-y-el-tiempo",
+   "idea": "fra-poema",
+   "titulo": "Poema del abrazo",
+   "tema": "el abrazo",
+   "descripcion": "Poema breve original sobre el abrazo que detiene el tiempo",
+   "claves": "poema abrazo tiempo reloj cariño ternura poesía versos hug poem",
+   "paleta": "dulce",
+   "musica": "calma",
+   "lineas": [
+    "El reloj no se detiene,",
+    "pero el abrazo sí:",
+    "en él cabe una vida",
+    "y el tiempo se queda aquí."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-de-la-semilla",
+   "idea": "fra-poema",
+   "titulo": "Poema de la semilla",
+   "tema": "la esperanza",
+   "descripcion": "Poema breve original de esperanza: la semilla que espera el día de brotar",
+   "claves": "poema esperanza semilla invierno brotar paciencia poesía versos hope poem",
+   "paleta": "selva",
+   "musica": "calma",
+   "lineas": [
+    "Aunque el invierno sea largo,",
+    "la semilla sabe esperar:",
+    "guarda el verde en su pecho",
+    "para el día de brotar."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-la-luna",
+   "idea": "fra-poema",
+   "titulo": "Poema a la luna",
+   "tema": "la luna",
+   "descripcion": "Poema breve original sobre la luna que se peina de plata en el río",
+   "claves": "poema luna río plata serenata noche poesía versos moon poem",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "La luna se asoma al río",
+    "para peinarse de plata,",
+    "y el agua, enamorada,",
+    "le canta una serenata."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-mi-casa",
+   "idea": "fra-poema",
+   "titulo": "Poema a mi casa",
+   "tema": "el hogar",
+   "descripcion": "Poema breve original sobre una casa pequeña donde cada mañana entra la risa",
+   "claves": "poema casa hogar familia ventana risa mañana poesía versos home poem",
+   "paleta": "papel",
+   "musica": "calma",
+   "lineas": [
+    "Mi casa no es grande,",
+    "pero tiene una ventana",
+    "por donde entra la risa",
+    "cada mañana."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-mi-hija",
+   "idea": "fra-poema",
+   "titulo": "Poema a una hija recién nacida",
+   "tema": "la hija",
+   "descripcion": "Poema breve original de una madre o un padre a su hija recién nacida",
+   "claves": "poema hija bebé recién nacida nacimiento padres ternura poesía versos daughter poem",
+   "paleta": "pastel",
+   "musica": "cuna",
+   "lineas": [
+    "Llegaste con los puños cerrados",
+    "y abriste mi corazón:",
+    "desde entonces cada día",
+    "tiene tu nombre y tu canción."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-del-cafe",
+   "idea": "fra-poema",
+   "titulo": "Poema del café de la mañana",
+   "tema": "el café de la mañana",
+   "descripcion": "Poema breve original sobre una taza de café y una mañana sin apuro",
+   "claves": "poema café mañana taza aroma calma pausa poesía versos coffee poem",
+   "paleta": "papel",
+   "musica": "calma",
+   "lineas": [
+    "Una taza entre las manos,",
+    "la mañana sin apuro,",
+    "el aroma me recuerda",
+    "que hay momentos que son puros."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-a-mi-maestro",
+   "idea": "fra-poema",
+   "titulo": "Poema a mi maestro",
+   "tema": "el maestro",
+   "descripcion": "Poema breve original de gratitud a un maestro que encendió una luz en el aula",
+   "claves": "poema maestro profesor docente día del maestro gratitud poesía versos teacher poem",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Encendiste una lámpara",
+    "en un aula de madera,",
+    "y esa luz sigue encendida",
+    "a lo largo de mi vida entera."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-del-caminante",
+   "idea": "fra-poema",
+   "titulo": "Poema del caminante",
+   "tema": "el camino",
+   "descripcion": "Poema breve original sobre caminar sin saber el destino, pero con fe y ganas",
+   "claves": "poema camino caminante viaje fe destino ganas poesía versos journey poem",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "No sé a dónde va el camino,",
+    "pero sé con quién andar:",
+    "con la fe en el bolsillo",
+    "y las ganas de llegar."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-mapa-en-el-pecho",
+   "idea": "fra-poema",
+   "titulo": "Poema: un mapa en el pecho",
+   "tema": "el Perú",
+   "descripcion": "Poema breve original sobre llevar el Perú en el pecho: desierto, nieve y río",
+   "claves": "poema perú patria tierra desierto nieve río identidad poesía versos peru poem",
+   "paleta": "oro",
+   "musica": "andino",
+   "lineas": [
+    "Llevo en el pecho un mapa",
+    "de desierto, nieve y río,",
+    "y en cada uno de sus nombres",
+    "escucho un latido mío."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-de-cumpleanos",
+   "idea": "fra-poema",
+   "titulo": "Poema de cumpleaños",
+   "tema": "cumpleaños",
+   "descripcion": "Poema breve original para dedicar en un cumpleaños",
+   "claves": "poema cumpleaños dedicatoria saludo versos poesía feliz cumple birthday poem",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "lineas": [
+    "Un año más de caminos,",
+    "de abrazos y de lecciones:",
+    "que la vida te regale",
+    "nuevas y buenas canciones."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-de-lo-pequeno",
+   "idea": "fra-poema",
+   "titulo": "Poema de las cosas pequeñas",
+   "tema": "la gratitud",
+   "descripcion": "Poema breve original de gratitud por las cosas pequeñas de la vida",
+   "claves": "poema gratitud cosas pequeñas pan luz amistad vida poesía versos gratitude poem",
+   "paleta": "limon",
+   "musica": "calma",
+   "lineas": [
+    "Gracias por lo pequeño:",
+    "el pan, la luz, la mano amiga,",
+    "que lo pequeño, sumado,",
+    "es lo grande de la vida."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-playa-en-invierno",
+   "idea": "fra-poema",
+   "titulo": "Poema de la playa en invierno",
+   "tema": "la playa en invierno",
+   "descripcion": "Poema breve original sobre la playa vacía y gris del invierno",
+   "claves": "poema playa invierno gaviota gris soledad mar poesía versos winter beach poem",
+   "paleta": "mar",
+   "musica": "calma",
+   "lineas": [
+    "La playa en invierno es mía:",
+    "sin sombrillas ni algarabía,",
+    "solo el gris, la gaviota",
+    "y la ola que me guía."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "poema-al-campesino",
+   "idea": "fra-poema",
+   "titulo": "Poema al campesino",
+   "tema": "el campesino",
+   "descripcion": "Poema breve original de homenaje al campesino que siembra el pan de cada día",
+   "claves": "poema campesino agricultor campo siembra tierra chacra trabajo poesía versos farmer poem",
+   "paleta": "selva",
+   "musica": "andino",
+   "lineas": [
+    "Manos de tierra y de sol",
+    "levantan el pan del día:",
+    "el campesino que siembra",
+    "siembra también alegría."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "versiculo-esfuerzate-y-se-valiente",
+   "idea": "fra-reflexion",
+   "titulo": "Esfuérzate y sé valiente",
+   "tema": "valentía",
+   "descripcion": "Versículo bíblico de Josué 1:9 para animarte a ser valiente porque Dios va contigo",
+   "claves": "versículo biblia josué valiente esfuérzate no temas fe ánimo devocional bible verse courage",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Mira que te mando que te esfuerces y seas valiente;",
+    "no temas ni desmayes, porque Jehová tu Dios",
+    "estará contigo en dondequiera que vayas."
+   ],
+   "autor": "Josué 1:9"
+  },
+  {
+   "id": "versiculo-jehova-es-mi-pastor",
+   "idea": "fra-reflexion",
+   "titulo": "Jehová es mi pastor",
+   "tema": "confianza en Dios",
+   "descripcion": "Versículo bíblico del Salmo 23:1 sobre Dios que cuida y provee",
+   "claves": "versículo biblia salmo 23 pastor nada me faltará confianza provisión fe devocional psalm",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Jehová es mi pastor;",
+    "nada me faltará."
+   ],
+   "autor": "Salmos 23:1"
+  },
+  {
+   "id": "versiculo-todo-lo-puedo-en-cristo",
+   "idea": "fra-reflexion",
+   "titulo": "Todo lo puedo en Cristo",
+   "tema": "fortaleza",
+   "descripcion": "Versículo bíblico de Filipenses 4:13 sobre la fuerza que viene de Cristo",
+   "claves": "versículo biblia filipenses todo lo puedo cristo fortaleza fe ánimo devocional bible verse strength",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Todo lo puedo en Cristo",
+    "que me fortalece."
+   ],
+   "autor": "Filipenses 4:13"
+  },
+  {
+   "id": "versiculo-pensamientos-de-paz",
+   "idea": "fra-reflexion",
+   "titulo": "Pensamientos de paz",
+   "tema": "el futuro en manos de Dios",
+   "descripcion": "Versículo bíblico de Jeremías 29:11 sobre los planes de paz que Dios tiene",
+   "claves": "versículo biblia jeremías planes futuro paz esperanza propósito fe devocional bible verse future",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Porque yo sé los pensamientos que tengo acerca de vosotros,",
+    "dice Jehová, pensamientos de paz, y no de mal,",
+    "para daros el fin que esperáis."
+   ],
+   "autor": "Jeremías 29:11"
+  },
+  {
+   "id": "versiculo-fiate-de-jehova",
+   "idea": "fra-reflexion",
+   "titulo": "Fíate de Jehová",
+   "tema": "confiar en Dios",
+   "descripcion": "Versículo bíblico de Proverbios 3:5-6 sobre confiar en Dios y no en tu propia prudencia",
+   "claves": "versículo biblia proverbios confía fíate corazón caminos dirección fe devocional bible verse trust",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Fíate de Jehová de todo tu corazón,",
+    "y no te apoyes en tu propia prudencia.",
+    "Reconócelo en todos tus caminos,",
+    "y él enderezará tus veredas."
+   ],
+   "autor": "Proverbios 3:5-6"
+  },
+  {
+   "id": "versiculo-no-temas-yo-estoy-contigo",
+   "idea": "fra-reflexion",
+   "titulo": "No temas, yo estoy contigo",
+   "tema": "vencer el temor",
+   "descripcion": "Versículo bíblico de Isaías 41:10 sobre Dios que sostiene y ayuda siempre",
+   "claves": "versículo biblia isaías no temas estoy contigo ayuda temor ansiedad fe devocional bible verse fear",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "No temas, porque yo estoy contigo;",
+    "no desmayes, porque yo soy tu Dios que te esfuerzo;",
+    "siempre te ayudaré, siempre te sustentaré",
+    "con la diestra de mi justicia."
+   ],
+   "autor": "Isaías 41:10"
+  },
+  {
+   "id": "versiculo-yo-os-hare-descansar",
+   "idea": "fra-reflexion",
+   "titulo": "Yo os haré descansar",
+   "tema": "descanso en Dios",
+   "descripcion": "Versículo bíblico de Mateo 11:28: la invitación de Jesús a los cansados y cargados",
+   "claves": "versículo biblia mateo descanso cansancio cargados venid a mí jesús consuelo devocional bible verse rest",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Venid a mí todos los que estáis trabajados y cargados,",
+    "y yo os haré descansar."
+   ],
+   "autor": "Mateo 11:28"
+  },
+  {
+   "id": "versiculo-de-tal-manera-amo-dios",
+   "idea": "fra-reflexion",
+   "titulo": "De tal manera amó Dios al mundo",
+   "tema": "el amor de Dios",
+   "descripcion": "Versículo bíblico de Juan 3:16 sobre el amor de Dios y la vida eterna",
+   "claves": "versículo biblia juan 3 16 amor de dios hijo vida eterna salvación fe devocional bible verse",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Porque de tal manera amó Dios al mundo,",
+    "que ha dado a su Hijo unigénito,",
+    "para que todo aquel que en él cree, no se pierda,",
+    "mas tenga vida eterna."
+   ],
+   "autor": "Juan 3:16"
+  },
+  {
+   "id": "versiculo-amparo-y-fortaleza",
+   "idea": "fra-reflexion",
+   "titulo": "Nuestro amparo y fortaleza",
+   "tema": "refugio en la dificultad",
+   "descripcion": "Versículo bíblico del Salmo 46:1 sobre Dios como refugio en las tribulaciones",
+   "claves": "versículo biblia salmo 46 amparo fortaleza auxilio tribulación refugio fe devocional bible verse refuge",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Dios es nuestro amparo y fortaleza,",
+    "nuestro pronto auxilio en las tribulaciones."
+   ],
+   "autor": "Salmos 46:1"
+  },
+  {
+   "id": "versiculo-todo-ayuda-a-bien",
+   "idea": "fra-reflexion",
+   "titulo": "Todas las cosas ayudan a bien",
+   "tema": "propósito",
+   "descripcion": "Versículo bíblico de Romanos 8:28 sobre el propósito de Dios en todo lo que pasa",
+   "claves": "versículo biblia romanos todo ayuda a bien propósito llamados confianza fe devocional bible verse purpose",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Y sabemos que a los que aman a Dios,",
+    "todas las cosas les ayudan a bien,",
+    "esto es, a los que conforme a su propósito",
+    "son llamados."
+   ],
+   "autor": "Romanos 8:28"
+  },
+  {
+   "id": "versiculo-nuevas-cada-manana",
+   "idea": "fra-reflexion",
+   "titulo": "Nuevas son cada mañana",
+   "tema": "la fidelidad de Dios",
+   "descripcion": "Versículo bíblico de Lamentaciones 3:22-23 sobre la misericordia de Dios que se renueva cada mañana",
+   "claves": "versículo biblia lamentaciones misericordia cada mañana fidelidad nuevo día fe devocional bible verse morning",
+   "paleta": "pastel",
+   "musica": "coral",
+   "lineas": [
+    "Por la misericordia de Jehová no hemos sido consumidos,",
+    "porque nunca decayeron sus misericordias.",
+    "Nuevas son cada mañana;",
+    "grande es tu fidelidad."
+   ],
+   "autor": "Lamentaciones 3:22-23"
+  },
+  {
+   "id": "versiculo-alzare-mis-ojos-a-los-montes",
+   "idea": "fra-reflexion",
+   "titulo": "Alzaré mis ojos a los montes",
+   "tema": "el socorro de Dios",
+   "descripcion": "Versículo bíblico del Salmo 121:1-2 sobre el socorro que viene del Creador",
+   "claves": "versículo biblia salmo 121 montes socorro ayuda creador cielos tierra fe devocional bible verse help",
+   "paleta": "sobrio",
+   "musica": "andino",
+   "lineas": [
+    "Alzaré mis ojos a los montes;",
+    "¿de dónde vendrá mi socorro?",
+    "Mi socorro viene de Jehová,",
+    "que hizo los cielos y la tierra."
+   ],
+   "autor": "Salmos 121:1-2"
+  },
+  {
+   "id": "versiculo-el-amor-es-sufrido",
+   "idea": "fra-reflexion",
+   "titulo": "El amor es sufrido, es benigno",
+   "tema": "el amor verdadero",
+   "descripcion": "Versículo bíblico de 1 Corintios 13:4 sobre el amor, ideal para bodas y aniversarios",
+   "claves": "versículo biblia corintios amor sufrido benigno boda matrimonio aniversario devocional bible verse love",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "lineas": [
+    "El amor es sufrido, es benigno;",
+    "el amor no tiene envidia,",
+    "el amor no es jactancioso, no se envanece;"
+   ],
+   "autor": "1 Corintios 13:4"
+  },
+  {
+   "id": "versiculo-este-es-el-dia",
+   "idea": "fra-reflexion",
+   "titulo": "Este es el día que hizo Jehová",
+   "tema": "alegría de cada día",
+   "descripcion": "Versículo bíblico del Salmo 118:24 para empezar el día con gozo",
+   "claves": "versículo biblia salmo 118 este es el día gozo alegría mañana buenos días devocional bible verse joy",
+   "paleta": "limon",
+   "musica": "alegre",
+   "lineas": [
+    "Este es el día que hizo Jehová;",
+    "nos gozaremos y alegraremos en él."
+   ],
+   "autor": "Salmos 118:24"
+  },
+  {
+   "id": "versiculo-encomienda-tus-obras",
+   "idea": "fra-reflexion",
+   "titulo": "Encomienda a Jehová tus obras",
+   "tema": "planes y trabajo",
+   "descripcion": "Versículo bíblico de Proverbios 16:3 para encomendar a Dios tus planes y tu trabajo",
+   "claves": "versículo biblia proverbios encomienda obras planes trabajo negocio proyecto fe devocional bible verse plans",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Encomienda a Jehová tus obras,",
+    "y tus pensamientos serán afirmados."
+   ],
+   "autor": "Proverbios 16:3"
+  },
+  {
+   "id": "versiculo-alas-como-las-aguilas",
+   "idea": "fra-reflexion",
+   "titulo": "Alas como las águilas",
+   "tema": "nuevas fuerzas",
+   "descripcion": "Versículo bíblico de Isaías 40:31 sobre las nuevas fuerzas de quienes esperan en Dios",
+   "claves": "versículo biblia isaías águilas nuevas fuerzas esperar cansancio fe ánimo devocional bible verse eagles",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Pero los que esperan a Jehová tendrán nuevas fuerzas;",
+    "levantarán alas como las águilas;",
+    "correrán, y no se cansarán;",
+    "caminarán, y no se fatigarán."
+   ],
+   "autor": "Isaías 40:31"
+  },
+  {
+   "id": "versiculo-basta-a-cada-dia",
+   "idea": "fra-reflexion",
+   "titulo": "Basta a cada día su propio mal",
+   "tema": "la ansiedad por el mañana",
+   "descripcion": "Versículo bíblico de Mateo 6:34 para no afanarse por el día de mañana",
+   "claves": "versículo biblia mateo afán mañana ansiedad preocupación hoy confianza devocional bible verse worry",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Así que, no os afanéis por el día de mañana,",
+    "porque el día de mañana traerá su afán.",
+    "Basta a cada día su propio mal."
+   ],
+   "autor": "Mateo 6:34"
+  },
+  {
+   "id": "versiculo-por-nada-esteis-afanosos",
+   "idea": "fra-reflexion",
+   "titulo": "Por nada estéis afanosos",
+   "tema": "la oración",
+   "descripcion": "Versículo bíblico de Filipenses 4:6 sobre presentar a Dios las peticiones con gratitud",
+   "claves": "versículo biblia filipenses afanosos oración ruego peticiones gratitud ansiedad devocional bible verse prayer",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Por nada estéis afanosos, sino sean conocidas vuestras peticiones",
+    "delante de Dios en toda oración y ruego,",
+    "con acción de gracias."
+   ],
+   "autor": "Filipenses 4:6"
+  },
+  {
+   "id": "versiculo-herencia-son-los-hijos",
+   "idea": "fra-reflexion",
+   "titulo": "Herencia de Jehová son los hijos",
+   "tema": "los hijos",
+   "descripcion": "Versículo bíblico del Salmo 127:3 sobre los hijos como regalo de Dios, ideal para nacimientos",
+   "claves": "versículo biblia salmo 127 hijos herencia bebé nacimiento familia padres devocional bible verse children",
+   "paleta": "pastel",
+   "musica": "coral",
+   "lineas": [
+    "He aquí, herencia de Jehová son los hijos;",
+    "cosa de estima el fruto del vientre."
+   ],
+   "autor": "Salmos 127:3"
+  },
+  {
+   "id": "versiculo-jehova-te-bendiga",
+   "idea": "fra-reflexion",
+   "titulo": "Jehová te bendiga y te guarde",
+   "tema": "bendición",
+   "descripcion": "Bendición bíblica de Números 6:24-26 para despedir, dedicar o bendecir a alguien",
+   "claves": "versículo biblia números bendición sacerdotal te bendiga te guarde paz despedida devocional blessing",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Jehová te bendiga, y te guarde;",
+    "Jehová haga resplandecer su rostro sobre ti,",
+    "y tenga de ti misericordia;",
+    "Jehová alce sobre ti su rostro, y ponga en ti paz."
+   ],
+   "autor": "Números 6:24-26"
+  },
+  {
+   "id": "versiculo-dia-de-reposo",
+   "idea": "fra-reflexion",
+   "titulo": "Acuérdate del día de reposo",
+   "tema": "el día de reposo",
+   "descripcion": "Versículo bíblico de Éxodo 20:8 sobre santificar el día de reposo",
+   "claves": "versículo biblia éxodo día de reposo sábado mandamiento descanso santificar devocional sabbath",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Acuérdate del día de reposo",
+    "para santificarlo."
+   ],
+   "autor": "Éxodo 20:8"
+  },
+  {
+   "id": "versiculo-lampara-es-a-mis-pies",
+   "idea": "fra-reflexion",
+   "titulo": "Lámpara es a mis pies tu palabra",
+   "tema": "la Palabra de Dios",
+   "descripcion": "Versículo bíblico del Salmo 119:105 sobre la Palabra de Dios que guía el camino",
+   "claves": "versículo biblia salmo 119 lámpara palabra camino guía luz lectura bíblica devocional bible verse",
+   "paleta": "noche",
+   "musica": "coral",
+   "lineas": [
+    "Lámpara es a mis pies tu palabra,",
+    "y lumbrera a mi camino."
+   ],
+   "autor": "Salmos 119:105"
+  },
+  {
+   "id": "versiculo-no-nos-cansemos-de-hacer-bien",
+   "idea": "fra-reflexion",
+   "titulo": "No nos cansemos de hacer bien",
+   "tema": "perseverar en el bien",
+   "descripcion": "Versículo bíblico de Gálatas 6:9 para perseverar haciendo el bien",
+   "claves": "versículo biblia gálatas hacer bien cansarse cosechar perseverar servicio devocional bible verse",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "No nos cansemos, pues, de hacer bien;",
+    "porque a su tiempo segaremos, si no desmayamos."
+   ],
+   "autor": "Gálatas 6:9"
+  },
+  {
+   "id": "versiculo-todo-tiene-su-tiempo",
+   "idea": "fra-reflexion",
+   "titulo": "Todo tiene su tiempo",
+   "tema": "los tiempos de la vida",
+   "descripcion": "Versículo bíblico de Eclesiastés 3:1 sobre los tiempos de cada cosa en la vida",
+   "claves": "versículo biblia eclesiastés todo tiene su tiempo paciencia etapas vida devocional bible verse time",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Todo tiene su tiempo,",
+    "y todo lo que se quiere debajo del cielo tiene su hora."
+   ],
+   "autor": "Eclesiastés 3:1"
+  },
+  {
+   "id": "versiculo-hacedlo-de-corazon",
+   "idea": "fra-reflexion",
+   "titulo": "Hacedlo de corazón",
+   "tema": "el trabajo bien hecho",
+   "descripcion": "Versículo bíblico de Colosenses 3:23 sobre trabajar de corazón",
+   "claves": "versículo biblia colosenses trabajo de corazón servicio esfuerzo empleo devocional bible verse work",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Y todo lo que hagáis, hacedlo de corazón,",
+    "como para el Señor y no para los hombres;"
+   ],
+   "autor": "Colosenses 3:23"
+  },
+  {
+   "id": "versiculo-la-certeza-de-lo-que-se-espera",
+   "idea": "fra-reflexion",
+   "titulo": "La certeza de lo que se espera",
+   "tema": "la fe",
+   "descripcion": "Versículo bíblico de Hebreos 11:1 que define la fe",
+   "claves": "versículo biblia hebreos fe certeza convicción esperanza creer devocional bible verse faith",
+   "paleta": "noche",
+   "musica": "coral",
+   "lineas": [
+    "Es, pues, la fe la certeza de lo que se espera,",
+    "la convicción de lo que no se ve."
+   ],
+   "autor": "Hebreos 11:1"
+  },
+  {
+   "id": "versiculo-en-todo-tiempo-ama-el-amigo",
+   "idea": "fra-reflexion",
+   "titulo": "En todo tiempo ama el amigo",
+   "tema": "la amistad",
+   "descripcion": "Versículo bíblico de Proverbios 17:17 sobre el amigo fiel en la angustia",
+   "claves": "versículo biblia proverbios amigo amistad hermano angustia lealtad devocional bible verse friendship",
+   "paleta": "dulce",
+   "musica": "coral",
+   "lineas": [
+    "En todo tiempo ama el amigo,",
+    "y es como un hermano en tiempo de angustia."
+   ],
+   "autor": "Proverbios 17:17"
+  },
+  {
+   "id": "versiculo-espiritu-de-poder",
+   "idea": "fra-reflexion",
+   "titulo": "Espíritu de poder, de amor y de dominio propio",
+   "tema": "vencer la cobardía",
+   "descripcion": "Versículo bíblico de 2 Timoteo 1:7 sobre el espíritu de poder y dominio propio",
+   "claves": "versículo biblia timoteo cobardía poder amor dominio propio valentía devocional bible verse",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "Porque no nos ha dado Dios espíritu de cobardía,",
+    "sino de poder, de amor y de dominio propio."
+   ],
+   "autor": "2 Timoteo 1:7"
+  },
+  {
+   "id": "versiculo-la-paz-os-dejo",
+   "idea": "fra-reflexion",
+   "titulo": "La paz os dejo",
+   "tema": "la paz de Jesús",
+   "descripcion": "Versículo bíblico de Juan 14:27 sobre la paz que da Jesús",
+   "claves": "versículo biblia juan paz os dejo corazón miedo consuelo tranquilidad devocional bible verse peace",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "La paz os dejo, mi paz os doy;",
+    "yo no os la doy como el mundo la da.",
+    "No se turbe vuestro corazón, ni tenga miedo."
+   ],
+   "autor": "Juan 14:27"
+  },
+  {
+   "id": "versiculo-a-la-manana-vendra-la-alegria",
+   "idea": "fra-reflexion",
+   "titulo": "A la mañana vendrá la alegría",
+   "tema": "consuelo",
+   "descripcion": "Versículo bíblico del Salmo 30:5 sobre la alegría que llega después del llanto",
+   "claves": "versículo biblia salmo 30 lloro alegría mañana consuelo duelo tristeza devocional bible verse comfort",
+   "paleta": "pastel",
+   "musica": "calma",
+   "lineas": [
+    "Por la noche durará el lloro,",
+    "y a la mañana vendrá la alegría."
+   ],
+   "autor": "Salmos 30:5"
+  },
+  {
+   "id": "versiculo-bienaventurados-los-pacificadores",
+   "idea": "fra-reflexion",
+   "titulo": "Bienaventurados los pacificadores",
+   "tema": "sembrar paz",
+   "descripcion": "Versículo bíblico de Mateo 5:9 sobre quienes procuran la paz",
+   "claves": "versículo biblia mateo bienaventuranzas pacificadores paz hijos de dios convivencia devocional bible verse",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "Bienaventurados los pacificadores,",
+    "porque ellos serán llamados hijos de Dios."
+   ],
+   "autor": "Mateo 5:9"
+  },
+  {
+   "id": "versiculo-en-el-principio",
+   "idea": "fra-reflexion",
+   "titulo": "En el principio creó Dios",
+   "tema": "la creación",
+   "descripcion": "Versículo bíblico de Génesis 1:1, el primer versículo de la Biblia, sobre la creación",
+   "claves": "versículo biblia génesis principio creación creador cielos tierra devocional bible verse creation",
+   "paleta": "noche",
+   "musica": "epico",
+   "lineas": [
+    "En el principio creó Dios",
+    "los cielos y la tierra."
+   ],
+   "autor": "Génesis 1:1"
+  },
+  {
+   "id": "versiculo-instruye-al-nino",
+   "idea": "fra-reflexion",
+   "titulo": "Instruye al niño en su camino",
+   "tema": "la crianza",
+   "descripcion": "Versículo bíblico de Proverbios 22:6 sobre educar a los hijos desde pequeños",
+   "claves": "versículo biblia proverbios instruye niño crianza educar hijos padres devocional bible verse parenting",
+   "paleta": "pastel",
+   "musica": "coral",
+   "lineas": [
+    "Instruye al niño en su camino,",
+    "y aun cuando fuere viejo no se apartará de él."
+   ],
+   "autor": "Proverbios 22:6"
+  },
+  {
+   "id": "versiculo-al-abrigo-del-altisimo",
+   "idea": "fra-reflexion",
+   "titulo": "Al abrigo del Altísimo",
+   "tema": "protección de Dios",
+   "descripcion": "Versículo bíblico del Salmo 91:1 sobre habitar bajo la protección de Dios",
+   "claves": "versículo biblia salmo 91 abrigo altísimo sombra omnipotente protección refugio devocional bible verse",
+   "paleta": "oro",
+   "musica": "coral",
+   "lineas": [
+    "El que habita al abrigo del Altísimo",
+    "morará bajo la sombra del Omnipotente."
+   ],
+   "autor": "Salmos 91:1"
+  },
+  {
+   "id": "reflexion-el-peso-que-sueltas",
+   "idea": "fra-reflexion",
+   "titulo": "El peso que sueltas",
+   "tema": "el perdón",
+   "descripcion": "Reflexión breve sobre el perdón como una carga que por fin se suelta",
+   "claves": "reflexión perdón perdonar rencor soltar paz interior mensaje forgiveness",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "Perdonar es soltar una piedra",
+    "que llevabas en la mochila sin darte cuenta."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "reflexion-lo-que-recuerdan-los-hijos",
+   "idea": "fra-reflexion",
+   "titulo": "Lo que recuerdan los hijos",
+   "tema": "tiempo en familia",
+   "descripcion": "Reflexión breve para padres sobre el valor del tiempo compartido con los hijos",
+   "claves": "reflexión hijos padres tiempo en familia crianza regalos recuerdos mensaje family time",
+   "paleta": "papel",
+   "musica": "calma",
+   "lineas": [
+    "Lo que más recuerdan tus hijos",
+    "no cabe en una bolsa de regalo:",
+    "cabe en una tarde juntos."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "reflexion-las-palabras-son-semillas",
+   "idea": "fra-reflexion",
+   "titulo": "Las palabras son semillas",
+   "tema": "el poder de las palabras",
+   "descripcion": "Reflexión breve sobre cuidar lo que dices porque las palabras siembran en los demás",
+   "claves": "reflexión palabras hablar respeto comunicación bondad sembrar mensaje words",
+   "paleta": "selva",
+   "musica": "calma",
+   "lineas": [
+    "Las palabras son semillas:",
+    "elige bien qué siembras en los demás."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "reflexion-un-rato-de-silencio",
+   "idea": "fra-reflexion",
+   "titulo": "Un rato de silencio",
+   "tema": "el silencio",
+   "descripcion": "Reflexión breve para hacer una pausa, apagar el ruido y escucharte",
+   "claves": "reflexión silencio pausa calma interior ruido escucharse paz mensaje silence",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "En el silencio se ordena el alma:",
+    "apaga el ruido un rato y escúchate."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "reflexion-el-que-sabe-pregunta",
+   "idea": "fra-reflexion",
+   "titulo": "Quien más sabe, más pregunta",
+   "tema": "la humildad",
+   "descripcion": "Reflexión breve sobre la humildad de quien sigue aprendiendo",
+   "claves": "reflexión humildad aprender preguntar sabiduría conocimiento mensaje humility",
+   "paleta": "sobrio",
+   "musica": "calma",
+   "lineas": [
+    "Quien sabe mucho pregunta más,",
+    "porque entiende todo lo que aún le falta."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "reflexion-tres-cosas-buenas",
+   "idea": "fra-reflexion",
+   "titulo": "Tres cosas buenas del día",
+   "tema": "gratitud diaria",
+   "descripcion": "Reflexión breve para cerrar el día contando tres cosas buenas que pasaron",
+   "claves": "reflexión gratitud agradecer noche fin del día cosas buenas bienestar mensaje gratitude",
+   "paleta": "noche",
+   "musica": "calma",
+   "lineas": [
+    "Antes de dormir, cuenta tres cosas buenas del día:",
+    "verás que siempre hubo más de las que creías."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "reflexion-pan-compartido",
+   "idea": "fra-reflexion",
+   "titulo": "Pan compartido",
+   "tema": "compartir",
+   "descripcion": "Reflexión breve sobre compartir: lo que se da con amor alcanza para más",
+   "claves": "reflexión compartir generosidad pan solidaridad ayudar dar amor mensaje sharing",
+   "paleta": "papel",
+   "musica": "calma",
+   "lineas": [
+    "El pan compartido alcanza para más:",
+    "lo que se da con amor nunca se acaba."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-mama",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, mamá",
+   "tema": "cumpleaños de mamá",
+   "descripcion": "Mensaje de felicitación por el cumpleaños de mamá agradeciendo su amor",
+   "claves": "felicitación cumpleaños mamá madre saludo mensaje dedicatoria happy birthday mom",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz cumpleaños, mamá!",
+    "Gracias por enseñarme a amar con hechos.",
+    "Que este año te devuelva todo lo que das."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-papa",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, papá",
+   "tema": "cumpleaños de papá",
+   "descripcion": "Mensaje de felicitación por el cumpleaños de papá y su ejemplo",
+   "claves": "felicitación cumpleaños papá padre saludo mensaje dedicatoria happy birthday dad",
+   "paleta": "oro",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz cumpleaños, papá!",
+    "Tu ejemplo es el mapa que sigo cada día."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-amigo",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, amigo",
+   "tema": "cumpleaños de un amigo",
+   "descripcion": "Mensaje de cumpleaños para un amigo, con risas y aventuras por delante",
+   "claves": "felicitación cumpleaños amigo amiga pata saludo mensaje redes happy birthday friend",
+   "paleta": "neon",
+   "musica": "pop",
+   "lineas": [
+    "¡Feliz cumpleaños, amigo!",
+    "Que sigas sumando años, risas y aventuras.",
+    "Aquí estaré para celebrarlas contigo."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-abuelita",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, abuelita",
+   "tema": "cumpleaños de la abuela",
+   "descripcion": "Mensaje de cumpleaños para la abuela, su cariño y sus historias",
+   "claves": "felicitación cumpleaños abuela abuelita nietos familia saludo mensaje happy birthday grandma",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz cumpleaños, abuelita!",
+    "Tus años son un tesoro lleno de historias",
+    "y tu cariño, el abrazo más tibio de la familia."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-hijo",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, hijo",
+   "tema": "cumpleaños del hijo",
+   "descripcion": "Mensaje de papá o mamá para el cumpleaños de su hijo",
+   "claves": "felicitación cumpleaños hijo hija niño papás saludo mensaje orgullo happy birthday son",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz cumpleaños, hijo!",
+    "Verte crecer es el regalo más grande de mi vida."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-colega",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, colega",
+   "tema": "cumpleaños en el trabajo",
+   "descripcion": "Mensaje de cumpleaños para un compañero de trabajo de parte del equipo",
+   "claves": "felicitación cumpleaños colega compañero de trabajo oficina equipo empresa saludo coworker birthday",
+   "paleta": "limon",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz cumpleaños, colega!",
+    "Que este año llegue cargado de logros y buenas noticias.",
+    "Gracias por hacer del trabajo un lugar mejor."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-pareja",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, mi amor",
+   "tema": "cumpleaños de la pareja",
+   "descripcion": "Mensaje romántico de cumpleaños para el esposo, la esposa o la pareja",
+   "claves": "felicitación cumpleaños pareja esposo esposa enamorado amor romántico mensaje happy birthday love",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "lineas": [
+    "¡Feliz cumpleaños, mi amor!",
+    "Celebrarte es celebrar la mejor parte de mi vida."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-ochenta-del-abuelo",
+   "idea": "fra-felicitacion",
+   "titulo": "Ochenta años del abuelo",
+   "tema": "ochenta años del abuelo",
+   "descripcion": "Mensaje de felicitación por los ochenta años del abuelo",
+   "claves": "felicitación ochenta años abuelo cumpleaños adulto mayor familia saludo mensaje 80th birthday",
+   "paleta": "oro",
+   "musica": "alegre",
+   "lineas": [
+    "¡Ochenta años de historias, abuelo!",
+    "Gracias por cada consejo y cada sonrisa.",
+    "¡Feliz cumpleaños!"
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-cumple-hermana",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz cumpleaños, hermana",
+   "tema": "cumpleaños de la hermana",
+   "descripcion": "Mensaje de cumpleaños para una hermana cómplice de toda la vida",
+   "claves": "felicitación cumpleaños hermana hermano familia saludo mensaje happy birthday sister",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz cumpleaños, hermana!",
+    "Eres mi cómplice de siempre",
+    "y mi mejor recuerdo de infancia."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-aniversario-de-bodas",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz aniversario de bodas",
+   "tema": "aniversario de bodas",
+   "descripcion": "Mensaje de felicitación para una pareja que celebra su aniversario de matrimonio",
+   "claves": "felicitación aniversario de bodas matrimonio esposos pareja saludo mensaje wedding anniversary",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "lineas": [
+    "¡Feliz aniversario!",
+    "Que el amor que se prometieron",
+    "siga creciendo cada día un poquito más."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-bodas-de-oro",
+   "idea": "fra-felicitacion",
+   "titulo": "Felices bodas de oro",
+   "tema": "bodas de oro",
+   "descripcion": "Mensaje para celebrar cincuenta años de matrimonio",
+   "claves": "felicitación bodas de oro cincuenta años matrimonio abuelos aniversario familia golden anniversary",
+   "paleta": "oro",
+   "musica": "romantico",
+   "lineas": [
+    "Cincuenta años de amor y paciencia.",
+    "¡Felices bodas de oro!",
+    "Son el mejor ejemplo de la familia."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-aniversario-empresa",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz aniversario, equipo",
+   "tema": "aniversario de la empresa",
+   "descripcion": "Mensaje para celebrar el aniversario de una empresa o negocio con todo su equipo",
+   "claves": "felicitación aniversario empresa negocio equipo colaboradores institucional saludo company anniversary",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "lineas": [
+    "¡Feliz aniversario a todo el equipo!",
+    "Cada año cumplido es fruto del esfuerzo de todos.",
+    "Vamos por muchos más."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-aniversario-de-novios",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz aniversario, amor",
+   "tema": "aniversario de enamorados",
+   "descripcion": "Mensaje para el aniversario de enamorados",
+   "claves": "felicitación aniversario enamorados novios pareja amor mensaje romántico anniversary",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "lineas": [
+    "¡Feliz aniversario, amor!",
+    "Un año más eligiéndonos,",
+    "un año más de nosotros."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-graduacion-universidad",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades, profesional",
+   "tema": "graduación universitaria",
+   "descripcion": "Mensaje de felicitación por terminar la carrera universitaria",
+   "claves": "felicitación graduación universidad profesional carrera bachiller egresado logro graduation",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "¡Felicidades, profesional!",
+    "Tus desvelos hoy tienen recompensa.",
+    "Que este logro sea el primero de muchos."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-graduacion-colegio",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades, promoción",
+   "tema": "graduación del colegio",
+   "descripcion": "Mensaje de felicitación a los egresados del colegio",
+   "claves": "felicitación graduación colegio promoción egresados quinto de secundaria logro graduation",
+   "paleta": "dulce",
+   "musica": "epico",
+   "lineas": [
+    "¡Felicidades, promoción!",
+    "Se cierra una etapa y se abre un mundo entero.",
+    "Vuela alto y no olvides de dónde vienes."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-graduacion-inicial",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades, pequeño graduado",
+   "tema": "graduación de inicial",
+   "descripcion": "Mensaje tierno para un niño que termina el nivel inicial",
+   "claves": "felicitación graduación inicial jardín nido niño pequeño logro kinder graduation",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "lineas": [
+    "¡Felicidades, pequeño graduado!",
+    "Hoy terminas inicial",
+    "y empiezas una gran aventura."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-dia-de-la-madre",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz Día de la Madre",
+   "tema": "Día de la Madre",
+   "descripcion": "Mensaje para el Día de la Madre agradeciendo su amor y sus consejos",
+   "claves": "felicitación día de la madre mamá saludo mensaje homenaje mothers day",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz Día de la Madre!",
+    "Gracias por cada desvelo, cada abrazo y cada consejo.",
+    "Todo lo bueno que soy empezó en ti."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-dia-del-padre",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz Día del Padre",
+   "tema": "Día del Padre",
+   "descripcion": "Mensaje para el Día del Padre agradeciendo su ejemplo",
+   "claves": "felicitación día del padre papá saludo mensaje homenaje fathers day",
+   "paleta": "oro",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz Día del Padre!",
+    "Gracias por enseñarme con tu ejemplo",
+    "que se puede ser fuerte y tierno a la vez."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-nacimiento-bebe",
+   "idea": "fra-felicitacion",
+   "titulo": "Bienvenido al mundo, pequeño",
+   "tema": "nacimiento de un bebé",
+   "descripcion": "Mensaje de felicitación a la familia por el nacimiento de un bebé",
+   "claves": "felicitación nacimiento bebé recién nacido bienvenido familia papás baby shower newborn",
+   "paleta": "pastel",
+   "musica": "cuna",
+   "lineas": [
+    "¡Bienvenido al mundo, pequeño!",
+    "Felicidades a la familia",
+    "por este regalo de vida."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-nacimiento-bebita",
+   "idea": "fra-felicitacion",
+   "titulo": "Bienvenida, pequeña",
+   "tema": "nacimiento de una bebita",
+   "descripcion": "Mensaje de felicitación a los papás por el nacimiento de una niña",
+   "claves": "felicitación nacimiento bebita niña recién nacida bienvenida papás familia newborn girl",
+   "paleta": "pastel",
+   "musica": "cuna",
+   "lineas": [
+    "¡Bienvenida, pequeña!",
+    "Felicidades, papás:",
+    "hoy el amor de la casa se multiplicó."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-ascenso",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades por tu ascenso",
+   "tema": "ascenso laboral",
+   "descripcion": "Mensaje de felicitación por un ascenso en el trabajo",
+   "claves": "felicitación ascenso promoción laboral trabajo cargo nuevo logro jefe saludo promotion",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "¡Felicidades por tu ascenso!",
+    "Tu esfuerzo se notó y hoy recoge sus frutos.",
+    "Te lo mereces."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-nuevo-trabajo",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades por tu nuevo trabajo",
+   "tema": "nuevo trabajo",
+   "descripcion": "Mensaje de felicitación por empezar en un nuevo trabajo",
+   "claves": "felicitación nuevo trabajo empleo contratación primer día nueva etapa saludo new job",
+   "paleta": "limon",
+   "musica": "alegre",
+   "lineas": [
+    "¡Felicidades por tu nuevo trabajo!",
+    "Que sea un lugar donde crezcas, aprendas y brilles."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-jubilacion",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz jubilación",
+   "tema": "jubilación",
+   "descripcion": "Mensaje de despedida y felicitación por la jubilación tras años de trabajo",
+   "claves": "felicitación jubilación jubilado retiro despedida trabajo años de servicio saludo retirement",
+   "paleta": "oro",
+   "musica": "calma",
+   "lineas": [
+    "¡Feliz jubilación!",
+    "Gracias por tantos años de trabajo.",
+    "Ahora disfruta con calma lo que sembraste."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-boda",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades a los novios",
+   "tema": "boda",
+   "descripcion": "Mensaje de felicitación para los novios el día de su boda",
+   "claves": "felicitación boda matrimonio novios casamiento saludo mensaje wedding congratulations",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "lineas": [
+    "¡Felicidades a los novios!",
+    "Que su hogar sea refugio, risa",
+    "y compañía para siempre."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-nuevo-negocio",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades por tu negocio",
+   "tema": "inauguración de un negocio",
+   "descripcion": "Mensaje de felicitación por la apertura o inauguración de un negocio",
+   "claves": "felicitación inauguración negocio emprendimiento apertura local tienda éxito saludo grand opening",
+   "paleta": "limon",
+   "musica": "pop",
+   "lineas": [
+    "¡Felicidades por tu nuevo negocio!",
+    "Que las puertas que hoy abres",
+    "se llenen de clientes felices."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-casa-nueva",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades por tu casa nueva",
+   "tema": "casa nueva",
+   "descripcion": "Mensaje de felicitación por estrenar casa o departamento",
+   "claves": "felicitación casa nueva departamento mudanza hogar propio saludo housewarming",
+   "paleta": "papel",
+   "musica": "alegre",
+   "lineas": [
+    "¡Felicidades por tu casa nueva!",
+    "Que cada rincón se llene de paz",
+    "y de buenos momentos."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-sustentacion",
+   "idea": "fra-felicitacion",
+   "titulo": "Felicidades, ya sustentaste",
+   "tema": "sustentación de tesis",
+   "descripcion": "Mensaje de felicitación por aprobar la sustentación de la tesis",
+   "claves": "felicitación sustentación tesis título profesional aprobado universidad logro thesis defense",
+   "paleta": "oro",
+   "musica": "epico",
+   "lineas": [
+    "¡Felicidades, ya sustentaste!",
+    "Tanto esfuerzo valió la pena.",
+    "¡Ahora a celebrar!"
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-quince-anos",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz quince",
+   "tema": "quince años",
+   "descripcion": "Mensaje de felicitación para una fiesta de quince años",
+   "claves": "felicitación quince años quinceañera quinceañero fiesta cumpleaños saludo mensaje",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz quince!",
+    "Que esta nueva etapa te traiga sueños grandes",
+    "y pasos firmes para alcanzarlos."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-dia-del-maestro",
+   "idea": "fra-felicitacion",
+   "titulo": "Feliz Día del Maestro",
+   "tema": "Día del Maestro",
+   "descripcion": "Mensaje de felicitación y gratitud para los maestros en su día",
+   "claves": "felicitación día del maestro profesor docente gratitud colegio saludo teachers day",
+   "paleta": "limon",
+   "musica": "alegre",
+   "lineas": [
+    "¡Feliz Día del Maestro!",
+    "Gracias por enseñar con paciencia",
+    "y sembrar futuro en cada clase."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-recuperacion",
+   "idea": "fra-felicitacion",
+   "titulo": "Qué alegría verte sano",
+   "tema": "recuperación de salud",
+   "descripcion": "Mensaje para celebrar que alguien se recuperó de una enfermedad",
+   "claves": "felicitación recuperación salud alta médica sano enfermedad alegría saludo get well",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "lineas": [
+    "¡Qué alegría verte recuperado!",
+    "Celebramos tu salud, tu fuerza",
+    "y tu sonrisa de vuelta."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-dedicacion-del-bebe",
+   "idea": "fra-felicitacion",
+   "titulo": "Día de bendición para el bebé",
+   "tema": "dedicación de un bebé",
+   "descripcion": "Mensaje de felicitación para la dedicación o presentación de un bebé en la iglesia",
+   "claves": "felicitación dedicación bebé presentación iglesia bendición familia fe saludo baby dedication",
+   "paleta": "pastel",
+   "musica": "coral",
+   "lineas": [
+    "¡Felicidades en este día de bendición!",
+    "Que Dios guíe siempre los pasos de este pequeño",
+    "y llene de sabiduría a sus papás."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-ingreso-universidad",
+   "idea": "fra-felicitacion",
+   "titulo": "¡Ingresaste!",
+   "tema": "ingreso a la universidad",
+   "descripcion": "Mensaje de felicitación por ingresar a la universidad tras el examen de admisión",
+   "claves": "felicitación ingreso universidad admisión ingresante cachimbo examen logro saludo",
+   "paleta": "neon",
+   "musica": "epico",
+   "lineas": [
+    "¡Felicidades, ingresaste!",
+    "Tu esfuerzo te abrió la puerta de la universidad.",
+    "Ahora a aprovechar cada clase."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "felicitacion-colaborador-del-mes",
+   "idea": "fra-felicitacion",
+   "titulo": "Colaborador del mes",
+   "tema": "reconocimiento laboral",
+   "descripcion": "Mensaje de reconocimiento para el colaborador o la colaboradora del mes",
+   "claves": "felicitación colaborador del mes reconocimiento empleado trabajo equipo empresa logro employee of the month",
+   "paleta": "sobrio",
+   "musica": "epico",
+   "lineas": [
+    "¡Felicidades, colaborador del mes!",
+    "Tu compromiso inspira a todo el equipo."
+   ],
+   "autor": ""
+  },
+  {
+   "id": "presentacion-disenadora-grafica",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: diseñadora gráfica",
+   "tema": "presentación de diseñadora gráfica",
+   "descripcion": "Video de presentación personal para una diseñadora gráfica que crea marcas para negocios",
+   "claves": "presentación personal diseñadora gráfica diseño logos portafolio freelance quién soy designer",
+   "paleta": "dulce",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Diseñadora gráfica con cinco años creando la imagen de negocios locales.",
+    "Lo que hago|Logos, empaques y piezas para redes que se ven bien y venden.",
+    "Cómo trabajo|Escucho primero, propongo dos rutas y ajusto contigo hasta que te encante.",
+    "Hablemos|Escríbeme y te muestro mi portafolio."
+   ],
+   "cierre": "¡Hagamos que tu negocio se vea!"
+  },
+  {
+   "id": "presentacion-desarrollador-web",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: desarrollador web",
+   "tema": "presentación de programador",
+   "descripcion": "Video de presentación personal para un desarrollador web o programador freelance",
+   "claves": "presentación personal programador desarrollador web software freelance portafolio quién soy developer",
+   "paleta": "tecno",
+   "musica": "urbano",
+   "items": [
+    "Quién soy|Desarrollador web que convierte ideas en sistemas que funcionan.",
+    "Mi especialidad|Páginas rápidas, tiendas en línea y paneles a medida.",
+    "Cómo trabajo|Entregas cortas, avances visibles cada semana y código ordenado.",
+    "Hablemos|Cuéntame tu proyecto y armamos un plan juntos."
+   ],
+   "cierre": "Tu idea, funcionando"
+  },
+  {
+   "id": "presentacion-profesora-de-matematica",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: profesora de matemática",
+   "tema": "presentación de docente",
+   "descripcion": "Video de presentación de una profesora de matemática que ofrece clases",
+   "claves": "presentación personal profesora docente matemática clases particulares colegio quién soy teacher",
+   "paleta": "pastel",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Profesora de matemática de secundaria.",
+    "Lo que me mueve|Que nadie le tenga miedo a los números.",
+    "Mi método|Ejemplos de la vida diaria, práctica guiada y mucha paciencia.",
+    "Clases|Presenciales o virtuales, en grupo o personalizadas."
+   ],
+   "cierre": "Aprender puede ser bonito"
+  },
+  {
+   "id": "presentacion-estudiante-practicas",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: estudiante que busca prácticas",
+   "tema": "presentación para prácticas",
+   "descripcion": "Video de presentación de un estudiante universitario que busca prácticas preprofesionales",
+   "claves": "presentación personal estudiante prácticas preprofesionales cv currículum universidad empleo internship",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Estudiante de último ciclo de Administración.",
+    "Lo que sé hacer|Excel avanzado, análisis de costos y atención al cliente.",
+    "Lo que busco|Prácticas donde aprender y aportar desde el primer día.",
+    "Contacto|Mi CV está en el enlace de mi perfil."
+   ],
+   "cierre": "Listo para sumar a tu equipo"
+  },
+  {
+   "id": "presentacion-fotografo-de-eventos",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: fotógrafo de eventos",
+   "tema": "presentación de fotógrafo",
+   "descripcion": "Video de presentación de un fotógrafo de bodas, cumpleaños y sesiones familiares",
+   "claves": "presentación personal fotógrafo eventos bodas quinceañeros sesiones fotos portafolio photographer",
+   "paleta": "noche",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Fotógrafo de eventos y retratos.",
+    "Lo que hago|Bodas, cumpleaños, quinceañeros y sesiones familiares.",
+    "Mi estilo|Natural y espontáneo: capturo momentos, no poses.",
+    "Reserva|Escríbeme con los datos de tu evento y te envío opciones."
+   ],
+   "cierre": "Tus recuerdos en buenas manos"
+  },
+  {
+   "id": "presentacion-cocinero",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: cocinero de comida casera",
+   "tema": "presentación de cocinero",
+   "descripcion": "Video de presentación de un cocinero que ofrece menús para eventos y clases de cocina",
+   "claves": "presentación personal cocinero chef comida peruana catering eventos menú clases de cocina chef intro",
+   "paleta": "limon",
+   "musica": "alegre",
+   "items": [
+    "Quién soy|Cocinero apasionado por la comida peruana de casa.",
+    "Lo que ofrezco|Menús para eventos, almuerzos de oficina y clases de cocina.",
+    "Mi sello|Ingredientes frescos del mercado y sazón de familia.",
+    "Pedidos|Separa tu evento con anticipación por mensaje."
+   ],
+   "cierre": "¡Buen provecho desde ya!"
+  },
+  {
+   "id": "presentacion-contador",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: contador para pymes",
+   "tema": "presentación de contador",
+   "descripcion": "Video de presentación de un contador que atiende a pequeñas empresas y emprendedores",
+   "claves": "presentación personal contador contabilidad pymes declaraciones planillas impuestos accountant",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Contador público colegiado.",
+    "Lo que hago|Declaraciones mensuales, planillas y estados financieros para pymes.",
+    "Por qué yo|Respondo rápido y te explico tus números sin enredos.",
+    "Hablemos|Pide una consulta inicial sin costo."
+   ],
+   "cierre": "Tus cuentas claras, tu mente tranquila"
+  },
+  {
+   "id": "presentacion-redactora",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: redactora de contenidos",
+   "tema": "presentación de redactora",
+   "descripcion": "Video de presentación de una redactora freelance de textos para webs y redes",
+   "claves": "presentación personal redactora copywriter contenidos textos redes web freelance writer",
+   "paleta": "papel",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Redactora de contenidos para webs y redes sociales.",
+    "Lo que hago|Textos claros que explican tu producto y convencen sin exagerar.",
+    "Cómo trabajo|Investigo tu negocio, propongo un tono y entrego a tiempo.",
+    "Contacto|Pídeme un texto de prueba sin compromiso."
+   ],
+   "cierre": "Que tus palabras trabajen por ti"
+  },
+  {
+   "id": "presentacion-panaderia-familiar",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: panadería familiar",
+   "tema": "presentación de panadería",
+   "descripcion": "Video de presentación de una panadería familiar de barrio",
+   "claves": "presentación negocio panadería pan tortas bocaditos familia barrio quiénes somos bakery",
+   "paleta": "papel",
+   "musica": "alegre",
+   "items": [
+    "Quiénes somos|Una panadería familiar del barrio con más de diez años horneando.",
+    "Lo que hacemos|Pan del día, tortas por encargo y bocaditos para eventos.",
+    "Nuestro secreto|Masa bien trabajada, horno desde temprano y recetas de la abuela.",
+    "Encuéntranos|En la esquina de siempre o pide por mensaje."
+   ],
+   "cierre": "Pan calientito todos los días"
+  },
+  {
+   "id": "presentacion-botica-de-barrio",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: botica de barrio",
+   "tema": "presentación de botica",
+   "descripcion": "Video de presentación de una botica de barrio con atención profesional",
+   "claves": "presentación negocio botica farmacia salud medicamentos atención quiénes somos pharmacy",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Quiénes somos|Una botica de barrio atendida por profesionales.",
+    "Lo que ofrecemos|Medicamentos, cuidado personal y control de presión.",
+    "Cómo atendemos|Con paciencia, orientación clara y precios justos.",
+    "Recuerda|Si un malestar no pasa, consulta a tu médico."
+   ],
+   "cierre": "Tu salud, cerca de casa"
+  },
+  {
+   "id": "presentacion-taller-mecanico",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: taller mecánico",
+   "tema": "presentación de taller mecánico",
+   "descripcion": "Video de presentación de un taller mecánico con técnicos y diagnóstico",
+   "claves": "presentación negocio taller mecánico autos mantenimiento frenos diagnóstico quiénes somos mechanic",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Quiénes somos|Taller mecánico con técnicos con experiencia.",
+    "Servicios|Mantenimiento, frenos, suspensión y diagnóstico por computadora.",
+    "Garantía|Te explicamos cada arreglo y te mostramos las piezas cambiadas.",
+    "Visítanos|Trae tu auto y te damos un diagnóstico inicial."
+   ],
+   "cierre": "Tu auto en buenas manos"
+  },
+  {
+   "id": "presentacion-academia-preuniversitaria",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: academia preuniversitaria",
+   "tema": "presentación de academia",
+   "descripcion": "Video de presentación de una academia preuniversitaria para el examen de admisión",
+   "claves": "presentación negocio academia preuniversitaria admisión ingreso universidad clases simulacros",
+   "paleta": "tecno",
+   "musica": "pop",
+   "items": [
+    "Quiénes somos|Academia preuniversitaria con grupos reducidos.",
+    "Qué enseñamos|Matemática, ciencias y razonamiento verbal para la admisión.",
+    "Nuestro método|Simulacros cada semana y tutoría personalizada.",
+    "Inscríbete|Escríbenos y te enviamos los horarios disponibles."
+   ],
+   "cierre": "Tu ingreso empieza aquí"
+  },
+  {
+   "id": "presentacion-consultora",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: consultora para pymes",
+   "tema": "presentación de consultora",
+   "descripcion": "Video de presentación de una consultora que ayuda a pequeñas empresas a ordenarse",
+   "claves": "presentación negocio consultora consultoría pymes procesos costos inventario crecimiento consulting",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Quiénes somos|Consultora que ayuda a pequeñas empresas a ordenarse y crecer.",
+    "Lo que hacemos|Procesos, costos, inventarios y control de ventas.",
+    "Cómo trabajamos|Diagnóstico, plan de acción y acompañamiento hasta ver resultados.",
+    "Conversemos|La primera reunión es sin costo."
+   ],
+   "cierre": "Ordena tu negocio y haz que crezca"
+  },
+  {
+   "id": "presentacion-veterinaria",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: clínica veterinaria",
+   "tema": "presentación de veterinaria",
+   "descripcion": "Video de presentación de una clínica veterinaria de barrio",
+   "claves": "presentación negocio veterinaria mascotas perros gatos vacunas consultas quiénes somos vet clinic",
+   "paleta": "selva",
+   "musica": "alegre",
+   "items": [
+    "Quiénes somos|Clínica veterinaria con amor por los animales.",
+    "Servicios|Consultas, vacunas, baños y cirugías menores.",
+    "Nuestro trato|Atendemos a tu mascota como si fuera nuestra.",
+    "Urgencias|Llámanos y te orientamos al instante."
+   ],
+   "cierre": "Patitas sanas, familias felices"
+  },
+  {
+   "id": "presentacion-ropa-hecha-en-peru",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: ropa hecha en el Perú",
+   "tema": "presentación de tienda de ropa",
+   "descripcion": "Video de presentación de un emprendimiento de ropa con diseños propios y venta en línea",
+   "claves": "presentación negocio emprendimiento ropa moda tienda en línea polos algodón envíos clothing brand",
+   "paleta": "dulce",
+   "musica": "pop",
+   "items": [
+    "Quiénes somos|Un emprendimiento de ropa hecha en el Perú.",
+    "Lo que vendemos|Polos, casacas y prendas de algodón con diseños propios.",
+    "Cómo comprar|Elige del catálogo, paga por transferencia y recibe en casa.",
+    "Síguenos|Novedades cada semana en nuestras redes."
+   ],
+   "cierre": "Moda local con orgullo"
+  },
+  {
+   "id": "presentacion-entrenador-personal",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: entrenador personal",
+   "tema": "presentación de entrenador",
+   "descripcion": "Video de presentación de un entrenador personal que arma rutinas según tu objetivo",
+   "claves": "presentación personal entrenador personal preparador físico rutinas gimnasio salud personal trainer",
+   "paleta": "neon",
+   "musica": "epico",
+   "items": [
+    "Quién soy|Entrenador personal y preparador físico.",
+    "Lo que hago|Rutinas en casa, en el parque o en el gimnasio según tu objetivo.",
+    "Mi enfoque|Progreso seguro, técnica correcta y metas realistas.",
+    "Empieza|Escríbeme y armamos tu plan de evaluación."
+   ],
+   "cierre": "Tu mejor versión empieza hoy"
+  },
+  {
+   "id": "presentacion-profesor-de-ingles",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: profesor de inglés",
+   "tema": "presentación de profesor de inglés",
+   "descripcion": "Video de presentación de un profesor de inglés para niños y adultos",
+   "claves": "presentación personal profesor de inglés clases idiomas conversación virtual english teacher",
+   "paleta": "pastel",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Profesor de inglés para niños y adultos.",
+    "Mis clases|Conversación, gramática práctica y preparación para entrevistas.",
+    "Modalidad|Virtual o presencial, en grupo o una a una.",
+    "Prueba|Tu primera clase de nivelación es gratis."
+   ],
+   "cierre": "Habla inglés con confianza"
+  },
+  {
+   "id": "presentacion-nutricionista",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: nutricionista",
+   "tema": "presentación de nutricionista",
+   "descripcion": "Video de presentación de una nutricionista con planes de alimentación sin dietas extremas",
+   "claves": "presentación personal nutricionista alimentación saludable dieta salud consulta nutrition",
+   "paleta": "limon",
+   "musica": "pop",
+   "items": [
+    "Quién soy|Nutricionista colegiada.",
+    "Lo que hago|Planes de alimentación según tu edad, tu rutina y tu salud.",
+    "Mi enfoque|Sin dietas extremas: comida real, de mercado y sostenible.",
+    "Consulta|Pide tu evaluación presencial o virtual."
+   ],
+   "cierre": "Come rico, vive sano"
+  },
+  {
+   "id": "presentacion-artesana-textil",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: artesana textil",
+   "tema": "presentación de artesana",
+   "descripcion": "Video de presentación de una artesana que teje prendas a mano con lana de alpaca",
+   "claves": "presentación personal artesana tejido alpaca chompas mantas hecho a mano sierra artesanía crafts",
+   "paleta": "oro",
+   "musica": "andino",
+   "items": [
+    "Quién soy|Artesana textil de la sierra.",
+    "Lo que hago|Chompas, chalinas y mantas tejidas a mano con lana de alpaca.",
+    "Mi historia|Aprendí a tejer con mi abuela y hoy enseño a otras mujeres de mi comunidad.",
+    "Pedidos|Hago envíos a todo el país."
+   ],
+   "cierre": "Tejido a mano, hecho con alma"
+  },
+  {
+   "id": "presentacion-estudio-de-abogados",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntanos: estudio de abogados",
+   "tema": "presentación de estudio jurídico",
+   "descripcion": "Video de presentación de un estudio de abogados para familias y pequeñas empresas",
+   "claves": "presentación negocio abogados estudio jurídico contratos laboral familia empresas asesoría lawyer",
+   "paleta": "sobrio",
+   "musica": "pop",
+   "items": [
+    "Quiénes somos|Estudio de abogados para familias y pequeñas empresas.",
+    "Áreas|Contratos, temas laborales, familia y constitución de empresas.",
+    "Cómo trabajamos|Te explicamos tu caso en palabras simples y con costos claros.",
+    "Consulta|Pide tu primera orientación."
+   ],
+   "cierre": "Tus derechos, bien defendidos"
+  },
+  {
+   "id": "presentacion-creador-de-viajes",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: creador de contenido de viajes",
+   "tema": "presentación de creador de contenido",
+   "descripcion": "Video de presentación de un creador de contenido sobre viajes por el Perú",
+   "claves": "presentación personal creador de contenido viajes turismo perú rutas influencer redes travel creator",
+   "paleta": "mar",
+   "musica": "alegre",
+   "items": [
+    "Quién soy|Creador de contenido sobre viajes por el Perú.",
+    "Lo que comparto|Rutas, presupuestos y rincones poco conocidos.",
+    "Colaboraciones|Trabajo con hospedajes y agencias locales.",
+    "Sígueme|Nuevos destinos cada semana."
+   ],
+   "cierre": "¡Nos vemos en la ruta!"
+  },
+  {
+   "id": "presentacion-cuidado-adulto-mayor",
+   "idea": "fra-presentacion",
+   "titulo": "Preséntate: cuidado de adultos mayores",
+   "tema": "presentación de cuidadora",
+   "descripcion": "Video de presentación de una técnica en enfermería que cuida adultos mayores en casa",
+   "claves": "presentación personal técnica en enfermería cuidadora adulto mayor domicilio acompañamiento caregiver",
+   "paleta": "pastel",
+   "musica": "calma",
+   "items": [
+    "Quién soy|Técnica en enfermería con experiencia en cuidado de adultos mayores.",
+    "Servicios|Acompañamiento, control de presión, curaciones simples y apoyo diario.",
+    "Mi trato|Paciencia, respeto y cariño para tu familiar.",
+    "Contacto|Escríbeme y conversamos sobre lo que necesitan."
+   ],
+   "cierre": "Cuidado con corazón"
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+@ llegar *
+{Actor} llega y se detiene {momento}. | Ya está aquí, en {lugar}. | Llegar es la mejor parte de cualquier viaje.
+Por fin, {actor} llega {momento}. | Se acerca despacio y se queda en {lugar}. | Cada llegada trae una nueva historia.
+{Actor} entra en escena y se detiene {momento}. | Alrededor, {lugar} recibe la llegada con calma. | Toda llegada merece una bienvenida.
+Poco a poco, {actor} llega {momento}. | El viaje termina aquí, en {lugar}. | Detenerse también es disfrutar.
+
+@ llegar carretera
+{Actor} llega por la carretera y se detiene {momento}. | Los postes se quedan quietos y los cerros rodean el lugar. | El viaje hace una pausa en el camino.
+{Actor} llega a un costado de la carretera {momento}. | La pista sigue entre curvas, pero aquí hay calma. | Toda ruta tiene sus paradas.
+Por la carretera llega {un_actor} {momento}. | Un letrero de kilómetro marca el lugar de la llegada. | Cada kilómetro recorrido valió la pena.
+
+@ llegar calle
+{Actor} llega por la calle y se detiene {momento}. | Los edificios y el semáforo marcan la esquina. | En la ciudad siempre hay alguien que espera.
+{Actor} llega a la esquina {momento}. | La vereda, los postes y las ventanas reciben la llegada. | Una cuadra más y el destino está cerca.
+Por la avenida llega {un_actor} {momento}. | Las tiendas y los balcones se ven a los lados. | La ciudad saluda a quien llega.
+
+@ llegar parque
+{Actor} llega al parque {momento}. | Árboles, bancas y senderos dan la bienvenida. | Un buen lugar para quedarse un rato.
+{Actor} llega junto a la pileta del parque y se detiene {momento}. | El pasto verde se extiende alrededor. | El parque es un lugar de encuentro.
+Al parque llega {un_actor} {momento}. | Las hojas se mueven y las bancas esperan visitas. | Llegar a un lugar verde siempre hace bien.
+
+@ llegar plaza
+{Actor} llega a la plaza {momento}. | La pileta suena y los faroles rodean el lugar. | En la plaza, toda llegada es una fiesta.
+{Actor} llega frente a los portales de la plaza {momento}. | Los balcones de madera se alinean frente a la pileta. | El centro del pueblo siempre recibe bien.
+A la plaza llega {un_actor} {momento}. | Las bancas y los jardines invitan a quedarse. | Una llegada con aire de pueblo.
+
+@ llegar campo
+{Actor} llega al campo {momento}. | Los sembríos se abren y una casita de adobe espera. | Volver al campo es volver a lo sencillo.
+{Actor} llega por el camino de tierra y se detiene {momento}. | Un cerco de piedra y un eucalipto marcan la entrada a la chacra. | La chacra recibe con los brazos abiertos.
+Al campo llega {un_actor} {momento}. | El pasto se mueve y los cerros se ven muy cerca. | La paz del campo se siente desde que se llega.
+
+@ llegar playa
+{Actor} llega a la playa {momento}. | Las olas reciben la llegada con su ir y venir. | El mar siempre da la bienvenida.
+{Actor} llega a la orilla y se detiene {momento}. | La arena, la espuma y el horizonte llenan la vista. | Llegar al mar es llegar al descanso.
+A la playa llega {un_actor} {momento}. | Las gaviotas vuelan cerca del malecón. | La brisa del mar dice hola.
+
+@ llegar mar
+{Actor} llega desde mar adentro y se detiene {momento}. | Las olas se calman alrededor y la costa se ve cerca. | Después de la travesía, la calma.
+{Actor} llega por el mar hasta la caleta {momento}. | El muelle de madera espera con sus botes de colores. | Llegar a puerto siempre alegra.
+Por el mar llega {un_actor} {momento}. | La espuma marca la ruta y el horizonte queda atrás. | El mar trae a quien sabe esperar.
+
+@ llegar rio
+{Actor} llega por el río y se detiene junto a la orilla {momento}. | El agua corre despacio y las cañas se mueven. | El río trae viajes y también los termina.
+{Actor} llega a un pequeño embarcadero del río {momento}. | Los árboles se inclinan sobre el agua tranquila. | Cada orilla es un nuevo comienzo.
+Por el río llega {un_actor} {momento}. | Un puente colgante se ve más adelante. | El agua sabe llevar a buen puerto.
+
+@ llegar lago
+{Actor} llega a la orilla del lago {momento}. | El agua está en calma y los totorales se mecen. | Un lago tranquilo es un buen final de camino.
+{Actor} llega cerca de las islas de totora y se detiene {momento}. | Los juncos rodean el agua en calma. | El lago recibe sin hacer ruido.
+Al lago llega {un_actor} {momento}. | Las ondas se abren y luego todo vuelve a la calma. | Aquí, el tiempo se vuelve agua quieta.
+
+@ llegar montana
+{Actor} llega a lo alto de la montaña {momento}. | Desde aquí se ven los nevados y la puna entera. | El esfuerzo de subir tiene premio.
+{Actor} llega a un mirador de la puna {momento}. | El ichu se mece y las quebradas se abren abajo. | La vista desde arriba lo dice todo.
+A la montaña llega {un_actor} {momento}. | Los picos nevados se alzan al frente. | Llegar a la altura es tocar el cielo.
+
+@ llegar desierto
+{Actor} llega a un oasis en medio del desierto {momento}. | Las dunas rodean una laguna verde. | Después de la arena, el agua es un regalo.
+{Actor} llega entre las dunas y se detiene {momento}. | La arena se calma y el horizonte se ve enorme. | El desierto premia la paciencia.
+Al desierto llega {un_actor} {momento}. | Solo arena, cielo amplio y un silencio grande. | Aquí empieza una nueva aventura.
+
+@ llegar nieve
+{Actor} llega a un paisaje nevado {momento}. | La nieve cubre todo con un manto parejo. | El frío recibe, pero el paisaje abraza.
+{Actor} llega sobre la nieve y se detiene {momento}. | Las huellas cuentan el camino recorrido. | Un destino blanco y silencioso.
+A la nieve llega {un_actor} {momento}. | Los nevados se ven cerca y el hielo cubre las piedras. | Pocas llegadas son tan bonitas como esta.
+
+@ llegar selva
+{Actor} llega a un claro de la selva {momento}. | Los árboles altos rodean el lugar y el aire está húmedo. | La selva siempre guarda un rincón para descansar.
+{Actor} llega por un sendero verde y se detiene {momento}. | Las aves cantan y las lianas cuelgan cerca. | Llegar a la selva es entrar en otro mundo.
+A la selva llega {un_actor} {momento}. | Las hojas grandes forman un techo sobre el camino. | La vida aquí recibe con su canto.
+
+@ llegar estadio
+{Actor} llega al estadio {momento}. | Las tribunas se ven enormes y el césped está listo. | Llegar al estadio ya es parte de la fiesta.
+{Actor} llega a la cancha y se detiene {momento}. | Las graderías rodean el campo de juego. | Aquí se viven las grandes emociones.
+Al estadio llega {un_actor} {momento}. | Los arcos y las líneas blancas esperan el partido. | La emoción empieza en la puerta.
+
+@ irse *
+{Actor} se va {momento}. | Deja atrás {lugar} y sigue su camino. | Cada despedida es el comienzo de otro viaje.
+Poco a poco, {actor} se aleja {momento}. | Atrás queda {lugar}, en calma. | Lo bonito se lleva en la memoria.
+{Actor} sale de escena {momento}. | Se aleja despacio y deja {lugar} en silencio. | Hasta pronto, que el camino sea bueno.
+Con calma, {actor} se marcha {momento}. | Su silueta se hace pequeña al fondo. | Irse también es parte de la historia.
+
+@ irse carretera
+{Actor} se va por la carretera {momento}. | Los postes se suceden y el camino se pierde a lo lejos. | Buen viaje, que la ruta sea amable.
+{Actor} se aleja por la carretera {momento}. | Cada vez se ve más lejos, hasta perderse en la curva. | Los caminos largos llevan a lugares nuevos.
+Por la carretera se va {un_actor} {momento}. | Atrás quedan los letreros y los cerros conocidos. | El horizonte siempre llama.
+
+@ irse calle
+{Actor} se va por la calle {momento}. | Dobla la esquina y desaparece entre los edificios. | La ciudad sigue, con su ir y venir.
+{Actor} se aleja por la vereda {momento}. | El semáforo cambia y la calle se queda en calma. | Cada salida deja una cuadra con historias.
+Por la avenida se va {un_actor} {momento}. | Las ventanas y los postes de luz quedan atrás. | Hasta la próxima vuelta por la ciudad.
+
+@ irse parque
+{Actor} se va del parque {momento}. | Las bancas y los árboles se quedan en calma. | El parque espera la próxima visita.
+{Actor} se aleja por el sendero del parque {momento}. | La pileta suena detrás y el pasto se mueve. | Siempre hay ganas de volver.
+Por el parque se va {un_actor} {momento}. | Las hojas caen sobre el camino recorrido. | Un paseo bonito siempre termina con una sonrisa.
+
+@ irse plaza
+{Actor} se va de la plaza {momento}. | La pileta y los faroles quedan atrás. | La plaza seguirá ahí, esperando.
+{Actor} se aleja por una calle que sale de la plaza {momento}. | Las palomas vuelven a ocupar los adoquines. | El pueblo despide con cariño.
+Por la plaza se va {un_actor} {momento}. | Los balcones y los portales se quedan mirando. | Volver a la plaza siempre es fácil.
+
+@ irse campo
+{Actor} se va del campo {momento}. | La chacra queda atrás, verde y tranquila. | El campo siempre deja algo en el corazón.
+{Actor} se aleja por el camino de tierra {momento}. | Los eucaliptos y el cerco de piedra se quedan atrás. | Lo sencillo se extraña desde el primer paso.
+Por el campo se va {un_actor} {momento}. | El maizal se mueve como despidiendo. | El valle queda en paz.
+
+@ irse playa
+{Actor} se va de la playa {momento}. | Las olas siguen llegando a la arena vacía. | El mar espera el regreso.
+{Actor} se aleja por la orilla {momento}. | Las huellas se borran con cada ola. | La playa guarda el recuerdo del paseo.
+Por la playa se va {un_actor} {momento}. | Las gaviotas y el malecón quedan atrás. | Hasta la próxima, mar querido.
+
+@ irse mar
+{Actor} se va mar adentro {momento}. | La costa queda atrás y el horizonte se acerca. | El mar invita a seguir.
+{Actor} se aleja de la caleta {momento}. | El muelle y los botes se van quedando atrás. | Cada partida lleva una esperanza.
+Por el mar se va {un_actor} {momento}. | Las olas se cierran detrás de la estela. | Buen viaje sobre el agua.
+
+@ irse rio
+{Actor} se va río abajo {momento}. | Las orillas pasan y la corriente acompaña. | Que el río lleve a buen lugar.
+{Actor} se aleja por el río {momento}. | Las cañas y las piedras quedan atrás. | Cada curva es una despedida y un saludo.
+Por el río se va {un_actor} {momento}. | El agua sigue su camino entre los árboles. | Las aguas que se van siempre vuelven al mar.
+
+@ irse lago
+{Actor} se va del lago {momento}. | El agua vuelve a quedar quieta. | El lago guarda la calma para la próxima visita.
+{Actor} se aleja entre los totorales {momento}. | Las islas de totora se ven cada vez más lejos. | El lago despide en silencio.
+Por el lago se va {un_actor} {momento}. | Las ondas se borran poco a poco. | La paz del lago se queda.
+
+@ irse montana
+{Actor} se va de la montaña {momento}. | Las cumbres quedan atrás, firmes como siempre. | La altura siempre deja ganas de volver.
+{Actor} se aleja por un sendero de la puna {momento}. | El ichu se mece y el frío despide. | Cada bajada guarda el recuerdo de la cima.
+Por la montaña se va {un_actor} {momento}. | Las quebradas y los nevados se quedan atrás. | Los Andes siempre esperan.
+
+@ irse desierto
+{Actor} se va del desierto {momento}. | Las dunas quedan atrás, cambiando de forma con el viento. | El desierto se recuerda por su calma.
+{Actor} se aleja entre las dunas {momento}. | Las huellas se pierden en la arena. | Un adiós silencioso en medio de la arena.
+Por el desierto se va {un_actor} {momento}. | El horizonte de arena se abre adelante. | Siempre hay algo nuevo detrás de la siguiente duna.
+
+@ irse nieve
+{Actor} se va por la nieve {momento}. | Un rastro de huellas queda en el manto blanco. | El frío despide con su silencio.
+{Actor} se aleja del paisaje nevado {momento}. | Los picos blancos se quedan atrás. | Un recuerdo blanco para el camino.
+Por la nieve se va {un_actor} {momento}. | El blanco se cierra detrás del camino. | Hasta pronto, invierno.
+
+@ irse selva
+{Actor} se va de la selva {momento}. | Las hojas grandes vuelven a su lugar. | La selva se queda con su música.
+{Actor} se aleja por un sendero de la selva {momento}. | Las aves siguen cantando entre las ramas. | Cada salida de la selva deja algo verde por dentro.
+Por la selva se va {un_actor} {momento}. | Los árboles altos y la humedad se quedan atrás. | La Amazonía siempre invita a volver.
+
+@ irse estadio
+{Actor} se va del estadio {momento}. | Las tribunas quedan en calma y el césped descansa. | Hasta el próximo partido.
+{Actor} se aleja de la cancha {momento}. | Las graderías y los arcos se quedan atrás. | La emoción se lleva puesta.
+Por el estadio se va {un_actor} {momento}. | Las líneas blancas siguen marcando la cancha. | Lo vivido en la cancha no se olvida.
+
+@ estacionar *
+{Actor} se estaciona {por_lugar} {momento}. | Se acomoda con cuidado y se detiene. | Una buena parada pone orden en el camino.
+Con cuidado, {actor} estaciona {por_lugar} {momento}. | Las ruedas se detienen y todo queda en calma. | Hora de descansar un rato.
+{Actor} busca su sitio y se estaciona {momento}. | Un lugar justo, en {lugar}. | El viaje hace una pausa merecida.
+{Actor} se detiene y se estaciona {por_lugar} {momento}. | El camino puede esperar un poco. | Parar a tiempo también es avanzar.
+
+@ estacionar calle
+{Actor} se estaciona junto a la vereda {momento}. | Delante hay una bodega de esquina y un poste de luz. | Una parada en la ciudad para seguir después.
+{Actor} estaciona frente a un edificio {momento}. | Las ventanas y los balcones miran a la calle. | Cuadra a cuadra, se llega a casa.
+En la calle se estaciona {un_actor} {momento}. | La vereda está cerca y el cruce peatonal un poco adelante. | Un buen sitio en plena ciudad.
+
+@ estacionar carretera
+{Actor} se estaciona en la berma de la carretera {momento}. | Los cerros rodean el camino y los postes siguen en fila. | Una pausa en la ruta para mirar el paisaje.
+{Actor} estaciona en un mirador junto a la carretera {momento}. | Las curvas bajan entre los cerros hasta el valle. | Hay vistas que merecen detenerse.
+Junto a la carretera se estaciona {un_actor} {momento}. | Un puesto de frutas espera a un lado del camino. | El viaje sigue después de un buen descanso.
+
+@ estacionar plaza
+{Actor} se estaciona junto a la plaza {momento}. | La pileta y los faroles se ven desde aquí. | Una parada en el corazón del pueblo.
+{Actor} estaciona frente a los portales {momento}. | Las palomas caminan cerca y las bancas esperan. | El centro del pueblo tiene sitio para todos.
+Al lado de la plaza se estaciona {un_actor} {momento}. | Los balcones de madera dan a la calle de piedra. | Una pausa con aire colonial.
+
+@ estacionar playa
+{Actor} se estaciona cerca de la playa {momento}. | Desde aquí se ven la arena y las olas. | El mar está a un paso.
+{Actor} estaciona junto al malecón {momento}. | Abajo, la orilla se llena de espuma. | Una parada con vista al horizonte.
+Frente al mar se estaciona {un_actor} {momento}. | La brisa llega desde las olas. | No hay mejor lugar para detenerse.
+
+@ estacionar campo
+{Actor} se estaciona junto a la chacra {momento}. | El pasto se mueve y los sembríos se pierden de vista. | En el campo, cualquier parada es un descanso.
+{Actor} estaciona bajo un eucalipto {momento}. | Un cerco de piedra rodea el terreno. | El campo recibe con calma a quien llega.
+En el campo se estaciona {un_actor} {momento}. | Una casita de adobe se ve cerca. | Lejos del ruido, todo se detiene.
+
+@ estacionar estadio
+{Actor} se estaciona afuera del estadio {momento}. | Las tribunas asoman sobre los muros. | Ya se siente el ambiente de partido.
+{Actor} estaciona cerca de la entrada del estadio {momento}. | Los reflectores se alzan sobre las graderías. | La fiesta está por empezar.
+Junto al estadio se estaciona {un_actor} {momento}. | La cancha espera adentro, verde y bien marcada. | Llegar temprano es parte de la emoción.
+
+@ estacionar parque
+{Actor} se estaciona junto al parque {momento}. | Los árboles y las bancas se ven desde la vereda. | Una parada verde en medio del camino.
+{Actor} estaciona frente a la entrada del parque {momento}. | Los senderos y la pileta invitan a pasear. | Ahora toca caminar un rato.
+Al lado del parque se estaciona {un_actor} {momento}. | Unas flores asoman por el cerco del jardín. | El parque siempre es buena idea.
+
+@ estacionar montana
+{Actor} se estaciona en un mirador de la montaña {momento}. | Desde aquí se ven los nevados y el valle entero. | Una parada para llenarse de paisaje.
+{Actor} estaciona en una curva ancha de la sierra {momento}. | El aire es frío y la puna se extiende a lo lejos. | La altura merece una pausa.
+En la montaña se estaciona {un_actor} {momento}. | Las cumbres se ven tan cerca que parecen al alcance de la mano. | Arriba, detenerse es un regalo.
+
+@ rebotar *
+{Actor} rebota {por_lugar} {momento}. | Arriba, abajo, y otra vez arriba. | Hay cosas que no se quedan quietas.
+{Actor} da botes {por_lugar} {momento}. | Cada rebote es un poco más bajo que el anterior. | Hasta lo más simple puede ser divertido.
+Bote tras bote, {actor} avanza {por_lugar} {momento}. | El suelo devuelve cada salto con un ritmo alegre. | El juego siempre encuentra un camino.
+{Actor} rebota con ritmo {momento}. | Tic, tac, cada bote suena en {lugar}. | La alegría tiene forma redonda.
+
+@ rebotar parque
+{Actor} rebota sobre el pasto del parque {momento}. | Los árboles y las bancas miran el juego. | En el parque, una pelota es una invitación.
+{Actor} da botes por el sendero del parque {momento}. | Pasa cerca de la pileta y los columpios. | Cada bote suma una sonrisa.
+En el parque rebota {un_actor} {momento}. | Las hojas se mueven con cada bote. | Jugar al aire libre nunca pasa de moda.
+
+@ rebotar playa
+{Actor} rebota sobre la arena de la playa {momento}. | La arena suaviza cada bote. | En la playa, el juego no termina.
+{Actor} da botes cerca de la orilla {momento}. | Las olas llegan y la espuma corre detrás. | El mar se suma al juego.
+En la playa rebota {un_actor} {momento}. | Las gaviotas miran y el malecón queda al fondo. | Un verano entero cabe en un bote.
+
+@ rebotar calle
+{Actor} rebota por la vereda {momento}. | Pasa junto a los edificios y llega a la esquina. | La calle también es un buen patio.
+{Actor} da botes junto a un poste de luz {momento}. | Las ventanas de los edificios miran el juego. | En cada cuadra cabe un partido.
+En la calle rebota {un_actor} {momento}. | El semáforo cambia y la vereda devuelve cada bote. | El juego de barrio nunca se olvida.
+
+@ rebotar plaza
+{Actor} rebota sobre los adoquines de la plaza {momento}. | Cada bote suena distinto en la piedra. | La plaza también juega.
+{Actor} da botes cerca de la pileta {momento}. | Las palomas se apartan un poco y vuelven. | El centro del pueblo se llena de juego.
+En la plaza rebota {un_actor} {momento}. | Los faroles y las bancas rodean el juego. | Jugar en la plaza es una tradición de siempre.
+
+@ rebotar estadio
+{Actor} rebota en medio de la cancha {momento}. | Las tribunas rodean el césped, esperando la jugada. | Así empieza un gran partido.
+{Actor} da botes sobre el césped del estadio {momento}. | Las líneas blancas y los arcos esperan. | La cancha está lista para jugar.
+En el estadio rebota {un_actor} {momento}. | Las graderías se elevan alrededor. | Un bote más y puede ser gol.
+
+@ rebotar campo
+{Actor} rebota sobre el pasto del campo {momento}. | La chacra se extiende y los cerros se ven lejos. | En el campo, cualquier lugar es cancha.
+{Actor} da botes por un camino de tierra {momento}. | El polvo se levanta un poco con cada bote. | Jugar en el campo es jugar con libertad.
+En el campo rebota {un_actor} {momento}. | Un cerco de piedra y unos sembríos rodean el juego. | La infancia del campo tiene su propio sabor.
+
+@ caer *
+{Actor} cae despacio {por_lugar} {momento}. | Baja con suavidad, sin ningún apuro. | Todo lo que sube, baja con calma.
+Poco a poco, {actor} desciende {momento}. | El aire acompaña cada centímetro del descenso. | Llegar al suelo también puede ser bonito.
+{Actor} baja lentamente hasta {lugar} {momento}. | Toca el suelo con suavidad y se queda ahí. | Un final suave para un pequeño viaje.
+Desde lo alto, {actor} cae con suavidad {momento}. | Gira un poco en el aire antes de llegar. | Hay caídas que parecen un baile.
+
+@ caer parque
+{Actor} cae despacio sobre el pasto del parque {momento}. | Las hojas de los árboles bajan también, sin apuro. | El parque recibe todo con suavidad.
+{Actor} baja con suavidad junto a una banca {momento}. | El sendero y la pileta están cerca. | Un final tranquilo entre tanto verde.
+En el parque cae {un_actor} {momento}. | El pasto amortigua la llegada. | Todo encuentra su lugar.
+
+@ caer playa
+{Actor} cae despacio sobre la arena {momento}. | La arena suave recibe la llegada. | En la playa todo cae blandito.
+{Actor} baja con suavidad cerca de la orilla {momento}. | Una ola llega y moja la arena alrededor. | El mar saluda a lo que llega.
+En la playa cae {un_actor} {momento}. | Las gaviotas pasan y la espuma va y viene. | Una llegada suave con música de olas.
+
+@ caer campo
+{Actor} cae despacio sobre el pasto del campo {momento}. | Los sembríos se mecen alrededor. | La tierra del campo recibe con cariño.
+{Actor} baja con suavidad junto a un cerco de piedra {momento}. | La chacra se extiende verde hasta los cerros. | Un aterrizaje sencillo en tierra buena.
+En el campo cae {un_actor} {momento}. | El maizal se mueve y el aire huele a tierra. | Todo vuelve a la tierra con calma.
+
+@ caer estadio
+{Actor} cae despacio en medio de la cancha {momento}. | Las tribunas rodean el césped en silencio. | El partido está por empezar.
+{Actor} baja con suavidad sobre el césped del estadio {momento}. | El círculo central marca el lugar exacto. | Un saque de honor para empezar.
+En el estadio cae {un_actor} {momento}. | Las graderías y los reflectores miran desde arriba. | Comienza el juego.
+
+@ caer calle
+{Actor} cae despacio sobre la vereda {momento}. | Los edificios y los postes de luz rodean la escena. | Hasta en la ciudad hay momentos suaves.
+{Actor} baja con suavidad junto a la esquina {momento}. | El semáforo cambia de color sin apuro. | Cada cosa llega a su sitio.
+En la calle cae {un_actor} {momento}. | Las ventanas de los edificios observan la llegada. | Un pequeño momento en medio de la ciudad.
+
+@ caer plaza
+{Actor} cae despacio sobre los adoquines de la plaza {momento}. | Las palomas se apartan un poquito. | La plaza tiene sitio para todo.
+{Actor} baja con suavidad junto a la pileta {momento}. | El agua de la pileta sigue sonando. | Una llegada tranquila en el centro del pueblo.
+En la plaza cae {un_actor} {momento}. | Las bancas y los jardines rodean el lugar. | Todo encuentra su lugar en la plaza.
+
+@ caer lago
+{Actor} cae despacio sobre el lago {momento}. | Unos anillos de agua se abren y se calman. | Después de las ondas, el silencio.
+{Actor} baja con suavidad cerca de los totorales {momento}. | Los juncos se mueven apenas. | El lago recibe todo con paciencia.
+En el lago cae {un_actor} {momento}. | El agua quieta se arruga un momento. | Luego, todo vuelve a ser espejo.
+
+@ caer nieve
+{Actor} cae despacio sobre la nieve {momento}. | El manto blanco recibe la llegada sin ruido. | La nieve es la almohada más suave.
+{Actor} baja con suavidad entre los copos {momento}. | Todo alrededor es blanco y frío. | Caer en la nieve es casi un abrazo.
+En la nieve cae {un_actor} {momento}. | Queda una marca redonda en el blanco. | El invierno guarda cada huella.
+
+@ girar *
+{Actor} gira despacio {por_lugar} {momento}. | Una vuelta completa muestra cada detalle. | Mirar desde todos los ángulos es mirar mejor.
+{Actor} da una vuelta en su sitio {momento}. | Primero un lado, luego el otro, sin prisa. | Cada giro revela algo nuevo.
+Vuelta tras vuelta, {actor} gira {por_lugar} {momento}. | Alrededor, {lugar} sirve de escenario. | Hay belleza en cada ángulo.
+{Actor} gira con calma {momento}. | El movimiento es suave, como una vitrina que da vueltas. | Así se luce lo que vale la pena.
+
+@ girar espacio
+{Actor} gira despacio en el espacio. | Las estrellas pasan alrededor con cada vuelta. | En el universo, todo da vueltas.
+{Actor} da vueltas entre las estrellas. | Un planeta enorme asoma con cada giro. | El espacio es un escenario sin fin.
+En medio del espacio gira {un_actor}. | Sin piso ni techo, el giro sigue y sigue. | El silencio del espacio acompaña cada vuelta.
+
+@ girar cielo
+{Actor} gira en el cielo {momento}. | Las nubes se ven pasar desde cada ángulo. | Arriba, un giro se siente libre.
+{Actor} da vueltas suaves entre las nubes {momento}. | El horizonte cambia con cada giro. | El cielo es la mejor vitrina.
+En lo alto del cielo gira {un_actor} {momento}. | El aire acompaña cada vuelta. | Hay que mirar arriba de vez en cuando.
+
+@ girar estadio
+{Actor} gira en medio de la cancha {momento}. | Las tribunas aparecen con cada vuelta. | Así se presentan los grandes.
+{Actor} da una vuelta sobre el césped del estadio {momento}. | Los arcos, las graderías y los reflectores se ven alrededor. | Una vuelta digna de celebración.
+En el estadio gira {un_actor} {momento}. | El círculo central marca el centro del giro. | Todo el estadio da vueltas con la emoción.
+
+@ girar playa
+{Actor} gira sobre la arena de la playa {momento}. | Con cada vuelta aparecen el mar y el malecón. | La playa se ve linda desde todos lados.
+{Actor} da vueltas cerca de la orilla {momento}. | Las olas acompañan el giro con su vaivén. | Un giro con música de mar.
+En la playa gira {un_actor} {momento}. | La espuma y las gaviotas pasan alrededor. | Una vuelta más, por el gusto de estar aquí.
+
+@ girar parque
+{Actor} gira despacio en el parque {momento}. | Árboles, bancas y senderos aparecen con cada vuelta. | El parque se luce desde todos los ángulos.
+{Actor} da vueltas sobre el pasto del parque {momento}. | La pileta y los jardines pasan alrededor. | Un giro verde y tranquilo.
+En el parque gira {un_actor} {momento}. | Las copas de los árboles se mueven arriba. | Cada vuelta, un rincón distinto.
+
+@ girar plaza
+{Actor} gira en medio de la plaza {momento}. | La pileta, los faroles y los balcones aparecen uno a uno. | La plaza tiene algo bonito en cada lado.
+{Actor} da vueltas sobre los adoquines {momento}. | Los portales rodean la plaza como un marco. | Un giro con aire de pueblo.
+En la plaza gira {un_actor} {momento}. | Las bancas y los jardines se ven pasar. | El centro del pueblo se muestra entero.
+
+@ girar campo
+{Actor} gira en medio del campo {momento}. | Los sembríos y los cerros aparecen con cada vuelta. | El campo se ve hermoso desde cualquier lado.
+{Actor} da vueltas sobre el pasto de la chacra {momento}. | Un eucalipto, una casita de adobe y un cerco de piedra. | El valle completo en un solo giro.
+En el campo gira {un_actor} {momento}. | El maizal se mece alrededor. | Vuelta tras vuelta, la tierra sonríe.
+
+@ girar montana
+{Actor} gira en lo alto de la montaña {momento}. | Los picos nevados aparecen uno detrás de otro. | Desde la cima, cada vuelta es un paisaje.
+{Actor} da vueltas en la puna {momento}. | El ichu, las piedras y las cumbres rodean el giro. | La montaña se muestra completa.
+En la montaña gira {un_actor} {momento}. | El aire frío acompaña cada vuelta. | Arriba, el mundo se ve completo.

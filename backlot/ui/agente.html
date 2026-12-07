@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backlot · Agente</title>
+<link rel="stylesheet" href="/ui/board.css">
+<link rel="stylesheet" href="/ui/studio.css?v=1">
+<link rel="stylesheet" href="/ui/agente.css">
+</head>
+<body class="agente-pagina">
+<header class="agente-barra">
+  <a class="agente-volver" href="/" aria-label="Volver a tus videos"></a>
+  <h1>Tu agente</h1>
+  <p id="agente-ayuda">Conversa aquí. Las aprobaciones llegan al panel derecho.</p>
+</header>
+<div class="agente-cuerpo">
+  <main class="agente-marco" id="agente-marco"><p class="agente-estado" id="agente-estado" role="status">Abriendo tu agente…</p></main>
+  <aside class="agente-lado" aria-label="Producción conectada">
+    <p class="agente-conexion" id="agente-conexion"><i></i><span>Conectando…</span></p>
+    <section id="agente-produccion"></section>
+    <h2 id="agente-otros">Otras producciones</h2>
+    <div id="agente-lista"></div>
+  </aside>
+</div>
+<script type="module" src="/ui/agente.js"></script>
+</body>
+</html>

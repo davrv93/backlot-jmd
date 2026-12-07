@@ -1,0 +1,30 @@
+{
+  "titulo_video": "Tutorial de ejemplo",
+  "formato": "horizontal",
+  "fps": 30,
+  "marca": { "nombre": "JMD Learning", "curso": "Tutorial" },
+  "portada": {
+    "kicker": "TUTORIAL · PASO A PASO",
+    "titulo": "Tu tema <b>en 3 pasos</b>",
+    "duracion": 3.5,
+    "boceto": "portada"
+  },
+  "pasos": [
+    {
+      "id": "uno",
+      "etiqueta": "Paso uno",
+      "titulo": "Primer paso",
+      "texto": "Una idea por paso, en <b>una frase</b> corta.",
+      "subtitulos": ["El subtítulo refuerza lo que se ve en el dibujo."],
+      "duracion": 5,
+      "boceto": "ejemplo"
+    }
+  ],
+  "cierre": {
+    "titulo": "Y eso es <b>todo</b>",
+    "texto": "Aprende más en JMD Learning.",
+    "url": "jmd-learn.online",
+    "duracion": 3.5,
+    "boceto": "cierre"
+  }
+}

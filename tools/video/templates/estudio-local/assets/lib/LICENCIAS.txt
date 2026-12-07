@@ -1,0 +1,16 @@
+Bibliotecas copiadas aquí para que el render no dependa de internet:
+
+- gsap.min.js          GSAP 3.15.0 (GreenSock, licencia estándar sin costo: https://gsap.com/standard-license).
+- p5.min.js            p5.js 1.11.3 (LGPL-2.1, https://p5js.org).
+- three.module.min.js  three.js r170 (MIT, https://threejs.org). Módulo de un solo archivo.
+- addons/             Addons oficiales de three.js r170, copiados tal cual del paquete npm three@0.170.0
+                      (examples/jsm, misma estructura de carpetas para que sus imports relativos funcionen).
+                      MIT, Copyright © 2010-2024 three.js authors (texto completo en addons/LICENSE).
+                      postprocessing/: EffectComposer, Pass, MaskPass, RenderPass, ShaderPass, OutputPass,
+                      UnrealBloomPass, GTAOPass, SMAAPass · shaders/: CopyShader, OutputShader,
+                      LuminosityHighPassShader, GTAOShader, PoissonDenoiseShader, SMAAShader ·
+                      math/SimplexNoise · objects/Sky · environments/RoomEnvironment ·
+                      geometries/RoundedBoxGeometry.
+                      Se importan como "three/addons/..." (el importmap de plantilla.py apunta aquí).
+
+Fuentes en ../fonts: Archivo Black e Inter, ambas SIL Open Font License 1.1 (ver OFL-inter.txt).

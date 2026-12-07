@@ -1,0 +1,4805 @@
+{
+ "categoria": "mimica",
+ "semillas": [
+  {
+   "id": "acciones-de-la-casa",
+   "idea": "mim-clasica",
+   "titulo": "Acciones de la casa",
+   "tema": "tareas del hogar",
+   "descripcion": "Charadas con las tareas de todos los días en casa: barrer, cocinar, regar las plantas y más",
+   "claves": "mímica charadas casa hogar tareas quehaceres limpiar barrer cocinar adivinar acciones housework",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Barrer el piso",
+     "actuar"
+    ],
+    [
+     "Lavar los platos",
+     "cocinar"
+    ],
+    [
+     "Sacar la basura",
+     "levantar"
+    ],
+    [
+     "Regar las plantas",
+     "actuar"
+    ],
+    [
+     "Preparar el almuerzo",
+     "cocinar"
+    ],
+    [
+     "Tomar una siesta",
+     "dormir"
+    ],
+    [
+     "Abrir la puerta a la visita",
+     "saludar"
+    ]
+   ]
+  },
+  {
+   "id": "cocina-peruana-en-accion",
+   "idea": "mim-clasica",
+   "titulo": "Cocina peruana en acción",
+   "tema": "cocina peruana",
+   "descripcion": "Mímica de lo que haces al preparar platos peruanos: exprimir limones, freír papas, probar y servir",
+   "claves": "mímica charadas cocina peruana ceviche lomo saltado anticucho cocinar comida adivinar peruvian food",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Exprimir limones",
+     "cocinar"
+    ],
+    [
+     "Freír papas",
+     "cocinar"
+    ],
+    [
+     "Probar el ceviche",
+     "comer"
+    ],
+    [
+     "Cargar la olla",
+     "levantar"
+    ],
+    [
+     "Comer un anticucho",
+     "comer"
+    ],
+    [
+     "Pensar la receta",
+     "pensar"
+    ],
+    [
+     "Celebrar el plato listo",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "un-dia-de-playa",
+   "idea": "mim-clasica",
+   "titulo": "Un día de playa",
+   "tema": "playa",
+   "descripcion": "Charadas de todo lo que haces en la playa: nadar, correr por la orilla, pescar y descansar",
+   "claves": "mímica charadas playa verano mar arena nadar sombrilla vacaciones adivinar beach",
+   "paleta": "mar",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Nadar en el mar",
+     "nadar"
+    ],
+    [
+     "Correr por la orilla",
+     "correr"
+    ],
+    [
+     "Pescar desde el muelle",
+     "pescar"
+    ],
+    [
+     "Comer un helado",
+     "comer"
+    ],
+    [
+     "Dormir bajo la sombrilla",
+     "dormir"
+    ],
+    [
+     "Volar una cometa",
+     "volar"
+    ],
+    [
+     "Saludar al salvavidas",
+     "saludar"
+    ],
+    [
+     "Bailar en la arena",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "preparando-un-viaje",
+   "idea": "mim-clasica",
+   "titulo": "Preparando un viaje",
+   "tema": "viajes",
+   "descripcion": "Mímica del viaje completo: hacer la maleta, ir al aeropuerto, volar y probar la comida del lugar",
+   "claves": "mímica charadas viaje viajar maleta avión bus aeropuerto turismo adivinar travel trip",
+   "paleta": "mar",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Hacer la maleta",
+     "levantar"
+    ],
+    [
+     "Manejar al aeropuerto",
+     "manejar"
+    ],
+    [
+     "Volar en avión",
+     "volar"
+    ],
+    [
+     "Dormir en el bus",
+     "dormir"
+    ],
+    [
+     "Revisar el mapa",
+     "pensar"
+    ],
+    [
+     "Saludar desde la ventana",
+     "saludar"
+    ],
+    [
+     "Probar la comida local",
+     "comer"
+    ]
+   ]
+  },
+  {
+   "id": "un-dia-en-el-colegio",
+   "idea": "mim-clasica",
+   "titulo": "Un día en el colegio",
+   "tema": "colegio",
+   "descripcion": "Charadas con escenas del colegio: levantar la mano, el recreo, la lonchera y el examen",
+   "claves": "mímica charadas colegio escuela clase recreo alumnos lonchera examen adivinar school",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Levantar la mano",
+     "levantar"
+    ],
+    [
+     "Correr en el recreo",
+     "correr"
+    ],
+    [
+     "Comer la lonchera",
+     "comer"
+    ],
+    [
+     "Pensar en el examen",
+     "pensar"
+    ],
+    [
+     "Saludar a la profesora",
+     "saludar"
+    ],
+    [
+     "Bailar en la actuación",
+     "bailar"
+    ],
+    [
+     "Dormirse en clase",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "verbos-de-todos-los-dias",
+   "idea": "mim-clasica",
+   "titulo": "Verbos de todos los días",
+   "tema": "verbos",
+   "descripcion": "Mímica de verbos comunes para practicar vocabulario actuando sin hablar",
+   "claves": "mímica charadas verbos acciones vocabulario lenguaje practicar adivinar idioma verbs",
+   "paleta": "papel",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Despertar",
+     "dormir"
+    ],
+    [
+     "Cocinar",
+     "cocinar"
+    ],
+    [
+     "Saludar",
+     "saludar"
+    ],
+    [
+     "Manejar",
+     "manejar"
+    ],
+    [
+     "Pescar",
+     "pescar"
+    ],
+    [
+     "Cargar",
+     "levantar"
+    ],
+    [
+     "Imaginar",
+     "pensar"
+    ],
+    [
+     "Celebrar",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "objetos-que-se-usan",
+   "idea": "mim-clasica",
+   "titulo": "Objetos que se usan",
+   "tema": "objetos",
+   "descripcion": "Charadas de objetos: actúa cómo se usan y que los demás adivinen cuál es",
+   "claves": "mímica charadas objetos cosas casa herramientas usar adivinar objeto things",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Escoba",
+     "actuar"
+    ],
+    [
+     "Sartén",
+     "cocinar"
+    ],
+    [
+     "Almohada",
+     "dormir"
+    ],
+    [
+     "Pesas",
+     "levantar"
+    ],
+    [
+     "Volante",
+     "manejar"
+    ],
+    [
+     "Caña de pescar",
+     "pescar"
+    ],
+    [
+     "Cuchara",
+     "comer"
+    ],
+    [
+     "Paraguas",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "compras-en-el-mercado",
+   "idea": "mim-clasica",
+   "titulo": "Compras en el mercado",
+   "tema": "mercado",
+   "descripcion": "Mímica de una mañana de compras en el mercado del barrio",
+   "claves": "mímica charadas mercado compras casera frutas verduras bolsa yapa adivinar market",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Escoger frutas",
+     "pensar"
+    ],
+    [
+     "Cargar la bolsa",
+     "levantar"
+    ],
+    [
+     "Probar una mandarina",
+     "comer"
+    ],
+    [
+     "Saludar a la casera",
+     "saludar"
+    ],
+    [
+     "Pedir la yapa",
+     "actuar"
+    ],
+    [
+     "Volver en mototaxi",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "un-dia-de-lluvia",
+   "idea": "mim-clasica",
+   "titulo": "Un día de lluvia",
+   "tema": "lluvia",
+   "descripcion": "Charadas para un día lluvioso: paraguas, charcos, sopa caliente y frazada",
+   "claves": "mímica charadas lluvia invierno paraguas charcos frío sopa frazada adivinar rain",
+   "paleta": "noche",
+   "musica": "calma",
+   "palabras": [
+    [
+     "Abrir el paraguas",
+     "actuar"
+    ],
+    [
+     "Saltar charcos",
+     "correr"
+    ],
+    [
+     "Tomar una sopa caliente",
+     "comer"
+    ],
+    [
+     "Mirar por la ventana",
+     "pensar"
+    ],
+    [
+     "Dormir con frazada",
+     "dormir"
+    ],
+    [
+     "Secarse el pelo",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "trabajo-en-el-campo",
+   "idea": "mim-clasica",
+   "titulo": "Trabajo en el campo",
+   "tema": "campo",
+   "descripcion": "Mímica de las labores del campo: sembrar, cosechar, cargar costales y pescar truchas",
+   "claves": "mímica charadas campo chacra agricultura sembrar cosechar sierra ovejas adivinar farm",
+   "paleta": "selva",
+   "musica": "andino",
+   "palabras": [
+    [
+     "Sembrar papas",
+     "actuar"
+    ],
+    [
+     "Cosechar maíz",
+     "levantar"
+    ],
+    [
+     "Cargar costales",
+     "levantar"
+    ],
+    [
+     "Arrear las ovejas",
+     "correr"
+    ],
+    [
+     "Pescar truchas",
+     "pescar"
+    ],
+    [
+     "Almorzar en la chacra",
+     "comer"
+    ],
+    [
+     "Manejar el tractor",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "rutina-de-la-manana",
+   "idea": "mim-clasica",
+   "titulo": "Rutina de la mañana",
+   "tema": "rutina de la mañana",
+   "descripcion": "Charadas de lo que haces desde que despiertas hasta que sales de casa",
+   "claves": "mímica charadas mañana rutina despertar desayuno lavarse salir paradero adivinar morning",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Apagar el despertador",
+     "dormir"
+    ],
+    [
+     "Estirarse",
+     "levantar"
+    ],
+    [
+     "Lavarse la cara",
+     "actuar"
+    ],
+    [
+     "Preparar el desayuno",
+     "cocinar"
+    ],
+    [
+     "Desayunar",
+     "comer"
+    ],
+    [
+     "Correr al paradero",
+     "correr"
+    ],
+    [
+     "Saludar a los vecinos",
+     "saludar"
+    ]
+   ]
+  },
+  {
+   "id": "tarde-en-el-parque",
+   "idea": "mim-clasica",
+   "titulo": "Tarde en el parque",
+   "tema": "parque",
+   "descripcion": "Mímica de lo que haces en el parque: bicicleta, cometa, perro y raspadilla",
+   "claves": "mímica charadas parque bicicleta cometa perro pasear raspadilla aire libre adivinar park",
+   "paleta": "selva",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Montar bicicleta",
+     "manejar"
+    ],
+    [
+     "Pasear al perro",
+     "correr"
+    ],
+    [
+     "Elevar la cometa",
+     "volar"
+    ],
+    [
+     "Comer una raspadilla",
+     "comer"
+    ],
+    [
+     "Hacer ejercicios",
+     "levantar"
+    ],
+    [
+     "Leer en la banca",
+     "pensar"
+    ],
+    [
+     "Echarse en el pasto",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "un-dia-en-la-oficina",
+   "idea": "mim-clasica",
+   "titulo": "Un día en la oficina",
+   "tema": "oficina",
+   "descripcion": "Charadas del trabajo en oficina: computadora, teléfono, reunión y almuerzo",
+   "claves": "mímica charadas oficina trabajo computadora teléfono reunión archivos adivinar office",
+   "paleta": "sobrio",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Escribir en la computadora",
+     "actuar"
+    ],
+    [
+     "Contestar el teléfono",
+     "actuar"
+    ],
+    [
+     "Tener una gran idea",
+     "pensar"
+    ],
+    [
+     "Almorzar en el escritorio",
+     "comer"
+    ],
+    [
+     "Cargar archivadores",
+     "levantar"
+    ],
+    [
+     "Saludar al cliente",
+     "saludar"
+    ],
+    [
+     "Bostezar en la reunión",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "acciones-en-la-cocina",
+   "idea": "mim-clasica",
+   "titulo": "Acciones en la cocina",
+   "tema": "cocina",
+   "descripcion": "Mímica de lo que haces al cocinar: batir, picar, amasar, hornear y probar",
+   "claves": "mímica charadas cocina cocinar batir picar amasar hornear probar adivinar kitchen",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Batir huevos",
+     "cocinar"
+    ],
+    [
+     "Picar cebolla",
+     "cocinar"
+    ],
+    [
+     "Amasar pan",
+     "cocinar"
+    ],
+    [
+     "Probar la sopa",
+     "comer"
+    ],
+    [
+     "Sacar la bandeja del horno",
+     "levantar"
+    ],
+    [
+     "Lavar las ollas",
+     "actuar"
+    ],
+    [
+     "Esperar que hierva el agua",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "musica-y-baile",
+   "idea": "mim-clasica",
+   "titulo": "Música y baile",
+   "tema": "música y baile",
+   "descripcion": "Charadas de instrumentos y bailes: toca, canta o baila sin decir una palabra",
+   "claves": "mímica charadas música baile instrumentos cajón quena marinera huaylas orquesta adivinar dance",
+   "paleta": "neon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Tocar el cajón",
+     "actuar"
+    ],
+    [
+     "Tocar la quena",
+     "actuar"
+    ],
+    [
+     "Bailar marinera",
+     "bailar"
+    ],
+    [
+     "Bailar huaylas",
+     "bailar"
+    ],
+    [
+     "Cantar en el coro",
+     "actuar"
+    ],
+    [
+     "Dirigir la orquesta",
+     "actuar"
+    ],
+    [
+     "Bailar salsa",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "medios-de-transporte",
+   "idea": "mim-clasica",
+   "titulo": "Medios de transporte",
+   "tema": "transporte",
+   "descripcion": "Mímica de los medios de transporte: taxi, avión, bote, bicicleta, caballo y tren",
+   "claves": "mímica charadas transporte vehículos avión bote bicicleta tren caballo taxi adivinar",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Manejar un taxi",
+     "manejar"
+    ],
+    [
+     "Viajar en avión",
+     "volar"
+    ],
+    [
+     "Remar en un bote",
+     "actuar"
+    ],
+    [
+     "Pedalear una bicicleta",
+     "manejar"
+    ],
+    [
+     "Montar a caballo",
+     "actuar"
+    ],
+    [
+     "Subir al teleférico",
+     "volar"
+    ],
+    [
+     "Conducir el tren",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-de-la-selva",
+   "idea": "mim-animales",
+   "titulo": "Animales de la selva amazónica",
+   "tema": "animales de la selva",
+   "descripcion": "Mímica de animales de la Amazonía peruana: mono, guacamayo, perezoso, jaguar y más",
+   "claves": "mímica animales selva amazonía jungla mono guacamayo jaguar perezoso paiche adivinar jungle",
+   "paleta": "selva",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Mono",
+     "bailar"
+    ],
+    [
+     "Guacamayo",
+     "volar"
+    ],
+    [
+     "Delfín rosado",
+     "nadar"
+    ],
+    [
+     "Perezoso",
+     "dormir"
+    ],
+    [
+     "Jaguar",
+     "correr"
+    ],
+    [
+     "Paiche",
+     "nadar"
+    ],
+    [
+     "Tucán",
+     "volar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-de-la-granja",
+   "idea": "mim-animales",
+   "titulo": "Animales de la granja",
+   "tema": "granja",
+   "descripcion": "Imita a los animales de la granja y que los demás adivinen cuál es",
+   "claves": "mímica animales granja vaca caballo gallo chancho pato oveja burro adivinar farm",
+   "paleta": "limon",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Vaca",
+     "comer"
+    ],
+    [
+     "Caballo",
+     "correr"
+    ],
+    [
+     "Gallo",
+     "actuar"
+    ],
+    [
+     "Chancho",
+     "comer"
+    ],
+    [
+     "Pato",
+     "nadar"
+    ],
+    [
+     "Oveja",
+     "dormir"
+    ],
+    [
+     "Burro",
+     "levantar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-del-mar-peruano",
+   "idea": "mim-animales",
+   "titulo": "Animales del mar peruano",
+   "tema": "mar peruano",
+   "descripcion": "Mímica de animales que viven en el mar y la costa del Perú",
+   "claves": "mímica animales mar costa peruana lobo marino pelícano pingüino gaviota cangrejo adivinar sea",
+   "paleta": "mar",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Lobo marino",
+     "nadar"
+    ],
+    [
+     "Pelícano",
+     "pescar"
+    ],
+    [
+     "Pingüino",
+     "nadar"
+    ],
+    [
+     "Gaviota",
+     "volar"
+    ],
+    [
+     "Cangrejo",
+     "actuar"
+    ],
+    [
+     "Anchoveta",
+     "nadar"
+    ],
+    [
+     "Pulpo",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-de-los-andes",
+   "idea": "mim-animales",
+   "titulo": "Animales de los Andes",
+   "tema": "animales andinos",
+   "descripcion": "Imita a la llama, la vicuña, el cóndor y otros animales de la sierra peruana",
+   "claves": "mímica animales andes sierra llama vicuña cóndor puma cuy vizcacha trucha adivinar",
+   "paleta": "oro",
+   "musica": "andino",
+   "palabras": [
+    [
+     "Llama",
+     "comer"
+    ],
+    [
+     "Vicuña",
+     "correr"
+    ],
+    [
+     "Cóndor",
+     "volar"
+    ],
+    [
+     "Vizcacha",
+     "dormir"
+    ],
+    [
+     "Puma",
+     "correr"
+    ],
+    [
+     "Cuy",
+     "comer"
+    ],
+    [
+     "Trucha",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "mascotas-de-la-casa",
+   "idea": "mim-animales",
+   "titulo": "Mascotas de la casa",
+   "tema": "mascotas",
+   "descripcion": "Charadas de mascotas: actúa como un perro, un gato, un loro o un hámster",
+   "claves": "mímica animales mascotas perro gato loro hámster conejo pez tortuga adivinar pets",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Perro",
+     "correr"
+    ],
+    [
+     "Gato",
+     "dormir"
+    ],
+    [
+     "Loro",
+     "saludar"
+    ],
+    [
+     "Hámster",
+     "comer"
+    ],
+    [
+     "Pez de pecera",
+     "nadar"
+    ],
+    [
+     "Conejo",
+     "comer"
+    ],
+    [
+     "Tortuga",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "aves-de-todos-los-tamanos",
+   "idea": "mim-animales",
+   "titulo": "Aves de todos los tamaños",
+   "tema": "aves",
+   "descripcion": "Mímica de aves: desde el pequeño colibrí hasta el gran avestruz",
+   "claves": "mímica animales aves pájaros colibrí búho avestruz pavo real pingüino gallina adivinar birds",
+   "paleta": "selva",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Colibrí",
+     "volar"
+    ],
+    [
+     "Búho",
+     "pensar"
+    ],
+    [
+     "Avestruz",
+     "correr"
+    ],
+    [
+     "Pavo real",
+     "bailar"
+    ],
+    [
+     "Pájaro carpintero",
+     "actuar"
+    ],
+    [
+     "Gallina",
+     "comer"
+    ],
+    [
+     "Pingüino",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "bichitos-del-jardin",
+   "idea": "mim-animales",
+   "titulo": "Bichitos del jardín",
+   "tema": "insectos",
+   "descripcion": "Imita a los bichitos del jardín: abeja, hormiga, mariposa, caracol y más",
+   "claves": "mímica animales insectos bichos jardín abeja hormiga mariposa caracol araña adivinar bugs",
+   "paleta": "limon",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Abeja",
+     "volar"
+    ],
+    [
+     "Hormiga",
+     "levantar"
+    ],
+    [
+     "Mariposa",
+     "volar"
+    ],
+    [
+     "Caracol",
+     "dormir"
+    ],
+    [
+     "Araña",
+     "actuar"
+    ],
+    [
+     "Saltamontes",
+     "correr"
+    ],
+    [
+     "Luciérnaga",
+     "volar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-del-zoologico",
+   "idea": "mim-animales",
+   "titulo": "Animales del zoológico",
+   "tema": "zoológico",
+   "descripcion": "Charadas con los animales que ves en el zoológico",
+   "claves": "mímica animales zoológico zoo león elefante jirafa canguro hipopótamo oso adivinar",
+   "paleta": "selva",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "León",
+     "actuar"
+    ],
+    [
+     "Elefante",
+     "levantar"
+    ],
+    [
+     "Jirafa",
+     "comer"
+    ],
+    [
+     "Canguro",
+     "correr"
+    ],
+    [
+     "Hipopótamo",
+     "nadar"
+    ],
+    [
+     "Oso",
+     "dormir"
+    ],
+    [
+     "Chimpancé",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-del-frio",
+   "idea": "mim-animales",
+   "titulo": "Animales del frío",
+   "tema": "animales polares",
+   "descripcion": "Mímica de animales que viven entre el hielo y la nieve",
+   "claves": "mímica animales polares hielo nieve oso polar foca morsa reno ballena adivinar polar",
+   "paleta": "pastel",
+   "musica": "calma",
+   "palabras": [
+    [
+     "Oso polar",
+     "nadar"
+    ],
+    [
+     "Foca",
+     "nadar"
+    ],
+    [
+     "Morsa",
+     "dormir"
+    ],
+    [
+     "Reno",
+     "correr"
+    ],
+    [
+     "Ballena",
+     "nadar"
+    ],
+    [
+     "Zorro ártico",
+     "correr"
+    ],
+    [
+     "Pingüino emperador",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-de-la-noche",
+   "idea": "mim-animales",
+   "titulo": "Animales de la noche",
+   "tema": "animales nocturnos",
+   "descripcion": "Imita a los animales que salen de noche",
+   "claves": "mímica animales nocturnos noche murciélago lechuza zorro mapache luciérnaga grillo adivinar night",
+   "paleta": "noche",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Murciélago",
+     "volar"
+    ],
+    [
+     "Lechuza",
+     "pensar"
+    ],
+    [
+     "Zorro",
+     "correr"
+    ],
+    [
+     "Mapache",
+     "comer"
+    ],
+    [
+     "Luciérnaga",
+     "volar"
+    ],
+    [
+     "Grillo",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "reptiles-y-anfibios",
+   "idea": "mim-animales",
+   "titulo": "Reptiles y anfibios",
+   "tema": "reptiles y anfibios",
+   "descripcion": "Mímica de ranas, cocodrilos, tortugas, serpientes y lagartijas",
+   "claves": "mímica animales reptiles anfibios rana cocodrilo tortuga serpiente lagartija iguana camaleón adivinar",
+   "paleta": "selva",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Rana",
+     "actuar"
+    ],
+    [
+     "Cocodrilo",
+     "nadar"
+    ],
+    [
+     "Tortuga",
+     "dormir"
+    ],
+    [
+     "Serpiente",
+     "actuar"
+    ],
+    [
+     "Lagartija",
+     "correr"
+    ],
+    [
+     "Iguana",
+     "comer"
+    ],
+    [
+     "Camaleón",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-del-rio",
+   "idea": "mim-animales",
+   "titulo": "Animales del río",
+   "tema": "animales de río",
+   "descripcion": "Charadas de animales que viven en el río o a su orilla",
+   "claves": "mímica animales río agua dulce piraña garza martín pescador ronsoco nutria caimán adivinar river",
+   "paleta": "selva",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Piraña",
+     "comer"
+    ],
+    [
+     "Garza",
+     "pescar"
+    ],
+    [
+     "Martín pescador",
+     "pescar"
+    ],
+    [
+     "Ronsoco",
+     "nadar"
+    ],
+    [
+     "Nutria",
+     "nadar"
+    ],
+    [
+     "Caimán",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "animales-rapidos-y-lentos",
+   "idea": "mim-animales",
+   "titulo": "Animales rápidos y lentos",
+   "tema": "rápidos y lentos",
+   "descripcion": "Mímica de animales muy veloces y muy lentos: guepardo, halcón, perezoso y caracol",
+   "claves": "mímica animales rápidos lentos veloz guepardo halcón liebre pez vela perezoso caracol adivinar",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Guepardo",
+     "correr"
+    ],
+    [
+     "Halcón",
+     "volar"
+    ],
+    [
+     "Liebre",
+     "correr"
+    ],
+    [
+     "Pez vela",
+     "nadar"
+    ],
+    [
+     "Perezoso",
+     "dormir"
+    ],
+    [
+     "Caracol",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-del-bosque",
+   "idea": "mim-animales",
+   "titulo": "Animales del bosque",
+   "tema": "bosque",
+   "descripcion": "Imita a la ardilla, el oso, el ciervo y otros animales del bosque",
+   "claves": "mímica animales bosque ardilla oso ciervo lobo castor erizo adivinar forest",
+   "paleta": "selva",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Ardilla",
+     "comer"
+    ],
+    [
+     "Oso pescando",
+     "pescar"
+    ],
+    [
+     "Ciervo",
+     "correr"
+    ],
+    [
+     "Lobo aullando",
+     "actuar"
+    ],
+    [
+     "Castor",
+     "levantar"
+    ],
+    [
+     "Erizo",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "animales-que-ayudan",
+   "idea": "mim-animales",
+   "titulo": "Animales que ayudan",
+   "tema": "animales de trabajo",
+   "descripcion": "Mímica de animales que ayudan a las personas: cargan, cuidan, rescatan y llevan mensajes",
+   "claves": "mímica animales trabajo ayuda burro perro pastor buey paloma rescate caballo de paso adivinar",
+   "paleta": "oro",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Burro de carga",
+     "levantar"
+    ],
+    [
+     "Perro pastor",
+     "correr"
+    ],
+    [
+     "Buey arando",
+     "levantar"
+    ],
+    [
+     "Paloma mensajera",
+     "volar"
+    ],
+    [
+     "Perro de rescate",
+     "nadar"
+    ],
+    [
+     "Caballo de paso",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "animales-del-fondo-del-mar",
+   "idea": "mim-animales",
+   "titulo": "Animales del fondo del mar",
+   "tema": "mar profundo",
+   "descripcion": "Charadas con ballenas, tiburones, medusas y caballitos de mar",
+   "claves": "mímica animales mar océano ballena tiburón medusa caballito de mar estrella tortuga adivinar ocean",
+   "paleta": "mar",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Ballena",
+     "nadar"
+    ],
+    [
+     "Tiburón",
+     "nadar"
+    ],
+    [
+     "Medusa",
+     "bailar"
+    ],
+    [
+     "Caballito de mar",
+     "bailar"
+    ],
+    [
+     "Estrella de mar",
+     "dormir"
+    ],
+    [
+     "Tortuga marina",
+     "nadar"
+    ],
+    [
+     "Cangrejo ermitaño",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-del-mercado-peruano",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios del mercado peruano",
+   "tema": "oficios del mercado",
+   "descripcion": "Mímica con los oficios que ves en un mercado peruano: casera, cargador, juguera y más",
+   "claves": "mímica profesiones oficios mercado trabajos casera cargador juguera pescadero adivinar charadas jobs",
+   "paleta": "limon",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Vendedora de frutas",
+     "saludar"
+    ],
+    [
+     "Cargador",
+     "levantar"
+    ],
+    [
+     "Pescadero",
+     "pescar"
+    ],
+    [
+     "Juguera",
+     "cocinar"
+    ],
+    [
+     "Panadero",
+     "cocinar"
+    ],
+    [
+     "Mototaxista",
+     "manejar"
+    ],
+    [
+     "Cajera",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "personal-de-salud",
+   "idea": "mim-profesiones",
+   "titulo": "Personal de salud",
+   "tema": "salud",
+   "descripcion": "Charadas de los oficios de un hospital o una posta médica",
+   "claves": "mímica profesiones oficios salud hospital doctora enfermero dentista paramédico adivinar doctor nurse",
+   "paleta": "sobrio",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Doctora",
+     "pensar"
+    ],
+    [
+     "Enfermero",
+     "actuar"
+    ],
+    [
+     "Dentista",
+     "actuar"
+    ],
+    [
+     "Paramédico",
+     "correr"
+    ],
+    [
+     "Fisioterapeuta",
+     "levantar"
+    ],
+    [
+     "Nutricionista",
+     "comer"
+    ],
+    [
+     "Cirujana",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-de-construccion",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios de construcción",
+   "tema": "construcción",
+   "descripcion": "Imita a quienes construyen una casa: albañil, pintor, gasfitero, electricista y más",
+   "claves": "mímica profesiones oficios construcción obra albañil pintor gasfitero electricista carpintero adivinar",
+   "paleta": "sobrio",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Albañil",
+     "levantar"
+    ],
+    [
+     "Pintor de paredes",
+     "actuar"
+    ],
+    [
+     "Electricista",
+     "actuar"
+    ],
+    [
+     "Gasfitero",
+     "actuar"
+    ],
+    [
+     "Carpintero",
+     "actuar"
+    ],
+    [
+     "Operador de grúa",
+     "manejar"
+    ],
+    [
+     "Arquitecta",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-del-transporte",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios del transporte",
+   "tema": "transporte",
+   "descripcion": "Mímica de quienes nos llevan de un lugar a otro por tierra, mar y aire",
+   "claves": "mímica profesiones oficios transporte taxista piloto chofer capitán azafata maquinista adivinar",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Taxista",
+     "manejar"
+    ],
+    [
+     "Piloto de avión",
+     "volar"
+    ],
+    [
+     "Capitán de barco",
+     "manejar"
+    ],
+    [
+     "Chofer de bus",
+     "manejar"
+    ],
+    [
+     "Repartidor en bicicleta",
+     "manejar"
+    ],
+    [
+     "Azafata",
+     "saludar"
+    ],
+    [
+     "Maquinista de tren",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-de-la-cocina",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios de la cocina",
+   "tema": "restaurante",
+   "descripcion": "Charadas con los oficios de un restaurante: chef, mozo, pastelera y más",
+   "claves": "mímica profesiones oficios cocina restaurante chef mozo pastelera cevichero cocinero adivinar",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Chef",
+     "cocinar"
+    ],
+    [
+     "Mozo",
+     "saludar"
+    ],
+    [
+     "Cevichero",
+     "cocinar"
+    ],
+    [
+     "Pastelera",
+     "cocinar"
+    ],
+    [
+     "Anticuchera",
+     "cocinar"
+    ],
+    [
+     "Catador",
+     "comer"
+    ],
+    [
+     "Repartidor de pedidos",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-del-colegio",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios del colegio",
+   "tema": "colegio",
+   "descripcion": "Mímica de quienes trabajan en un colegio: profesores, portero, bibliotecaria y cocinera",
+   "claves": "mímica profesiones oficios colegio profesor maestra portero bibliotecaria escuela adivinar teacher",
+   "paleta": "pastel",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Profesora de inicial",
+     "bailar"
+    ],
+    [
+     "Profesor de educación física",
+     "correr"
+    ],
+    [
+     "Bibliotecaria",
+     "pensar"
+    ],
+    [
+     "Portero",
+     "saludar"
+    ],
+    [
+     "Cocinera del comedor",
+     "cocinar"
+    ],
+    [
+     "Profesor de natación",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-del-campo",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios del campo",
+   "tema": "campo",
+   "descripcion": "Charadas de los oficios del campo: agricultor, pastor, apicultor y tractorista",
+   "claves": "mímica profesiones oficios campo agricultor pastor apicultor lechero tractorista cosecha adivinar",
+   "paleta": "selva",
+   "musica": "andino",
+   "palabras": [
+    [
+     "Agricultor",
+     "actuar"
+    ],
+    [
+     "Pastor de ovejas",
+     "correr"
+    ],
+    [
+     "Apicultor",
+     "actuar"
+    ],
+    [
+     "Lechero",
+     "levantar"
+    ],
+    [
+     "Pescador de río",
+     "pescar"
+    ],
+    [
+     "Tractorista",
+     "manejar"
+    ],
+    [
+     "Cosechador de café",
+     "levantar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-del-mar",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios del mar",
+   "tema": "mar",
+   "descripcion": "Mímica de quienes trabajan en el mar: pescador, buzo, marinero y guardacostas",
+   "claves": "mímica profesiones oficios mar pescador buzo marinero salvavidas guardacostas surf adivinar",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Pescador artesanal",
+     "pescar"
+    ],
+    [
+     "Buzo",
+     "nadar"
+    ],
+    [
+     "Marinero",
+     "levantar"
+    ],
+    [
+     "Salvavidas",
+     "nadar"
+    ],
+    [
+     "Guardacostas",
+     "manejar"
+    ],
+    [
+     "Instructor de surf",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-de-emergencia",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios de emergencia",
+   "tema": "emergencias",
+   "descripcion": "Charadas de quienes nos cuidan en una emergencia",
+   "claves": "mímica profesiones oficios emergencia bombera rescatista policía tránsito piloto vigilante adivinar",
+   "paleta": "teatro",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Bombera",
+     "levantar"
+    ],
+    [
+     "Policía de tránsito",
+     "actuar"
+    ],
+    [
+     "Rescatista",
+     "correr"
+    ],
+    [
+     "Piloto de helicóptero",
+     "volar"
+    ],
+    [
+     "Guardavidas de piscina",
+     "nadar"
+    ],
+    [
+     "Vigilante nocturno",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "artistas-en-escena",
+   "idea": "mim-profesiones",
+   "titulo": "Artistas en escena",
+   "tema": "arte y espectáculo",
+   "descripcion": "Mímica de oficios artísticos: bailarina, actor, acróbata, mago y más",
+   "claves": "mímica profesiones oficios arte artista bailarina actor acróbata mago payaso fotógrafa adivinar",
+   "paleta": "teatro",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Bailarina",
+     "bailar"
+    ],
+    [
+     "Actor",
+     "actuar"
+    ],
+    [
+     "Acróbata",
+     "volar"
+    ],
+    [
+     "Mago",
+     "actuar"
+    ],
+    [
+     "Escultor",
+     "pensar"
+    ],
+    [
+     "Fotógrafa",
+     "actuar"
+    ],
+    [
+     "Payaso",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-de-oficina-y-tecnologia",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios de oficina y tecnología",
+   "tema": "oficina",
+   "descripcion": "Charadas de oficios de oficina: programador, contadora, recepcionista y técnico",
+   "claves": "mímica profesiones oficios oficina programador contadora recepcionista diseñadora técnico adivinar",
+   "paleta": "tecno",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Programador",
+     "pensar"
+    ],
+    [
+     "Contadora",
+     "pensar"
+    ],
+    [
+     "Recepcionista",
+     "saludar"
+    ],
+    [
+     "Mensajero",
+     "correr"
+    ],
+    [
+     "Diseñadora gráfica",
+     "actuar"
+    ],
+    [
+     "Técnico de computadoras",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "deportistas-profesionales",
+   "idea": "mim-profesiones",
+   "titulo": "Deportistas profesionales",
+   "tema": "deportistas",
+   "descripcion": "Mímica de quienes viven del deporte: futbolista, nadadora, pesista y árbitro",
+   "claves": "mímica profesiones oficios deportistas futbolista nadadora pesista árbitro entrenador adivinar",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Futbolista",
+     "correr"
+    ],
+    [
+     "Nadadora",
+     "nadar"
+    ],
+    [
+     "Pesista",
+     "levantar"
+    ],
+    [
+     "Árbitro",
+     "correr"
+    ],
+    [
+     "Entrenador",
+     "pensar"
+    ],
+    [
+     "Piloto de carreras",
+     "manejar"
+    ],
+    [
+     "Jinete",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-del-barrio",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios del barrio",
+   "tema": "barrio",
+   "descripcion": "Charadas de los oficios que ves en tu barrio: peluquero, zapatero, heladero y más",
+   "claves": "mímica profesiones oficios barrio peluquero zapatero heladero panadero jardinero costurera adivinar",
+   "paleta": "papel",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Peluquero",
+     "actuar"
+    ],
+    [
+     "Zapatero",
+     "actuar"
+    ],
+    [
+     "Repartidor de gas",
+     "levantar"
+    ],
+    [
+     "Panadero",
+     "cocinar"
+    ],
+    [
+     "Heladero",
+     "manejar"
+    ],
+    [
+     "Jardinero",
+     "actuar"
+    ],
+    [
+     "Costurera",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-del-turismo",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios del turismo",
+   "tema": "turismo",
+   "descripcion": "Mímica de quienes trabajan con turistas en el Perú",
+   "claves": "mímica profesiones oficios turismo guía porteador hotel piloto botero canotaje adivinar viajes",
+   "paleta": "mar",
+   "musica": "andino",
+   "palabras": [
+    [
+     "Guía de turismo",
+     "saludar"
+    ],
+    [
+     "Piloto de avioneta",
+     "volar"
+    ],
+    [
+     "Porteador de montaña",
+     "levantar"
+    ],
+    [
+     "Botero del lago",
+     "manejar"
+    ],
+    [
+     "Cocinero de hotel",
+     "cocinar"
+    ],
+    [
+     "Guía de canotaje",
+     "actuar"
+    ],
+    [
+     "Fotógrafo de turistas",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "oficios-de-la-ciencia",
+   "idea": "mim-profesiones",
+   "titulo": "Oficios de la ciencia",
+   "tema": "ciencia",
+   "descripcion": "Charadas con oficios científicos: astronauta, bióloga marina, arqueólogo y más",
+   "claves": "mímica profesiones oficios ciencia astronauta científica bióloga arqueólogo veterinario inventor adivinar",
+   "paleta": "tecno",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Astronauta",
+     "volar"
+    ],
+    [
+     "Científica",
+     "pensar"
+    ],
+    [
+     "Bióloga marina",
+     "nadar"
+    ],
+    [
+     "Arqueólogo",
+     "actuar"
+    ],
+    [
+     "Veterinario",
+     "actuar"
+    ],
+    [
+     "Inventor",
+     "pensar"
+    ],
+    [
+     "Geólogo",
+     "levantar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-acuaticos",
+   "idea": "mim-deportes",
+   "titulo": "Deportes acuáticos",
+   "tema": "deportes acuáticos",
+   "descripcion": "Mímica de deportes en el agua: natación, clavados, buceo, remo y más",
+   "claves": "mímica deportes agua acuáticos natación clavados buceo remo waterpolo kayak adivinar swimming",
+   "paleta": "mar",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Natación",
+     "nadar"
+    ],
+    [
+     "Clavados",
+     "volar"
+    ],
+    [
+     "Buceo",
+     "nadar"
+    ],
+    [
+     "Remo",
+     "actuar"
+    ],
+    [
+     "Waterpolo",
+     "nadar"
+    ],
+    [
+     "Kayak",
+     "actuar"
+    ],
+    [
+     "Nado sincronizado",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-con-pelota",
+   "idea": "mim-deportes",
+   "titulo": "Deportes con pelota",
+   "tema": "deportes con pelota",
+   "descripcion": "Charadas de deportes que se juegan con pelota",
+   "claves": "mímica deportes pelota fútbol vóley básquet béisbol rugby bolos adivinar ball sports",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Fútbol",
+     "correr"
+    ],
+    [
+     "Vóley",
+     "levantar"
+    ],
+    [
+     "Básquet",
+     "levantar"
+    ],
+    [
+     "Béisbol",
+     "actuar"
+    ],
+    [
+     "Rugby",
+     "correr"
+    ],
+    [
+     "Bolos",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-con-raqueta-y-paleta",
+   "idea": "mim-deportes",
+   "titulo": "Deportes con raqueta y paleta",
+   "tema": "raqueta",
+   "descripcion": "Mímica de tenis, tenis de mesa, bádminton, frontón y más",
+   "claves": "mímica deportes raqueta paleta tenis bádminton frontón tenis de mesa squash pádel adivinar",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Tenis",
+     "correr"
+    ],
+    [
+     "Tenis de mesa",
+     "actuar"
+    ],
+    [
+     "Bádminton",
+     "actuar"
+    ],
+    [
+     "Paleta frontón",
+     "actuar"
+    ],
+    [
+     "Squash",
+     "correr"
+    ],
+    [
+     "Pádel",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "aventura-en-la-sierra",
+   "idea": "mim-deportes",
+   "titulo": "Aventura en la sierra",
+   "tema": "deportes de aventura",
+   "descripcion": "Charadas de deportes de aventura en los Andes: andinismo, canotaje, parapente y más",
+   "claves": "mímica deportes aventura sierra andes andinismo canotaje parapente escalada trekking adivinar",
+   "paleta": "selva",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Andinismo",
+     "levantar"
+    ],
+    [
+     "Canotaje",
+     "actuar"
+    ],
+    [
+     "Parapente",
+     "volar"
+    ],
+    [
+     "Ciclismo de montaña",
+     "manejar"
+    ],
+    [
+     "Escalada en roca",
+     "levantar"
+    ],
+    [
+     "Trekking",
+     "correr"
+    ],
+    [
+     "Tirolesa",
+     "volar"
+    ]
+   ]
+  },
+  {
+   "id": "pruebas-de-atletismo",
+   "idea": "mim-deportes",
+   "titulo": "Pruebas de atletismo",
+   "tema": "atletismo",
+   "descripcion": "Mímica de pruebas de atletismo: velocidad, saltos y lanzamientos",
+   "claves": "mímica deportes atletismo carrera salto largo salto alto jabalina maratón bala garrocha adivinar",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Carrera de velocidad",
+     "correr"
+    ],
+    [
+     "Salto largo",
+     "correr"
+    ],
+    [
+     "Salto alto",
+     "volar"
+    ],
+    [
+     "Lanzamiento de jabalina",
+     "actuar"
+    ],
+    [
+     "Maratón",
+     "correr"
+    ],
+    [
+     "Lanzamiento de bala",
+     "levantar"
+    ],
+    [
+     "Salto con garrocha",
+     "volar"
+    ]
+   ]
+  },
+  {
+   "id": "artes-marciales",
+   "idea": "mim-deportes",
+   "titulo": "Artes marciales",
+   "tema": "artes marciales",
+   "descripcion": "Mímica de karate, judo, taekwondo, esgrima y lucha olímpica como deporte",
+   "claves": "mímica deportes artes marciales karate judo taekwondo esgrima lucha olímpica adivinar martial arts",
+   "paleta": "teatro",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Karate",
+     "actuar"
+    ],
+    [
+     "Judo",
+     "levantar"
+    ],
+    [
+     "Taekwondo",
+     "actuar"
+    ],
+    [
+     "Esgrima",
+     "actuar"
+    ],
+    [
+     "Lucha olímpica",
+     "levantar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-de-invierno",
+   "idea": "mim-deportes",
+   "titulo": "Deportes de invierno",
+   "tema": "deportes de nieve",
+   "descripcion": "Mímica de deportes sobre nieve y hielo",
+   "claves": "mímica deportes invierno nieve hielo esquí patinaje snowboard hockey trineo curling adivinar",
+   "paleta": "pastel",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Esquí",
+     "correr"
+    ],
+    [
+     "Patinaje sobre hielo",
+     "bailar"
+    ],
+    [
+     "Snowboard",
+     "actuar"
+    ],
+    [
+     "Hockey sobre hielo",
+     "correr"
+    ],
+    [
+     "Trineo",
+     "manejar"
+    ],
+    [
+     "Curling",
+     "actuar"
+    ],
+    [
+     "Salto de esquí",
+     "volar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-en-la-costa-peruana",
+   "idea": "mim-deportes",
+   "titulo": "Deportes en la costa peruana",
+   "tema": "deportes de playa",
+   "descripcion": "Charadas de deportes de playa y de dunas en la costa peruana",
+   "claves": "mímica deportes playa costa surf sandboard paleta vóley playa kitesurf pesca bodyboard adivinar",
+   "paleta": "mar",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Surf",
+     "nadar"
+    ],
+    [
+     "Sandboard",
+     "actuar"
+    ],
+    [
+     "Paleta playera",
+     "actuar"
+    ],
+    [
+     "Vóley playa",
+     "levantar"
+    ],
+    [
+     "Pesca de orilla",
+     "pescar"
+    ],
+    [
+     "Kitesurf",
+     "volar"
+    ],
+    [
+     "Bodyboard",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-extremos",
+   "idea": "mim-deportes",
+   "titulo": "Deportes extremos",
+   "tema": "deportes extremos",
+   "descripcion": "Mímica de deportes extremos: paracaidismo, puenting, motocross y más",
+   "claves": "mímica deportes extremos paracaidismo puenting motocross skate bmx rafting adivinar extreme",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Paracaidismo",
+     "volar"
+    ],
+    [
+     "Puenting",
+     "volar"
+    ],
+    [
+     "Motocross",
+     "manejar"
+    ],
+    [
+     "Skate",
+     "actuar"
+    ],
+    [
+     "BMX",
+     "manejar"
+    ],
+    [
+     "Rafting",
+     "actuar"
+    ],
+    [
+     "Escalada en hielo",
+     "levantar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-de-precision",
+   "idea": "mim-deportes",
+   "titulo": "Deportes de precisión",
+   "tema": "precisión",
+   "descripcion": "Charadas de deportes donde manda la puntería: tiro con arco, golf, billar y dardos",
+   "claves": "mímica deportes precisión puntería tiro con arco golf billar dardos petanca adivinar",
+   "paleta": "sobrio",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Tiro con arco",
+     "actuar"
+    ],
+    [
+     "Golf",
+     "actuar"
+    ],
+    [
+     "Billar",
+     "pensar"
+    ],
+    [
+     "Dardos",
+     "pensar"
+    ],
+    [
+     "Petanca",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "clase-de-educacion-fisica",
+   "idea": "mim-deportes",
+   "titulo": "Clase de educación física",
+   "tema": "educación física",
+   "descripcion": "Mímica de ejercicios y juegos de la clase de educación física",
+   "claves": "mímica deportes educación física colegio soga costales postas abdominales danza adivinar",
+   "paleta": "pastel",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Saltar la soga",
+     "correr"
+    ],
+    [
+     "Carrera de costales",
+     "correr"
+    ],
+    [
+     "Abdominales",
+     "levantar"
+    ],
+    [
+     "Carrera de postas",
+     "correr"
+    ],
+    [
+     "Estiramientos",
+     "levantar"
+    ],
+    [
+     "Danza folclórica",
+     "bailar"
+    ],
+    [
+     "Pasar la pelota",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-sobre-ruedas",
+   "idea": "mim-deportes",
+   "titulo": "Deportes sobre ruedas",
+   "tema": "ruedas",
+   "descripcion": "Charadas de deportes con ruedas: ciclismo, karting, patinaje y más",
+   "claves": "mímica deportes ruedas ciclismo karting patinaje automovilismo motociclismo silla de ruedas adivinar",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Ciclismo de ruta",
+     "manejar"
+    ],
+    [
+     "Karting",
+     "manejar"
+    ],
+    [
+     "Patinaje en línea",
+     "correr"
+    ],
+    [
+     "Automovilismo",
+     "manejar"
+    ],
+    [
+     "Motociclismo",
+     "manejar"
+    ],
+    [
+     "Básquet en silla de ruedas",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "ejercicios-en-el-gimnasio",
+   "idea": "mim-deportes",
+   "titulo": "Ejercicios en el gimnasio",
+   "tema": "gimnasio",
+   "descripcion": "Mímica de ejercicios del gimnasio: pesas, bicicleta estática, caminadora y más",
+   "claves": "mímica deportes gimnasio ejercicio pesas bicicleta estática caminadora aeróbicos sentadillas adivinar gym",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Pesas",
+     "levantar"
+    ],
+    [
+     "Bicicleta estática",
+     "manejar"
+    ],
+    [
+     "Caminadora",
+     "correr"
+    ],
+    [
+     "Aeróbicos",
+     "bailar"
+    ],
+    [
+     "Sentadillas",
+     "levantar"
+    ],
+    [
+     "Remo en máquina",
+     "actuar"
+    ],
+    [
+     "Descansar entre series",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-en-equipo",
+   "idea": "mim-deportes",
+   "titulo": "Deportes en equipo",
+   "tema": "deportes en equipo",
+   "descripcion": "Charadas de deportes que se juegan en equipo",
+   "claves": "mímica deportes equipo fútbol sala hándbol hockey fútbol americano remo relevos adivinar team",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Fútbol sala",
+     "correr"
+    ],
+    [
+     "Hándbol",
+     "levantar"
+    ],
+    [
+     "Hockey sobre césped",
+     "correr"
+    ],
+    [
+     "Fútbol americano",
+     "correr"
+    ],
+    [
+     "Remo en equipo",
+     "actuar"
+    ],
+    [
+     "Relevo de natación",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "juegos-de-mesa-y-mente",
+   "idea": "mim-deportes",
+   "titulo": "Juegos de mesa y mente",
+   "tema": "juegos de mesa",
+   "descripcion": "Mímica de juegos de mesa y deportes mentales",
+   "claves": "mímica juegos de mesa ajedrez damas dominó sapo rompecabezas ludo tumbalatas adivinar board games",
+   "paleta": "papel",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Ajedrez",
+     "pensar"
+    ],
+    [
+     "Damas",
+     "pensar"
+    ],
+    [
+     "Dominó",
+     "pensar"
+    ],
+    [
+     "Juego del sapo",
+     "actuar"
+    ],
+    [
+     "Rompecabezas",
+     "pensar"
+    ],
+    [
+     "Ludo",
+     "actuar"
+    ],
+    [
+     "Tumbalatas",
+     "levantar"
+    ]
+   ]
+  },
+  {
+   "id": "deportes-olimpicos-variados",
+   "idea": "mim-deportes",
+   "titulo": "Deportes olímpicos variados",
+   "tema": "deportes olímpicos",
+   "descripcion": "Mímica de deportes olímpicos: gimnasia, halterofilia, ciclismo de pista y más",
+   "claves": "mímica deportes olímpicos gimnasia halterofilia ciclismo equitación triatlón aguas abiertas adivinar olympics",
+   "paleta": "oro",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Gimnasia artística",
+     "bailar"
+    ],
+    [
+     "Halterofilia",
+     "levantar"
+    ],
+    [
+     "Ciclismo de pista",
+     "manejar"
+    ],
+    [
+     "Equitación",
+     "actuar"
+    ],
+    [
+     "Triatlón",
+     "correr"
+    ],
+    [
+     "Natación en aguas abiertas",
+     "nadar"
+    ],
+    [
+     "Gimnasia rítmica",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-aventura",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de aventura",
+   "tema": "aventura",
+   "descripcion": "Adivina el tipo de película de aventura que actúa tu compañero",
+   "claves": "mímica películas aventura piratas tesoro selva náufragos alpinistas adivina la película cine movies",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Película de piratas",
+     "actuar"
+    ],
+    [
+     "Película de un tesoro",
+     "pensar"
+    ],
+    [
+     "Película en la selva",
+     "correr"
+    ],
+    [
+     "Película de náufragos",
+     "nadar"
+    ],
+    [
+     "Película de alpinistas",
+     "levantar"
+    ],
+    [
+     "Película en globo",
+     "volar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-misterio",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de misterio",
+   "tema": "misterio",
+   "descripcion": "Mímica de películas de misterio para todas las edades: detectives, espías y tesoros escondidos",
+   "claves": "mímica películas misterio detectives espías tesoro suspenso adivina cine mystery",
+   "paleta": "noche",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Película de detectives",
+     "pensar"
+    ],
+    [
+     "Película de espías",
+     "actuar"
+    ],
+    [
+     "Película de tesoros",
+     "correr"
+    ],
+    [
+     "Película de una isla perdida",
+     "nadar"
+    ],
+    [
+     "Película de trenes",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-ciencia-ficcion",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de ciencia ficción",
+   "tema": "ciencia ficción",
+   "descripcion": "Charadas de películas del espacio, robots, inventos y viajes al futuro",
+   "claves": "mímica películas ciencia ficción espacio robots extraterrestres naves futuro astronautas adivina cine sci-fi",
+   "paleta": "tecno",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Película de robots",
+     "actuar"
+    ],
+    [
+     "Película de extraterrestres",
+     "saludar"
+    ],
+    [
+     "Película de naves espaciales",
+     "volar"
+    ],
+    [
+     "Película de viajes al futuro",
+     "pensar"
+    ],
+    [
+     "Película de astronautas",
+     "volar"
+    ],
+    [
+     "Película de inventores",
+     "pensar"
+    ],
+    [
+     "Película de autos voladores",
+     "manejar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-animadas",
+   "idea": "mim-peliculas",
+   "titulo": "Películas animadas",
+   "tema": "películas animadas",
+   "descripcion": "Mímica de películas animadas para toda la familia",
+   "claves": "mímica películas animadas dibujos animados juguetes animales princesas dragones peces adivina cine niños",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Película de juguetes",
+     "actuar"
+    ],
+    [
+     "Animales que hablan",
+     "saludar"
+    ],
+    [
+     "Película de princesas",
+     "bailar"
+    ],
+    [
+     "Película de dragones",
+     "volar"
+    ],
+    [
+     "Película de peces",
+     "nadar"
+    ],
+    [
+     "Película de autos",
+     "manejar"
+    ],
+    [
+     "Película de robots",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-deportes",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de deportes",
+   "tema": "deportes",
+   "descripcion": "Charadas de películas sobre deportes y competencias",
+   "claves": "mímica películas deportes fútbol natación carreras baile surf atletismo pesas adivina cine",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Película de fútbol",
+     "correr"
+    ],
+    [
+     "Película de natación",
+     "nadar"
+    ],
+    [
+     "Película de autos de carrera",
+     "manejar"
+    ],
+    [
+     "Película de pesistas",
+     "levantar"
+    ],
+    [
+     "Película de baile",
+     "bailar"
+    ],
+    [
+     "Película de surf",
+     "nadar"
+    ],
+    [
+     "Película de atletismo",
+     "correr"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-amor-y-comedia",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de amor y comedia",
+   "tema": "amor y comedia",
+   "descripcion": "Mímica de comedias y películas románticas",
+   "claves": "mímica películas amor romántica comedia boda cita enredos vacaciones adivina cine",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "palabras": [
+    [
+     "Película de amor",
+     "saludar"
+    ],
+    [
+     "Película de bodas",
+     "bailar"
+    ],
+    [
+     "Comedia familiar",
+     "actuar"
+    ],
+    [
+     "Película de una cita",
+     "comer"
+    ],
+    [
+     "Comedia de enredos",
+     "pensar"
+    ],
+    [
+     "Película de vacaciones",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-epoca",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de época",
+   "tema": "época",
+   "descripcion": "Charadas de películas de otras épocas: vaqueros, caballeros, castillos y faraones",
+   "claves": "mímica películas época historia vaqueros caballeros castillos faraones vikingos cavernícolas adivina cine",
+   "paleta": "oro",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Película de vaqueros",
+     "manejar"
+    ],
+    [
+     "Película de caballeros",
+     "actuar"
+    ],
+    [
+     "Película de castillos",
+     "saludar"
+    ],
+    [
+     "Película de faraones",
+     "actuar"
+    ],
+    [
+     "Película de vikingos",
+     "levantar"
+    ],
+    [
+     "Película de cavernícolas",
+     "comer"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-del-mar",
+   "idea": "mim-peliculas",
+   "titulo": "Películas del mar",
+   "tema": "mar",
+   "descripcion": "Mímica de películas que pasan en el mar",
+   "claves": "mímica películas mar océano tiburones sirenas submarino pescadores tormenta delfines isla adivina cine",
+   "paleta": "mar",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Película de tiburones",
+     "nadar"
+    ],
+    [
+     "Película de sirenas",
+     "nadar"
+    ],
+    [
+     "Película de submarinos",
+     "manejar"
+    ],
+    [
+     "Película de pescadores",
+     "pescar"
+    ],
+    [
+     "Película de una tormenta",
+     "actuar"
+    ],
+    [
+     "Película de delfines",
+     "nadar"
+    ],
+    [
+     "Película de una isla",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-animales",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de animales",
+   "tema": "animales",
+   "descripcion": "Charadas de películas protagonizadas por animales",
+   "claves": "mímica películas animales perros gatos dinosaurios pingüinos leones osos aves adivina cine",
+   "paleta": "selva",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Película de perros",
+     "correr"
+    ],
+    [
+     "Película de gatos",
+     "dormir"
+    ],
+    [
+     "Película de dinosaurios",
+     "correr"
+    ],
+    [
+     "Película de pingüinos",
+     "nadar"
+    ],
+    [
+     "Película de leones",
+     "actuar"
+    ],
+    [
+     "Película de osos",
+     "comer"
+    ],
+    [
+     "Película de aves",
+     "volar"
+    ]
+   ]
+  },
+  {
+   "id": "series-de-television",
+   "idea": "mim-peliculas",
+   "titulo": "Series de televisión",
+   "tema": "series de televisión",
+   "descripcion": "Mímica de tipos de series y programas de televisión",
+   "claves": "mímica series televisión tv programas médicos detectives cocina telenovela bomberos concursos adivina",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Serie de médicos",
+     "pensar"
+    ],
+    [
+     "Serie de detectives",
+     "pensar"
+    ],
+    [
+     "Programa de cocina",
+     "cocinar"
+    ],
+    [
+     "Telenovela",
+     "actuar"
+    ],
+    [
+     "Serie de bomberos",
+     "levantar"
+    ],
+    [
+     "Programa de viajes",
+     "volar"
+    ],
+    [
+     "Programa de concursos",
+     "saludar"
+    ],
+    [
+     "Programa de baile",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-musicales",
+   "idea": "mim-peliculas",
+   "titulo": "Películas musicales",
+   "tema": "musicales",
+   "descripcion": "Charadas de películas con mucha música y baile",
+   "claves": "mímica películas musicales baile canto coro banda ballet festival concurso adivina cine",
+   "paleta": "neon",
+   "musica": "pop",
+   "palabras": [
+    [
+     "Película de baile callejero",
+     "bailar"
+    ],
+    [
+     "Película de ballet",
+     "bailar"
+    ],
+    [
+     "Película de una banda",
+     "actuar"
+    ],
+    [
+     "Película de un coro",
+     "actuar"
+    ],
+    [
+     "Película de un concurso",
+     "saludar"
+    ],
+    [
+     "Película de un festival",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-espias-y-detectives",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de espías y detectives",
+   "tema": "espías y detectives",
+   "descripcion": "Mímica de películas de espías, detectives y misterios por resolver",
+   "claves": "mímica películas espías detectives misterio agente secreto persecución claves adivina cine spy",
+   "paleta": "noche",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Película de espías",
+     "correr"
+    ],
+    [
+     "Película de detectives",
+     "pensar"
+    ],
+    [
+     "Película de agentes secretos",
+     "actuar"
+    ],
+    [
+     "Película de persecuciones",
+     "manejar"
+    ],
+    [
+     "Misterio en un tren",
+     "pensar"
+    ],
+    [
+     "Película de claves secretas",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-fantasia",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de fantasía",
+   "tema": "fantasía",
+   "descripcion": "Charadas de películas fantásticas con caballeros, gigantes, dragones y unicornios",
+   "claves": "mímica películas fantasía hadas gigantes unicornios dragones caballeros castillo adivina cine",
+   "paleta": "dulce",
+   "musica": "misterio",
+   "palabras": [
+    [
+     "Película de caballeros",
+     "actuar"
+    ],
+    [
+     "Película de dragones",
+     "volar"
+    ],
+    [
+     "Película de gigantes",
+     "levantar"
+    ],
+    [
+     "Película de un reino",
+     "bailar"
+    ],
+    [
+     "Película de unicornios",
+     "correr"
+    ],
+    [
+     "Película de un castillo",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-desastres",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de desastres",
+   "tema": "desastres",
+   "descripcion": "Mímica de películas de catástrofes naturales y grandes rescates",
+   "claves": "mímica películas desastres volcán tornado inundación meteorito avalancha rescate adivina cine",
+   "paleta": "teatro",
+   "musica": "drama",
+   "palabras": [
+    [
+     "Película de volcanes",
+     "correr"
+    ],
+    [
+     "Película de un tornado",
+     "volar"
+    ],
+    [
+     "Película de inundaciones",
+     "nadar"
+    ],
+    [
+     "Película de un meteorito",
+     "pensar"
+    ],
+    [
+     "Película de un tren",
+     "manejar"
+    ],
+    [
+     "Película de avalanchas",
+     "correr"
+    ],
+    [
+     "Película de rescates",
+     "levantar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-navidenas-y-familiares",
+   "idea": "mim-peliculas",
+   "titulo": "Películas navideñas y familiares",
+   "tema": "películas familiares",
+   "descripcion": "Charadas de películas para ver en familia, también las de Navidad",
+   "claves": "mímica películas navidad familiares renos muñeco de nieve viaje mascotas campamento adivina cine",
+   "paleta": "oro",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Película de Navidad",
+     "saludar"
+    ],
+    [
+     "Película de renos",
+     "volar"
+    ],
+    [
+     "Muñeco de nieve",
+     "actuar"
+    ],
+    [
+     "Película de un viaje en auto",
+     "manejar"
+    ],
+    [
+     "Película de mascotas",
+     "correr"
+    ],
+    [
+     "Película de campamento",
+     "pescar"
+    ]
+   ]
+  },
+  {
+   "id": "peliculas-de-superheroes",
+   "idea": "mim-peliculas",
+   "titulo": "Películas de superhéroes",
+   "tema": "superhéroes",
+   "descripcion": "Mímica de películas de superhéroes inventados que vuelan, corren y levantan lo imposible",
+   "claves": "mímica películas superhéroes héroes capa poderes volar fuerza velocidad villanos adivina cine",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Película de superhéroes",
+     "volar"
+    ],
+    [
+     "Héroe con capa",
+     "volar"
+    ],
+    [
+     "Héroe muy fuerte",
+     "levantar"
+    ],
+    [
+     "Heroína muy veloz",
+     "correr"
+    ],
+    [
+     "Héroe del mar",
+     "nadar"
+    ],
+    [
+     "Película de villanos",
+     "actuar"
+    ],
+    [
+     "Equipo de héroes",
+     "saludar"
+    ]
+   ]
+  },
+  {
+   "id": "mi-rutina-de-cada-dia",
+   "idea": "mim-ninos",
+   "titulo": "Mi rutina de cada día",
+   "tema": "rutina de los niños",
+   "descripcion": "Mímica para niños con la rutina diaria: despertar, lavarse los dientes, desayunar e ir al nido",
+   "claves": "mímica niños rutina despertar dientes desayuno nido colegio juego infantil kids",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Despertar",
+     "dormir"
+    ],
+    [
+     "Lavarse los dientes",
+     "actuar"
+    ],
+    [
+     "Vestirse",
+     "actuar"
+    ],
+    [
+     "Tomar desayuno",
+     "comer"
+    ],
+    [
+     "Ir al nido",
+     "correr"
+    ],
+    [
+     "Saludar a la miss",
+     "saludar"
+    ]
+   ]
+  },
+  {
+   "id": "juegos-del-parque",
+   "idea": "mim-ninos",
+   "titulo": "Juegos del parque",
+   "tema": "parque",
+   "descripcion": "Mímica infantil con los juegos del parque: columpio, tobogán, pelota y chapadas",
+   "claves": "mímica niños parque columpio tobogán pelota trepar helado chapadas infantil playground",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Columpiarse",
+     "volar"
+    ],
+    [
+     "Bajar por el tobogán",
+     "actuar"
+    ],
+    [
+     "Jugar a la pelota",
+     "correr"
+    ],
+    [
+     "Trepar la escalera",
+     "levantar"
+    ],
+    [
+     "Comer un helado",
+     "comer"
+    ],
+    [
+     "Jugar a las chapadas",
+     "correr"
+    ]
+   ]
+  },
+  {
+   "id": "animalitos-de-la-granja",
+   "idea": "mim-ninos",
+   "titulo": "Animalitos de la granja",
+   "tema": "animalitos",
+   "descripcion": "Mímica infantil con pollitos, patitos, gatitos, perritos y conejitos",
+   "claves": "mímica niños animalitos granja pollito patito gatito perrito pajarito conejito infantil",
+   "paleta": "limon",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Pollito",
+     "comer"
+    ],
+    [
+     "Patito",
+     "nadar"
+    ],
+    [
+     "Gatito",
+     "dormir"
+    ],
+    [
+     "Perrito",
+     "correr"
+    ],
+    [
+     "Pajarito",
+     "volar"
+    ],
+    [
+     "Conejito",
+     "comer"
+    ]
+   ]
+  },
+  {
+   "id": "juguetes-en-accion",
+   "idea": "mim-ninos",
+   "titulo": "Juguetes en acción",
+   "tema": "juguetes",
+   "descripcion": "Los niños imitan sus juguetes favoritos y los demás adivinan",
+   "claves": "mímica niños juguetes avioncito carrito trompo pelota muñeca robot yoyó infantil toys",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Avioncito",
+     "volar"
+    ],
+    [
+     "Carrito",
+     "manejar"
+    ],
+    [
+     "Trompo",
+     "bailar"
+    ],
+    [
+     "Pelota",
+     "correr"
+    ],
+    [
+     "Muñeca bailarina",
+     "bailar"
+    ],
+    [
+     "Robot de juguete",
+     "actuar"
+    ],
+    [
+     "Yoyó",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "vehiculos-para-ninos",
+   "idea": "mim-ninos",
+   "titulo": "Vehículos para niños",
+   "tema": "vehículos",
+   "descripcion": "Mímica infantil de vehículos: avión, barco, tren, bicicleta, helicóptero y submarino",
+   "claves": "mímica niños vehículos transporte avión barco tren bicicleta helicóptero bus submarino infantil",
+   "paleta": "mar",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Avión",
+     "volar"
+    ],
+    [
+     "Barco",
+     "manejar"
+    ],
+    [
+     "Tren",
+     "manejar"
+    ],
+    [
+     "Bicicleta",
+     "manejar"
+    ],
+    [
+     "Helicóptero",
+     "volar"
+    ],
+    [
+     "Bus escolar",
+     "manejar"
+    ],
+    [
+     "Submarino",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "mis-superpoderes",
+   "idea": "mim-ninos",
+   "titulo": "Mis superpoderes",
+   "tema": "superpoderes",
+   "descripcion": "Mímica para niños: actúa como si tuvieras un superpoder",
+   "claves": "mímica niños superpoderes superhéroe volar fuerza veloz invisible leer la mente infantil",
+   "paleta": "neon",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Volar como superhéroe",
+     "volar"
+    ],
+    [
+     "Ser súper fuerte",
+     "levantar"
+    ],
+    [
+     "Correr súper rápido",
+     "correr"
+    ],
+    [
+     "Nadar como pez",
+     "nadar"
+    ],
+    [
+     "Volverse invisible",
+     "actuar"
+    ],
+    [
+     "Leer la mente",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "un-cumpleanos-divertido",
+   "idea": "mim-ninos",
+   "titulo": "Un cumpleaños divertido",
+   "tema": "cumpleaños infantil",
+   "descripcion": "Mímica de lo que pasa en una fiesta infantil de cumpleaños",
+   "claves": "mímica niños cumpleaños fiesta infantil velas torta piñata regalos ronda party",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Soplar las velas",
+     "actuar"
+    ],
+    [
+     "Comer torta",
+     "comer"
+    ],
+    [
+     "Bailar en ronda",
+     "bailar"
+    ],
+    [
+     "Romper la piñata",
+     "levantar"
+    ],
+    [
+     "Saludar al cumpleañero",
+     "saludar"
+    ],
+    [
+     "Abrir regalos",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "habitos-saludables",
+   "idea": "mim-ninos",
+   "titulo": "Hábitos saludables",
+   "tema": "hábitos saludables",
+   "descripcion": "Mímica para niños sobre hábitos de higiene, comida sana, descanso y ejercicio",
+   "claves": "mímica niños hábitos higiene manos bañarse frutas agua dormir ejercicio salud infantil",
+   "paleta": "limon",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Lavarse las manos",
+     "actuar"
+    ],
+    [
+     "Bañarse",
+     "actuar"
+    ],
+    [
+     "Peinarse",
+     "actuar"
+    ],
+    [
+     "Comer frutas",
+     "comer"
+    ],
+    [
+     "Tomar agua",
+     "comer"
+    ],
+    [
+     "Dormir temprano",
+     "dormir"
+    ],
+    [
+     "Hacer ejercicio",
+     "correr"
+    ]
+   ]
+  },
+  {
+   "id": "ayudo-en-casa",
+   "idea": "mim-ninos",
+   "titulo": "Ayudo en casa",
+   "tema": "ayudar en casa",
+   "descripcion": "Mímica infantil de cómo los niños ayudan en casa",
+   "claves": "mímica niños ayudar casa ordenar juguetes mesa plantas perro barrer cocina infantil",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Ordenar los juguetes",
+     "levantar"
+    ],
+    [
+     "Poner la mesa",
+     "actuar"
+    ],
+    [
+     "Regar las plantas",
+     "actuar"
+    ],
+    [
+     "Dar de comer al perro",
+     "comer"
+    ],
+    [
+     "Barrer",
+     "actuar"
+    ],
+    [
+     "Ayudar en la cocina",
+     "cocinar"
+    ]
+   ]
+  },
+  {
+   "id": "los-ninos-en-la-playa",
+   "idea": "mim-ninos",
+   "titulo": "Los niños en la playa",
+   "tema": "playa",
+   "descripcion": "Mímica infantil de un día de playa: castillos, flotador, olas y conchitas",
+   "claves": "mímica niños playa arena castillos flotador olas conchitas choclo infantil verano",
+   "paleta": "mar",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Hacer castillos de arena",
+     "actuar"
+    ],
+    [
+     "Nadar con flotador",
+     "nadar"
+    ],
+    [
+     "Saltar las olas",
+     "correr"
+    ],
+    [
+     "Buscar conchitas",
+     "pensar"
+    ],
+    [
+     "Comer choclo con queso",
+     "comer"
+    ],
+    [
+     "Dormir en la toalla",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "que-quiero-ser-de-grande",
+   "idea": "mim-ninos",
+   "titulo": "¿Qué quiero ser de grande?",
+   "tema": "oficios soñados",
+   "descripcion": "Mímica para niños de los oficios que sueñan tener cuando sean grandes",
+   "claves": "mímica niños oficios profesiones bombero doctora cocinero piloto granjera ser de grande infantil",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Bombero",
+     "levantar"
+    ],
+    [
+     "Doctora",
+     "pensar"
+    ],
+    [
+     "Cocinero",
+     "cocinar"
+    ],
+    [
+     "Piloto",
+     "volar"
+    ],
+    [
+     "Granjera",
+     "actuar"
+    ],
+    [
+     "Nadador",
+     "nadar"
+    ],
+    [
+     "Bailarina",
+     "bailar"
+    ]
+   ]
+  },
+  {
+   "id": "cuando-llueve",
+   "idea": "mim-ninos",
+   "titulo": "Cuando llueve",
+   "tema": "lluvia",
+   "descripcion": "Mímica infantil de lo que hacen los niños cuando llueve",
+   "claves": "mímica niños lluvia botas charcos paraguas arcoíris chocolate caliente infantil",
+   "paleta": "noche",
+   "musica": "cuna",
+   "palabras": [
+    [
+     "Ponerse las botas",
+     "actuar"
+    ],
+    [
+     "Saltar en los charcos",
+     "correr"
+    ],
+    [
+     "Abrir el paraguas",
+     "actuar"
+    ],
+    [
+     "Mirar el arcoíris",
+     "pensar"
+    ],
+    [
+     "Tomar chocolate caliente",
+     "comer"
+    ],
+    [
+     "Dormir oyendo la lluvia",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "un-dia-en-el-nido",
+   "idea": "mim-ninos",
+   "titulo": "Un día en el nido",
+   "tema": "nido",
+   "descripcion": "Mímica infantil de actividades del nido: cantar, pintar, recortar, la lonchera y la siesta",
+   "claves": "mímica niños nido inicial jardín cantar pintar recortar lonchera siesta infantil preschool",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Cantar en ronda",
+     "bailar"
+    ],
+    [
+     "Pintar con los dedos",
+     "actuar"
+    ],
+    [
+     "Recortar papel",
+     "actuar"
+    ],
+    [
+     "Comer la lonchera",
+     "comer"
+    ],
+    [
+     "Dormir la siesta",
+     "dormir"
+    ],
+    [
+     "Despedirse de la miss",
+     "saludar"
+    ]
+   ]
+  },
+  {
+   "id": "dinosaurios-divertidos",
+   "idea": "mim-ninos",
+   "titulo": "Dinosaurios divertidos",
+   "tema": "dinosaurios",
+   "descripcion": "Mímica infantil de dinosaurios que vuelan, corren, comen hojas y duermen",
+   "claves": "mímica niños dinosaurios dino volar correr comer hojas gigante dormilón infantil",
+   "paleta": "selva",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Dinosaurio volador",
+     "volar"
+    ],
+    [
+     "Dinosaurio gigante",
+     "levantar"
+    ],
+    [
+     "Dinosaurio corredor",
+     "correr"
+    ],
+    [
+     "Dinosaurio dormilón",
+     "dormir"
+    ],
+    [
+     "Dinosaurio come hojas",
+     "comer"
+    ],
+    [
+     "Dinosaurio nadador",
+     "nadar"
+    ]
+   ]
+  },
+  {
+   "id": "movimientos-para-jugar",
+   "idea": "mim-ninos",
+   "titulo": "Movimientos para jugar",
+   "tema": "movimientos",
+   "descripcion": "Mímica infantil de movimientos sencillos para jugar en grupo",
+   "claves": "mímica niños movimientos aplaudir saltar girar estirarse saludar jugar grupo infantil",
+   "paleta": "limon",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Aplaudir",
+     "actuar"
+    ],
+    [
+     "Saltar en un pie",
+     "correr"
+    ],
+    [
+     "Girar como trompo",
+     "bailar"
+    ],
+    [
+     "Estirarse muy alto",
+     "levantar"
+    ],
+    [
+     "Saludar con la mano",
+     "saludar"
+    ],
+    [
+     "Dormir como bebé",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "navidad-en-familia",
+   "idea": "mim-familia",
+   "titulo": "Navidad en familia",
+   "tema": "Navidad",
+   "descripcion": "Reto de mímica para la noche de Navidad con toda la familia",
+   "claves": "mímica familia navidad reto reunión árbol nacimiento panetón regalos villancicos christmas",
+   "paleta": "oro",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Armar el nacimiento",
+     "actuar"
+    ],
+    [
+     "Decorar el árbol",
+     "levantar"
+    ],
+    [
+     "Comer panetón",
+     "comer"
+    ],
+    [
+     "Abrir los regalos",
+     "actuar"
+    ],
+    [
+     "Cantar villancicos",
+     "actuar"
+    ],
+    [
+     "Abrazar a la abuela",
+     "saludar"
+    ],
+    [
+     "Bailar en la sala",
+     "bailar"
+    ],
+    [
+     "Dormir después de la cena",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "ano-nuevo-en-familia",
+   "idea": "mim-familia",
+   "titulo": "Año Nuevo en familia",
+   "tema": "Año Nuevo",
+   "descripcion": "Mímica para recibir el Año Nuevo en casa con la familia",
+   "claves": "mímica familia año nuevo cena cuenta regresiva abrazo baile metas fuegos artificiales reto",
+   "paleta": "oro",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Hacer la cuenta regresiva",
+     "actuar"
+    ],
+    [
+     "Abrazar a todos",
+     "saludar"
+    ],
+    [
+     "Cenar en familia",
+     "comer"
+    ],
+    [
+     "Bailar hasta cansarse",
+     "bailar"
+    ],
+    [
+     "Escribir tus metas",
+     "pensar"
+    ],
+    [
+     "Ver los fuegos artificiales",
+     "actuar"
+    ],
+    [
+     "Dormir hasta tarde",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "fiestas-patrias-en-familia",
+   "idea": "mim-familia",
+   "titulo": "Fiestas Patrias en familia",
+   "tema": "Fiestas Patrias",
+   "descripcion": "Reto de mímica para celebrar las Fiestas Patrias en casa",
+   "claves": "mímica familia fiestas patrias perú marinera anticuchos bandera desfile pachamanca cajón reto",
+   "paleta": "teatro",
+   "musica": "andino",
+   "palabras": [
+    [
+     "Bailar marinera",
+     "bailar"
+    ],
+    [
+     "Comer anticuchos",
+     "comer"
+    ],
+    [
+     "Izar la bandera",
+     "levantar"
+    ],
+    [
+     "Desfilar",
+     "actuar"
+    ],
+    [
+     "Preparar pachamanca",
+     "cocinar"
+    ],
+    [
+     "Tocar el cajón",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "paseo-familiar-al-campo",
+   "idea": "mim-familia",
+   "titulo": "Paseo familiar al campo",
+   "tema": "paseo al campo",
+   "descripcion": "Mímica de un paseo en familia al campo o a la sierra",
+   "claves": "mímica familia paseo campo sierra pachamanca laguna caballo carpa caminata reto",
+   "paleta": "selva",
+   "musica": "andino",
+   "palabras": [
+    [
+     "Manejar a la sierra",
+     "manejar"
+    ],
+    [
+     "Hacer una pachamanca",
+     "cocinar"
+    ],
+    [
+     "Pescar en la laguna",
+     "pescar"
+    ],
+    [
+     "Montar a caballo",
+     "actuar"
+    ],
+    [
+     "Dormir en la carpa",
+     "dormir"
+    ],
+    [
+     "Caminar por el cerro",
+     "correr"
+    ]
+   ]
+  },
+  {
+   "id": "almuerzo-familiar",
+   "idea": "mim-familia",
+   "titulo": "Almuerzo familiar",
+   "tema": "almuerzo en familia",
+   "descripcion": "Reto de mímica sobre el almuerzo de fin de semana en familia",
+   "claves": "mímica familia almuerzo arroz con pollo chicha morada mesa siesta chistes reto",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Preparar arroz con pollo",
+     "cocinar"
+    ],
+    [
+     "Poner la mesa",
+     "actuar"
+    ],
+    [
+     "Servir la chicha morada",
+     "cocinar"
+    ],
+    [
+     "Repetir el plato",
+     "comer"
+    ],
+    [
+     "Lavar los platos",
+     "actuar"
+    ],
+    [
+     "Tomar la siesta",
+     "dormir"
+    ],
+    [
+     "Contar chistes",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "cumpleanos-de-la-abuela",
+   "idea": "mim-familia",
+   "titulo": "Cumpleaños de la abuela",
+   "tema": "cumpleaños de la abuela",
+   "descripcion": "Mímica para la fiesta de cumpleaños de la abuela",
+   "claves": "mímica familia cumpleaños abuela fiesta velas torta foto videollamada reto",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Cantar cumpleaños feliz",
+     "actuar"
+    ],
+    [
+     "Soplar las velas",
+     "actuar"
+    ],
+    [
+     "Bailar con la abuela",
+     "bailar"
+    ],
+    [
+     "Tomar la foto familiar",
+     "actuar"
+    ],
+    [
+     "Comer torta",
+     "comer"
+    ],
+    [
+     "Saludar por videollamada",
+     "saludar"
+    ]
+   ]
+  },
+  {
+   "id": "viaje-en-familia",
+   "idea": "mim-familia",
+   "titulo": "Viaje en familia",
+   "tema": "viaje familiar",
+   "descripcion": "Reto de mímica sobre un viaje familiar por carretera o en avión",
+   "claves": "mímica familia viaje carretera maletas auto avión paisaje fotos vacaciones reto",
+   "paleta": "mar",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Hacer las maletas",
+     "levantar"
+    ],
+    [
+     "Manejar en la carretera",
+     "manejar"
+    ],
+    [
+     "Dormir en el viaje",
+     "dormir"
+    ],
+    [
+     "Parar a comer",
+     "comer"
+    ],
+    [
+     "Tomar fotos del paisaje",
+     "actuar"
+    ],
+    [
+     "Volar en avión",
+     "volar"
+    ],
+    [
+     "Preguntar «¿ya llegamos?»",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "la-mudanza",
+   "idea": "mim-familia",
+   "titulo": "La mudanza",
+   "tema": "mudanza",
+   "descripcion": "Mímica de un día de mudanza en familia",
+   "claves": "mímica familia mudanza cajas camión pintar vecinos casa nueva sofá reto",
+   "paleta": "papel",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Cargar cajas",
+     "levantar"
+    ],
+    [
+     "Armar la cama",
+     "actuar"
+    ],
+    [
+     "Manejar el camión",
+     "manejar"
+    ],
+    [
+     "Pintar la pared",
+     "actuar"
+    ],
+    [
+     "Saludar a los vecinos",
+     "saludar"
+    ],
+    [
+     "Descansar en el piso",
+     "dormir"
+    ],
+    [
+     "Pensar dónde va el sofá",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "parrillada-familiar",
+   "idea": "mim-familia",
+   "titulo": "Parrillada familiar",
+   "tema": "parrillada",
+   "descripcion": "Reto de mímica para una parrillada con la familia",
+   "claves": "mímica familia parrillada carbón carne choripán fulbito baile hamaca reto",
+   "paleta": "teatro",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Prender el carbón",
+     "cocinar"
+    ],
+    [
+     "Voltear la carne",
+     "cocinar"
+    ],
+    [
+     "Comer un choripán",
+     "comer"
+    ],
+    [
+     "Jugar fulbito",
+     "correr"
+    ],
+    [
+     "Bailar después de comer",
+     "bailar"
+    ],
+    [
+     "Dormir en la hamaca",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "dia-de-playa-en-familia",
+   "idea": "mim-familia",
+   "titulo": "Día de playa en familia",
+   "tema": "playa en familia",
+   "descripcion": "Mímica de un día de playa con toda la familia",
+   "claves": "mímica familia playa sombrilla nadar castillos ceviche vóley pescar verano reto",
+   "paleta": "mar",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Armar la sombrilla",
+     "levantar"
+    ],
+    [
+     "Nadar con papá",
+     "nadar"
+    ],
+    [
+     "Hacer castillos",
+     "actuar"
+    ],
+    [
+     "Comer ceviche",
+     "comer"
+    ],
+    [
+     "Jugar vóley",
+     "levantar"
+    ],
+    [
+     "Pescar en las rocas",
+     "pescar"
+    ]
+   ]
+  },
+  {
+   "id": "juegos-de-antes",
+   "idea": "mim-familia",
+   "titulo": "Juegos de antes",
+   "tema": "juegos de antes",
+   "descripcion": "Reto en familia con los juegos de cuando los papás y los abuelos eran niños",
+   "claves": "mímica familia juegos de antes soga trompo canicas escondidas mundo chapadas cometa abuelos reto",
+   "paleta": "papel",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Saltar la soga",
+     "correr"
+    ],
+    [
+     "Bailar el trompo",
+     "bailar"
+    ],
+    [
+     "Jugar canicas",
+     "actuar"
+    ],
+    [
+     "Jugar a las escondidas",
+     "pensar"
+    ],
+    [
+     "Jugar mundo",
+     "actuar"
+    ],
+    [
+     "Volar la cometa",
+     "volar"
+    ],
+    [
+     "Jugar a las chapadas",
+     "correr"
+    ]
+   ]
+  },
+  {
+   "id": "noche-de-juegos-en-familia",
+   "idea": "mim-familia",
+   "titulo": "Noche de juegos en familia",
+   "tema": "noche de juegos",
+   "descripcion": "Mímica para una noche de juegos y canchita en casa",
+   "claves": "mímica familia noche juegos rompecabezas canchita karaoke primos película reto",
+   "paleta": "noche",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Armar un rompecabezas",
+     "pensar"
+    ],
+    [
+     "Hacer canchita",
+     "cocinar"
+    ],
+    [
+     "Dormirse viendo tele",
+     "dormir"
+    ],
+    [
+     "Cantar en el karaoke",
+     "actuar"
+    ],
+    [
+     "Bailar con los primos",
+     "bailar"
+    ],
+    [
+     "Comer canchita",
+     "comer"
+    ]
+   ]
+  },
+  {
+   "id": "limpieza-general-en-familia",
+   "idea": "mim-familia",
+   "titulo": "Limpieza general en familia",
+   "tema": "limpieza en familia",
+   "descripcion": "Reto de mímica sobre la limpieza de la casa en equipo",
+   "claves": "mímica familia limpieza casa barrer lavar el carro ordenar ropero bañar al perro equipo reto",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Barrer el patio",
+     "actuar"
+    ],
+    [
+     "Lavar el carro",
+     "actuar"
+    ],
+    [
+     "Ordenar el ropero",
+     "levantar"
+    ],
+    [
+     "Bañar al perro",
+     "actuar"
+    ],
+    [
+     "Cocinar el almuerzo",
+     "cocinar"
+    ],
+    [
+     "Descansar al terminar",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "en-la-cocina-de-la-abuela",
+   "idea": "mim-familia",
+   "titulo": "En la cocina de la abuela",
+   "tema": "cocina de la abuela",
+   "descripcion": "Mímica de las recetas de la abuela: picarones, mazamorra, batán y olla grande",
+   "claves": "mímica familia abuela cocina picarones mazamorra papas batán olla receta reto",
+   "paleta": "oro",
+   "musica": "andino",
+   "palabras": [
+    [
+     "Freír picarones",
+     "cocinar"
+    ],
+    [
+     "Pelar papas",
+     "cocinar"
+    ],
+    [
+     "Probar la mazamorra",
+     "comer"
+    ],
+    [
+     "Moler en el batán",
+     "cocinar"
+    ],
+    [
+     "Cargar la olla grande",
+     "levantar"
+    ],
+    [
+     "Recordar la receta",
+     "pensar"
+    ]
+   ]
+  },
+  {
+   "id": "campamento-familiar",
+   "idea": "mim-familia",
+   "titulo": "Campamento familiar",
+   "tema": "campamento",
+   "descripcion": "Reto de mímica para un campamento en familia",
+   "claves": "mímica familia campamento carpa fogata río estrellas historias saco de dormir reto camping",
+   "paleta": "selva",
+   "musica": "calma",
+   "palabras": [
+    [
+     "Armar la carpa",
+     "levantar"
+    ],
+    [
+     "Prender la fogata",
+     "cocinar"
+    ],
+    [
+     "Pescar en el río",
+     "pescar"
+    ],
+    [
+     "Contar historias",
+     "actuar"
+    ],
+    [
+     "Mirar las estrellas",
+     "pensar"
+    ],
+    [
+     "Dormir en el saco",
+     "dormir"
+    ]
+   ]
+  },
+  {
+   "id": "una-boda-en-la-familia",
+   "idea": "mim-familia",
+   "titulo": "Una boda en la familia",
+   "tema": "boda",
+   "descripcion": "Mímica para la fiesta de una boda en la familia",
+   "claves": "mímica familia boda matrimonio vals brindis ramo torta foto fiesta reto wedding",
+   "paleta": "dulce",
+   "musica": "romantico",
+   "palabras": [
+    [
+     "Bailar el vals",
+     "bailar"
+    ],
+    [
+     "Hacer un brindis",
+     "actuar"
+    ],
+    [
+     "Lanzar el ramo",
+     "levantar"
+    ],
+    [
+     "Comer la torta",
+     "comer"
+    ],
+    [
+     "Saludar a los novios",
+     "saludar"
+    ],
+    [
+     "Posar para la foto",
+     "actuar"
+    ]
+   ]
+  },
+  {
+   "id": "las-emociones-del-muneco",
+   "idea": "mim-emociones",
+   "titulo": "Las emociones del muñeco",
+   "tema": "emociones",
+   "descripcion": "Mímica de las seis emociones del muñeco: alegría, tristeza, sorpresa, enojo, miedo y risa",
+   "claves": "mímica emociones sentimientos alegría tristeza sorpresa enojo miedo risa caras expresiones emotions",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Alegría",
+     "feliz"
+    ],
+    [
+     "Tristeza",
+     "triste"
+    ],
+    [
+     "Sorpresa",
+     "sorpresa"
+    ],
+    [
+     "Enojo",
+     "enojo"
+    ],
+    [
+     "Miedo",
+     "miedo"
+    ],
+    [
+     "Risa",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-el-colegio",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en el colegio",
+   "tema": "colegio",
+   "descripcion": "Adivina qué siente cada alumno en situaciones del colegio",
+   "claves": "mímica emociones colegio alumno examen nota recreo tarea lonchera expresiones",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Sacaste veinte en el examen",
+     "feliz"
+    ],
+    [
+     "Perdiste tu lonchera",
+     "triste"
+    ],
+    [
+     "Examen sorpresa",
+     "sorpresa"
+    ],
+    [
+     "Te quitaron tu sitio",
+     "enojo"
+    ],
+    [
+     "Olvidaste la tarea",
+     "miedo"
+    ],
+    [
+     "Un chiste en el recreo",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-casa",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en casa",
+   "tema": "casa",
+   "descripcion": "Mímica de emociones con situaciones de la casa",
+   "claves": "mímica emociones casa familia juguete araña visita postre perro expresiones",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Llegó la abuela de visita",
+     "feliz"
+    ],
+    [
+     "Se rompió tu juguete",
+     "triste"
+    ],
+    [
+     "Una araña en la pared",
+     "miedo"
+    ],
+    [
+     "Te prepararon una sorpresa",
+     "sorpresa"
+    ],
+    [
+     "Se comieron tu postre",
+     "enojo"
+    ],
+    [
+     "El perro con lentes",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-del-futbol",
+   "idea": "mim-emociones",
+   "titulo": "Emociones del fútbol",
+   "tema": "fútbol",
+   "descripcion": "Mímica de lo que se siente en un partido de fútbol",
+   "claves": "mímica emociones fútbol gol partido hinchas penal falta resbalón expresiones",
+   "paleta": "neon",
+   "musica": "epico",
+   "palabras": [
+    [
+     "Gol de tu equipo",
+     "feliz"
+    ],
+    [
+     "Tu equipo perdió",
+     "triste"
+    ],
+    [
+     "Penal en el último minuto",
+     "miedo"
+    ],
+    [
+     "Gol desde media cancha",
+     "sorpresa"
+    ],
+    [
+     "Falta que nadie cobró",
+     "enojo"
+    ],
+    [
+     "Resbalón en el barro",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-con-mascotas",
+   "idea": "mim-emociones",
+   "titulo": "Emociones con mascotas",
+   "tema": "mascotas",
+   "descripcion": "Adivina la emoción en situaciones con mascotas",
+   "claves": "mímica emociones mascotas perro gato loro zapatilla expresiones pets",
+   "paleta": "pastel",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Tu perro te recibe en casa",
+     "feliz"
+    ],
+    [
+     "Tu gato no vuelve a casa",
+     "triste"
+    ],
+    [
+     "Un perro grande te ladra",
+     "miedo"
+    ],
+    [
+     "Tu loro dijo tu nombre",
+     "sorpresa"
+    ],
+    [
+     "El perro mordió tu zapatilla",
+     "enojo"
+    ],
+    [
+     "El gato persigue su cola",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-la-cocina",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en la cocina",
+   "tema": "cocina",
+   "descripcion": "Mímica de emociones con situaciones en la cocina",
+   "claves": "mímica emociones cocina pan torta aceite queque gas harina receta expresiones",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "El pan salió perfecto",
+     "feliz"
+    ],
+    [
+     "Se quemó la torta",
+     "triste"
+    ],
+    [
+     "Salta aceite de la sartén",
+     "miedo"
+    ],
+    [
+     "El queque creció el doble",
+     "sorpresa"
+    ],
+    [
+     "Se acabó el gas",
+     "enojo"
+    ],
+    [
+     "Harina en toda la cara",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-de-viaje",
+   "idea": "mim-emociones",
+   "titulo": "Emociones de viaje",
+   "tema": "viaje",
+   "descripcion": "Adivina qué se siente en cada momento de un viaje",
+   "claves": "mímica emociones viaje avión bus turbulencia despedida llegada mar llama expresiones",
+   "paleta": "mar",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Llegas a Machu Picchu",
+     "feliz"
+    ],
+    [
+     "Te despides de tu familia",
+     "triste"
+    ],
+    [
+     "Turbulencia en el avión",
+     "miedo"
+    ],
+    [
+     "Ves el mar por primera vez",
+     "sorpresa"
+    ],
+    [
+     "Se fue tu bus",
+     "enojo"
+    ],
+    [
+     "Una llama te estornuda",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-el-trabajo",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en el trabajo",
+   "tema": "trabajo",
+   "descripcion": "Mímica de emociones con situaciones de la oficina o el trabajo",
+   "claves": "mímica emociones trabajo oficina aumento archivo presentación internet compañero expresiones",
+   "paleta": "sobrio",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Te dieron un aumento",
+     "feliz"
+    ],
+    [
+     "Se borró tu archivo",
+     "triste"
+    ],
+    [
+     "Presentación ante todos",
+     "miedo"
+    ],
+    [
+     "Te felicitan sin esperarlo",
+     "sorpresa"
+    ],
+    [
+     "Se cayó el internet",
+     "enojo"
+    ],
+    [
+     "Chiste del compañero",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-de-fiesta",
+   "idea": "mim-emociones",
+   "titulo": "Emociones de fiesta",
+   "tema": "fiesta",
+   "descripcion": "Adivina las emociones de una fiesta de cumpleaños",
+   "claves": "mímica emociones fiesta cumpleaños sorpresa globo torta baile tío expresiones party",
+   "paleta": "dulce",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Te cantan cumpleaños feliz",
+     "feliz"
+    ],
+    [
+     "Nadie llegó a tu fiesta",
+     "triste"
+    ],
+    [
+     "Fiesta sorpresa",
+     "sorpresa"
+    ],
+    [
+     "Se cayó la torta",
+     "enojo"
+    ],
+    [
+     "Revienta un globo",
+     "miedo"
+    ],
+    [
+     "Baile chistoso del tío",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-el-cine",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en el cine",
+   "tema": "cine",
+   "descripcion": "Mímica de lo que sientes viendo una película",
+   "claves": "mímica emociones cine película final escena susto giro comedia expresiones movies",
+   "paleta": "teatro",
+   "musica": "suspenso",
+   "palabras": [
+    [
+     "Final feliz",
+     "feliz"
+    ],
+    [
+     "Final triste",
+     "triste"
+    ],
+    [
+     "Escena de suspenso",
+     "miedo"
+    ],
+    [
+     "Giro inesperado",
+     "sorpresa"
+    ],
+    [
+     "Alguien te tapa la pantalla",
+     "enojo"
+    ],
+    [
+     "Escena cómica",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-con-el-clima",
+   "idea": "mim-emociones",
+   "titulo": "Emociones con el clima",
+   "tema": "clima",
+   "descripcion": "Adivina la emoción ante la lluvia, los truenos, el granizo y el arcoíris",
+   "claves": "mímica emociones clima lluvia truenos arcoíris granizo paraguas charco expresiones weather",
+   "paleta": "noche",
+   "musica": "calma",
+   "palabras": [
+    [
+     "Salió el arcoíris",
+     "feliz"
+    ],
+    [
+     "Se mojó tu tarea",
+     "triste"
+    ],
+    [
+     "Truenos muy fuertes",
+     "miedo"
+    ],
+    [
+     "Granizo en verano",
+     "sorpresa"
+    ],
+    [
+     "Un auto te salpica",
+     "enojo"
+    ],
+    [
+     "Tu paraguas se volteó",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "caritas-de-bebe",
+   "idea": "mim-emociones",
+   "titulo": "Caritas de bebé",
+   "tema": "bebés",
+   "descripcion": "Mímica de emociones como las haría un bebé",
+   "claves": "mímica emociones bebé caritas mamá papá chupón cosquillas juguete expresiones baby",
+   "paleta": "pastel",
+   "musica": "cuna",
+   "palabras": [
+    [
+     "Ve llegar a mamá",
+     "feliz"
+    ],
+    [
+     "Se le cayó el chupón",
+     "triste"
+    ],
+    [
+     "Ruido de la licuadora",
+     "miedo"
+    ],
+    [
+     "Aparece papá tras la puerta",
+     "sorpresa"
+    ],
+    [
+     "Le quitan su juguete",
+     "enojo"
+    ],
+    [
+     "Cosquillas en la panza",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-el-mercado",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en el mercado",
+   "tema": "mercado",
+   "descripcion": "Mímica de emociones con situaciones de compras en el mercado",
+   "claves": "mímica emociones mercado compras casera yapa precio vuelto naranjas expresiones",
+   "paleta": "limon",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "La casera te da yapa",
+     "feliz"
+    ],
+    [
+     "Se acabó tu fruta favorita",
+     "triste"
+    ],
+    [
+     "Precio altísimo",
+     "sorpresa"
+    ],
+    [
+     "Te dieron mal el vuelto",
+     "enojo"
+    ],
+    [
+     "Te pierdes entre la gente",
+     "miedo"
+    ],
+    [
+     "Se te caen las naranjas",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-familia",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en familia",
+   "tema": "familia",
+   "descripcion": "Adivina la emoción en momentos de la vida familiar",
+   "claves": "mímica emociones familia hermanito amigo tíos abuelo chiste noche expresiones",
+   "paleta": "dulce",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Nació tu hermanito",
+     "feliz"
+    ],
+    [
+     "Tu mejor amigo se mudó",
+     "triste"
+    ],
+    [
+     "Llegan tus tíos sin avisar",
+     "sorpresa"
+    ],
+    [
+     "Te culpan sin razón",
+     "enojo"
+    ],
+    [
+     "Te quedas solo de noche",
+     "miedo"
+    ],
+    [
+     "El abuelo cuenta un chiste",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-el-juego",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en el juego",
+   "tema": "juego",
+   "descripcion": "Mímica de emociones mientras juegas con tus amigos",
+   "claves": "mímica emociones juego amigos ganar perder trampa escondidas cosquillas expresiones games",
+   "paleta": "neon",
+   "musica": "infantil",
+   "palabras": [
+    [
+     "Ganaste la partida",
+     "feliz"
+    ],
+    [
+     "Perdiste en el último turno",
+     "triste"
+    ],
+    [
+     "Alguien hizo trampa",
+     "enojo"
+    ],
+    [
+     "Sacaste el número justo",
+     "sorpresa"
+    ],
+    [
+     "Escondidas a oscuras",
+     "miedo"
+    ],
+    [
+     "Te hacen cosquillas",
+     "risa"
+    ]
+   ]
+  },
+  {
+   "id": "emociones-en-la-playa",
+   "idea": "mim-emociones",
+   "titulo": "Emociones en la playa",
+   "tema": "playa",
+   "descripcion": "Adivina la emoción en situaciones de un día de playa",
+   "claves": "mímica emociones playa ola castillo cangrejo concha arena sánguche expresiones verano beach",
+   "paleta": "mar",
+   "musica": "alegre",
+   "palabras": [
+    [
+     "Llegas a la playa",
+     "feliz"
+    ],
+    [
+     "La ola se llevó tu castillo",
+     "triste"
+    ],
+    [
+     "Un cangrejo en tu toalla",
+     "miedo"
+    ],
+    [
+     "Hallas una concha gigante",
+     "sorpresa"
+    ],
+    [
+     "Arena en tu sánguche",
+     "enojo"
+    ],
+    [
+     "Te caes en la orilla",
+     "risa"
+    ]
+   ]
+  }
+ ]
+}

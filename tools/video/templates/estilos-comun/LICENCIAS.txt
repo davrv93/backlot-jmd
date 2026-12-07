@@ -1,0 +1,7 @@
+Fuentes (todas SIL Open Font License 1.1, se pueden incluir y redistribuir con el proyecto):
+- Anton (Vernon Adams)
+- Barlow y Barlow Condensed (Jeremy Tribby)
+- JetBrains Mono (JetBrains)
+- Instrument Serif (Instrument)
+- Inter (Rasmus Andersson)
+GSAP 3.15.0 (GreenSock, licencia estándar sin costo).
